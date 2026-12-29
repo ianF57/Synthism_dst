@@ -1,0 +1,740 @@
+{
+  "metric": "M8_prompt_token_breakdown",
+  "primary_model": "deepseek-v4.1-flash",
+  "endpoint": "https://opencode.ai/inference/go/openai/v1",
+  "api_framing_note": "pipeline/llm_client.py sends messages=[{'role': 'user', 'content': prompt}] with NO system prompt and NO JSON-schema tool parameter (JSON instruction is embedded in the user prompt).",
+  "checklist_gap_note": "Checklist values (OpenAI usage.prompt_tokens C1=740 vs C0=320 vs C2=185) belong to a different study/model specification. Actual DST481 primary means are C0=191.8, C1=620.3, direct=144.5, A1_household=253.7, A2_passages=550.5, A3_neutral=528.3 tokens; no C2 exists.",
+  "deepseek_linear_framing_fit": {
+    "model": "deepseek-v4.1-flash",
+    "n_calls": 9400,
+    "estimated_chat_framing_overhead_tokens": 22.88,
+    "tokens_per_char_slope": 0.21993,
+    "approx_chars_per_content_token": 4.547,
+    "r_squared": 0.981069
+  },
+  "deepseek_condition_deltas": {
+    "C1_minus_C0_tokens": 428.48,
+    "A1_household_minus_C0_tokens": 61.95,
+    "A2_passages_minus_C0_tokens": 358.69,
+    "A3_neutral_minus_C0_tokens": 336.55,
+    "C0_minus_direct_tokens": 47.29,
+    "C1_minus_A1_minus_A2_plus_C0_muni_residual_tokens": 7.83
+  },
+  "conditions": [
+    {
+      "series": "primary_deepseek",
+      "archived": false,
+      "trace_file": "results/raw/formal_deepseek.jsonl",
+      "condition": "C0",
+      "models": [
+        "deepseek-v4.1-flash"
+      ],
+      "n_rows": 3600,
+      "message_framing": "single user message (role='user'); system_prompt=absent (0 tokens)",
+      "prompt_hash_reconstructed_matches": 3600,
+      "prompt_hash_checked": 3600,
+      "prompt_chars_mean": 770.23,
+      "chars_per_prompt_token": 4.016,
+      "prompt_tokens": {
+        "n": 3600,
+        "mean": 191.7878,
+        "sd": 13.1429,
+        "median": 186.0,
+        "min": 180.0,
+        "max": 217.0,
+        "total": 690436.0
+      },
+      "completion_tokens": {
+        "n": 3600,
+        "mean": 258.1253,
+        "sd": 128.5339,
+        "median": 225.0,
+        "min": 76.0,
+        "max": 768.0,
+        "total": 929251.0
+      },
+      "components": {
+        "system_prompt": {
+          "mean_chars": 0.0,
+          "mean_words": 0.0,
+          "char_share_pct": 0.0,
+          "proportional_tokens_est": 0.0
+        },
+        "persona_header": {
+          "mean_chars": 230.98,
+          "mean_words": 37.28,
+          "char_share_pct": 29.99,
+          "proportional_tokens_est": 57.51
+        },
+        "municipality_household_block": {
+          "mean_chars": 0.0,
+          "mean_words": 0.0,
+          "char_share_pct": 0.0,
+          "proportional_tokens_est": 0.0
+        },
+        "passages_or_neutral_block": {
+          "mean_chars": 0.0,
+          "mean_words": 0.0,
+          "char_share_pct": 0.0,
+          "proportional_tokens_est": 0.0
+        },
+        "question_and_json_schema": {
+          "mean_chars": 539.25,
+          "mean_words": 84.75,
+          "char_share_pct": 70.01,
+          "proportional_tokens_est": 134.27
+        }
+      }
+    },
+    {
+      "series": "primary_deepseek",
+      "archived": false,
+      "trace_file": "results/raw/formal_deepseek.jsonl",
+      "condition": "C1",
+      "models": [
+        "deepseek-v4.1-flash"
+      ],
+      "n_rows": 3600,
+      "message_framing": "single user message (role='user'); system_prompt=absent (0 tokens)",
+      "prompt_hash_reconstructed_matches": 3600,
+      "prompt_hash_checked": 3600,
+      "prompt_chars_mean": 2665.55,
+      "chars_per_prompt_token": 4.2974,
+      "prompt_tokens": {
+        "n": 3600,
+        "mean": 620.2667,
+        "sd": 40.4866,
+        "median": 610.0,
+        "min": 565.0,
+        "max": 697.0,
+        "total": 2232960.0
+      },
+      "completion_tokens": {
+        "n": 3600,
+        "mean": 345.7236,
+        "sd": 141.4483,
+        "median": 313.0,
+        "min": 92.0,
+        "max": 768.0,
+        "total": 1244605.0
+      },
+      "components": {
+        "system_prompt": {
+          "mean_chars": 0.0,
+          "mean_words": 0.0,
+          "char_share_pct": 0.0,
+          "proportional_tokens_est": 0.0
+        },
+        "persona_header": {
+          "mean_chars": 230.98,
+          "mean_words": 37.28,
+          "char_share_pct": 8.67,
+          "proportional_tokens_est": 53.75
+        },
+        "municipality_household_block": {
+          "mean_chars": 318.58,
+          "mean_words": 43.31,
+          "char_share_pct": 11.95,
+          "proportional_tokens_est": 74.13
+        },
+        "passages_or_neutral_block": {
+          "mean_chars": 1576.75,
+          "mean_words": 245.0,
+          "char_share_pct": 59.15,
+          "proportional_tokens_est": 366.91
+        },
+        "question_and_json_schema": {
+          "mean_chars": 539.25,
+          "mean_words": 84.75,
+          "char_share_pct": 20.23,
+          "proportional_tokens_est": 125.48
+        }
+      }
+    },
+    {
+      "series": "primary_deepseek",
+      "archived": false,
+      "trace_file": "results/raw/direct_deepseek.jsonl",
+      "condition": "direct",
+      "models": [
+        "deepseek-v4.1-flash"
+      ],
+      "n_rows": 400,
+      "message_framing": "single user message (role='user'); system_prompt=absent (0 tokens)",
+      "prompt_hash_reconstructed_matches": 400,
+      "prompt_hash_checked": 400,
+      "prompt_chars_mean": 528.25,
+      "chars_per_prompt_token": 3.6557,
+      "prompt_tokens": {
+        "n": 400,
+        "mean": 144.5,
+        "sd": 13.0259,
+        "median": 137.5,
+        "min": 136.0,
+        "max": 167.0,
+        "total": 57800.0
+      },
+      "completion_tokens": {
+        "n": 400,
+        "mean": 222.7275,
+        "sd": 89.0065,
+        "median": 210.5,
+        "min": 94.0,
+        "max": 768.0,
+        "total": 89091.0
+      },
+      "components": {
+        "system_prompt": {
+          "mean_chars": 0.0,
+          "mean_words": 0.0,
+          "char_share_pct": 0.0,
+          "proportional_tokens_est": 0.0
+        },
+        "persona_header": {
+          "mean_chars": 0.0,
+          "mean_words": 0.0,
+          "char_share_pct": 0.0,
+          "proportional_tokens_est": 0.0
+        },
+        "municipality_household_block": {
+          "mean_chars": 0.0,
+          "mean_words": 0.0,
+          "char_share_pct": 0.0,
+          "proportional_tokens_est": 0.0
+        },
+        "passages_or_neutral_block": {
+          "mean_chars": 0.0,
+          "mean_words": 0.0,
+          "char_share_pct": 0.0,
+          "proportional_tokens_est": 0.0
+        },
+        "question_and_json_schema": {
+          "mean_chars": 528.25,
+          "mean_words": 85.75,
+          "char_share_pct": 100.0,
+          "proportional_tokens_est": 144.5
+        }
+      }
+    },
+    {
+      "series": "primary_deepseek",
+      "archived": false,
+      "trace_file": "results/raw/ablations_deepseek.jsonl",
+      "condition": "A1_household",
+      "models": [
+        "deepseek-v4.1-flash"
+      ],
+      "n_rows": 600,
+      "message_framing": "single user message (role='user'); system_prompt=absent (0 tokens)",
+      "prompt_hash_reconstructed_matches": 600,
+      "prompt_hash_checked": 600,
+      "prompt_chars_mean": 1033.95,
+      "chars_per_prompt_token": 4.0748,
+      "prompt_tokens": {
+        "n": 600,
+        "mean": 253.74,
+        "sd": 13.3295,
+        "median": 248.0,
+        "min": 239.0,
+        "max": 283.0,
+        "total": 152244.0
+      },
+      "completion_tokens": {
+        "n": 600,
+        "mean": 281.3367,
+        "sd": 134.322,
+        "median": 249.5,
+        "min": 83.0,
+        "max": 768.0,
+        "total": 168802.0
+      },
+      "components": {
+        "system_prompt": {
+          "mean_chars": 0.0,
+          "mean_words": 0.0,
+          "char_share_pct": 0.0,
+          "proportional_tokens_est": 0.0
+        },
+        "persona_header": {
+          "mean_chars": 229.21,
+          "mean_words": 37.04,
+          "char_share_pct": 22.17,
+          "proportional_tokens_est": 56.25
+        },
+        "municipality_household_block": {
+          "mean_chars": 265.49,
+          "mean_words": 35.71,
+          "char_share_pct": 25.68,
+          "proportional_tokens_est": 65.15
+        },
+        "passages_or_neutral_block": {
+          "mean_chars": 0.0,
+          "mean_words": 0.0,
+          "char_share_pct": 0.0,
+          "proportional_tokens_est": 0.0
+        },
+        "question_and_json_schema": {
+          "mean_chars": 539.25,
+          "mean_words": 84.75,
+          "char_share_pct": 52.15,
+          "proportional_tokens_est": 132.34
+        }
+      }
+    },
+    {
+      "series": "primary_deepseek",
+      "archived": false,
+      "trace_file": "results/raw/ablations_deepseek.jsonl",
+      "condition": "A2_passages",
+      "models": [
+        "deepseek-v4.1-flash"
+      ],
+      "n_rows": 600,
+      "message_framing": "single user message (role='user'); system_prompt=absent (0 tokens)",
+      "prompt_hash_reconstructed_matches": 600,
+      "prompt_hash_checked": 600,
+      "prompt_chars_mean": 2367.21,
+      "chars_per_prompt_token": 4.3003,
+      "prompt_tokens": {
+        "n": 600,
+        "mean": 550.48,
+        "sd": 40.3818,
+        "median": 540.0,
+        "min": 503.0,
+        "max": 619.0,
+        "total": 330288.0
+      },
+      "completion_tokens": {
+        "n": 600,
+        "mean": 305.8917,
+        "sd": 146.537,
+        "median": 272.5,
+        "min": 104.0,
+        "max": 768.0,
+        "total": 183535.0
+      },
+      "components": {
+        "system_prompt": {
+          "mean_chars": 0.0,
+          "mean_words": 0.0,
+          "char_share_pct": 0.0,
+          "proportional_tokens_est": 0.0
+        },
+        "persona_header": {
+          "mean_chars": 229.21,
+          "mean_words": 37.04,
+          "char_share_pct": 9.68,
+          "proportional_tokens_est": 53.3
+        },
+        "municipality_household_block": {
+          "mean_chars": 0.0,
+          "mean_words": 0.0,
+          "char_share_pct": 0.0,
+          "proportional_tokens_est": 0.0
+        },
+        "passages_or_neutral_block": {
+          "mean_chars": 1598.75,
+          "mean_words": 247.0,
+          "char_share_pct": 67.54,
+          "proportional_tokens_est": 371.78
+        },
+        "question_and_json_schema": {
+          "mean_chars": 539.25,
+          "mean_words": 84.75,
+          "char_share_pct": 22.78,
+          "proportional_tokens_est": 125.4
+        }
+      }
+    },
+    {
+      "series": "primary_deepseek",
+      "archived": false,
+      "trace_file": "results/raw/ablations_deepseek.jsonl",
+      "condition": "A3_neutral",
+      "models": [
+        "deepseek-v4.1-flash"
+      ],
+      "n_rows": 600,
+      "message_framing": "single user message (role='user'); system_prompt=absent (0 tokens)",
+      "prompt_hash_reconstructed_matches": 600,
+      "prompt_hash_checked": 600,
+      "prompt_chars_mean": 2653.57,
+      "chars_per_prompt_token": 5.0225,
+      "prompt_tokens": {
+        "n": 600,
+        "mean": 528.3367,
+        "sd": 14.3172,
+        "median": 530.0,
+        "min": 508.0,
+        "max": 551.0,
+        "total": 317002.0
+      },
+      "completion_tokens": {
+        "n": 600,
+        "mean": 324.6367,
+        "sd": 176.0019,
+        "median": 269.0,
+        "min": 95.0,
+        "max": 768.0,
+        "total": 194782.0
+      },
+      "components": {
+        "system_prompt": {
+          "mean_chars": 0.0,
+          "mean_words": 0.0,
+          "char_share_pct": 0.0,
+          "proportional_tokens_est": 0.0
+        },
+        "persona_header": {
+          "mean_chars": 229.21,
+          "mean_words": 37.04,
+          "char_share_pct": 8.64,
+          "proportional_tokens_est": 45.64
+        },
+        "municipality_household_block": {
+          "mean_chars": 0.0,
+          "mean_words": 0.0,
+          "char_share_pct": 0.0,
+          "proportional_tokens_est": 0.0
+        },
+        "passages_or_neutral_block": {
+          "mean_chars": 1885.11,
+          "mean_words": 292.62,
+          "char_share_pct": 71.04,
+          "proportional_tokens_est": 375.33
+        },
+        "question_and_json_schema": {
+          "mean_chars": 539.25,
+          "mean_words": 84.75,
+          "char_share_pct": 20.32,
+          "proportional_tokens_est": 107.37
+        }
+      }
+    },
+    {
+      "series": "archived_glm",
+      "archived": true,
+      "trace_file": "results/raw/formal.jsonl",
+      "condition": "C0",
+      "models": [
+        "glm-5.3-flash"
+      ],
+      "n_rows": 3600,
+      "message_framing": "single user message (role='user'); system_prompt=absent (0 tokens)",
+      "prompt_hash_reconstructed_matches": 3600,
+      "prompt_hash_checked": 3600,
+      "prompt_chars_mean": 770.23,
+      "chars_per_prompt_token": 4.4004,
+      "prompt_tokens": {
+        "n": 3600,
+        "mean": 175.0378,
+        "sd": 13.5712,
+        "median": 169.0,
+        "min": 163.0,
+        "max": 201.0,
+        "total": 630136.0
+      },
+      "completion_tokens": {
+        "n": 3600,
+        "mean": 37.1497,
+        "sd": 3.4458,
+        "median": 37.0,
+        "min": 29.0,
+        "max": 75.0,
+        "total": 133739.0
+      },
+      "components": {
+        "system_prompt": {
+          "mean_chars": 0.0,
+          "mean_words": 0.0,
+          "char_share_pct": 0.0,
+          "proportional_tokens_est": 0.0
+        },
+        "persona_header": {
+          "mean_chars": 230.98,
+          "mean_words": 37.28,
+          "char_share_pct": 29.99,
+          "proportional_tokens_est": 52.49
+        },
+        "municipality_household_block": {
+          "mean_chars": 0.0,
+          "mean_words": 0.0,
+          "char_share_pct": 0.0,
+          "proportional_tokens_est": 0.0
+        },
+        "passages_or_neutral_block": {
+          "mean_chars": 0.0,
+          "mean_words": 0.0,
+          "char_share_pct": 0.0,
+          "proportional_tokens_est": 0.0
+        },
+        "question_and_json_schema": {
+          "mean_chars": 539.25,
+          "mean_words": 84.75,
+          "char_share_pct": 70.01,
+          "proportional_tokens_est": 122.55
+        }
+      }
+    },
+    {
+      "series": "archived_glm",
+      "archived": true,
+      "trace_file": "results/raw/formal.jsonl",
+      "condition": "C1",
+      "models": [
+        "glm-5.3-flash"
+      ],
+      "n_rows": 3600,
+      "message_framing": "single user message (role='user'); system_prompt=absent (0 tokens)",
+      "prompt_hash_reconstructed_matches": 0,
+      "prompt_hash_checked": 3600,
+      "prompt_chars_mean": 2665.55,
+      "chars_per_prompt_token": 4.3874,
+      "prompt_tokens": {
+        "n": 3600,
+        "mean": 607.5511,
+        "sd": 41.1329,
+        "median": 596.0,
+        "min": 552.0,
+        "max": 685.0,
+        "total": 2187184.0
+      },
+      "completion_tokens": {
+        "n": 3600,
+        "mean": 39.4172,
+        "sd": 5.6979,
+        "median": 39.0,
+        "min": 30.0,
+        "max": 122.0,
+        "total": 141902.0
+      },
+      "components": {
+        "system_prompt": {
+          "mean_chars": 0.0,
+          "mean_words": 0.0,
+          "char_share_pct": 0.0,
+          "proportional_tokens_est": 0.0
+        },
+        "persona_header": {
+          "mean_chars": 230.98,
+          "mean_words": 37.28,
+          "char_share_pct": 8.67,
+          "proportional_tokens_est": 52.65
+        },
+        "municipality_household_block": {
+          "mean_chars": 318.58,
+          "mean_words": 43.31,
+          "char_share_pct": 11.95,
+          "proportional_tokens_est": 72.61
+        },
+        "passages_or_neutral_block": {
+          "mean_chars": 1576.75,
+          "mean_words": 245.0,
+          "char_share_pct": 59.15,
+          "proportional_tokens_est": 359.38
+        },
+        "question_and_json_schema": {
+          "mean_chars": 539.25,
+          "mean_words": 84.75,
+          "char_share_pct": 20.23,
+          "proportional_tokens_est": 122.91
+        }
+      }
+    },
+    {
+      "series": "archived_glm",
+      "archived": true,
+      "trace_file": "results/raw/direct.jsonl",
+      "condition": "direct",
+      "models": [
+        "glm-5.3-flash"
+      ],
+      "n_rows": 400,
+      "message_framing": "single user message (role='user'); system_prompt=absent (0 tokens)",
+      "prompt_hash_reconstructed_matches": 400,
+      "prompt_hash_checked": 400,
+      "prompt_chars_mean": 528.25,
+      "chars_per_prompt_token": 4.135,
+      "prompt_tokens": {
+        "n": 400,
+        "mean": 127.75,
+        "sd": 13.4588,
+        "median": 120.5,
+        "min": 119.0,
+        "max": 151.0,
+        "total": 51100.0
+      },
+      "completion_tokens": {
+        "n": 400,
+        "mean": 42.1575,
+        "sd": 9.7118,
+        "median": 39.0,
+        "min": 32.0,
+        "max": 111.0,
+        "total": 16863.0
+      },
+      "components": {
+        "system_prompt": {
+          "mean_chars": 0.0,
+          "mean_words": 0.0,
+          "char_share_pct": 0.0,
+          "proportional_tokens_est": 0.0
+        },
+        "persona_header": {
+          "mean_chars": 0.0,
+          "mean_words": 0.0,
+          "char_share_pct": 0.0,
+          "proportional_tokens_est": 0.0
+        },
+        "municipality_household_block": {
+          "mean_chars": 0.0,
+          "mean_words": 0.0,
+          "char_share_pct": 0.0,
+          "proportional_tokens_est": 0.0
+        },
+        "passages_or_neutral_block": {
+          "mean_chars": 0.0,
+          "mean_words": 0.0,
+          "char_share_pct": 0.0,
+          "proportional_tokens_est": 0.0
+        },
+        "question_and_json_schema": {
+          "mean_chars": 528.25,
+          "mean_words": 85.75,
+          "char_share_pct": 100.0,
+          "proportional_tokens_est": 127.75
+        }
+      }
+    },
+    {
+      "series": "archived_glm",
+      "archived": true,
+      "trace_file": "results/raw/pilot.jsonl",
+      "condition": "C0",
+      "models": [
+        "glm-5.3-flash"
+      ],
+      "n_rows": 80,
+      "message_framing": "single user message (role='user'); system_prompt=absent (0 tokens)",
+      "prompt_hash_reconstructed_matches": 80,
+      "prompt_hash_checked": 80,
+      "prompt_chars_mean": 770.65,
+      "chars_per_prompt_token": 4.3999,
+      "prompt_tokens": {
+        "n": 80,
+        "mean": 175.15,
+        "sd": 13.6735,
+        "median": 169.0,
+        "min": 163.0,
+        "max": 201.0,
+        "total": 14012.0
+      },
+      "completion_tokens": {
+        "n": 80,
+        "mean": 36.9,
+        "sd": 3.5742,
+        "median": 37.0,
+        "min": 29.0,
+        "max": 52.0,
+        "total": 2952.0
+      },
+      "components": {
+        "system_prompt": {
+          "mean_chars": 0.0,
+          "mean_words": 0.0,
+          "char_share_pct": 0.0,
+          "proportional_tokens_est": 0.0
+        },
+        "persona_header": {
+          "mean_chars": 231.4,
+          "mean_words": 37.35,
+          "char_share_pct": 30.03,
+          "proportional_tokens_est": 52.59
+        },
+        "municipality_household_block": {
+          "mean_chars": 0.0,
+          "mean_words": 0.0,
+          "char_share_pct": 0.0,
+          "proportional_tokens_est": 0.0
+        },
+        "passages_or_neutral_block": {
+          "mean_chars": 0.0,
+          "mean_words": 0.0,
+          "char_share_pct": 0.0,
+          "proportional_tokens_est": 0.0
+        },
+        "question_and_json_schema": {
+          "mean_chars": 539.25,
+          "mean_words": 84.75,
+          "char_share_pct": 69.97,
+          "proportional_tokens_est": 122.56
+        }
+      }
+    },
+    {
+      "series": "archived_glm",
+      "archived": true,
+      "trace_file": "results/raw/pilot.jsonl",
+      "condition": "C1",
+      "models": [
+        "glm-5.3-flash"
+      ],
+      "n_rows": 80,
+      "message_framing": "single user message (role='user'); system_prompt=absent (0 tokens)",
+      "prompt_hash_reconstructed_matches": 0,
+      "prompt_hash_checked": 80,
+      "prompt_chars_mean": 1086.0,
+      "chars_per_prompt_token": 1.4912,
+      "prompt_tokens": {
+        "n": 80,
+        "mean": 728.25,
+        "sd": 47.866,
+        "median": 722.5,
+        "min": 661.0,
+        "max": 823.0,
+        "total": 58260.0
+      },
+      "completion_tokens": {
+        "n": 80,
+        "mean": 39.45,
+        "sd": 4.8572,
+        "median": 39.0,
+        "min": 30.0,
+        "max": 61.0,
+        "total": 3156.0
+      },
+      "components": {
+        "system_prompt": {
+          "mean_chars": 0.0,
+          "mean_words": 0.0,
+          "char_share_pct": 0.0,
+          "proportional_tokens_est": 0.0
+        },
+        "persona_header": {
+          "mean_chars": 231.4,
+          "mean_words": 37.35,
+          "char_share_pct": 21.31,
+          "proportional_tokens_est": 155.17
+        },
+        "municipality_household_block": {
+          "mean_chars": 315.35,
+          "mean_words": 43.25,
+          "char_share_pct": 29.04,
+          "proportional_tokens_est": 211.47
+        },
+        "passages_or_neutral_block": {
+          "mean_chars": 0.0,
+          "mean_words": 0.0,
+          "char_share_pct": 0.0,
+          "proportional_tokens_est": 0.0
+        },
+        "question_and_json_schema": {
+          "mean_chars": 539.25,
+          "mean_words": 84.75,
+          "char_share_pct": 49.65,
+          "proportional_tokens_est": 361.61
+        }
+      }
+    }
+  ]
+}

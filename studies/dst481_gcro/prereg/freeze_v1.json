@@ -1,0 +1,23 @@
+{
+  "study": "DST481 design freeze v1",
+  "date": "2026-11-16",
+  "model": "deepseek-v4.1-flash",
+  "endpoint": "https://opencode.ai/inference/go/openai/v1",
+  "seeds": [
+    1000,
+    1001,
+    1002
+  ],
+  "profiles_per_seed": 300,
+  "ten_seed_plan": "planned but not completed within the API throughput window",
+  "sha256": {
+    "ddi": "09995b682fba4f67d4a2809fcc85817106ccd55b4817124d23385f6f95154457",
+    "context_passages": "796e3ec059ebeae6ea1c3d3d8c953d68364ddfa3e21d95c49b18e4c1fbf21c55",
+    "study": "4c85c5fa86f83389334b347feb23a6ce2a57e6f5d3724eb7441aa9be91f6d77d",
+    "run_experiment": "5b418458312c20e27c10382c18af82ee53743e63011f30e047a2fd4a85b39020",
+    "analysis": "5e49d45db99f931bb5a2ef00129ac0040046acacef3d173c5faffd01144cc28f",
+    "verifier_setA": "2139920d5466717a94534662bc53a5c8bde98038a7b1a631a67f32b904b942be"
+  },
+  "git_commit": "afe24724d30d464e1728ce328cd589195adbd3c1",
+  "git_tag": "freeze-v1"
+}

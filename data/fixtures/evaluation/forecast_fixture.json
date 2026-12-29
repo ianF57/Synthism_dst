@@ -1,0 +1,536 @@
+{
+  "is_fixture": true,
+  "notice": "FIXTURE DATA: hand-written predictions and outcomes for testing the forecast comparison. Not real outcomes.",
+  "panel": [
+    {
+      "prediction": {
+        "prediction_id": "FIX-P1",
+        "statement": "Fixture prediction 1",
+        "metric": "conversion_rate",
+        "expected_direction": "up",
+        "expected_value": null,
+        "probabilities": {
+          "up": 0.7,
+          "down": 0.2,
+          "flat": 0.1
+        }
+      },
+      "outcome": {
+        "prediction_id": "FIX-P1",
+        "metric": "conversion_rate",
+        "observed_value": null,
+        "observed_direction": "up",
+        "source": "FIXTURE: hand-written, not observed",
+        "recorded_at": null
+      }
+    },
+    {
+      "prediction": {
+        "prediction_id": "FIX-P2",
+        "statement": "Fixture prediction 2",
+        "metric": "conversion_rate",
+        "expected_direction": "down",
+        "expected_value": null,
+        "probabilities": {
+          "up": 0.2,
+          "down": 0.7,
+          "flat": 0.1
+        }
+      },
+      "outcome": {
+        "prediction_id": "FIX-P2",
+        "metric": "conversion_rate",
+        "observed_value": null,
+        "observed_direction": "down",
+        "source": "FIXTURE: hand-written, not observed",
+        "recorded_at": null
+      }
+    },
+    {
+      "prediction": {
+        "prediction_id": "FIX-P3",
+        "statement": "Fixture prediction 3",
+        "metric": "conversion_rate",
+        "expected_direction": "up",
+        "expected_value": null,
+        "probabilities": {
+          "up": 0.7,
+          "down": 0.2,
+          "flat": 0.1
+        }
+      },
+      "outcome": {
+        "prediction_id": "FIX-P3",
+        "metric": "conversion_rate",
+        "observed_value": null,
+        "observed_direction": "up",
+        "source": "FIXTURE: hand-written, not observed",
+        "recorded_at": null
+      }
+    },
+    {
+      "prediction": {
+        "prediction_id": "FIX-P4",
+        "statement": "Fixture prediction 4",
+        "metric": "conversion_rate",
+        "expected_direction": "flat",
+        "expected_value": null,
+        "probabilities": {
+          "up": 0.2,
+          "down": 0.2,
+          "flat": 0.6
+        }
+      },
+      "outcome": {
+        "prediction_id": "FIX-P4",
+        "metric": "conversion_rate",
+        "observed_value": null,
+        "observed_direction": "flat",
+        "source": "FIXTURE: hand-written, not observed",
+        "recorded_at": null
+      }
+    },
+    {
+      "prediction": {
+        "prediction_id": "FIX-P5",
+        "statement": "Fixture prediction 5",
+        "metric": "conversion_rate",
+        "expected_direction": "down",
+        "expected_value": null,
+        "probabilities": {
+          "up": 0.2,
+          "down": 0.7,
+          "flat": 0.1
+        }
+      },
+      "outcome": {
+        "prediction_id": "FIX-P5",
+        "metric": "conversion_rate",
+        "observed_value": null,
+        "observed_direction": "down",
+        "source": "FIXTURE: hand-written, not observed",
+        "recorded_at": null
+      }
+    },
+    {
+      "prediction": {
+        "prediction_id": "FIX-P6",
+        "statement": "Fixture prediction 6",
+        "metric": "conversion_rate",
+        "expected_direction": "up",
+        "expected_value": null,
+        "probabilities": {
+          "up": 0.7,
+          "down": 0.2,
+          "flat": 0.1
+        }
+      },
+      "outcome": {
+        "prediction_id": "FIX-P6",
+        "metric": "conversion_rate",
+        "observed_value": null,
+        "observed_direction": "up",
+        "source": "FIXTURE: hand-written, not observed",
+        "recorded_at": null
+      }
+    },
+    {
+      "prediction": {
+        "prediction_id": "FIX-P7",
+        "statement": "Fixture prediction 7",
+        "metric": "conversion_rate",
+        "expected_direction": "down",
+        "expected_value": null,
+        "probabilities": {
+          "up": 0.2,
+          "down": 0.7,
+          "flat": 0.1
+        }
+      },
+      "outcome": {
+        "prediction_id": "FIX-P7",
+        "metric": "conversion_rate",
+        "observed_value": null,
+        "observed_direction": "down",
+        "source": "FIXTURE: hand-written, not observed",
+        "recorded_at": null
+      }
+    },
+    {
+      "prediction": {
+        "prediction_id": "FIX-P8",
+        "statement": "Fixture prediction 8",
+        "metric": "conversion_rate",
+        "expected_direction": "flat",
+        "expected_value": null,
+        "probabilities": {
+          "up": 0.2,
+          "down": 0.2,
+          "flat": 0.6
+        }
+      },
+      "outcome": {
+        "prediction_id": "FIX-P8",
+        "metric": "conversion_rate",
+        "observed_value": null,
+        "observed_direction": "flat",
+        "source": "FIXTURE: hand-written, not observed",
+        "recorded_at": null
+      }
+    },
+    {
+      "prediction": {
+        "prediction_id": "FIX-P9",
+        "statement": "Fixture prediction 9",
+        "metric": "conversion_rate",
+        "expected_direction": "up",
+        "expected_value": null,
+        "probabilities": {
+          "up": 0.7,
+          "down": 0.2,
+          "flat": 0.1
+        }
+      },
+      "outcome": {
+        "prediction_id": "FIX-P9",
+        "metric": "conversion_rate",
+        "observed_value": null,
+        "observed_direction": "up",
+        "source": "FIXTURE: hand-written, not observed",
+        "recorded_at": null
+      }
+    },
+    {
+      "prediction": {
+        "prediction_id": "FIX-P10",
+        "statement": "Fixture prediction 10",
+        "metric": "conversion_rate",
+        "expected_direction": "down",
+        "expected_value": null,
+        "probabilities": {
+          "up": 0.2,
+          "down": 0.7,
+          "flat": 0.1
+        }
+      },
+      "outcome": {
+        "prediction_id": "FIX-P10",
+        "metric": "conversion_rate",
+        "observed_value": null,
+        "observed_direction": "down",
+        "source": "FIXTURE: hand-written, not observed",
+        "recorded_at": null
+      }
+    },
+    {
+      "prediction": {
+        "prediction_id": "FIX-P11",
+        "statement": "Fixture prediction 11",
+        "metric": "conversion_rate",
+        "expected_direction": "up",
+        "expected_value": null,
+        "probabilities": {
+          "up": 0.7,
+          "down": 0.2,
+          "flat": 0.1
+        }
+      },
+      "outcome": {
+        "prediction_id": "FIX-P11",
+        "metric": "conversion_rate",
+        "observed_value": null,
+        "observed_direction": "up",
+        "source": "FIXTURE: hand-written, not observed",
+        "recorded_at": null
+      }
+    },
+    {
+      "prediction": {
+        "prediction_id": "FIX-P12",
+        "statement": "Fixture prediction 12",
+        "metric": "conversion_rate",
+        "expected_direction": "flat",
+        "expected_value": null,
+        "probabilities": {
+          "up": 0.2,
+          "down": 0.2,
+          "flat": 0.6
+        }
+      },
+      "outcome": {
+        "prediction_id": "FIX-P12",
+        "metric": "conversion_rate",
+        "observed_value": null,
+        "observed_direction": "flat",
+        "source": "FIXTURE: hand-written, not observed",
+        "recorded_at": null
+      }
+    }
+  ],
+  "baseline": [
+    {
+      "prediction": {
+        "prediction_id": "FIX-B1",
+        "statement": "Baseline prediction 1",
+        "metric": "conversion_rate",
+        "expected_direction": "flat",
+        "expected_value": null,
+        "probabilities": {
+          "up": 0.4,
+          "down": 0.3,
+          "flat": 0.3
+        }
+      },
+      "outcome": {
+        "prediction_id": "FIX-B1",
+        "metric": "conversion_rate",
+        "observed_value": null,
+        "observed_direction": "up",
+        "source": "FIXTURE: hand-written, not observed",
+        "recorded_at": null
+      }
+    },
+    {
+      "prediction": {
+        "prediction_id": "FIX-B2",
+        "statement": "Baseline prediction 2",
+        "metric": "conversion_rate",
+        "expected_direction": "flat",
+        "expected_value": null,
+        "probabilities": {
+          "up": 0.3,
+          "down": 0.4,
+          "flat": 0.3
+        }
+      },
+      "outcome": {
+        "prediction_id": "FIX-B2",
+        "metric": "conversion_rate",
+        "observed_value": null,
+        "observed_direction": "down",
+        "source": "FIXTURE: hand-written, not observed",
+        "recorded_at": null
+      }
+    },
+    {
+      "prediction": {
+        "prediction_id": "FIX-B3",
+        "statement": "Baseline prediction 3",
+        "metric": "conversion_rate",
+        "expected_direction": "flat",
+        "expected_value": null,
+        "probabilities": {
+          "up": 0.4,
+          "down": 0.3,
+          "flat": 0.3
+        }
+      },
+      "outcome": {
+        "prediction_id": "FIX-B3",
+        "metric": "conversion_rate",
+        "observed_value": null,
+        "observed_direction": "up",
+        "source": "FIXTURE: hand-written, not observed",
+        "recorded_at": null
+      }
+    },
+    {
+      "prediction": {
+        "prediction_id": "FIX-B4",
+        "statement": "Baseline prediction 4",
+        "metric": "conversion_rate",
+        "expected_direction": "flat",
+        "expected_value": null,
+        "probabilities": {
+          "up": 0.34,
+          "down": 0.33,
+          "flat": 0.33
+        }
+      },
+      "outcome": {
+        "prediction_id": "FIX-B4",
+        "metric": "conversion_rate",
+        "observed_value": null,
+        "observed_direction": "flat",
+        "source": "FIXTURE: hand-written, not observed",
+        "recorded_at": null
+      }
+    },
+    {
+      "prediction": {
+        "prediction_id": "FIX-B5",
+        "statement": "Baseline prediction 5",
+        "metric": "conversion_rate",
+        "expected_direction": "flat",
+        "expected_value": null,
+        "probabilities": {
+          "up": 0.3,
+          "down": 0.4,
+          "flat": 0.3
+        }
+      },
+      "outcome": {
+        "prediction_id": "FIX-B5",
+        "metric": "conversion_rate",
+        "observed_value": null,
+        "observed_direction": "down",
+        "source": "FIXTURE: hand-written, not observed",
+        "recorded_at": null
+      }
+    },
+    {
+      "prediction": {
+        "prediction_id": "FIX-B6",
+        "statement": "Baseline prediction 6",
+        "metric": "conversion_rate",
+        "expected_direction": "flat",
+        "expected_value": null,
+        "probabilities": {
+          "up": 0.4,
+          "down": 0.3,
+          "flat": 0.3
+        }
+      },
+      "outcome": {
+        "prediction_id": "FIX-B6",
+        "metric": "conversion_rate",
+        "observed_value": null,
+        "observed_direction": "up",
+        "source": "FIXTURE: hand-written, not observed",
+        "recorded_at": null
+      }
+    },
+    {
+      "prediction": {
+        "prediction_id": "FIX-B7",
+        "statement": "Baseline prediction 7",
+        "metric": "conversion_rate",
+        "expected_direction": "flat",
+        "expected_value": null,
+        "probabilities": {
+          "up": 0.3,
+          "down": 0.4,
+          "flat": 0.3
+        }
+      },
+      "outcome": {
+        "prediction_id": "FIX-B7",
+        "metric": "conversion_rate",
+        "observed_value": null,
+        "observed_direction": "down",
+        "source": "FIXTURE: hand-written, not observed",
+        "recorded_at": null
+      }
+    },
+    {
+      "prediction": {
+        "prediction_id": "FIX-B8",
+        "statement": "Baseline prediction 8",
+        "metric": "conversion_rate",
+        "expected_direction": "flat",
+        "expected_value": null,
+        "probabilities": {
+          "up": 0.34,
+          "down": 0.33,
+          "flat": 0.33
+        }
+      },
+      "outcome": {
+        "prediction_id": "FIX-B8",
+        "metric": "conversion_rate",
+        "observed_value": null,
+        "observed_direction": "flat",
+        "source": "FIXTURE: hand-written, not observed",
+        "recorded_at": null
+      }
+    },
+    {
+      "prediction": {
+        "prediction_id": "FIX-B9",
+        "statement": "Baseline prediction 9",
+        "metric": "conversion_rate",
+        "expected_direction": "flat",
+        "expected_value": null,
+        "probabilities": {
+          "up": 0.4,
+          "down": 0.3,
+          "flat": 0.3
+        }
+      },
+      "outcome": {
+        "prediction_id": "FIX-B9",
+        "metric": "conversion_rate",
+        "observed_value": null,
+        "observed_direction": "up",
+        "source": "FIXTURE: hand-written, not observed",
+        "recorded_at": null
+      }
+    },
+    {
+      "prediction": {
+        "prediction_id": "FIX-B10",
+        "statement": "Baseline prediction 10",
+        "metric": "conversion_rate",
+        "expected_direction": "flat",
+        "expected_value": null,
+        "probabilities": {
+          "up": 0.3,
+          "down": 0.4,
+          "flat": 0.3
+        }
+      },
+      "outcome": {
+        "prediction_id": "FIX-B10",
+        "metric": "conversion_rate",
+        "observed_value": null,
+        "observed_direction": "down",
+        "source": "FIXTURE: hand-written, not observed",
+        "recorded_at": null
+      }
+    },
+    {
+      "prediction": {
+        "prediction_id": "FIX-B11",
+        "statement": "Baseline prediction 11",
+        "metric": "conversion_rate",
+        "expected_direction": "flat",
+        "expected_value": null,
+        "probabilities": {
+          "up": 0.4,
+          "down": 0.3,
+          "flat": 0.3
+        }
+      },
+      "outcome": {
+        "prediction_id": "FIX-B11",
+        "metric": "conversion_rate",
+        "observed_value": null,
+        "observed_direction": "up",
+        "source": "FIXTURE: hand-written, not observed",
+        "recorded_at": null
+      }
+    },
+    {
+      "prediction": {
+        "prediction_id": "FIX-B12",
+        "statement": "Baseline prediction 12",
+        "metric": "conversion_rate",
+        "expected_direction": "flat",
+        "expected_value": null,
+        "probabilities": {
+          "up": 0.34,
+          "down": 0.33,
+          "flat": 0.33
+        }
+      },
+      "outcome": {
+        "prediction_id": "FIX-B12",
+        "metric": "conversion_rate",
+        "observed_value": null,
+        "observed_direction": "flat",
+        "source": "FIXTURE: hand-written, not observed",
+        "recorded_at": null
+      }
+    }
+  ]
+}

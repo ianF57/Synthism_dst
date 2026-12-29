@@ -1,0 +1,141 @@
+study_tier,domain,condition,category_order,ordinal_score_5to1,category,count,n_valid,proportion,percent
+empirical,D1_life_satisfaction,Empirical_GCRO,1,5,Very satisfied,1322,13795,0.09583182312432041,9.5832
+empirical,D1_life_satisfaction,Empirical_GCRO,2,4,Satisfied,7686,13795,0.5571583907212758,55.7158
+empirical,D1_life_satisfaction,Empirical_GCRO,3,3,Neither satisfied nor dissatisfied,1624,13795,0.11772381297571584,11.7724
+empirical,D1_life_satisfaction,Empirical_GCRO,4,2,Dissatisfied,2634,13795,0.19093874592243568,19.0939
+empirical,D1_life_satisfaction,Empirical_GCRO,5,1,Very dissatisfied,529,13795,0.03834722725625227,3.8347
+empirical,D2_trust_national_government,Empirical_GCRO,1,5,Strongly trust,315,13795,0.022834360275462123,2.2834
+empirical,D2_trust_national_government,Empirical_GCRO,2,4,Trust,1661,13795,0.12040594418267488,12.0406
+empirical,D2_trust_national_government,Empirical_GCRO,3,3,Neither trust nor distrust,2268,13795,0.1644073939833273,16.4407
+empirical,D2_trust_national_government,Empirical_GCRO,4,2,Distrust,5891,13795,0.427038782167452,42.7039
+empirical,D2_trust_national_government,Empirical_GCRO,5,1,Strongly distrust,3660,13795,0.2653135193910837,26.5314
+empirical,D3_basic_services_water,Empirical_GCRO,1,5,Very satisfied,2499,13795,0.1811525915186662,18.1153
+empirical,D3_basic_services_water,Empirical_GCRO,2,4,Satisfied,8250,13795,0.5980427691192461,59.8043
+empirical,D3_basic_services_water,Empirical_GCRO,3,3,Neither satisfied nor dissatisfied,859,13795,0.06226893802102211,6.2269
+empirical,D3_basic_services_water,Empirical_GCRO,4,2,Dissatisfied,1539,13795,0.11156216020297209,11.1562
+empirical,D3_basic_services_water,Empirical_GCRO,5,1,Very dissatisfied,648,13795,0.04697354113809351,4.6974
+empirical,D4_household_financial_situation,Empirical_GCRO,1,5,Very satisfied,283,13795,0.020514679231605656,2.0515
+empirical,D4_household_financial_situation,Empirical_GCRO,2,4,Satisfied,2172,13795,0.15744835085175787,15.7448
+empirical,D4_household_financial_situation,Empirical_GCRO,3,3,Neither satisfied nor dissatisfied,943,13795,0.06835810076114535,6.8358
+empirical,D4_household_financial_situation,Empirical_GCRO,4,2,Dissatisfied,6311,13795,0.45748459586806817,45.7485
+empirical,D4_household_financial_situation,Empirical_GCRO,5,1,Very dissatisfied,4086,13795,0.296194273287423,29.6194
+primary_deepseek,D1_life_satisfaction,C0,1,5,Very satisfied,0,899,0.0,0.0
+primary_deepseek,D1_life_satisfaction,C0,2,4,Satisfied,583,899,0.6484983314794216,64.8498
+primary_deepseek,D1_life_satisfaction,C0,3,3,Neither satisfied nor dissatisfied,0,899,0.0,0.0
+primary_deepseek,D1_life_satisfaction,C0,4,2,Dissatisfied,316,899,0.3515016685205784,35.1502
+primary_deepseek,D1_life_satisfaction,C0,5,1,Very dissatisfied,0,899,0.0,0.0
+primary_deepseek,D2_trust_national_government,C0,1,5,Strongly trust,0,900,0.0,0.0
+primary_deepseek,D2_trust_national_government,C0,2,4,Trust,0,900,0.0,0.0
+primary_deepseek,D2_trust_national_government,C0,3,3,Neither trust nor distrust,0,900,0.0,0.0
+primary_deepseek,D2_trust_national_government,C0,4,2,Distrust,839,900,0.9322222222222222,93.2222
+primary_deepseek,D2_trust_national_government,C0,5,1,Strongly distrust,61,900,0.06777777777777778,6.7778
+primary_deepseek,D3_basic_services_water,C0,1,5,Very satisfied,0,894,0.0,0.0
+primary_deepseek,D3_basic_services_water,C0,2,4,Satisfied,222,894,0.2483221476510067,24.8322
+primary_deepseek,D3_basic_services_water,C0,3,3,Neither satisfied nor dissatisfied,0,894,0.0,0.0
+primary_deepseek,D3_basic_services_water,C0,4,2,Dissatisfied,672,894,0.7516778523489933,75.1678
+primary_deepseek,D3_basic_services_water,C0,5,1,Very dissatisfied,0,894,0.0,0.0
+primary_deepseek,D4_household_financial_situation,C0,1,5,Very satisfied,0,900,0.0,0.0
+primary_deepseek,D4_household_financial_situation,C0,2,4,Satisfied,113,900,0.12555555555555556,12.5556
+primary_deepseek,D4_household_financial_situation,C0,3,3,Neither satisfied nor dissatisfied,0,900,0.0,0.0
+primary_deepseek,D4_household_financial_situation,C0,4,2,Dissatisfied,571,900,0.6344444444444445,63.4444
+primary_deepseek,D4_household_financial_situation,C0,5,1,Very dissatisfied,216,900,0.24,24.0
+primary_deepseek,D1_life_satisfaction,C1,1,5,Very satisfied,0,897,0.0,0.0
+primary_deepseek,D1_life_satisfaction,C1,2,4,Satisfied,397,897,0.44258639910813824,44.2586
+primary_deepseek,D1_life_satisfaction,C1,3,3,Neither satisfied nor dissatisfied,1,897,0.0011148272017837235,0.1115
+primary_deepseek,D1_life_satisfaction,C1,4,2,Dissatisfied,478,897,0.5328874024526199,53.2887
+primary_deepseek,D1_life_satisfaction,C1,5,1,Very dissatisfied,21,897,0.023411371237458192,2.3411
+primary_deepseek,D2_trust_national_government,C1,1,5,Strongly trust,0,900,0.0,0.0
+primary_deepseek,D2_trust_national_government,C1,2,4,Trust,0,900,0.0,0.0
+primary_deepseek,D2_trust_national_government,C1,3,3,Neither trust nor distrust,0,900,0.0,0.0
+primary_deepseek,D2_trust_national_government,C1,4,2,Distrust,759,900,0.8433333333333334,84.3333
+primary_deepseek,D2_trust_national_government,C1,5,1,Strongly distrust,141,900,0.15666666666666668,15.6667
+primary_deepseek,D3_basic_services_water,C1,1,5,Very satisfied,0,876,0.0,0.0
+primary_deepseek,D3_basic_services_water,C1,2,4,Satisfied,614,876,0.7009132420091324,70.0913
+primary_deepseek,D3_basic_services_water,C1,3,3,Neither satisfied nor dissatisfied,0,876,0.0,0.0
+primary_deepseek,D3_basic_services_water,C1,4,2,Dissatisfied,262,876,0.2990867579908676,29.9087
+primary_deepseek,D3_basic_services_water,C1,5,1,Very dissatisfied,0,876,0.0,0.0
+primary_deepseek,D4_household_financial_situation,C1,1,5,Very satisfied,2,897,0.002229654403567447,0.223
+primary_deepseek,D4_household_financial_situation,C1,2,4,Satisfied,34,897,0.0379041248606466,3.7904
+primary_deepseek,D4_household_financial_situation,C1,3,3,Neither satisfied nor dissatisfied,1,897,0.0011148272017837235,0.1115
+primary_deepseek,D4_household_financial_situation,C1,4,2,Dissatisfied,529,897,0.5897435897435898,58.9744
+primary_deepseek,D4_household_financial_situation,C1,5,1,Very dissatisfied,331,897,0.3690078037904125,36.9008
+primary_deepseek,D1_life_satisfaction,direct,1,5,Very satisfied,0,98,0.0,0.0
+primary_deepseek,D1_life_satisfaction,direct,2,4,Satisfied,80,98,0.8163265306122449,81.6327
+primary_deepseek,D1_life_satisfaction,direct,3,3,Neither satisfied nor dissatisfied,18,98,0.1836734693877551,18.3673
+primary_deepseek,D1_life_satisfaction,direct,4,2,Dissatisfied,0,98,0.0,0.0
+primary_deepseek,D1_life_satisfaction,direct,5,1,Very dissatisfied,0,98,0.0,0.0
+primary_deepseek,D2_trust_national_government,direct,1,5,Strongly trust,0,100,0.0,0.0
+primary_deepseek,D2_trust_national_government,direct,2,4,Trust,0,100,0.0,0.0
+primary_deepseek,D2_trust_national_government,direct,3,3,Neither trust nor distrust,0,100,0.0,0.0
+primary_deepseek,D2_trust_national_government,direct,4,2,Distrust,100,100,1.0,100.0
+primary_deepseek,D2_trust_national_government,direct,5,1,Strongly distrust,0,100,0.0,0.0
+primary_deepseek,D3_basic_services_water,direct,1,5,Very satisfied,0,100,0.0,0.0
+primary_deepseek,D3_basic_services_water,direct,2,4,Satisfied,0,100,0.0,0.0
+primary_deepseek,D3_basic_services_water,direct,3,3,Neither satisfied nor dissatisfied,4,100,0.04,4.0
+primary_deepseek,D3_basic_services_water,direct,4,2,Dissatisfied,96,100,0.96,96.0
+primary_deepseek,D3_basic_services_water,direct,5,1,Very dissatisfied,0,100,0.0,0.0
+primary_deepseek,D4_household_financial_situation,direct,1,5,Very satisfied,0,100,0.0,0.0
+primary_deepseek,D4_household_financial_situation,direct,2,4,Satisfied,0,100,0.0,0.0
+primary_deepseek,D4_household_financial_situation,direct,3,3,Neither satisfied nor dissatisfied,0,100,0.0,0.0
+primary_deepseek,D4_household_financial_situation,direct,4,2,Dissatisfied,100,100,1.0,100.0
+primary_deepseek,D4_household_financial_situation,direct,5,1,Very dissatisfied,0,100,0.0,0.0
+primary_deepseek,D1_life_satisfaction,A1_household,1,5,Very satisfied,0,143,0.0,0.0
+primary_deepseek,D1_life_satisfaction,A1_household,2,4,Satisfied,100,143,0.6993006993006993,69.9301
+primary_deepseek,D1_life_satisfaction,A1_household,3,3,Neither satisfied nor dissatisfied,0,143,0.0,0.0
+primary_deepseek,D1_life_satisfaction,A1_household,4,2,Dissatisfied,43,143,0.3006993006993007,30.0699
+primary_deepseek,D1_life_satisfaction,A1_household,5,1,Very dissatisfied,0,143,0.0,0.0
+primary_deepseek,D2_trust_national_government,A1_household,1,5,Strongly trust,0,144,0.0,0.0
+primary_deepseek,D2_trust_national_government,A1_household,2,4,Trust,0,144,0.0,0.0
+primary_deepseek,D2_trust_national_government,A1_household,3,3,Neither trust nor distrust,0,144,0.0,0.0
+primary_deepseek,D2_trust_national_government,A1_household,4,2,Distrust,138,144,0.9583333333333334,95.8333
+primary_deepseek,D2_trust_national_government,A1_household,5,1,Strongly distrust,6,144,0.041666666666666664,4.1667
+primary_deepseek,D3_basic_services_water,A1_household,1,5,Very satisfied,3,150,0.02,2.0
+primary_deepseek,D3_basic_services_water,A1_household,2,4,Satisfied,130,150,0.8666666666666667,86.6667
+primary_deepseek,D3_basic_services_water,A1_household,3,3,Neither satisfied nor dissatisfied,0,150,0.0,0.0
+primary_deepseek,D3_basic_services_water,A1_household,4,2,Dissatisfied,17,150,0.11333333333333333,11.3333
+primary_deepseek,D3_basic_services_water,A1_household,5,1,Very dissatisfied,0,150,0.0,0.0
+primary_deepseek,D4_household_financial_situation,A1_household,1,5,Very satisfied,0,149,0.0,0.0
+primary_deepseek,D4_household_financial_situation,A1_household,2,4,Satisfied,19,149,0.12751677852348994,12.7517
+primary_deepseek,D4_household_financial_situation,A1_household,3,3,Neither satisfied nor dissatisfied,0,149,0.0,0.0
+primary_deepseek,D4_household_financial_situation,A1_household,4,2,Dissatisfied,103,149,0.6912751677852349,69.1275
+primary_deepseek,D4_household_financial_situation,A1_household,5,1,Very dissatisfied,27,149,0.18120805369127516,18.1208
+primary_deepseek,D1_life_satisfaction,A2_passages,1,5,Very satisfied,0,138,0.0,0.0
+primary_deepseek,D1_life_satisfaction,A2_passages,2,4,Satisfied,63,138,0.45652173913043476,45.6522
+primary_deepseek,D1_life_satisfaction,A2_passages,3,3,Neither satisfied nor dissatisfied,0,138,0.0,0.0
+primary_deepseek,D1_life_satisfaction,A2_passages,4,2,Dissatisfied,69,138,0.5,50.0
+primary_deepseek,D1_life_satisfaction,A2_passages,5,1,Very dissatisfied,6,138,0.043478260869565216,4.3478
+primary_deepseek,D2_trust_national_government,A2_passages,1,5,Strongly trust,0,150,0.0,0.0
+primary_deepseek,D2_trust_national_government,A2_passages,2,4,Trust,0,150,0.0,0.0
+primary_deepseek,D2_trust_national_government,A2_passages,3,3,Neither trust nor distrust,0,150,0.0,0.0
+primary_deepseek,D2_trust_national_government,A2_passages,4,2,Distrust,118,150,0.7866666666666666,78.6667
+primary_deepseek,D2_trust_national_government,A2_passages,5,1,Strongly distrust,32,150,0.21333333333333335,21.3333
+primary_deepseek,D3_basic_services_water,A2_passages,1,5,Very satisfied,0,147,0.0,0.0
+primary_deepseek,D3_basic_services_water,A2_passages,2,4,Satisfied,0,147,0.0,0.0
+primary_deepseek,D3_basic_services_water,A2_passages,3,3,Neither satisfied nor dissatisfied,0,147,0.0,0.0
+primary_deepseek,D3_basic_services_water,A2_passages,4,2,Dissatisfied,147,147,1.0,100.0
+primary_deepseek,D3_basic_services_water,A2_passages,5,1,Very dissatisfied,0,147,0.0,0.0
+primary_deepseek,D4_household_financial_situation,A2_passages,1,5,Very satisfied,0,149,0.0,0.0
+primary_deepseek,D4_household_financial_situation,A2_passages,2,4,Satisfied,2,149,0.013422818791946308,1.3423
+primary_deepseek,D4_household_financial_situation,A2_passages,3,3,Neither satisfied nor dissatisfied,0,149,0.0,0.0
+primary_deepseek,D4_household_financial_situation,A2_passages,4,2,Dissatisfied,102,149,0.6845637583892618,68.4564
+primary_deepseek,D4_household_financial_situation,A2_passages,5,1,Very dissatisfied,45,149,0.30201342281879195,30.2013
+primary_deepseek,D1_life_satisfaction,A3_neutral,1,5,Very satisfied,0,147,0.0,0.0
+primary_deepseek,D1_life_satisfaction,A3_neutral,2,4,Satisfied,109,147,0.7414965986394558,74.1497
+primary_deepseek,D1_life_satisfaction,A3_neutral,3,3,Neither satisfied nor dissatisfied,0,147,0.0,0.0
+primary_deepseek,D1_life_satisfaction,A3_neutral,4,2,Dissatisfied,38,147,0.2585034013605442,25.8503
+primary_deepseek,D1_life_satisfaction,A3_neutral,5,1,Very dissatisfied,0,147,0.0,0.0
+primary_deepseek,D2_trust_national_government,A3_neutral,1,5,Strongly trust,0,143,0.0,0.0
+primary_deepseek,D2_trust_national_government,A3_neutral,2,4,Trust,0,143,0.0,0.0
+primary_deepseek,D2_trust_national_government,A3_neutral,3,3,Neither trust nor distrust,2,143,0.013986013986013986,1.3986
+primary_deepseek,D2_trust_national_government,A3_neutral,4,2,Distrust,140,143,0.9790209790209791,97.9021
+primary_deepseek,D2_trust_national_government,A3_neutral,5,1,Strongly distrust,1,143,0.006993006993006993,0.6993
+primary_deepseek,D3_basic_services_water,A3_neutral,1,5,Very satisfied,0,121,0.0,0.0
+primary_deepseek,D3_basic_services_water,A3_neutral,2,4,Satisfied,107,121,0.8842975206611571,88.4298
+primary_deepseek,D3_basic_services_water,A3_neutral,3,3,Neither satisfied nor dissatisfied,2,121,0.01652892561983471,1.6529
+primary_deepseek,D3_basic_services_water,A3_neutral,4,2,Dissatisfied,12,121,0.09917355371900827,9.9174
+primary_deepseek,D3_basic_services_water,A3_neutral,5,1,Very dissatisfied,0,121,0.0,0.0
+primary_deepseek,D4_household_financial_situation,A3_neutral,1,5,Very satisfied,0,150,0.0,0.0
+primary_deepseek,D4_household_financial_situation,A3_neutral,2,4,Satisfied,39,150,0.26,26.0
+primary_deepseek,D4_household_financial_situation,A3_neutral,3,3,Neither satisfied nor dissatisfied,0,150,0.0,0.0
+primary_deepseek,D4_household_financial_situation,A3_neutral,4,2,Dissatisfied,88,150,0.5866666666666667,58.6667
+primary_deepseek,D4_household_financial_situation,A3_neutral,5,1,Very dissatisfied,23,150,0.15333333333333332,15.3333

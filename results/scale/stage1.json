@@ -1,0 +1,547 @@
+{
+  "name": "stage1",
+  "provider": "stub-inprocess",
+  "results": [
+    {
+      "personas": 1000,
+      "rounds": 1,
+      "turns_expected": 1000,
+      "provider": "stub-inprocess",
+      "run_id": "run_66a7283904424933966c",
+      "status": "succeeded",
+      "error": null,
+      "wall_s": 16.104,
+      "turns_measured": 1000,
+      "turns_per_second": 62.09,
+      "ms_per_turn": 16.104,
+      "peak_rss_mb": 113.7,
+      "final_rss_mb": 109.0,
+      "tokens": {
+        "prompt_tokens": 119884,
+        "completion_tokens": 21776,
+        "total_tokens": 141660,
+        "llm_calls": 1001,
+        "cost_usd": null,
+        "latency_ms": 0.0
+      },
+      "run_turns_rows": 1000,
+      "token_ledger_rows": 1001,
+      "run_turns_bytes": 598016,
+      "token_ledger_bytes": 425984,
+      "traces_bytes": 139264,
+      "reports_bytes": 81920,
+      "runs_bytes": 114688,
+      "trace_json_bytes": 69854,
+      "database_bytes": 10442419,
+      "mem_available_at_start_mb": 3654.8,
+      "samples": [
+        {
+          "t_s": 0.0,
+          "rss_mb": 90.1,
+          "available_mb": 3580.8,
+          "seq": 0
+        },
+        {
+          "t_s": 1.073,
+          "rss_mb": 92.6,
+          "available_mb": 3574.9,
+          "seq": 59
+        },
+        {
+          "t_s": 2.084,
+          "rss_mb": 92.7,
+          "available_mb": 3574.4,
+          "seq": 113
+        },
+        {
+          "t_s": 3.094,
+          "rss_mb": 92.9,
+          "available_mb": 3572.0,
+          "seq": 164
+        },
+        {
+          "t_s": 4.119,
+          "rss_mb": 93.0,
+          "available_mb": 3563.1,
+          "seq": 227
+        },
+        {
+          "t_s": 5.15,
+          "rss_mb": 93.1,
+          "available_mb": 3556.8,
+          "seq": 259
+        },
+        {
+          "t_s": 6.226,
+          "rss_mb": 93.2,
+          "available_mb": 3539.2,
+          "seq": 299
+        },
+        {
+          "t_s": 7.241,
+          "rss_mb": 93.5,
+          "available_mb": 3547.8,
+          "seq": 369
+        },
+        {
+          "t_s": 8.252,
+          "rss_mb": 93.7,
+          "available_mb": 3564.0,
+          "seq": 446
+        },
+        {
+          "t_s": 9.268,
+          "rss_mb": 93.9,
+          "available_mb": 3561.3,
+          "seq": 512
+        },
+        {
+          "t_s": 10.302,
+          "rss_mb": 94.1,
+          "available_mb": 3566.3,
+          "seq": 576
+        },
+        {
+          "t_s": 11.309,
+          "rss_mb": 94.3,
+          "available_mb": 3566.4,
+          "seq": 651
+        },
+        {
+          "t_s": 12.321,
+          "rss_mb": 94.5,
+          "available_mb": 3564.6,
+          "seq": 725
+        },
+        {
+          "t_s": 13.333,
+          "rss_mb": 94.8,
+          "available_mb": 3564.4,
+          "seq": 800
+        },
+        {
+          "t_s": 14.345,
+          "rss_mb": 95.0,
+          "available_mb": 3565.1,
+          "seq": 894
+        },
+        {
+          "t_s": 15.355,
+          "rss_mb": 95.3,
+          "available_mb": 3562.3,
+          "seq": 987
+        }
+      ],
+      "exit_code": 0,
+      "driver_wall_s": 19.618,
+      "driver_peak_rss_mb": 109.0,
+      "killed_for_rss": false,
+      "timed_out": false,
+      "progress": {
+        "phase": "done",
+        "run_id": "run_66a7283904424933966c",
+        "seq": 987,
+        "personas": 1000,
+        "rounds": 1,
+        "personas_wall_s": 0.027,
+        "rss_after_personas_mb": 92.2,
+        "personas_built": 1000,
+        "rss_at_engine_start_mb": 92.3
+      },
+      "stderr_tail": "2026-10-18T16:26:23 WARNING synthsim.overview: overview model output for run run_66a7283904424933966c was not a JSON object (80 chars); using the counted overview instead\n{\n  \"personas\": 1000,\n  \"rounds\": 1,\n  \"turns_expected\": 1000,\n  \"provider\": \"stub-inprocess\",\n  \"run_id\": \"run_66a7283904424933966c\",\n  \"status\": \"succeeded\",\n  \"error\": null,\n  \"wall_s\": 16.104,\n  \"turns_measured\": 1000,\n  \"turns_per_second\": 62.09,\n  \"ms_per_turn\": 16.104,\n  \"peak_rss_mb\": 113.7,\n  \"final_rss_mb\": 109.0,\n  \"tokens\": {\n    \"prompt_tokens\": 119884,\n    \"completion_tokens\": 21776,\n    \"total_tokens\": 141660,\n    \"llm_calls\": 1001,\n    \"cost_usd\": null,\n    \"latency_ms\": 0.0\n  },\n  \"run_turns_rows\": 1000,\n  \"token_ledger_rows\": 1001,\n  \"run_turns_bytes\": 598016,\n  \"token_ledger_bytes\": 425984,\n  \"traces_bytes\": 139264,\n  \"reports_bytes\": 81920,\n  \"runs_bytes\": 114688,\n  \"trace_json_bytes\": 69854,\n  \"database_bytes\": 10442419,\n  \"mem_available_at_start_mb\": 3654.8\n}\n"
+    },
+    {
+      "personas": 10000,
+      "rounds": 1,
+      "turns_expected": 10000,
+      "provider": "stub-inprocess",
+      "run_id": "run_f901dc01637b49469792",
+      "status": "succeeded",
+      "error": null,
+      "wall_s": 127.925,
+      "turns_measured": 10000,
+      "turns_per_second": 78.17,
+      "ms_per_turn": 12.793,
+      "peak_rss_mb": 197.7,
+      "final_rss_mb": 160.7,
+      "tokens": {
+        "prompt_tokens": 1190597,
+        "completion_tokens": 216109,
+        "total_tokens": 1406706,
+        "llm_calls": 10001,
+        "cost_usd": null,
+        "latency_ms": 0.0
+      },
+      "run_turns_rows": 10000,
+      "token_ledger_rows": 10001,
+      "run_turns_bytes": 5365760,
+      "token_ledger_bytes": 3342336,
+      "traces_bytes": 786432,
+      "reports_bytes": 81920,
+      "runs_bytes": 114688,
+      "trace_json_bytes": 696551,
+      "database_bytes": 18790067,
+      "mem_available_at_start_mb": 3646.3,
+      "samples": [
+        {
+          "t_s": 107.85,
+          "rss_mb": 134.0,
+          "available_mb": 3528.8,
+          "seq": 8685
+        },
+        {
+          "t_s": 108.866,
+          "rss_mb": 134.2,
+          "available_mb": 3545.3,
+          "seq": 8755
+        },
+        {
+          "t_s": 109.882,
+          "rss_mb": 134.4,
+          "available_mb": 3545.9,
+          "seq": 8827
+        },
+        {
+          "t_s": 110.902,
+          "rss_mb": 134.7,
+          "available_mb": 3549.2,
+          "seq": 8923
+        },
+        {
+          "t_s": 111.911,
+          "rss_mb": 135.0,
+          "available_mb": 3546.5,
+          "seq": 8999
+        },
+        {
+          "t_s": 112.926,
+          "rss_mb": 135.2,
+          "available_mb": 3540.9,
+          "seq": 9094
+        },
+        {
+          "t_s": 113.934,
+          "rss_mb": 135.5,
+          "available_mb": 3550.0,
+          "seq": 9189
+        },
+        {
+          "t_s": 114.939,
+          "rss_mb": 135.8,
+          "available_mb": 3549.2,
+          "seq": 9278
+        },
+        {
+          "t_s": 115.948,
+          "rss_mb": 136.0,
+          "available_mb": 3566.6,
+          "seq": 9352
+        },
+        {
+          "t_s": 116.966,
+          "rss_mb": 136.2,
+          "available_mb": 3586.1,
+          "seq": 9431
+        },
+        {
+          "t_s": 117.97,
+          "rss_mb": 136.5,
+          "available_mb": 3577.2,
+          "seq": 9525
+        },
+        {
+          "t_s": 118.981,
+          "rss_mb": 136.8,
+          "available_mb": 3588.8,
+          "seq": 9611
+        },
+        {
+          "t_s": 119.995,
+          "rss_mb": 137.0,
+          "available_mb": 3588.5,
+          "seq": 9698
+        },
+        {
+          "t_s": 121.004,
+          "rss_mb": 137.2,
+          "available_mb": 3589.9,
+          "seq": 9770
+        },
+        {
+          "t_s": 122.008,
+          "rss_mb": 137.5,
+          "available_mb": 3574.3,
+          "seq": 9856
+        },
+        {
+          "t_s": 123.025,
+          "rss_mb": 137.7,
+          "available_mb": 3575.8,
+          "seq": 9934
+        },
+        {
+          "t_s": 124.048,
+          "rss_mb": 143.6,
+          "available_mb": 3579.3,
+          "seq": 10000
+        },
+        {
+          "t_s": 125.134,
+          "rss_mb": 161.4,
+          "available_mb": 3552.4,
+          "seq": 10000
+        },
+        {
+          "t_s": 126.176,
+          "rss_mb": 196.7,
+          "available_mb": 3487.3,
+          "seq": 10000
+        },
+        {
+          "t_s": 127.417,
+          "rss_mb": 197.7,
+          "available_mb": 3450.2,
+          "seq": 10000
+        }
+      ],
+      "exit_code": 0,
+      "driver_wall_s": 130.484,
+      "driver_peak_rss_mb": 197.7,
+      "killed_for_rss": false,
+      "timed_out": false,
+      "progress": {
+        "phase": "done",
+        "run_id": "run_f901dc01637b49469792",
+        "seq": 10000,
+        "personas": 10000,
+        "rounds": 1,
+        "personas_wall_s": 0.22,
+        "rss_after_personas_mb": 108.2,
+        "personas_built": 10000,
+        "rss_at_engine_start_mb": 108.3
+      },
+      "stderr_tail": "2026-10-18T16:28:30 WARNING synthsim.overview: overview model output for run run_f901dc01637b49469792 was not a JSON object (74 chars); using the counted overview instead\n{\n  \"personas\": 10000,\n  \"rounds\": 1,\n  \"turns_expected\": 10000,\n  \"provider\": \"stub-inprocess\",\n  \"run_id\": \"run_f901dc01637b49469792\",\n  \"status\": \"succeeded\",\n  \"error\": null,\n  \"wall_s\": 127.925,\n  \"turns_measured\": 10000,\n  \"turns_per_second\": 78.17,\n  \"ms_per_turn\": 12.793,\n  \"peak_rss_mb\": 197.7,\n  \"final_rss_mb\": 160.7,\n  \"tokens\": {\n    \"prompt_tokens\": 1190597,\n    \"completion_tokens\": 216109,\n    \"total_tokens\": 1406706,\n    \"llm_calls\": 10001,\n    \"cost_usd\": null,\n    \"latency_ms\": 0.0\n  },\n  \"run_turns_rows\": 10000,\n  \"token_ledger_rows\": 10001,\n  \"run_turns_bytes\": 5365760,\n  \"token_ledger_bytes\": 3342336,\n  \"traces_bytes\": 786432,\n  \"reports_bytes\": 81920,\n  \"runs_bytes\": 114688,\n  \"trace_json_bytes\": 696551,\n  \"database_bytes\": 18790067,\n  \"mem_available_at_start_mb\": 3646.3\n}\n"
+    },
+    {
+      "personas": 100000,
+      "rounds": 1,
+      "turns_expected": 100000,
+      "provider": "stub-inprocess",
+      "run_id": "run_10622fab11dc4bd081ac",
+      "status": "succeeded",
+      "error": null,
+      "wall_s": 1091.763,
+      "turns_measured": 100000,
+      "turns_per_second": 91.59,
+      "ms_per_turn": 10.918,
+      "peak_rss_mb": 1041.3,
+      "final_rss_mb": 538.8,
+      "tokens": {
+        "prompt_tokens": 11930054,
+        "completion_tokens": 2152546,
+        "total_tokens": 14082600,
+        "llm_calls": 100001,
+        "cost_usd": null,
+        "latency_ms": 0.0
+      },
+      "ledger": {
+        "agent_turn": {
+          "calls": 100000,
+          "prompt_tokens": 11929968,
+          "completion_tokens": 2152528,
+          "total_tokens": 14082496,
+          "cost_usd": 0.0,
+          "prompt_mean": 119,
+          "completion_mean": 21,
+          "latency_mean": 0.0,
+          "latency_min": 0.0,
+          "latency_max": 0.0,
+          "latency_p50": 0.0,
+          "latency_p95": 0.0
+        },
+        "overview": {
+          "calls": 1,
+          "prompt_tokens": 86,
+          "completion_tokens": 18,
+          "total_tokens": 104,
+          "cost_usd": 0.0,
+          "prompt_mean": 86,
+          "completion_mean": 18,
+          "latency_mean": 0.0,
+          "latency_min": 0.0,
+          "latency_max": 0.0,
+          "latency_p50": 0.0,
+          "latency_p95": 0.0
+        }
+      },
+      "run_turns_rows": 100000,
+      "token_ledger_rows": 100001,
+      "run_turns_bytes": 52879360,
+      "token_ledger_bytes": 32153600,
+      "traces_bytes": 7290880,
+      "reports_bytes": 81920,
+      "runs_bytes": 114688,
+      "trace_json_bytes": 6959450,
+      "database_bytes": 101693107,
+      "mem_available_at_start_mb": 3658.5,
+      "samples": [
+        {
+          "t_s": 1068.529,
+          "rss_mb": 905.3,
+          "available_mb": 2763.9,
+          "seq": 100000
+        },
+        {
+          "t_s": 1069.585,
+          "rss_mb": 991.0,
+          "available_mb": 2636.1,
+          "seq": 100000
+        },
+        {
+          "t_s": 1070.621,
+          "rss_mb": 1013.2,
+          "available_mb": 2622.4,
+          "seq": 100000
+        },
+        {
+          "t_s": 1071.631,
+          "rss_mb": 1013.3,
+          "available_mb": 2604.5,
+          "seq": 100000
+        },
+        {
+          "t_s": 1073.137,
+          "rss_mb": 1014.2,
+          "available_mb": 2604.7,
+          "seq": 100000
+        },
+        {
+          "t_s": 1074.174,
+          "rss_mb": 1015.8,
+          "available_mb": 2628.1,
+          "seq": 100000
+        },
+        {
+          "t_s": 1075.7,
+          "rss_mb": 1016.5,
+          "available_mb": 2621.1,
+          "seq": 100000
+        },
+        {
+          "t_s": 1076.734,
+          "rss_mb": 1017.5,
+          "available_mb": 2624.6,
+          "seq": 100000
+        },
+        {
+          "t_s": 1077.737,
+          "rss_mb": 1020.6,
+          "available_mb": 2614.7,
+          "seq": 100000
+        },
+        {
+          "t_s": 1079.045,
+          "rss_mb": 1020.8,
+          "available_mb": 2612.7,
+          "seq": 100000
+        },
+        {
+          "t_s": 1080.075,
+          "rss_mb": 1022.0,
+          "available_mb": 2601.4,
+          "seq": 100000
+        },
+        {
+          "t_s": 1081.843,
+          "rss_mb": 1023.4,
+          "available_mb": 2615.3,
+          "seq": 100000
+        },
+        {
+          "t_s": 1082.865,
+          "rss_mb": 1024.6,
+          "available_mb": 2612.9,
+          "seq": 100000
+        },
+        {
+          "t_s": 1084.087,
+          "rss_mb": 1025.4,
+          "available_mb": 2608.1,
+          "seq": 100000
+        },
+        {
+          "t_s": 1085.106,
+          "rss_mb": 1026.8,
+          "available_mb": 2608.0,
+          "seq": 100000
+        },
+        {
+          "t_s": 1087.255,
+          "rss_mb": 975.8,
+          "available_mb": 2519.2,
+          "seq": 100000
+        },
+        {
+          "t_s": 1088.27,
+          "rss_mb": 975.8,
+          "available_mb": 2482.0,
+          "seq": 100000
+        },
+        {
+          "t_s": 1089.275,
+          "rss_mb": 975.8,
+          "available_mb": 2542.7,
+          "seq": 100000
+        },
+        {
+          "t_s": 1090.297,
+          "rss_mb": 935.0,
+          "available_mb": 2549.1,
+          "seq": 100000
+        },
+        {
+          "t_s": 1091.374,
+          "rss_mb": 863.3,
+          "available_mb": 2593.2,
+          "seq": 100000
+        }
+      ],
+      "exit_code": 0,
+      "driver_wall_s": 1094.912,
+      "driver_peak_rss_mb": 1040.6,
+      "killed_for_rss": false,
+      "timed_out": false,
+      "progress": {
+        "phase": "done",
+        "run_id": "run_10622fab11dc4bd081ac",
+        "seq": 100000,
+        "personas": 100000,
+        "rounds": 1,
+        "personas_wall_s": 3.018,
+        "rss_after_personas_mb": 270.3,
+        "personas_built": 100000,
+        "rss_at_engine_start_mb": 270.3
+      },
+      "stderr_tail": "2026-10-18T16:46:16 WARNING synthsim.overview: overview model output for run run_10622fab11dc4bd081ac was not a JSON object (80 chars); using the counted overview instead\n{\n  \"personas\": 100000,\n  \"rounds\": 1,\n  \"turns_expected\": 100000,\n  \"provider\": \"stub-inprocess\",\n  \"run_id\": \"run_10622fab11dc4bd081ac\",\n  \"status\": \"succeeded\",\n  \"error\": null,\n  \"wall_s\": 1091.763,\n  \"turns_measured\": 100000,\n  \"turns_per_second\": 91.59,\n  \"ms_per_turn\": 10.918,\n  \"peak_rss_mb\": 1041.3,\n  \"final_rss_mb\": 538.8,\n  \"tokens\": {\n    \"prompt_tokens\": 11930054,\n    \"completion_tokens\": 2152546,\n    \"total_tokens\": 14082600,\n    \"llm_calls\": 100001,\n    \"cost_usd\": null,\n    \"latency_ms\": 0.0\n  },\n  \"ledger\": {\n    \"agent_turn\": {\n      \"calls\": 100000,\n      \"prompt_tokens\": 11929968,\n      \"completion_tokens\": 2152528,\n      \"total_tokens\": 14082496,\n      \"cost_usd\": 0.0,\n      \"prompt_mean\": 119,\n      \"completion_mean\": 21,\n      \"latency_mean\": 0.0,\n      \"latency_min\": 0.0,\n      \"latency_max\": 0.0,\n      \"latency_p50\": 0.0,\n      \"latency_p95\": 0.0\n    },\n    \"overview\": {\n      \"calls\": 1,\n      \"prompt_tokens\": 86,\n      \"completion_tokens\": 18,\n      \"total_tokens\": 104,\n      \"cost_usd\": 0.0,\n      \"prompt_mean\": 86,\n      \"completion_mean\": 18,\n      \"latency_mean\": 0.0,\n      \"latency_min\": 0.0,\n      \"latency_max\": 0.0,\n      \"latency_p50\": 0.0,\n      \"latency_p95\": 0.0\n    }\n  },\n  \"run_turns_rows\": 100000,\n  \"token_ledger_rows\": 100001,\n  \"run_turns_bytes\": 52879360,\n  \"token_ledger_bytes\": 32153600,\n  \"traces_bytes\": 7290880,\n  \"reports_bytes\": 81920,\n  \"runs_bytes\": 114688,\n  \"trace_json_bytes\": 6959450,\n  \"database_bytes\": 101693107,\n  \"mem_available_at_start_mb\": 3658.5\n}\n"
+    },
+    {
+      "exit_code": -9,
+      "driver_wall_s": 4174.066,
+      "driver_peak_rss_mb": 3200.1,
+      "killed_for_rss": true,
+      "timed_out": false,
+      "progress": {
+        "phase": "engine",
+        "run_id": "run_aea1f88c5baa452fbae0",
+        "seq": 512867,
+        "personas": 1000000,
+        "rounds": 1,
+        "personas_wall_s": 25.274,
+        "rss_after_personas_mb": 1884.6,
+        "personas_built": 1000000,
+        "rss_at_engine_start_mb": 1884.6
+      },
+      "stderr_tail": ""
+    }
+  ]
+}

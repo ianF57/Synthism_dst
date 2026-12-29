@@ -1,0 +1,116 @@
+{
+  "n_profiles": 900,
+  "seed_files": [
+    "profiles_seed1000.json",
+    "profiles_seed1001.json",
+    "profiles_seed1002.json"
+  ],
+  "quasi_identifiers_full": [
+    "age",
+    "sex",
+    "education",
+    "employment",
+    "household_size",
+    "income_band",
+    "housing",
+    "water_source",
+    "electricity",
+    "sanitation",
+    "language",
+    "municipality"
+  ],
+  "k_full": {
+    "n": 900,
+    "n_classes": 899,
+    "min_k": 1,
+    "median_k": 1,
+    "max_k": 2,
+    "share_k1": 0.9988876529477196,
+    "share_k_lt5": 1.0
+  },
+  "k_generalised": {
+    "n": 900,
+    "n_classes": 869,
+    "min_k": 1,
+    "median_k": 1,
+    "max_k": 3,
+    "share_k1": 0.9666283084004603,
+    "share_k_lt5": 1.0
+  },
+  "k_suppression_ladder": {
+    "age_sex": {
+      "n": 900,
+      "n_classes": 10,
+      "min_k": 56,
+      "median_k": 85,
+      "max_k": 134,
+      "share_k1": 0.0,
+      "share_k_lt5": 0.0
+    },
+    "age_sex_employment": {
+      "n": 900,
+      "n_classes": 30,
+      "min_k": 12,
+      "median_k": 28,
+      "max_k": 71,
+      "share_k1": 0.0,
+      "share_k_lt5": 0.0
+    },
+    "plus_income": {
+      "n": 900,
+      "n_classes": 136,
+      "min_k": 1,
+      "median_k": 5,
+      "max_k": 23,
+      "share_k1": 0.09558823529411764,
+      "share_k_lt5": 0.39705882352941174
+    },
+    "plus_municipality": {
+      "n": 900,
+      "n_classes": 241,
+      "min_k": 1,
+      "median_k": 3,
+      "max_k": 18,
+      "share_k1": 0.2863070539419087,
+      "share_k_lt5": 0.7136929460580913
+    },
+    "plus_education_housing": {
+      "n": 900,
+      "n_classes": 551,
+      "min_k": 1,
+      "median_k": 1,
+      "max_k": 8,
+      "share_k1": 0.6370235934664247,
+      "share_k_lt5": 0.9727767695099818
+    }
+  },
+  "passage_leak_scan": {
+    "phrases_checked": [
+      "life as a whole",
+      "trust the current leaders",
+      "water you currently have access",
+      "amount of money you have available",
+      "very satisfied",
+      "very dissatisfied",
+      "strongly trust",
+      "strongly distrust",
+      "neither satisfied nor dissatisfied"
+    ],
+    "passages_with_hits": {},
+    "n_passages": 12
+  },
+  "synthetic_linkage_rate": 0.0033333333333333335,
+  "synthetic_linkage_note": "Exact quasi-identifier match between the first seed and the other seeds; no real construction records are held.",
+  "identifier_scan": {
+    "lines": 17184,
+    "id13": 0,
+    "phone": 0,
+    "email": 0,
+    "url": 0
+  },
+  "egress": {
+    "endpoint": "https://opencode.ai/inference/go/openai/v1",
+    "payload": "synthetic profiles and public GCRO passages only",
+    "raw_survey_records_sent": false
+  }
+}

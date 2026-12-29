@@ -1,0 +1,2244 @@
+{
+  "run_id": "eval_wrong_source_0_9d823a4f",
+  "engine": {
+    "name": "reference",
+    "commit": "evaluation-phase1",
+    "version": "reference-1"
+  },
+  "seed": 4242,
+  "persona_count": 12,
+  "rounds": [
+    {
+      "index": 0,
+      "turns": [
+        {
+          "round": 0,
+          "turn": 0,
+          "agent_id": "c76a698e54686492",
+          "persona_id": "c76a698e54686492",
+          "segment": "brand_loyalist",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 399,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 423,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "bacf053248281520a065127babcbd3074a73ab3a2b6c5cf876b2655f85fae8c3",
+          "context_tokens": 399,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 1,
+          "agent_id": "7f507bade23dbeed",
+          "persona_id": "7f507bade23dbeed",
+          "segment": "novelty_seeker",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 396,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 420,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "06237b3dee987216d3f6b007c9b750ab90a439c4bf138b98112d608982710155",
+          "context_tokens": 396,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 2,
+          "agent_id": "b671e64db3171201",
+          "persona_id": "b671e64db3171201",
+          "segment": "skeptic",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 399,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 423,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "d7ba9bb30c714ae7202507c76cfc28058258c6d836d756439e331600dd02b9ed",
+          "context_tokens": 399,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 3,
+          "agent_id": "d68776db011aa664",
+          "persona_id": "d68776db011aa664",
+          "segment": "brand_loyalist",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 400,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 424,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "825eeeb8c7c3974673aa953636f4adae6e5542a8c3c6737baff1484fea93310f",
+          "context_tokens": 400,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 4,
+          "agent_id": "26c9e729443db9b9",
+          "persona_id": "26c9e729443db9b9",
+          "segment": "convenience_first",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 399,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 423,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "e6534918773d0e43bfb09ba6be845ca59eaa6b5be76ccce9ba90ed38c6552979",
+          "context_tokens": 399,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 5,
+          "agent_id": "501fff0f1e3f3df6",
+          "persona_id": "501fff0f1e3f3df6",
+          "segment": "novelty_seeker",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 395,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 419,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "860c1d7d696f892da399b4adef826715a8c9a36f935505199a596ea1bc745239",
+          "context_tokens": 395,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 6,
+          "agent_id": "edae56292155cab6",
+          "persona_id": "edae56292155cab6",
+          "segment": "social_broadcaster",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 401,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 425,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "e100771530fbda198a7f82231d110a5738602b53a52ff3ca0111e9e4e86579b4",
+          "context_tokens": 401,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 7,
+          "agent_id": "3edf40d2b4249dbb",
+          "persona_id": "3edf40d2b4249dbb",
+          "segment": "convenience_first",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 403,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 427,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "0f0b228cce13f05010ee0fdd61bf5f0239852cd5f4f9d824f30707fb539ce9d7",
+          "context_tokens": 403,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 8,
+          "agent_id": "f56d845d24de797e",
+          "persona_id": "f56d845d24de797e",
+          "segment": "skeptic",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 398,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 422,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "6bd6e44209d956b16ce28e20a427bb27a624a8543da05d207eb6544aad7bb1c5",
+          "context_tokens": 398,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 9,
+          "agent_id": "3c597ff1d733570b",
+          "persona_id": "3c597ff1d733570b",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 399,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 423,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "c7aad659c5fa1759d55f6d17f352e5a0079de27fc358dd30fb7f1c9ac19be79e",
+          "context_tokens": 399,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 10,
+          "agent_id": "4a5fd2007c452ede",
+          "persona_id": "4a5fd2007c452ede",
+          "segment": "social_broadcaster",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 399,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 423,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "e9805e6ff1ccadcef8b486f50f2e19f04ed5b144629dc0c1339e0ab00f172d02",
+          "context_tokens": 399,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 11,
+          "agent_id": "2bedaca205715f2e",
+          "persona_id": "2bedaca205715f2e",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 397,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 421,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "f17ba469735889dec51be69f011f40cfa4afd87c3515489222c3256364b027bc",
+          "context_tokens": 397,
+          "search_query": null,
+          "search_result_count": 0
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "turns": [
+        {
+          "round": 1,
+          "turn": 0,
+          "agent_id": "26c9e729443db9b9",
+          "persona_id": "26c9e729443db9b9",
+          "segment": "convenience_first",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 2.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 797,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 821,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "5ae43b7514562d80d7230a082f8bdc006530db0bcf0409e3420eaedd465b114d",
+          "context_tokens": 797,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 1,
+          "agent_id": "501fff0f1e3f3df6",
+          "persona_id": "501fff0f1e3f3df6",
+          "segment": "novelty_seeker",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 3,
+              "agent_id": "d68776db011aa664"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 2.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 821,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 845,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "3f6306c220314a38b9e6b715c408c163a9116fca237c114519f58622f1e66e41",
+          "context_tokens": 821,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 2,
+          "agent_id": "3c597ff1d733570b",
+          "persona_id": "3c597ff1d733570b",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 5,
+              "agent_id": "501fff0f1e3f3df6"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 2.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 825,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 849,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "516c39ad594a9cd24f48b47b9419cb76868d1f87525512977e9800b1e8a6742d",
+          "context_tokens": 825,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 3,
+          "agent_id": "edae56292155cab6",
+          "persona_id": "edae56292155cab6",
+          "segment": "social_broadcaster",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 2.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 799,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 823,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "aa23b8371688b9ccc3fd6c8903c643b8acf7409103c3e5ecbfed824d4622de86",
+          "context_tokens": 799,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 4,
+          "agent_id": "c76a698e54686492",
+          "persona_id": "c76a698e54686492",
+          "segment": "brand_loyalist",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 2,
+              "agent_id": "b671e64db3171201"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 2.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 823,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 847,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "830476db577257636193e3345699bf8abce4a3b0d788f6bdc3a2c2ab204afd13",
+          "context_tokens": 823,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 5,
+          "agent_id": "d68776db011aa664",
+          "persona_id": "d68776db011aa664",
+          "segment": "brand_loyalist",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 6,
+              "agent_id": "edae56292155cab6"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 2.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 827,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 851,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "90ec91dfe7aa9ec87fa96d48979f1749d695e765793f350bbda7808acb2d1970",
+          "context_tokens": 827,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 6,
+          "agent_id": "b671e64db3171201",
+          "persona_id": "b671e64db3171201",
+          "segment": "skeptic",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 4,
+              "agent_id": "26c9e729443db9b9"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 2.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 825,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 849,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "c459d60f38812a3b79c5e1feb224578b1be1da1eb4e9a22fae43e82d71e5122e",
+          "context_tokens": 825,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 7,
+          "agent_id": "2bedaca205715f2e",
+          "persona_id": "2bedaca205715f2e",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 2.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 795,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 819,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "af0764eb9baeeb1a9627b9c7848dff1a15426199f87aede67ab30f0e5f3be1b9",
+          "context_tokens": 795,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 8,
+          "agent_id": "4a5fd2007c452ede",
+          "persona_id": "4a5fd2007c452ede",
+          "segment": "social_broadcaster",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 0,
+              "agent_id": "c76a698e54686492"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 2.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 825,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 849,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "42ce6bf96293aa208f60c41bfae6ca7d8672aaf59d67e11c2a12c001fb3a29b9",
+          "context_tokens": 825,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 9,
+          "agent_id": "7f507bade23dbeed",
+          "persona_id": "7f507bade23dbeed",
+          "segment": "novelty_seeker",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 2.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 793,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 817,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "51d1c693329f91e4f5b26f8ff5178dbc5241b95c46b4d4ff642643a356229c88",
+          "context_tokens": 793,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 10,
+          "agent_id": "f56d845d24de797e",
+          "persona_id": "f56d845d24de797e",
+          "segment": "skeptic",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 5,
+              "agent_id": "501fff0f1e3f3df6"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 2.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 824,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 848,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "f62118b534579cdec2c8a3933beed6a45d07f899642bf5c626fce2a9034d3855",
+          "context_tokens": 824,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 11,
+          "agent_id": "3edf40d2b4249dbb",
+          "persona_id": "3edf40d2b4249dbb",
+          "segment": "convenience_first",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 6,
+              "agent_id": "edae56292155cab6"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 2.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 830,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 854,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "9f6a6e34ccf2dc4abac535abaf472e39553cfc4ea6b8cb5d3dd670ffda130f95",
+          "context_tokens": 830,
+          "search_query": null,
+          "search_result_count": 0
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "turns": [
+        {
+          "round": 2,
+          "turn": 0,
+          "agent_id": "3c597ff1d733570b",
+          "persona_id": "3c597ff1d733570b",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 2.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 828,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 852,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "bb14809aa24154fa00a7588cd279e2844fe99d2c1e1e92ff5ae9c2e834f77136",
+          "context_tokens": 828,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 1,
+          "agent_id": "7f507bade23dbeed",
+          "persona_id": "7f507bade23dbeed",
+          "segment": "novelty_seeker",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [
+            {
+              "round": 1,
+              "turn": 2,
+              "agent_id": "3c597ff1d733570b"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 2.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 853,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 877,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "8c234a735690fd7da147f3dbbd4f08a867b3f1bd3a140efb61276f9a788c7517",
+          "context_tokens": 853,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 2,
+          "agent_id": "d68776db011aa664",
+          "persona_id": "d68776db011aa664",
+          "segment": "brand_loyalist",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 2.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 830,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 854,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "1b1cd6fce404d3ad663ba0a88c0d9ce57b7ae392333a2d26feab90989c2e12d9",
+          "context_tokens": 830,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 3,
+          "agent_id": "26c9e729443db9b9",
+          "persona_id": "26c9e729443db9b9",
+          "segment": "convenience_first",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 2.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 829,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 853,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "66be1959a365dded29a862b485fe0c532e116ea845bebeceb65d00207643eb4a",
+          "context_tokens": 829,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 4,
+          "agent_id": "c76a698e54686492",
+          "persona_id": "c76a698e54686492",
+          "segment": "brand_loyalist",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [
+            {
+              "round": 1,
+              "turn": 6,
+              "agent_id": "b671e64db3171201"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 2.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 855,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 879,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "05924ed416aa270d824318f6c0438e1cce3845302187109c480909450184d077",
+          "context_tokens": 855,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 5,
+          "agent_id": "f56d845d24de797e",
+          "persona_id": "f56d845d24de797e",
+          "segment": "skeptic",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [
+            {
+              "round": 1,
+              "turn": 8,
+              "agent_id": "4a5fd2007c452ede"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 2.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 857,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 881,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "b5fb03e0bedda4487722d58ad275dadbf211725105e28c39c950e11a30dd090b",
+          "context_tokens": 857,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 6,
+          "agent_id": "edae56292155cab6",
+          "persona_id": "edae56292155cab6",
+          "segment": "social_broadcaster",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [
+            {
+              "round": 1,
+              "turn": 2,
+              "agent_id": "3c597ff1d733570b"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 2.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 859,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 883,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "22081e866475c77c4d39ee4bfe6bc6eceac6888e123027bed40b121e5acfe8a8",
+          "context_tokens": 859,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 7,
+          "agent_id": "4a5fd2007c452ede",
+          "persona_id": "4a5fd2007c452ede",
+          "segment": "social_broadcaster",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 2.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 829,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 853,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "ea6cd6016ea91ec8717fdedadac07c9ff3410ce07c9affecf6305840a7b0f947",
+          "context_tokens": 829,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 8,
+          "agent_id": "b671e64db3171201",
+          "persona_id": "b671e64db3171201",
+          "segment": "skeptic",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 2.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 828,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 852,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "cb82fae05dd0c01bdbfa8429f1145f9588199fff5206d48361d3fe56f70e35d5",
+          "context_tokens": 828,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 9,
+          "agent_id": "501fff0f1e3f3df6",
+          "persona_id": "501fff0f1e3f3df6",
+          "segment": "novelty_seeker",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [
+            {
+              "round": 1,
+              "turn": 8,
+              "agent_id": "4a5fd2007c452ede"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 2.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 854,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 878,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "4955742ea1741a8963315bf191bb7574728f78f9f6f2f530d5d0e58ee09167e8",
+          "context_tokens": 854,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 10,
+          "agent_id": "2bedaca205715f2e",
+          "persona_id": "2bedaca205715f2e",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [
+            {
+              "round": 1,
+              "turn": 1,
+              "agent_id": "501fff0f1e3f3df6"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 2.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 855,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 879,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "f29e9244ed2197113b436f3a359026d6912c4e0d76a0440052d7372671bd0f15",
+          "context_tokens": 855,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 11,
+          "agent_id": "3edf40d2b4249dbb",
+          "persona_id": "3edf40d2b4249dbb",
+          "segment": "convenience_first",
+          "action": "post",
+          "content": "The grinder is free on every plan, so the offer is straightforward.",
+          "references": [
+            {
+              "round": 1,
+              "turn": 2,
+              "agent_id": "3c597ff1d733570b"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 2.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 861,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 24,
+            "total_tokens": 885,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "fe402b95bdab47df253fb49a98f36ca02c5bfeb14f36e6809be6ecb032f3ec1f",
+          "context_tokens": 861,
+          "search_query": null,
+          "search_result_count": 0
+        }
+      ]
+    }
+  ],
+  "started_at": "2026-11-12T06:27:41.691483Z",
+  "finished_at": null,
+  "warnings": []
+}

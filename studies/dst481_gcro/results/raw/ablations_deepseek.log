@@ -1,0 +1,8 @@
+seed 1000: 600 rows; calls=600 ok=578 elapsed=19.0 min
+seed 1001: 600 rows; calls=1200 ok=1156 elapsed=38.1 min
+seed 1002: 600 rows; calls=1800 ok=1731 elapsed=58.2 min
+{
+  "calls": 1800,
+  "ok": 1731,
+  "failed": 69
+}

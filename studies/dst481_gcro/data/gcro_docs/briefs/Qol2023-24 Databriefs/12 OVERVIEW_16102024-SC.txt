@@ -1,0 +1,1048 @@
+                           GCRO DATA BRIEF
+                                  # NO. 12
+
+
+
+
+                     OVERVIEW
+      FINDINGS FROM THE GCRO’S
+QUALITY OF LIFE SURVEY 7 (2023/24)
+                                  OCTOBER 2024
+                                         Authors:
+                     Richard Ballard and GCRO staff
+                                       The GCRO comprises a partnership of:
+
+
+
+
+OVERVIEW
+FINDING S FROM THE G C RO ’ S QUA LIT Y OF LIFE SURV E Y 7 (202 3/ 24)
+
+
+OCTOBER 2024                                               Copyright 2024 © Gauteng City-Region Observatory
+DOI: https://doi.org/10.36634/RCVR7700                     Published by the Gauteng City-Region Observatory
+Written by: Richard Ballard and GCRO staff                 (GCRO), a partnership of the University of
+Edited by: Richard Ballard and Mamokete Modiba             Johannesburg, the University of the Witwatersrand,
+Design: Breinstorm Architects                              Johannesburg, the Gauteng Provincial Government
+Cover typesetting: Lumina Datamatics                       and organised local government in Gauteng (SALGA).
+Cover photographs: Tshepiso Seleka
+OVERVIEW
+FINDINGS FROM THE GCRO’S
+QUALITY OF LIFE SURVEY 7 (2023/24)
+
+Authors: Richard Ballard, Graeme Götz, Fiona Els, Christian Hamann,
+Ebrahim-Khalil Hassen, Samkelisiwe Khanyile, Phemelo Hope Mahamuza,
+Gillian Maree, Shamsunisaa Miles-Timotheus, Sthembiso Pollen Mkhize,
+Thembani Mkhize, Mamokete Modiba, Ngaka Mosiane, Brian Murahwa,
+Darlington Mushongera, Yashena Naidoo, Laven Naidoo, Pedzisai Ndagurwa,
+Rashid Seedat and Wendy Tsoriyo
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+Contents
+FOREWORD .......................................................................................................................................................................... iii
+SUMMARY .............................................................................................................................................................................. iv
+1.        INTRODUCTION........................................................................................................................................................ 1
+     Thematic QoL 7 (2023/24) data briefs and other resources ............................................................................ 2
+2.        CHALLENGES EXPERIENCED IN GAUTENG’S HOUSEHOLDS..................................................... 3
+     Poverty, unemployment and food insecurity .......................................................................................................... 3
+     Basic services: Interruptions to supply, inadequate coverage and quality problems ............................. 3
+     Insecurity as a result of crime and violence ............................................................................................................ 4
+     Poor physical and mental health outcomes ............................................................................................................. 5
+     Challenges with getting around the city-region .................................................................................................... 5
+     Extreme environmental events and disasters ........................................................................................................ 5
+     Difficulties with building assets and getting ahead ............................................................................................. 6
+     Multidimensional well-being: The Quality of Life Index................................................................................... 6
+3.        GETTING BY, GETTING AHEAD, MAKING A PLAN AND MANAGING RISK .......................... 7
+     Employment, business ownership, returns on investments and rental income ...................................... 7
+     Safety nets ............................................................................................................................................................................. 7
+     Solidarity, mutual support and borrowing money ................................................................................................ 8
+     Going off-grid, making a plan when services are absent .................................................................................... 8
+     Making use of public services ....................................................................................................................................... 8
+     Migration, moving home ................................................................................................................................................. 9
+     Vaccinations ........................................................................................................................................................................ 9
+     Negative appraisal of government and political engagement .......................................................................... 9
+4.        CONCLUSION............................................................................................................................................................ 11
+     References .......................................................................................................................................................................... 12
+     About the authors............................................................................................................................................................. 14
+
+
+
+
+                                                                                              ii
+                                                                                           OVERVIEW
+
+
+
+FOREWORD
+It gives the Gauteng City-Region Observatory (GCRO) great pleasure to present the findings of the
+seventh survey in its Quality of Life (QoL) series. The survey series is GCRO’s flagship project
+which has, since 2009, has provided a unique and comprehensive picture of change in South Africa’s
+largest city-region. The result is a powerful public resource intended to support the work of
+government and research.
+
+We sincerely thank the many residents of Gauteng who took the time to participate in the survey.
+The GCRO also expresses its great appreciation to GeoSpace International and their team of field
+workers, who provided outstanding data collection services. We would furthermore like to pay
+tribute to the Gauteng Provincial Government for not only providing the majority of the funding for
+the survey, but also giving the GCRO full freedom to design the survey and to present the findings.
+We would also like to thank the City of Johannesburg for additional funding and their ongoing
+interest and partnership. Our thanks also go to our supportive and engaged partners: Gauteng
+Provincial Government, Local Government in Gauteng (SALGA-Gauteng), the University of
+Johannesburg and the University of the Witwatersrand, Johannesburg. We appreciate the vital
+support of service providers for their editing, layout, design and media training. Finally, I would like
+to thank the dedicated staff of the GCRO, who have worked with great commitment and talent on
+the many stages of this complex project to bring it to fruition.
+
+Rashid Seedat, GCRO Executive Director
+
+
+
+
+                                                   iii
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+SUMMARY
+   •   From the end of August 2023 to mid-April 2024, the Gauteng City-Region Observatory
+       (GCRO) collected data for the seventh iteration of its Quality of Life (QoL) survey series.
+   •   The final dataset is based on 13 795 respondents who were randomly sampled to be
+       representative of both the province as a whole, and of the residents of each of Gauteng’s 529
+       wards.
+   •   Thematic findings of the survey are presented in 13 GCRO Data Briefs (Nos 13–25). This
+       Data Brief (No. 12) provides an overview. It argues that households are experiencing the
+       effects of the ‘polycrisis’, a term coined to refer to complex and interconnected crises and
+       challenges in many different domains of life, particularly following the pandemic. The
+       impacts of the polycrisis are evident in findings on poverty, unreliable services, crime and
+       violence, poor health, transport difficulties, extreme environmental events and difficulties
+       with building assets.
+   •   Since QoL III (2013/14), the GCRO has calculated a multidimensional index of well-being
+       that combines 33 variables into one measure, known as the Quality of Life Index. In QoL 7
+       (2023/24), the QoL Index has fallen to its lowest level, suggesting that the well-being of
+       many households has been compromised by the polycrisis.
+   •   This Data Brief also summarises findings on the various actions that individuals take in
+       order to get by, get ahead, make a plan and manage risks. It examines the ways in which
+       households earn money, make use of safety nets provided by the state, draw from mutual
+       support, take on debt, make private arrangements in the face of service limitations, continue
+       to make use of public services, migrate, move home and participate in public health
+       initiatives such as the COVID-19 vaccination programme.
+   •   Households are also forming increasingly negative perceptions of the state, with
+       contradictory effects on behaviour. There is some evidence which suggests political
+       disengagement. There is other evidence that highlights increasing engagement in
+       participatory governance in the years after the pandemic.
+   •   The findings show how inequality creates differences in the way that households
+       experience difficulties and it also creates differences in the ways in which households are
+       able to cope with challenges.
+
+
+
+
+                                                iv
+                                                                                           OVERVIEW
+
+
+
+
+    1. INTRODUCTION
+From the end of August 2023 to mid-April 2024, the Gauteng City-Region Observatory (GCRO)
+collected data for the seventh iteration of its Quality of Life (QoL) survey series. This survey is a
+major undertaking, with a larger sample than many other social surveys. Over the fieldwork period,
+around 100 fieldworkers employed by GeoSpace International, the GCRO’s fieldwork partner,
+conducted face-to-face interviews with 13 795 respondents aged 18 and above across the length and
+breadth of Gauteng. These respondents were randomly chosen through a rigorous sampling
+protocol in order to be representative of adults in the province. Between 20 and 66 interviews were
+completed in each of Gauteng’s 529 wards, allowing for considerable insights at ward level. The
+questionnaire contains more than 200 questions, and the interviews took 44 minutes each on
+average. A team of researchers at the GCRO reviewed incoming data on an ongoing basis and
+undertook stringent quality control checks. Once the fieldwork was complete, the dataset was
+weighted by an external specialist, using population and household estimates calibrated to South
+Africa’s Census 2022 results (further information on how the survey was conducted is contained in
+de Fortier and Loots, 2024; Neethling, 2024; Naidoo, Hamann and Naidoo, 2024).
+
+Accompanying the launch of the QoL 7 (2023/24) dataset are 13 further Data Briefs containing
+descriptive findings on different themes (listed below). This, the overview Data Brief, provides a
+synthesis of the findings.
+
+In overall terms, the data from the Quality of Life Survey provides a measure of multidimensional
+well-being in Gauteng, and in turn of progress in development. The last Quality of Life Survey,
+QoL 6, undertaken in the depths of the COVID-19 pandemic in late 2020 and early 2021, revealed a
+society in deep distress. Development had clearly been interrupted by the global health crisis and
+associated lockdowns on movement, human interaction and economic activity. It is now three years
+later, and the big question is whether the province has been able to recover or remains in stasis, or is
+even on a path of further decline.
+
+Two key findings from the current Quality of Life Survey show that development outcomes in
+Gauteng continue to be compromised. First, although poverty rates measured in QoL 7 (2023/24)
+have improved from their peak in the pandemic QoL 6 (2020/21), the recovery is partial. The
+proportion of people in poverty remains higher than in the pre-pandemic survey of QoL V (2017/18).
+
+Second, the Quality of Life Index, which is a multidimensional measure of well-being, has fallen
+over two successive surveys, in QoL 6 (2020/21) and again in QoL 7 (2023/24). The QoL Index
+combines 33 indicators grouped under seven dimensions – health, safety, life satisfaction, socio-
+economic status, services, government satisfaction and participation – in order to reflect a variety
+of development outcomes in one measure. The QoL Index has declined most for Black African and
+Coloured respondents since its peak in QoL V (2017/18).
+
+The reason that development outcomes in the province have been compromised is that Gauteng,
+like many places in the world, has had to manage a succession of shocks and crises. The COVID-19
+pandemic arrived in a society already struggling with low economic growth, acute unemployment
+levels and weakened governance capacity. The South African government declared a National State
+of Disaster in March 2020 and confined people to their homes in order to prevent the spread of the
+virus. Two million jobs were lost nationally during the pandemic (Harrison and Todes, 2025). The
+
+
+
+
+                                                   1
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+GCRO’s reports on QoL 6 (2020/21) showed the devastating impact of the pandemic (de Kadt et al.,
+2021; Maree et al., 2021).
+
+Since the QoL 6 (2020/21) survey, further waves of COVID-19 played out, resulting in widespread
+illness and much higher than normal mortality rates. The introduction of vaccines in 2021 gave
+individuals the means to defend themselves against severe disease caused by the virus and the
+National State of Disaster was lifted in April 2022. However, recovery was hampered by other
+shocks and challenges. In July 2021, riots and looting in KwaZulu-Natal and Gauteng resulted in
+hundreds of deaths and enormous economic losses. From September 2022 to March 2024,
+loadshedding – daily rolling blackouts of up to 12 hours a day – shaved several percent off the GDP.
+
+South Africa is facing, along with the rest of the world, a state of affairs that has been called a
+‘polycrisis’. This term has been coined to reflect the way crises in different domains of society
+intersect and amplify one another (Harrison and Todes, 2025; Omar, 2024; Pokoli, 2023). Section 2
+of this Data Brief asks what challenges are being experienced in Gauteng’s households as a result of
+these multiple systemic crises. Section 3 asks how Gauteng’s households respond to these
+circumstances by taking action to meet their basic needs, acquire assets to get ahead, make a plan in
+the face of particular problems and manage risk.
+
+Thematic QoL 7 (2023/24) data briefs and other resources
+
+     •   GCRO Data Brief 13 Poverty and inequality (Mushongera et al., 2024).
+     •   GCRO Data Brief 14 Basic Services (Hamann, 2024).
+     •   GCRO Data Brief 15 Government performance and satisfaction with government
+         (Götz and Seedat, 2024).
+     •   GCRO Data Brief 16 Healthcare access, satisfaction and depression risk
+         (Miles-Timotheus and Mkhize, 2024).
+     •   GCRO Data Brief 17 COVID and vaccine hesitancy (Els et al., 2024).
+     •   GCRO Data Brief 18 Experiences of violence, crime and safety
+         (Mkhize and Booysen, 2024).
+     •   GCRO Data Brief 19 Community and social attitudes (Tsoriyo et al., 2024).
+     •   GCRO Data Brief 20 Inclusive economies (Modiba et al., 2024).
+     •   GCRO Data Brief 21 Commuting and transport (Mkhize and Murahwa, 2024).
+     •   GCRO Data Brief 22 Environment, extreme events and disasters (Khanyile et al., 2024).
+     •   GCRO Data Brief 23 Hunger and food security (Maree, 2024).
+     •   GCRO Data Brief 24 Migration and moving home (Ballard et al., 2024).
+     •   GCRO Data Brief 25 Quality of life and well-being (Naidoo et al., 2024).
+
+                                  Access the dataset: GCRO, 2024a
+                         Generate results using the QoL viewer: GCRO, 2024b
+                           Further resources: https://www.gcro.ac.za/qol-7/
+
+
+
+
+                                                    2
+                                                                                              OVERVIEW
+
+
+
+    2. CHALLENGES EXPERIENCED IN GAUTENG’S
+       HOUSEHOLDS
+This section uses findings from the survey to examine the various kinds of difficulties that
+Gauteng’s households experience. It presents results on poverty and unemployment, disruptions to
+basic services, insecurity as a result of crime and violence, poor physical and mental health
+outcomes, difficulties with daily mobility, extreme environmental events and the difficulty of
+accumulating assets to get ahead. It shows that, as a result of South Africa’s acute inequality
+(Mushongera et al., 2024, Figure 8), households are affected differently by these crises.
+
+Poverty, unemployment and food insecurity
+In many parts of the world, a key aspect of the polycrisis is a ‘cost of living crisis’, which implies that
+households that could previously afford to meet the cost of living are now being squeezed
+financially. In Gauteng, many households across the income spectrum have been finding it difficult
+to get by financially. Almost eight out of ten QoL 7 (2023/24) respondents said that they were
+dissatisfied with the amount of money that they personally had available to them (Modiba et al.,
+2024, Figure 14).
+
+In the context of South Africa, a large portion of households have not been able to meet their basic
+needs for a long time. The results of the survey show that the proportion of those living in poverty
+peaked in QoL 6 (2020/21), during the pandemic (Mushongera et al., 2024, Figure 4). Since then, the
+proportion of households with incomes below various poverty measures has fallen, indicating that
+there has been a partial recovery. However, this partial recovery has not been enough to return
+poverty rates to pre-pandemic levels. In QoL 7 (2023/24), poverty rates remain substantially higher
+than they were in QoL V (2017/18). Almost a third of households (32%) are living below the ‘upper
+bound poverty line’, which is an income of R1 558 per person per month.
+
+A major driver of poverty is unemployment. Well over four fifths of respondents (85%) said that it
+was harder for people like them to find work than it would have been five years ago (Modiba et al.,
+2024, Figure 3). When asked ‘what is the biggest problem facing your neighbourhood or
+community’, many respondents cited unemployment (Tsoriyo et al., 2024, Figure 5). QoL 7
+(2023/24) echoes findings from other studies that unemployment disproportionately affects
+respondents who are from low-income households; and who are either young, female, Black African
+or Coloured; and who have lower education levels (Modiba et al., 2024, Figure 2).
+
+One important consequence of poverty is food insecurity. A quarter of respondents said that an
+adult in their household has skipped a meal in the past year because there was not enough money to
+pay for food, up from 14% in QoL III (2013/14) (Maree, 2024, Figure 1). A fifth of respondents said
+that children have skipped a meal because there was not enough money for food. Two thirds of
+households in Gauteng (65%) do not spend enough on food to secure a basic basket of nutritious
+food (Maree, 2024, Figure 2).
+
+Basic services: Interruptions to supply, inadequate coverage and quality problems
+A different kind of crisis manifesting in households is the breakdown in the supply of state-run or
+state-owned services. This impacts households indiscriminately; even those households that can
+afford to buy electricity or pay for services such as electricity, water and refuse removal, might not
+be able to benefit from them due to service interruptions.
+
+
+
+
+                                                     3
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+In QoL 7 (2023/24), respondents’ levels of satisfaction with a variety of services have declined
+compared to satisfaction levels in earlier surveys. Declining satisfaction is evident for water, energy
+supply, sanitation, refuse removal, roads, streetlights and the cost of municipal services (Hamann
+2024, Figures 4, 10, 12, 13, 15).
+
+The percentage of respondents who reported water interruptions at least a couple of times a month
+has increased from 30% in QoL V (2017/18) to 46% in QoL 7 (2023/24) (Götz and Seedat, 2024,
+Figure 6). One in five households (19%) reported experiencing damage or harm from water and
+sewerage pipe bursts (Khanyile et al., 2024, Figure 3). Access to weekly refuse removal declined
+from 88% in QoL IV (2015/16) to 74% in QoL 7 (2023/24), and remains particularly challenging in
+Emfuleni where weekly refuse removal is only available to 11% of respondents (Hamann, 2024,
+Table 4).
+
+QoL 7 (2023/24) data collection coincided with an extended period of daily load shedding. These
+findings therefore reflect the circumstances that accompanied severe load shedding and not the
+steady electricity supply that has been available since March 2024. The results show that the
+proportion of respondents satisfied with energy sources collapsed from 68% satisfied in QoL 6
+(2020/21) to 42% satisfied in QoL 7 (2023/24) (Hamann, 2024, Figure 10). Three out of ten
+respondents said that loadshedding impacted their household members’ ability to earn a livelihood,
+and seven out of ten said that it affected the ability of scholars or students in the household to finish
+homework or study (Götz and Seedat, 2024, Figure 2). The impact of load shedding and the cost of
+electricity has meant that fewer respondents used electricity for lighting during this period and
+more respondents, particularly poor respondents, use candles for lighting (Hamann, 2024, Figure 8
+and Figure 9).
+
+Insecurity as a result of crime and violence
+Another kind of problem experienced by households is insecurity as a result of crime and violence.
+In QoL 7 (2023/24), a fifth of respondents (21%) said that they had been the victim of crime in the
+past year (Mkhize and Booysen, 2024, Figure 12). This was a two percentage increase from QoL 6
+(2020/21) when lockdowns reduced crime levels.
+
+When asked ‘what is the biggest problem facing your neighbourhood or community’, the most
+frequently cited problem was ‘crime’, named as the biggest problem by one in three respondents
+(Tsoriyo et al., 2024, Figure 5). Almost half of the respondents said that the crime situation had got
+worse over the past 12 months (Mkhize and Booysen, 2024, Figure 13). Only one out of seven
+residents feel safe walking in their area after dark (Mkhize and Booysen, 2024, Figure 14). The
+proportion of respondents indicating that they were satisfied with safety and security services
+provided by the government has declined from 50% in QoL II (2011) to 23% in QoL 7 (2023/24)
+(Hamann, 2024, Figure 15).
+
+The survey contains unique findings on interpersonal violence and rape, captured in a self-
+completed final section of the questionnaire. One out of every 27 respondents reported that they had
+been raped in the year prior to the interview (Mkhize and Booysen, 2024, Figure 4). One out of every
+seven respondents reported that they had experienced physical violence over the previous year. One
+out of every 16 respondents (all of whom are now adults) reported that they had been subjected to
+sexual abuse when they were children (Mkhize and Booysen, 2024, Figure 1).
+
+
+
+
+                                                    4
+                                                                                        OVERVIEW
+
+
+
+Poor physical and mental health outcomes
+In addition to crime and violence, health is a further area in which these difficulties can manifest.
+Seven out of ten respondents rely on public health services, but only 57% of the users of these
+services are satisfied (Miles-Timotheus and Mkhize, 2024, Figures 1 and 4). More than one out of
+every ten respondents say that their health is poor, an increase from pre-pandemic levels. Our
+survey finds a remarkable gender disparity in self-reported health outcomes that widened under
+COVID-19: higher proportions of female respondents (14%) reported poor or very poor health status
+compared to males (10%) (Miles-Timotheus and Mkhize, 2024, Figure 7).
+
+One in seven respondents (15%) is at risk of depression, and this proportion has been increasing
+since it was first calculated in QoL V (2017/18) (Miles-Timotheus and Mkhize, 2024, Figure 10). A
+higher proportion of residents with low socio-economic status is at high risk of depression
+compared to the general sample in Gauteng (Miles-Timotheus and Mkhize, 2024, Figure 11).
+
+Challenges with getting around the city-region
+Gauteng’s sprawling and segregated urban form is also a source of difficulty. Only 9% of Gauteng
+respondents live within 15 minutes of their place of work (Mkhize and Murahwa, 2024, Figure 4).
+Almost a fifth of respondents indicated that their most frequent commute from home, for example
+to work, shopping, places of education, is longer than 30 minutes (Mkhize and Murahwa, 2024,
+Figure 2). Low-income households spend a high proportion of their income on transport (Modiba et
+al., 2024, Figure 13).
+
+Crucially, state-provided transport services constitute a small fraction of respondents’ main
+commutes. Only 1% of respondents undertake their most frequent trip from home by train and 1% by
+bus. Most commutes are done using minibus taxis (for 41% of respondents), followed by private
+vehicles (32%) and walking (23%) (Mkhize and Murahwa, 2024 Figure 5). New technologies are
+making a significant impact on mobility in Gauteng; a third of all respondents indicated that they
+have made use of e-hailing services (Mkhize and Murahwa, 2024, Figure 7). Yet these forms of
+transport all depend on road infrastructure, and satisfaction with roads has fallen from 61% in
+2013/14 to 37% in 2023/24 (Hamann, 2024, Figure 15).
+
+Extreme environmental events and disasters
+One of the central elements of the polycrisis is the threat posed by climate change. Extreme events
+are expected to occur more frequently and with increasing severity. While we cannot measure harm
+from climate change directly, we asked respondents whether their households have experienced
+damage or harm from various kinds of environmental events and disasters, and over half of all
+households (55%) reported that they had been severely affected (Khanyile et al., 2024, Figure 2).
+Specifically, respondents reported harm or damage from heat waves (27%), air pollution (16%),
+flooding (14%) and lightning storms (12%) (Khanyile et al., 2024, Figure 3). Seven out of ten of
+respondents whose households were harmed by extreme environmental events stated that they did
+not have any insurance for their household assets (Khanyile et al., 2024, Figure 8). Most
+respondents (70%) said that they would struggle to borrow money in the event of an emergency
+(Modiba et al., 2024, Table 2). Furthermore, almost two thirds of respondents (64%) are worried
+that Gauteng is going to run out of water (Khanyile et al., 2024, Figure 1).
+
+
+
+
+                                                  5
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+Difficulties with building assets and getting ahead
+Many households find it difficult to acquire assets with which to secure a better future. Four out of
+five of respondents (83%) said that they found it difficult or impossible to save money (Modiba et al.,
+2024, Table 2). More than half of the respondents did not believe that their household breadwinners
+would have enough money to retire on (Modiba et al., 2024, Figure 16). To more than half of the
+province’s residents, the pathways to upward social mobility seem to be unavailable. Half (51%) of
+the respondents agreed with the statement ‘because our household lives day-to-day, we are unable
+to plan for the future’. More than half (55%) agreed with the statement ‘every time our household
+thinks we are getting ahead, someone or something stops us’. Half of the respondents (51%)
+disagreed with the statement ‘children born today will have a better quality of life than we had’.
+
+Multidimensional well-being: The Quality of Life Index
+The combined effect of these various problems being faced by households is that development
+outcomes are going backwards. For every Quality of Life Survey since its inception, the GCRO has
+generated a multidimensional index of well-being that aggregates multiple indicators into a single
+score, called the Quality of Life Index. The current version of the QoL Index, which can be taken
+back to QoL III (2013/14), combines 33 different indicators into seven dimensions and in turn a
+single overall index value (Naidoo et al., 2024, Figure 4; Naidoo and de Kadt, 2024). From 2013/14 to
+2017/18, this index improved. However, since the advent of the pandemic, it has been declining, with
+the lowest point being reached in QoL 7 (2023/24).
+
+Figure 1 provides a breakdown of component dimensions of the survey and shows that the QoL
+Index is being pulled down by declines in indicators on safety, life satisfaction, services and
+government satisfaction.
+Figure 1: Gauteng average QoL Index dimension scores, over survey iterations
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16); GCRO QoL III (2013/14)
+
+
+
+
+                                                  6
+                                                                                          OVERVIEW
+
+
+
+    3. GETTING BY, GETTING AHEAD, MAKING A PLAN
+       AND MANAGING RISK
+QoL 7 (2023/24) provides a window onto the ways in which households navigate the various
+challenges that they confront and the actions that they take to build their lives. Households exercise
+various kinds of agency in order to meet their basic needs, acquire assets to help them in the future,
+get around particular challenges and manage risks. Once again, the ability of households to navigate
+challenges is strongly shaped by inequality. Low-income households are much less able to recover
+from shocks because they do not have insurance, savings or other mechanisms to get them back on
+their feet. Higher income households have a bigger range of options for managing challenges.
+
+Section 3 summarises findings on employment, business ownership, investment, renting out
+property, the use of welfare and safety nets, mutual support, debt, going off-grid, making use of
+public services, migration, moving home, vaccinations and political engagement and
+disengagement.
+
+Employment, business ownership, returns on investments and rental income
+Most households blend a variety of income sources (Mushongera et al., 2024, Figure 1). More than
+half (54%) of households receive income from formal employment, although only 20% depend on
+formal employment alone. More than a quarter (28%) receive income from informal employment,
+although only 6% receive income from informal employment alone.
+
+Despite the very high levels of structural unemployment, most unemployed people say that they are
+looking for work and only a very small minority say that they have given up looking for work
+(Modiba et al., 2024, Figure 1). One indication of the effort that respondents put into finding work is
+in the data on transport. One in ten respondents said that the purpose of their most frequent trip
+from home was to go out to look for work (Mkhize and Murahwa, 2024, Figure 1).
+
+One out of every eight adults in Gauteng owns a business (Modiba et al., 2024, Figure 4), most of
+which are profitable or breaking even (Modiba et al., 2024, Figure 7). A substantial portion of this
+entrepreneurship occurs in the informal sector, as more than half of these business owners have not
+registered their businesses.
+
+In addition to wages and revenue from businesses, households can also receive income from returns
+on investments, savings and stokvels and/or renting out properties or rooms. The QoL 7 (2023/24)
+data shows that one in ten households (9%) receive returns on investments and 6% receive rental
+income.
+
+Safety nets
+In the context of high unemployment, South Africa’s welfare systems are a lifeline for many
+households. Half of all households in Gauteng receive social grants (Modiba et al., 2024, Figure 8).
+One third (32%) of all Gauteng households were benefiting from the Social Relief in Distress grant,
+introduced as a temporary measure in 2020 to support families affected by pandemic-related
+lockdowns and which has been extended into the post-pandemic era (Götz and Seedat, 2024,
+Figure 1).
+
+
+
+
+                                                   7
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+More than a third of households (37%) are registered with a municipality on an indigency register,
+up from 28% in 2017/18 (Götz and Seedat, 2024). Indigency policies are intended to support
+households who cannot afford to pay for services such as water and electricity by providing them for
+free or at substantially subsidised rates. In addition, in almost half of households with children
+(48%), children were benefitting from a school feeding scheme, an increase from 29% in QoL IV
+(2015/16) (Maree, 2024, Figure 1).
+
+Solidarity, mutual support and borrowing money
+Around three quarters of respondents agreed with the statement that ‘there are people I can count
+on for social support in an emergency’ (Khanyile et al., 2024, Figure 9). Almost two out of every five
+households (39%) receive support from family or remittances and 8% receive support from friends.
+
+Respondents take on various kinds of debt to pay for ongoing or ad hoc expenses and acquire assets.
+Inequalities were reflected in debt patterns, with low-income earners being more likely than
+middle-or high-income earners to take loans from informal money lenders. Middle-income earners
+were more likely than low- or high-income earners to hold clothing or furniture accounts. Higher-
+income earners were more likely than other income categories to hold home and student loan debt
+(Modiba et al., 2024, Figures 17–21).
+
+Going off-grid, making a plan when services are absent
+Households are taking various kinds of action to mitigate interruptions to the supply of services,
+perceived or actual quality problems with services, or the absence of services altogether. Challenges
+with electricity supply and reliability mean that one in seven households is now generating some or
+all of their own electricity, an almost fourfold increase since 2017/18 (Hamann, 2024, Table 2). Two
+out of every five of the respondents said that they are planning to invest in alternative energy
+sources in the near future. Low-income households, who do not have this option, are increasingly
+relying on candles for lighting (Hamann, 2024, Figure 9).
+
+The actions that households take in response to the absence of services can come at enormous cost
+for society as a whole. Irregular or absent refuse collection means that the affected households have
+to make another plan. Between QoL 6 (2020/21) and QoL 7 (2023/24), there have been increases in
+the proportion of respondents who place their rubbish on a rubbish dump (from 6% to 10%), burn it
+in a pit (from 3% to 5%) or just throw it in the street or veld (from 5% to 7%). This degrades living
+environments of neighbourhoods, natural habitats and waterways, and the burning of waste creates
+harmful air pollution.
+
+Making use of public services
+Notwithstanding the tendency of some households to make a private arrangement in the face of
+public services limitations, the data shows that most households are not ‘off-grid’. In fact, many
+households remain strongly oriented to using public services, which remain a fundamental part of
+how they cope. Most respondents (92%) have access to piped water in their dwellings or yards, 85%
+are connected to electricity, 93% have access to adequate sanitation, 74% had their refuse removed
+weekly from their house (Hamann, 2024) and 72% make use of public healthcare (Miles-Timotheus
+and Mkhize, 2024, Figure 1). Therefore, notwithstanding the various difficulties with service
+provision, an important part of household agency remains the use of public services.
+
+
+
+
+                                                  8
+                                                                                           OVERVIEW
+
+
+
+Migration, moving home
+One of the most drastic life changes that individuals can take is to change where they live. A
+significant proportion of Gauteng’s population was born in other provinces or other countries. For
+example, one in ten adults living in Gauteng (11%) was born in Limpopo (Ballard et al., 2024, Figure
+2). Most migrants to Gauteng arrive at the end of high school, in their late teens or early 20s (Ballard
+et al., 2024, Table 1).
+
+There is mobility at smaller scales too, with a third of respondents having moved into their current
+neighbourhood within the last ten years (Ballard et al., 2024, Figure 7). People who moved did so for
+various reasons, including wanting to get their own place or independence (22%), join family or
+other people that they know (16%), make use of better housing options (13%) or be closer to work
+(12%) (Ballard et al., 2024, Figure 8).
+
+Some people would like to leave Gauteng: 17% would like to move to another province and 13%
+would like to move to another country. Migrants to Gauteng are more likely to say that they would
+like to move out of Gauteng than Gauteng-born residents, presumably in most cases to their home
+provinces or countries (Ballard et al., 2024, Figure 10). One out of every 20 respondents is currently
+investing in a family homestead in a traditional area or former homeland area (Ballard et al., 2024,
+Figure 11).
+
+In many cases, getting by, getting ahead and hedging against risk is not only about what people need
+to do in their own households. Many have obligations to other members of fractured households
+living separately in other communities. A full third of respondents (31%) say they send money to
+family or friends living outside Gauteng.
+
+Vaccinations
+In the wake of the pandemic, the role of vaccines has been foregrounded as an important form of
+action that individuals can take in order to protect themselves. The levels of COVID-19 vaccination
+provide an indication of risks for possible challenges in future pandemics. According to the survey,
+62% of adults in Gauteng have received at least one dose of a COVID-19 vaccine (Els et al., 2024,
+Figure 2). Women had higher vaccination rates than men. When asked whether they would have a
+vaccine to protect themselves and their families if there was another pandemic, 55% said that they
+would (Els et al., 2024, Figure 6).
+
+The findings also reflect the way in which public opinion is divided on whether vaccinations are in
+fact a good way of managing risks. Those who did not vaccinate indicated that safety was the biggest
+concern (51%), or they did not have time to get vaccinated (13%). Notably, 11% of respondents said
+that they believed COVID-19 was a hoax and therefore they did not need a vaccine (Els et al., 2024,
+Figure 4). When asked whether they believe that vaccines in general are safe, a quarter of
+respondents indicated that they did not (Els et al., 2024, Figure 7).
+
+Negative appraisal of government and political engagement
+A major grassroots response to the various difficulties being experienced at household level has
+been growing dissatisfaction with national, provincial and local government. In overall terms, it is
+clear that government has indeed sought to assist many households in need through rapidly
+expanding social safety nets. However, government performance seems increasingly lacking in
+terms of previously taken-for-granted service provision and infrastructure maintenance. Feeling
+
+
+
+
+                                                   9
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+this ‘absence’, respondents’ approval for government across a host of measures has plummeted
+(Götz and Seedat, 2024).
+
+Three quarters of respondents do not think that officials stick to the principles of Batho Pele, and
+three quarters think that the country is going in the wrong direction. Four fifths are dissatisfied
+with the way in which the government has been dealing with corruption. More than half of
+respondents (57%) say that South Africa is a failed state and that politics is a waste of time. When
+asked which sphere of government has done the most to improve quality of life, more than half of
+respondents (54%) say ‘none of them’, up from a third (31%) in 2017/18 (Götz and Seedat, 2024).
+
+Only a fifth (21%) of respondents now say they are satisfied with the performance of national
+government, down from a third (33%) in the last survey, and the roughly 40% satisfied in the four
+surveys before that. Similar proportions (22%) are satisfied with provincial government, down
+further from the already low 29% in QoL 6 (2020/21), and with local government (22%), down from
+26% in the previous survey (Götz and Seedat, 2024).
+
+It is also telling that of all the dimensions in the Quality of Life Index, government satisfaction has
+seen the largest decline. This dimension’s score has plunged from 51 out of 100 in 2017/18 to 44 in
+2020/21 and down to 33 in 2023/24. Government satisfaction now stands with the lowest score of
+any of the seven QoL Index dimensions and is the most important factor in the overall drop in the
+aggregate QoL Index score (Figure 1, and Naidoo et al., 2024).
+
+This negative appraisal of government mirrors results of the 29 May 2024 national and provincial
+elections, run shortly after the QoL 7 survey was completed, in which the African National Congress
+lost a significant share of the votes, and which resulted in coalition arrangements at the national
+and Gauteng provincial governments.
+
+The survey suggests two broad responses in the face of government satisfaction, political
+engagement or disengagement. On the one hand, many residents have not sat passively as
+government-led service delivery and development has flagged. In QoL 7 (2023/24), there was an
+increase in participatory or local governance engagement from the previous survey in 2020/21
+(Tsoriyo et al., 2024, Figure 7), when the pandemic narrowed the scope for such participation. This
+includes participation in ward meetings, street committee or residents’ association meetings,
+community development forum meetings, integrated development planning meetings, mayoral
+imbizo meetings and school governing body meetings. Furthermore, one out of every 14 respondents
+engaged in a protest in the previous year (Götz and Seedat, 2024). Approximately one in ten
+respondents raised concerns with their local councillor, or signed a petition, or wrote a letter of
+complaint, or joined a social media campaign/group in resistance to something (Götz and Seedat,
+2024).
+
+On the other hand, there are clear signs of political disengagement. For example, overall, more than
+half (54%) think that politics is a waste of time. But the percentage who feel this way rises with
+dissatisfaction: of those satisfied with provincial government, 41% believe politics is a waste of time;
+whereas of those dissatisfied, almost two thirds (63%) hold this view (Götz and Seedat, 2024).
+Almost a third of respondents who were eligible voters (28%) said they would not vote or were
+unsure of voting in the 2024 elections. Only a fraction of these gave as the reason that they did not
+know who to vote for. The vast majority cited reasons that indicated that they believed they had no
+power to change things, saying that their vote would not make a difference, or that they did not like
+politics and broken promises (Götz and Seedat, 2024).
+
+
+
+                                                   10
+                                                                                        OVERVIEW
+
+
+
+    4. CONCLUSION
+Within the context of multiple crises unfolding in relation to different spheres of life, Gauteng’s
+households are facing many challenges including poverty, unemployment, the inability to meet
+basic needs or acquire assets, unreliable services, crime and violence, poor health outcomes, the
+challenges of daily commutes, extreme environmental events and difficulties in creating assets. The
+QoL 7 (2023/24) survey helps us to understand how these challenges are experienced differently by
+different kinds of households and how they are changing over time.
+
+QoL 7 (2023/24) also considered the actions taken by households in order to get by, get ahead, make
+a plan and manage risks. These include the extent to which households earn incomes from
+livelihoods, make use of welfare, support one another, make use of debt, make private arrangements
+when public services break down, continue to make use of public services, migrate and get
+vaccinated. The findings show that public opinion of government is falling, which leads some to take
+action and engage in participatory governance forums, and many others to disengage, concluding
+that politics is a waste of time.
+
+This descriptive account of findings illustrates the enormous potential for further analysis of the
+dataset, which includes an examination of the relationships between different variables. We
+encourage researchers, policy-makers, journalists and interested members of the public to explore
+the dataset, and we look forward to their insights (GCRO, 2024a; GCRO, 2024b).
+
+
+
+
+                                                 11
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+References
+Ballard, R., Hamann, C., Khanyile, S., Modiba, M., Mkhize, T. and Naidoo, Y. (2024). Migration and
+   moving home: Findings from the GCRO’s Quality of Life Survey 7 (2023/24). GCRO Data Brief
+   No. 24, Johannesburg: Gauteng City-Region Observatory. https://doi.org/10.36634/OEOU3518
+
+de Fortier, E. and Loots, H. (2024). Fieldwork report: Quality of Life Survey 7 (2023/24).
+   Johannesburg: Gauteng City-Region Observatory. https://doi.org/10.36634/EOSA3094
+
+de Kadt, J., Hamann, C., Mkhize, S.P. and Parker, A. (2021). Quality of Life Survey 6 (2020/21):
+   Overview report. Johannesburg: Gauteng City Region Observatory.
+   https://doi.org/10.36634/2021.db.1
+
+Els, F., Naidoo, N. and Maree, G. (2024). COVID and vaccine hesitancy: Findings from the GCRO's
+   Quality of Life Survey 7 (2023/24). GCRO Data Brief No. 17. Johannesburg: Gauteng City-Region
+   Observatory. https://doi.org/10.36634/PEUC6950
+
+GCRO (Gauteng City-Region Observatory). (2024a). Quality of Life Survey 7 (2023/24) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://www.datafirst.uct.ac.za/dataportal/index.php/collections/GCRO
+
+GCRO (Gauteng City-Region Observatory). (2024b). GCRO QoL Viewer.
+  https://gcro.openup.org.za/
+
+Götz, G. and Seedat, R. (2024). Government performance and satisfaction with government: Findings
+  from the GCRO’s Quality of Life Survey 7 (2023/24). GCRO Data Brief No. 15. Johannesburg:
+  Gauteng City-Region Observatory. https://doi.org/10.36634/IWNL6856
+
+Hamann, C. (2024). Basic services: Findings from the GCRO’s Quality of Life Survey 7 (2023/24).
+  GCRO Data Brief No. 14. Johannesburg: Gauteng City-Region Observatory.
+  https://doi.org/10.36634/MIJQ3605
+
+Harrison, P. and Todes, A. (2025). The promise of planning: Global aspirations and South African
+  experience since 2008. New York: Routledge.
+
+Khanyile, S., Maree, G. and Mahamuza, P. (2024). Environment, extreme events and disasters:
+  Findings from the GCRO’s Quality of Life Survey 7 (2023/24). GCRO Data Brief No. 22.
+  Johannesburg: Gauteng City-Region Observatory. https://doi.org/10.36634/DZYO7741
+
+Maree, G. (2024). Hunger and food security: Findings from the GCRO’s Quality of Life Survey 7
+  (2023/24). GCRO Data Brief No. 23. Johannesburg: Gauteng City-Region Observatory.
+  https://doi.org/10.36634/EDDD5612
+
+Maree, G., Culwick Fatti, C., Götz, G., Hamann, C. and Parker, A. (2021). Effects of the COVID-19
+  pandemic on the Gauteng City-Region. GCRO Data Brief No. 11. Johannesburg: Gauteng City-
+  Region Observatory. https://doi.org/10.36634/2021.db.2
+
+Mkhize, S.P. and Booysen, F. (2024). Experiences of violence, crime and safety: Findings from the
+  GCRO’s Quality of Life Survey 7 (2023/24). GCRO Data Brief No. 18. Johannesburg: Gauteng
+  City-Region Observatory. https://doi.org/10.36634/XRBF4904
+
+
+
+
+                                                  12
+                                                                                         OVERVIEW
+
+
+
+Mkhize, T. and Murahwa, B. (2024). Commuting and transport: Findings from the GCRO’s Quality of
+  Life Survey 7 (2023/24). GCRO Data Brief No. 21. Johannesburg: Gauteng City-Region
+  Observatory. https://doi.org/10.36634/CUGB2041
+
+Miles-Timotheus, S. and Mkhize, S.P. (2024). Healthcare access, satisfaction and depression risk:
+  Findings from the GCRO’s Quality of Life Survey 7 (2023/24). GCRO Data Brief No. 16.
+  Johannesburg: Gauteng City-Region Observatory. https://doi.org/10.36634/YUJT3888
+
+Modiba, M., Hassen, E-K, Labuschagne, H., Masinga, K., Radebe, M., Tlai, M., Erasmus, L.,
+  Nemavunde, M., Fani, N., Masango, B. and Machika, C. (2024). Inclusive economies: Findings
+  from the GCRO’s Quality of Life Survey 7 (2023/24). GCRO Data Brief No. 20. Johannesburg:
+  Gauteng City-Region Observatory. https://doi.org/10.36634/BNCK6336
+
+Mushongera, D., Ndagurwa, P., Miles-Timotheus, S. and Hamann, C. (2024). Poverty and inequality:
+  Findings from the GCRO's Quality of Life Survey 7 (2023/24). GCRO Data Brief No. 13.
+  Johannesburg: Gauteng City-Region Observatory. https://doi.org/10.36634/HBXF9126
+
+Naidoo, Y. and de Kadt, J. (2024). Quality of Life Index methodology: Quality of Life Survey 7
+  (2023/24). Johannesburg: Gauteng City-Region Observatory.
+  https://doi.org/10.36634/TBPJ1907
+
+Naidoo, L., Hamann, C. and Naidoo, Y. (2024). Sampling report: GCRO Quality of Life Survey 7
+  (2023/24). Johannesburg: Gauteng City-Region Observatory.
+  https://doi.org/10.36634/EOSA3096
+
+Naidoo, Y., Mahamuza, P. and Naidoo, L. (2024). Quality of life and well-being: Findings from the
+  GCRO’s Quality of Life Survey 7 (2023/24). GCRO Data Brief No. 25. Johannesburg: Gauteng
+  City-Region Observatory. https://doi.org/10.36634/PJCA9220
+
+Neethling, A. (2024). Weighting report: Quality of Life 7 Survey (2023/24). Johannesburg: Gauteng
+  City-Region Observatory. https://doi.org/10.36634/EOSA3095
+
+Omar, Y.A. (2024). ‘Tintswalos need to move from volatility to facing the polycrisis’. Business Day,
+  14 February. https://www.businesslive.co.za/bd/opinion/2024-02-14-yacoob-abba-omar-
+  tintswalos-need-to-move-from-volatility-to-facing-the-polycrisis/
+
+Pokoli, Z. (2023). ‘South Africa is facing a polycrisis, Nedlac executive director Lisa Seftel tells
+  summit’. Daily Maverick, 11 September. https://www.dailymaverick.co.za/article/2023-09-11-
+  south-africa-is-facing-a-polycrisis-nedlac-executive-director-lisa-seftel-tells-summit/
+
+Tsoriyo, W., Mosiane, N., Mkhize, S.P. and Khanyile, S. (2024). Community and social attitudes:
+  Findings from the GCRO’s Quality of Life Survey 7 (2023/24). GCRO Data Brief No. 19.
+  Johannesburg: Gauteng City-Region Observatory. https://doi.org/10.36634/JNDF6293
+
+
+
+
+                                                  13
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+About the authors
+Richard Ballard | https://orcid.org/0000-0001-6244-6946
+
+Richard Ballard trained in the field of geography at the University of KwaZulu-Natal and the
+University of Wales, Swansea. One of his research themes is on the relationship between the ideals
+of spatial transformation and real world processes that produce urban space. A second area of
+interest is the way in which residents of South Africa's cities form identities in relation to the places
+where they live and the people who share these spaces. A third area of interest is urban governance
+and politics, with publications on local government elections, participatory governance processes,
+social movements and everyday resistance.
+
+Graeme Götz | https://orcid.org/0000-0001-7728-5807
+
+Graeme is Director of Research at the GCRO, where he works with a team of researchers to define
+and drive the GCRO research agenda. Graeme’s academic work focuses on city development and
+urban renewal, urban economic development, local government, government strategy,
+intergovernmental relations and state theory.
+
+Fiona Els | https://orcid.org/0000-0002-4169-813X
+
+Fiona has a foundation in biological and environmental sciences, with academic qualifications
+including a BSc in Biological and Environmental Science, a BSc Hons in Aquatic Health Science, an
+MSc in Biochemistry and an MSc in Epidemiology and Biostatistics. She gained valuable experience
+in respiratory diseases while working at the National Institute for Communicable Diseases (NICD)
+for three years and has contributed to the field through several publications. Currently, Fiona works
+as an epidemiologist on the Sewersheds Project at the GCRO, in collaboration with the Centre for
+Vaccines and Immunology at the NICD on efforts to enhance disease prevention and control using
+wastewater surveillance.
+
+Christian Hamann | https://orcid.org/0000-0002-2129-8550
+
+Christian Hamann is a Researcher at the GCRO. He completed his undergraduate studies in Town
+and Regional Planning at the University of Pretoria before embarking on an Honours degree in
+Geography (BSocSci Hons), also at the University of Pretoria. He then enrolled for a Master’s degree
+in Geography at the University of South Africa, which he completed at the beginning 2016. His
+research interests primarily relate to the GCRO’s ‘Social change’ and ‘Spatial transformation’
+research themes, but he enjoys engaging in a variety of projects related to analytics, cartographies
+and visualisations. His most recent work focused on socio-spatial change, specifically racial
+residential segregation and socio-economic inequality. Christian is currently a registered PhD
+student at the University of Pretoria, researching the ‘Spatial mechanisms that enable equality of
+opportunity and social mobility in Gauteng’.
+
+Ebrahim-Khalil Hassen | https://orcid.org/0000-0002-6914-8578
+
+Ebrahim-Khalil Hassen is a Senior Researcher on the GCRO’s ‘Inclusive economies’ research
+programme, where he is part of a team working on understanding the impact of current policies
+aimed at economic inclusion, and in developing policy options. He has worked in diverse areas
+including social security, small business development and urban renewal. The underlying theme of
+his work is the search for policy options that address structural inequalities in South Africa.
+
+
+
+
+                                                   14
+                                                                                          OVERVIEW
+
+
+
+Samkelisiwe Khanyile | https://orcid.org/0000-0002-7620-7628
+
+Samkelisiwe Khanyile is a Researcher at the GCRO. She has over eight years’ experience working in
+the fields of geography, sustainability, GIS and remote sensing. Her research interests centre
+around investigating the applications of GIS, remote sensing and similar data analytics technologies
+for informing sustainable and just urban development and planning.
+
+Phemelo Hope Mahamuza | https://orcid.org/0000-0002-8901-1536
+
+Phemelo Mahamuza is a GIS and research intern at the GCRO, where her work focuses on
+geoinformatics and data analytics applications. Her interests vary, from projects investigating
+COVID-19 within sewerage systems and rivers near informal settlements to the classification and
+use of the post-mining landscape and applications of satellite imagery for spatially validating
+healthcare infrastructure in Gauteng. Phemelo recently completed her Master’s degree in GIS and
+Remote Sensing from the University of the Witwatersrand (with distinction). Her research report
+focused on the application of various machine learning algorithms and their ability to handle data
+complexities when working with satellite imagery.
+
+Gillian Maree | https://orcid.org/0000-0002-7952-6659
+
+Gillian Maree is a GCRO Senior Researcher with more than 20 years’ experience in urban
+environmental planning, governance and sustainability. Her research interests lie at the
+intersection of research and policy-making, and her work focuses on water security, water
+governance, food security and urban environmental planning.
+
+Shamsunisaa Miles-Timotheus | https://orcid.org/0000-0003-1875-2465
+
+At the time of writing this Data Brief, Shamsunisaa Miles-Timotheus was a GCRO intern working
+on the implementation of the Quality of Life 7 (2023/24) Survey. She is currently serving as a Junior
+Researcher for Quality of Life at the GCRO. Shamsunisaa obtained her Master’s degree in Health
+Demography from the University of the Witwatersrand in 2021, and she also holds an Honours in
+Psychology and a Bachelor’s degree in Sociology and Psychology, also from the University of the
+Witwatersrand.
+
+Sthembiso Pollen Mkhize | https://orcid.org/0000-0003-4360-3234
+
+Sthembiso Pollen Mkhize was a Junior Researcher at the GCRO, where he led the Queering Social
+Survey Research project. He was also a valuable member of the team responsible for overseeing the
+flagship Quality of Life Survey from 2019 to 2024. Mkhize obtained his Master’s degree in
+Population Studies from the University of KwaZulu-Natal and is currently pursuing his PhD in
+Human Geography at the University of Bristol. His passion revolves around various critical areas
+related to social justice, inclusion/exclusion, youth health, gender and sexuality, and quality of life
+and well-being.
+
+Thembani Mkhize | https://orcid.org/0000-0003-1820-2869
+
+Thembani Mkhize is a Researcher at the GCRO. He holds three planning qualifications – a BSc in
+Urban and Regional Planning (2011), a BSc with Honours in Urban and Regional Planning (2012)
+and an MSc in Urban and Regional Planning (Urban Studies) (2014) – all of which were obtained
+from the University of the Witwatersrand, Johannesburg. Thembani has wide research interests,
+including urban regeneration, community participation, social cohesion, critical toponymy,
+municipal demarcation and large-scale city politics.
+
+
+                                                  15
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+Mamokete Modiba | https://orcid.org/0000-0001-6353-4948
+
+Mamokete Modiba is a Senior Researcher and thematic lead for the Inclusive Economies Research
+Programme at the GCRO. She holds a PhD from the University of the Witwatersrand. With a
+background in urban planning, her research interests span across a variety of areas including local
+economic development, urban governance, informal and township economies and the economic
+inclusion of marginalised groups. She is mainly interested in the dynamics of the informal economy,
+particularly its governance and the interface between the state and non-state actors.
+
+Ngaka Mosiane | https://orcid.org/0000-0002-5001-5601
+
+Ngaka Mosiane, a Senior Researcher at the GCRO, is an urban geographer using the idea and
+practices of ‘livelihoods’ as entry points into understanding the dynamics of city life, including its
+transformative potential. He has taught Human Geography in several institutions across South
+Africa (universities, teachers training college and high school). In the last decade, he has been
+focusing on research specifically, drawing research material from the northern Gauteng City-
+Region to develop an understanding of city life through the space of the urban periphery and
+displaced urbanisms. Ngaka is currently focusing on the mining and industrial landscapes in the
+southern Gauteng City-Region, exploring other dynamics that shape how the city-region is
+changing.
+
+Brian Murahwa | https://orcid.org/0000-0002-1596-3227
+
+Brian Murahwa is a Postdoctoral Researcher at the GCRO and holds a PhD in Urban and Regional
+Planning from the University of the Witwatersrand, Johannesburg (2022). Brian Murahwa is an
+interdisciplinary academic and applied researcher whose interests lie at the intersection of theory
+and practice in social sciences and humanities. His interests include urban planning and
+management, migration, labour studies, (un)just transitions, sustainable cities and development,
+and religious urbanism.
+
+Darlington Mushongera | https://orcid.org/0000-0002-6939-3864
+
+Darlington Mushongera is a Senior Researcher at the GCRO specialising in poverty and inequality
+research. He holds a PhD in Town and Regional Planning from the University of the Witwatersrand,
+an MPhil in Poverty, Land and Agrarian Studies from University of the Western Cape, an Msc in
+Rural and Urban Planning from the University of Zimbabwe and an honours degree in Economics
+from the University of Zimbabwe. Darlington is an expert in multidimensional poverty
+measurement methods and has published extensively in the area. He is currently the theme lead for
+Poverty, Inequality and Social Mobility at the GCRO.
+
+Yashena Naidoo | https://orcid.org/0000-0003-3171-448X
+
+Yashena Naidoo is a Junior Researcher at the GCRO, where her work focuses on data science and
+the use of data to understand urban issues. She obtained her Master’s in Geoinformatics with
+distinction from the University of Pretoria. Yashena’s current research focuses on the use of spatial
+analysis and remote sensing techniques to broaden understanding of socio-economic realities in
+urban environments, and she is interested in the use of data-driven approaches that can inform
+policy. She also has a keen interest in the use of machine learning and analytics to leverage open
+data within the geospatial domain to inform better decision-making.
+
+
+
+
+                                                   16
+                                                                                            OVERVIEW
+
+
+
+Laven Naidoo | https://orcid.org/0000-0002-7091-0566
+
+Dr Laven Naidoo is a Senior Researcher at the GCRO and is the lead of the ‘Data analytics,
+informatics and visualisation’ research theme. He completed his PhD in Geoinformatics at the
+University of Pretoria in 2017 and specialised in using earth observation technologies to monitor
+savannah, forest and wetland vegetation. He has expanded his areas of interest into savannah tree
+species mapping using hyperspectral and Light Detection and Ranging (LiDAR) airborne sensors
+and assessing soil moisture and grass biomass in Afromontane wetlands using SAR technologies.
+Within the GCRO, his research is focused on the development of advanced AI/machine learning
+techniques, geospatial data science approaches and novel remote sensing applications within the
+urban environment and UN Sustainable Development Goal space. He is also currently a Y-rated
+scientist by the South African National Research Foundation and an extraordinary lecturer at the
+University of Pretoria’s Geography, Geoinformatics and Meteorology Department.
+
+Pedzisai Ndagurwa | https://orcid.org/0000-0001-5628-4901
+
+At the time of writing of this GCRO Data Brief, Pedzisai Ndagurwa was a Senior Researcher at the
+GCRO, in the role between August 2022 and August 2023. He served as theme lead of
+Understanding Quality of Life and led the Quality of Life 7 Survey (2023/24) implementation from
+the GCRO. Pedzisai holds a PhD from the University of the Witwatersrand, specialising in
+Demography and Population Studies. He also holds a Master’s in Population Studies and a
+Bachelor’s degree in Social Sciences (Industrial Psychology and Management) from the University
+of KwaZulu-Natal. Pedzisai is currently a Senior Lecturer in Demography and Population Studies at
+the University of the Witwatersrand.
+
+Rashid Seedat
+
+Rashid Seedat is the Executive Director of the GCRO. Rashid joined the GCRO in June 2021 from
+the Gauteng Office of the Premier (OoP), where he had worked since 2011 as the Head of the
+Gauteng Planning Division. Rashid has a long standing intellectual interest in the history of
+minority communities’ struggles against apartheid; in the social and spatial dimensions of minority
+communities’ displacement by the Group Areas Act, and the dynamics of their gradual return to the
+suburbs in the democratic era; as well as the position of sub-national government in systems of
+intergovernmental relations. He made contributions to the Integrated Urban Development
+Framework (IUDF) and also engaged in the development of Chapter 8 of the National Development
+Plan (NDP) on the national space economy.
+
+Wendy Tsoriyo | https://orcid.org/0000-0003-3913-8464
+
+Wendy Tsoriyo is a Postdoctoral Researcher at the GCRO, who is involved in multidisciplinary
+research. Her research interests are in the fields of social and spatial justice, participatory planning,
+climate resilient cities, and urban design and management. Wendy has an academic and
+professional background in urban and regional planning.
+
+
+
+
+                                                   17
+GAUTENG CITY-REGION OBSERVATORY
+
+
+                 6th Floor University Corner
+  11 Jorissen St (Cnr Jorissen and Jan Smuts)
+                               Braamfontein
+                              Johannesburg
+                      Gauteng, South Africa
+
+
+                         tel +27 11 717 7280
+                      email info@gcro.ac.za
+                             www.gcro.ac.za
+

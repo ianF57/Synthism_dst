@@ -1,0 +1,552 @@
+{
+  "run_id": "run_bf969b991e124e73a92d",
+  "generated_at": "2026-10-13T16:37:01.988408Z",
+  "synthetic_not_validated": true,
+  "engine": {
+    "name": "reference",
+    "commit": "c84c0309f510eb2105013004c60c8e666ffbd2a0",
+    "version": "reference-1"
+  },
+  "persona_count": 50,
+  "round_count": 5,
+  "seed": 20261013,
+  "token_totals": {
+    "prompt_tokens": 187985,
+    "completion_tokens": 16748,
+    "total_tokens": 204733,
+    "calls": 250,
+    "latency_ms": 282950.5139999999,
+    "cost_usd": null
+  },
+  "cost_usd": null,
+  "claims": [
+    {
+      "claim_id": "C1",
+      "text": "The 'value_shopper' segment produced the most turns (50 of 250, 20%).",
+      "confidence": "high",
+      "confidence_basis": "n=50 turns attributable to this segment.",
+      "evidence": [
+        {
+          "ref": {
+            "round": 0,
+            "turn": 1,
+            "agent_id": "af2046720eac0b85"
+          },
+          "quote": "Twelve dollars every two weeks is $24 a month for coffee I haven't even tasted yet, and \"cancel anytime\" always sounds easier than it actually is. Before I'd ever sign up, I'd need to hear from a real"
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 3,
+            "agent_id": "e667cf3127732562"
+          },
+          "quote": "Twelve bucks every two weeks is basically free coffee if it's actually fresh, but I've been burned by \"farm traceable\" before \u2014 show me one real person's unboxing and I'll try it immediately."
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 4,
+            "agent_id": "e8a3bb33a63e9161"
+          },
+          "quote": "Twelve dollars every two weeks sounds reasonable, but I need to see the actual cost per bag and whether shipping is included before I commit. Also, \"cancel anytime\" means nothing to me unless I can se"
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 5,
+            "agent_id": "ed3342f51d754ba4"
+          },
+          "quote": "Twelve dollars every two weeks sounds cheap until I add it up to $312 a year, and I'd want an independent review confirming that five-day freshness claim before I commit."
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 7,
+            "agent_id": "5f1a99abe2860063"
+          },
+          "quote": "Twelve dollars every two weeks adds up fast, so I need the exact roast date and farm name printed on every bag before I'd even try it. I'd only do a single trial delivery and cancel immediately unless"
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 11,
+            "agent_id": "0dd51d9a4d83c3bd"
+          },
+          "quote": "Twelve dollars every two weeks adds up fast, and I'm not signing up for anything without seeing independent reviews first. If it's really roasted within five days and I can cancel anytime, I'd try one"
+        }
+      ],
+      "caveats": []
+    },
+    {
+      "claim_id": "C2",
+      "text": "'reply' was the most frequent action (128 of 250 turns, 51%).",
+      "confidence": "high",
+      "confidence_basis": "n=250 turns classified; 128 carried this action.",
+      "evidence": [
+        {
+          "ref": {
+            "round": 1,
+            "turn": 1,
+            "agent_id": "ab220ee56137c6a3"
+          },
+          "quote": "Agreed on waiting for independent verification \u2014 \"freshness within five days of roasting\" means nothing without a printed roast date on the bag and a named farm I can look up. And \"cancel anytime\" is "
+        },
+        {
+          "ref": {
+            "round": 1,
+            "turn": 2,
+            "agent_id": "2c332bb4606df114"
+          },
+          "quote": "Exactly \u2014 I'm not signing up on the brand's word alone. Twelve bucks is low enough to trial once, but I want to hear from someone who's actually burned through a couple of bags before I trust those fr"
+        },
+        {
+          "ref": {
+            "round": 1,
+            "turn": 5,
+            "agent_id": "9cef841ca72a0efd"
+          },
+          "quote": "Agreed \u2014 $12 is cheap enough that the risk is basically one bag, but I'm not subscribing until someone shows me a roast date stamped on the bag and a farm name I can actually look up. If the five-day "
+        },
+        {
+          "ref": {
+            "round": 1,
+            "turn": 7,
+            "agent_id": "e85ab096380688c2"
+          },
+          "quote": "Twelve bucks every two weeks is fine by me, but I'm with the skeptics \u2014 I need to hear from a couple people who've actually been through a few deliveries before I subscribe. Show me real roast dates a"
+        },
+        {
+          "ref": {
+            "round": 1,
+            "turn": 8,
+            "agent_id": "1af6a01bf7e5b8a7"
+          },
+          "quote": "Agreed \u2014 I need the spec sheet before I subscribe: roast date printed on the bag, named farm, and a clear policy for a stale delivery. If those check out, $12 every two weeks is cheap enough for me to"
+        },
+        {
+          "ref": {
+            "round": 1,
+            "turn": 9,
+            "agent_id": "ccab4f158d6ea3c7"
+          },
+          "quote": "The math matters more than the pitch \u2014 twelve dollars every two weeks is real money over a year, and \"cancel anytime\" means nothing until I see the actual cancellation flow and whether roast dates and"
+        }
+      ],
+      "caveats": []
+    },
+    {
+      "claim_id": "C3",
+      "text": "The most negative lean came from 'brand_loyalist' (mean polarity +0.19).",
+      "confidence": "medium",
+      "confidence_basis": "mean over n=45 turns using a fixed lexicon.",
+      "evidence": [
+        {
+          "ref": {
+            "round": 0,
+            "turn": 8,
+            "agent_id": "551a7680df5dd36c"
+          },
+          "quote": "Twelve dollars every two weeks for a rotating single-origin sounds reasonable if the freshness claim actually holds up, but I've been burned by \"fresh roasted\" promises before. I'd want to hear from s"
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 12,
+            "agent_id": "ab2a634968c851e7"
+          },
+          "quote": "Anyone else hearing about that new rotating single-origin coffee subscription? Twelve bucks every two weeks sounds low-risk enough to try, but I want to see a few friends vouch for the freshness befor"
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 13,
+            "agent_id": "3dc938a1966dc542"
+          },
+          "quote": "Has anyone actually tried this subscription yet? I only switch coffee brands when people I trust have used it for a while, and $12 every two weeks is cheap enough to consider if the freshness claim ho"
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 14,
+            "agent_id": "ce41a12861447677"
+          },
+          "quote": "Twelve dollars every two weeks for a rotating single-origin sounds reasonable, but I need to see the actual roast dates and farm traceability specs before I commit. If the freshness claim is verifiabl"
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 19,
+            "agent_id": "810b87be8d6bb1d6"
+          },
+          "quote": "Twelve dollars every two weeks for a rotating single-origin sounds appealing, but I need the full spec sheet before I commit \u2014 exact roast dates, farm certifications, and what happens if a shipment la"
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 24,
+            "agent_id": "f713f12c8b431b31"
+          },
+          "quote": "I like the sound of full traceability and five-day freshness, but I've been burned by subscription coffee before, so I'd want to see independent reviews and cupping scores before committing. At twelve"
+        }
+      ],
+      "caveats": [
+        "Lexicon polarity counts words, it does not understand meaning. Negation and sarcasm are not modelled."
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "text": "The most positive lean came from 'convenience_first' (mean polarity +0.47).",
+      "confidence": "medium",
+      "confidence_basis": "mean over n=45 turns using a fixed lexicon.",
+      "evidence": [
+        {
+          "ref": {
+            "round": 0,
+            "turn": 6,
+            "agent_id": "e85ab096380688c2"
+          },
+          "quote": "Twelve dollars every two weeks feels like a lot when I haven't heard anyone I know say it's actually worth it. Has anyone tried this kind of rotating roast subscription before?"
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 16,
+            "agent_id": "280bb0eda0940482"
+          },
+          "quote": "Twelve dollars every two weeks for a rotating roast sounds fine, but \"no commitment\" only works if canceling is genuinely one click, not a retention maze. I'll wait for an independent review of the fr"
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 20,
+            "agent_id": "97f232341e6d8942"
+          },
+          "quote": "Anyone actually tried a coffee subscription like this? Twelve bucks every two weeks sounds fine, but I'd want to hear from a real person that the beans actually show up fresh before I'd bother."
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 29,
+            "agent_id": "a8914b14aeada064"
+          },
+          "quote": "Twelve bucks every two weeks for a rotating single-origin sounds like a low-effort way to try new roasts without a commitment. I'd want to see an independent review on the five-day freshness claim bef"
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 42,
+            "agent_id": "2a8486103bfdf1d0"
+          },
+          "quote": "Twelve dollars every two weeks is cheap enough to try, but I want to see the actual roast date and farm traceability confirmed before I commit to a subscription. If the freshness claim holds up, this "
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 44,
+            "agent_id": "fe17eee11caf9915"
+          },
+          "quote": "Twelve dollars every two weeks sounds reasonable, but I'd want to see an independent review before subscribing. Freshness and traceability claims are easy to make, so I'll wait until someone I trust a"
+        }
+      ],
+      "caveats": [
+        "Same lexicon limitation as above."
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "text": "The term 'roast' recurs across 193 turn(s).",
+      "confidence": "medium",
+      "confidence_basis": "n=193 turns contain the normalised token 'roast'.",
+      "evidence": [
+        {
+          "ref": {
+            "round": 0,
+            "turn": 1,
+            "agent_id": "af2046720eac0b85"
+          },
+          "quote": "Twelve dollars every two weeks is $24 a month for coffee I haven't even tasted yet, and \"cancel anytime\" always sounds easier than it actually is. Before I'd ever sign up, I'd need to hear from a real"
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 6,
+            "agent_id": "e85ab096380688c2"
+          },
+          "quote": "Twelve dollars every two weeks feels like a lot when I haven't heard anyone I know say it's actually worth it. Has anyone tried this kind of rotating roast subscription before?"
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 7,
+            "agent_id": "5f1a99abe2860063"
+          },
+          "quote": "Twelve dollars every two weeks adds up fast, so I need the exact roast date and farm name printed on every bag before I'd even try it. I'd only do a single trial delivery and cancel immediately unless"
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 9,
+            "agent_id": "ab220ee56137c6a3"
+          },
+          "quote": "\"Freshness within five days of roasting\" and \"full traceability\" are the only claims here worth anything, so where's the actual spec \u2014 roast date printed on the bag, farm name and lot number, or just "
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 10,
+            "agent_id": "bb852e2e190226c0"
+          },
+          "quote": "Twelve dollars every two weeks with cancel-anytime is an easy yes for me \u2014 I'll sign up the day it launches. Just show me the roast date and farm traceability on the bag and I'm in."
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 14,
+            "agent_id": "ce41a12861447677"
+          },
+          "quote": "Twelve dollars every two weeks for a rotating single-origin sounds reasonable, but I need to see the actual roast dates and farm traceability specs before I commit. If the freshness claim is verifiabl"
+        }
+      ],
+      "caveats": [
+        "Recurrence is not importance; this counts surface tokens, not themes."
+      ]
+    },
+    {
+      "claim_id": "C6",
+      "text": "The term 'twelve' recurs across 188 turn(s).",
+      "confidence": "medium",
+      "confidence_basis": "n=188 turns contain the normalised token 'twelve'.",
+      "evidence": [
+        {
+          "ref": {
+            "round": 0,
+            "turn": 0,
+            "agent_id": "5751a132b6fa2873"
+          },
+          "quote": "Rotating single-origin every two weeks at twelve bucks with no commitment? I'm intrigued, but \"freshness within five days of roasting\" is a claim I want to see verified by someone who isn't the compan"
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 1,
+            "agent_id": "af2046720eac0b85"
+          },
+          "quote": "Twelve dollars every two weeks is $24 a month for coffee I haven't even tasted yet, and \"cancel anytime\" always sounds easier than it actually is. Before I'd ever sign up, I'd need to hear from a real"
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 2,
+            "agent_id": "91515acc899bad56"
+          },
+          "quote": "Anyone in my circle actually tried a rotating single-origin subscription before? Twelve bucks every two weeks sounds fine to me, but I want to hear from people who've stuck with one past the first mon"
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 3,
+            "agent_id": "e667cf3127732562"
+          },
+          "quote": "Twelve bucks every two weeks is basically free coffee if it's actually fresh, but I've been burned by \"farm traceable\" before \u2014 show me one real person's unboxing and I'll try it immediately."
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 4,
+            "agent_id": "e8a3bb33a63e9161"
+          },
+          "quote": "Twelve dollars every two weeks sounds reasonable, but I need to see the actual cost per bag and whether shipping is included before I commit. Also, \"cancel anytime\" means nothing to me unless I can se"
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 5,
+            "agent_id": "ed3342f51d754ba4"
+          },
+          "quote": "Twelve dollars every two weeks sounds cheap until I add it up to $312 a year, and I'd want an independent review confirming that five-day freshness claim before I commit."
+        }
+      ],
+      "caveats": [
+        "Recurrence is not importance; this counts surface tokens, not themes."
+      ]
+    },
+    {
+      "claim_id": "C7",
+      "text": "The term 'farm' recurs across 174 turn(s).",
+      "confidence": "medium",
+      "confidence_basis": "n=174 turns contain the normalised token 'farm'.",
+      "evidence": [
+        {
+          "ref": {
+            "round": 0,
+            "turn": 3,
+            "agent_id": "e667cf3127732562"
+          },
+          "quote": "Twelve bucks every two weeks is basically free coffee if it's actually fresh, but I've been burned by \"farm traceable\" before \u2014 show me one real person's unboxing and I'll try it immediately."
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 7,
+            "agent_id": "5f1a99abe2860063"
+          },
+          "quote": "Twelve dollars every two weeks adds up fast, so I need the exact roast date and farm name printed on every bag before I'd even try it. I'd only do a single trial delivery and cancel immediately unless"
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 9,
+            "agent_id": "ab220ee56137c6a3"
+          },
+          "quote": "\"Freshness within five days of roasting\" and \"full traceability\" are the only claims here worth anything, so where's the actual spec \u2014 roast date printed on the bag, farm name and lot number, or just "
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 10,
+            "agent_id": "bb852e2e190226c0"
+          },
+          "quote": "Twelve dollars every two weeks with cancel-anytime is an easy yes for me \u2014 I'll sign up the day it launches. Just show me the roast date and farm traceability on the bag and I'm in."
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 14,
+            "agent_id": "ce41a12861447677"
+          },
+          "quote": "Twelve dollars every two weeks for a rotating single-origin sounds reasonable, but I need to see the actual roast dates and farm traceability specs before I commit. If the freshness claim is verifiabl"
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 17,
+            "agent_id": "8ed15058420015b1"
+          },
+          "quote": "Twelve dollars every two weeks with \"cancel anytime\" sounds fine until I check the actual roast date and farm paperwork \u2014 freshness within five days and full traceability are claims I want in writing "
+        }
+      ],
+      "caveats": [
+        "Recurrence is not importance; this counts surface tokens, not themes."
+      ]
+    },
+    {
+      "claim_id": "C8",
+      "text": "124 of 250 turns (50%) reacted to an earlier turn rather than starting a new thread.",
+      "confidence": "high",
+      "confidence_basis": "n=250 turns; reaction identified by a non-empty references list.",
+      "evidence": [
+        {
+          "ref": {
+            "round": 1,
+            "turn": 1,
+            "agent_id": "ab220ee56137c6a3"
+          },
+          "quote": "Agreed on waiting for independent verification \u2014 \"freshness within five days of roasting\" means nothing without a printed roast date on the bag and a named farm I can look up. And \"cancel anytime\" is "
+        },
+        {
+          "ref": {
+            "round": 1,
+            "turn": 2,
+            "agent_id": "2c332bb4606df114"
+          },
+          "quote": "Exactly \u2014 I'm not signing up on the brand's word alone. Twelve bucks is low enough to trial once, but I want to hear from someone who's actually burned through a couple of bags before I trust those fr"
+        },
+        {
+          "ref": {
+            "round": 1,
+            "turn": 5,
+            "agent_id": "9cef841ca72a0efd"
+          },
+          "quote": "Agreed \u2014 $12 is cheap enough that the risk is basically one bag, but I'm not subscribing until someone shows me a roast date stamped on the bag and a farm name I can actually look up. If the five-day "
+        },
+        {
+          "ref": {
+            "round": 1,
+            "turn": 8,
+            "agent_id": "1af6a01bf7e5b8a7"
+          },
+          "quote": "Agreed \u2014 I need the spec sheet before I subscribe: roast date printed on the bag, named farm, and a clear policy for a stale delivery. If those check out, $12 every two weeks is cheap enough for me to"
+        },
+        {
+          "ref": {
+            "round": 1,
+            "turn": 9,
+            "agent_id": "ccab4f158d6ea3c7"
+          },
+          "quote": "The math matters more than the pitch \u2014 twelve dollars every two weeks is real money over a year, and \"cancel anytime\" means nothing until I see the actual cancellation flow and whether roast dates and"
+        },
+        {
+          "ref": {
+            "round": 1,
+            "turn": 11,
+            "agent_id": "458d36cee0ceb4e8"
+          },
+          "quote": "Agreed \u2014 \"cancel anytime\" is a claim, not a feature, until someone's actually tested the flow. I'll wait for a few people to go through a couple of billing cycles before I believe the $12 stays $12."
+        }
+      ],
+      "caveats": []
+    },
+    {
+      "claim_id": "C9",
+      "text": "126 turn(s) opened a new thread.",
+      "confidence": "high",
+      "confidence_basis": "n=126 turns with no outgoing reference.",
+      "evidence": [
+        {
+          "ref": {
+            "round": 0,
+            "turn": 0,
+            "agent_id": "5751a132b6fa2873"
+          },
+          "quote": "Rotating single-origin every two weeks at twelve bucks with no commitment? I'm intrigued, but \"freshness within five days of roasting\" is a claim I want to see verified by someone who isn't the compan"
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 1,
+            "agent_id": "af2046720eac0b85"
+          },
+          "quote": "Twelve dollars every two weeks is $24 a month for coffee I haven't even tasted yet, and \"cancel anytime\" always sounds easier than it actually is. Before I'd ever sign up, I'd need to hear from a real"
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 2,
+            "agent_id": "91515acc899bad56"
+          },
+          "quote": "Anyone in my circle actually tried a rotating single-origin subscription before? Twelve bucks every two weeks sounds fine to me, but I want to hear from people who've stuck with one past the first mon"
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 3,
+            "agent_id": "e667cf3127732562"
+          },
+          "quote": "Twelve bucks every two weeks is basically free coffee if it's actually fresh, but I've been burned by \"farm traceable\" before \u2014 show me one real person's unboxing and I'll try it immediately."
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 4,
+            "agent_id": "e8a3bb33a63e9161"
+          },
+          "quote": "Twelve dollars every two weeks sounds reasonable, but I need to see the actual cost per bag and whether shipping is included before I commit. Also, \"cancel anytime\" means nothing to me unless I can se"
+        },
+        {
+          "ref": {
+            "round": 0,
+            "turn": 5,
+            "agent_id": "ed3342f51d754ba4"
+          },
+          "quote": "Twelve dollars every two weeks sounds cheap until I add it up to $312 a year, and I'd want an independent review confirming that five-day freshness claim before I commit."
+        }
+      ],
+      "caveats": []
+    }
+  ],
+  "caveats": [
+    "Synthetic output. These are generated agent responses, not statements by real people, and are not a measurement of any real population.",
+    "No discrimination testing has been performed: no real-world outcome data is loaded or compared against. Nothing here has been shown to predict anything.",
+    "Personas are derived from broad category definitions only, at a fixed seed; changing the seed changes the population."
+  ]
+}

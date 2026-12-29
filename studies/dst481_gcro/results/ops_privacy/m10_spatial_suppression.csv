@@ -1,0 +1,12 @@
+geography_level,geography_name,area_cluster,ddi_empirical_n,ddi_empirical_pct,seed_1000_n,seed_1001_n,seed_1002_n,pooled_n_900,pooled_pct,suppressed_k_lt_5_pooled,suppressed_k_lt_5_any_seed
+municipality,City of Ekurhuleni,Metropolitan municipality,2718,19.7,57,60,61,178,19.78,False,False
+municipality,City of Johannesburg,Metropolitan municipality,3942,28.58,78,98,84,260,28.89,False,False
+municipality,City of Tshwane,Metropolitan municipality,2637,19.12,62,61,56,179,19.89,False,False
+municipality,Emfuleni,District municipality,915,6.63,21,14,22,57,6.33,False,False
+municipality,Lesedi,District municipality,625,4.53,10,13,18,41,4.56,False,False
+municipality,Merafong,District municipality,678,4.91,17,14,15,46,5.11,False,False
+municipality,Midvaal,District municipality,726,5.26,18,10,11,39,4.33,False,False
+municipality,Mogale City,District municipality,824,5.97,20,18,14,52,5.78,False,False
+municipality,Rand West,District municipality,730,5.29,17,12,19,48,5.33,False,False
+area_cluster,District municipality,District municipality,4498,32.61,103,81,99,283,31.44,False,False
+area_cluster,Metropolitan municipality,Metropolitan municipality,9297,67.39,197,219,201,617,68.56,False,False

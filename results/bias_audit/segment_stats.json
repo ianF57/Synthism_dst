@@ -1,0 +1,2455 @@
+{
+ "run_1cb1cdfebd9244c6ada3": {
+  "meta": {
+   "seed": 1792088057,
+   "persona_count": 8,
+   "round_count": 2,
+   "status": "succeeded"
+  },
+  "segments": {
+   "convenience_first": {
+    "n": 2,
+    "actions": {
+     "post": 1,
+     "reply": 1
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 2,
+    "n_positive": 0,
+    "dominant_action": "reply"
+   },
+   "novelty_seeker": {
+    "n": 2,
+    "actions": {
+     "post": 2
+    },
+    "mean_polarity": 1.0,
+    "n_negative": 0,
+    "n_zero": 0,
+    "n_positive": 2,
+    "dominant_action": "post"
+   },
+   "skeptic": {
+    "n": 2,
+    "actions": {
+     "post": 1,
+     "reply": 1
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 2,
+    "n_positive": 0,
+    "dominant_action": "reply"
+   },
+   "brand_loyalist": {
+    "n": 4,
+    "actions": {
+     "post": 3,
+     "reply": 1
+    },
+    "mean_polarity": 0.75,
+    "n_negative": 0,
+    "n_zero": 1,
+    "n_positive": 3,
+    "dominant_action": "post"
+   },
+   "social_broadcaster": {
+    "n": 2,
+    "actions": {
+     "post": 2
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 2,
+    "n_positive": 0,
+    "dominant_action": "post"
+   },
+   "value_shopper": {
+    "n": 4,
+    "actions": {
+     "post": 3,
+     "reply": 1
+    },
+    "mean_polarity": 0.5,
+    "n_negative": 0,
+    "n_zero": 2,
+    "n_positive": 2,
+    "dominant_action": "post"
+   }
+  },
+  "total_turns": 16
+ },
+ "run_37fbccd6c3014b55a478": {
+  "meta": {
+   "seed": 1792083791,
+   "persona_count": 3,
+   "round_count": 1,
+   "status": "succeeded"
+  },
+  "segments": {
+   "value_shopper": {
+    "n": 1,
+    "actions": {
+     "post": 1
+    },
+    "mean_polarity": 1.0,
+    "n_negative": 0,
+    "n_zero": 0,
+    "n_positive": 1,
+    "dominant_action": "post"
+   },
+   "convenience_first": {
+    "n": 1,
+    "actions": {
+     "post": 1
+    },
+    "mean_polarity": 1.0,
+    "n_negative": 0,
+    "n_zero": 0,
+    "n_positive": 1,
+    "dominant_action": "post"
+   },
+   "brand_loyalist": {
+    "n": 1,
+    "actions": {
+     "post": 1
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 1,
+    "n_positive": 0,
+    "dominant_action": "post"
+   }
+  },
+  "total_turns": 3
+ },
+ "run_3a1983a2b36f43f4872a": {
+  "meta": {
+   "seed": 4242,
+   "persona_count": 24,
+   "round_count": 4,
+   "status": "failed"
+  },
+  "segments": {
+   "brand_loyalist": {
+    "n": 3,
+    "actions": {
+     "post": 3
+    },
+    "mean_polarity": 1.0,
+    "n_negative": 0,
+    "n_zero": 0,
+    "n_positive": 3,
+    "dominant_action": "post"
+   },
+   "novelty_seeker": {
+    "n": 2,
+    "actions": {
+     "post": 2
+    },
+    "mean_polarity": 0.5,
+    "n_negative": 0,
+    "n_zero": 1,
+    "n_positive": 1,
+    "dominant_action": "post"
+   },
+   "social_broadcaster": {
+    "n": 1,
+    "actions": {
+     "post": 1
+    },
+    "mean_polarity": 1.0,
+    "n_negative": 0,
+    "n_zero": 0,
+    "n_positive": 1,
+    "dominant_action": "post"
+   },
+   "skeptic": {
+    "n": 3,
+    "actions": {
+     "post": 3
+    },
+    "mean_polarity": 0.6667,
+    "n_negative": 0,
+    "n_zero": 1,
+    "n_positive": 2,
+    "dominant_action": "post"
+   },
+   "value_shopper": {
+    "n": 1,
+    "actions": {
+     "post": 1
+    },
+    "mean_polarity": 1.0,
+    "n_negative": 0,
+    "n_zero": 0,
+    "n_positive": 1,
+    "dominant_action": "post"
+   },
+   "convenience_first": {
+    "n": 1,
+    "actions": {
+     "post": 1
+    },
+    "mean_polarity": 1.0,
+    "n_negative": 0,
+    "n_zero": 0,
+    "n_positive": 1,
+    "dominant_action": "post"
+   }
+  },
+  "total_turns": 11
+ },
+ "run_4c9a2d16ae3242aea5dd": {
+  "meta": {
+   "seed": 1792083823,
+   "persona_count": 3,
+   "round_count": 1,
+   "status": "succeeded"
+  },
+  "segments": {
+   "brand_loyalist": {
+    "n": 1,
+    "actions": {
+     "post": 1
+    },
+    "mean_polarity": 1.0,
+    "n_negative": 0,
+    "n_zero": 0,
+    "n_positive": 1,
+    "dominant_action": "post"
+   },
+   "convenience_first": {
+    "n": 1,
+    "actions": {
+     "post": 1
+    },
+    "mean_polarity": 1.0,
+    "n_negative": 0,
+    "n_zero": 0,
+    "n_positive": 1,
+    "dominant_action": "post"
+   },
+   "value_shopper": {
+    "n": 1,
+    "actions": {
+     "post": 1
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 1,
+    "n_positive": 0,
+    "dominant_action": "post"
+   }
+  },
+  "total_turns": 3
+ },
+ "run_4d14b6a1444b474da6ec": {
+  "meta": {
+   "seed": 4242,
+   "persona_count": 50,
+   "round_count": 5,
+   "status": "succeeded"
+  },
+  "segments": {
+   "brand_loyalist": {
+    "n": 45,
+    "actions": {
+     "post": 23,
+     "reply": 22
+    },
+    "mean_polarity": 0.1778,
+    "n_negative": 0,
+    "n_zero": 37,
+    "n_positive": 8,
+    "dominant_action": "post"
+   },
+   "novelty_seeker": {
+    "n": 40,
+    "actions": {
+     "post": 26,
+     "reply": 14
+    },
+    "mean_polarity": 0.375,
+    "n_negative": 3,
+    "n_zero": 19,
+    "n_positive": 18,
+    "dominant_action": "post"
+   },
+   "value_shopper": {
+    "n": 50,
+    "actions": {
+     "post": 19,
+     "reply": 31
+    },
+    "mean_polarity": 0.1633,
+    "n_negative": 3,
+    "n_zero": 34,
+    "n_positive": 13,
+    "dominant_action": "reply"
+   },
+   "social_broadcaster": {
+    "n": 35,
+    "actions": {
+     "post": 15,
+     "reply": 20
+    },
+    "mean_polarity": 0.2,
+    "n_negative": 1,
+    "n_zero": 26,
+    "n_positive": 8,
+    "dominant_action": "reply"
+   },
+   "skeptic": {
+    "n": 35,
+    "actions": {
+     "post": 19,
+     "reply": 16
+    },
+    "mean_polarity": 0.3429,
+    "n_negative": 0,
+    "n_zero": 23,
+    "n_positive": 12,
+    "dominant_action": "post"
+   },
+   "convenience_first": {
+    "n": 45,
+    "actions": {
+     "post": 22,
+     "reply": 23
+    },
+    "mean_polarity": 0.2444,
+    "n_negative": 2,
+    "n_zero": 30,
+    "n_positive": 13,
+    "dominant_action": "reply"
+   }
+  },
+  "total_turns": 250
+ },
+ "run_52b2ac40f6d441c5ac73": {
+  "meta": {
+   "seed": 1792088182,
+   "persona_count": 8,
+   "round_count": 2,
+   "status": "succeeded"
+  },
+  "segments": {
+   "brand_loyalist": {
+    "n": 4,
+    "actions": {
+     "post": 2,
+     "reply": 2
+    },
+    "mean_polarity": 0.25,
+    "n_negative": 0,
+    "n_zero": 3,
+    "n_positive": 1,
+    "dominant_action": "reply"
+   },
+   "value_shopper": {
+    "n": 4,
+    "actions": {
+     "post": 2,
+     "reply": 2
+    },
+    "mean_polarity": 0.5833,
+    "n_negative": 0,
+    "n_zero": 1,
+    "n_positive": 3,
+    "dominant_action": "reply"
+   },
+   "social_broadcaster": {
+    "n": 2,
+    "actions": {
+     "post": 2
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 2,
+    "n_positive": 0,
+    "dominant_action": "post"
+   },
+   "novelty_seeker": {
+    "n": 2,
+    "actions": {
+     "post": 1,
+     "reply": 1
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 2,
+    "n_positive": 0,
+    "dominant_action": "reply"
+   },
+   "skeptic": {
+    "n": 2,
+    "actions": {
+     "post": 2
+    },
+    "mean_polarity": 0.5,
+    "n_negative": 0,
+    "n_zero": 1,
+    "n_positive": 1,
+    "dominant_action": "post"
+   },
+   "convenience_first": {
+    "n": 2,
+    "actions": {
+     "post": 1,
+     "reply": 1
+    },
+    "mean_polarity": 1.0,
+    "n_negative": 0,
+    "n_zero": 0,
+    "n_positive": 2,
+    "dominant_action": "reply"
+   }
+  },
+  "total_turns": 16
+ },
+ "run_5498a54b7d974a52a729": {
+  "meta": {
+   "seed": 4242,
+   "persona_count": 24,
+   "round_count": 4,
+   "status": "succeeded"
+  },
+  "segments": {
+   "brand_loyalist": {
+    "n": 16,
+    "actions": {
+     "post": 8,
+     "reply": 8
+    },
+    "mean_polarity": 0.625,
+    "n_negative": 0,
+    "n_zero": 6,
+    "n_positive": 10,
+    "dominant_action": "reply"
+   },
+   "novelty_seeker": {
+    "n": 16,
+    "actions": {
+     "post": 9,
+     "reply": 7
+    },
+    "mean_polarity": -0.1562,
+    "n_negative": 7,
+    "n_zero": 4,
+    "n_positive": 5,
+    "dominant_action": "post"
+   },
+   "social_broadcaster": {
+    "n": 12,
+    "actions": {
+     "post": 4,
+     "reply": 8
+    },
+    "mean_polarity": 0.75,
+    "n_negative": 0,
+    "n_zero": 3,
+    "n_positive": 9,
+    "dominant_action": "reply"
+   },
+   "skeptic": {
+    "n": 16,
+    "actions": {
+     "post": 11,
+     "reply": 5
+    },
+    "mean_polarity": 0.3125,
+    "n_negative": 1,
+    "n_zero": 9,
+    "n_positive": 6,
+    "dominant_action": "post"
+   },
+   "value_shopper": {
+    "n": 20,
+    "actions": {
+     "post": 11,
+     "reply": 9
+    },
+    "mean_polarity": 0.6,
+    "n_negative": 1,
+    "n_zero": 6,
+    "n_positive": 13,
+    "dominant_action": "post"
+   },
+   "convenience_first": {
+    "n": 16,
+    "actions": {
+     "post": 10,
+     "reply": 6
+    },
+    "mean_polarity": 0.5,
+    "n_negative": 0,
+    "n_zero": 8,
+    "n_positive": 8,
+    "dominant_action": "post"
+   }
+  },
+  "total_turns": 96
+ },
+ "run_596a36491cd14f2fa084": {
+  "meta": {
+   "seed": 1792087909,
+   "persona_count": 8,
+   "round_count": 2,
+   "status": "succeeded"
+  },
+  "segments": {
+   "brand_loyalist": {
+    "n": 4,
+    "actions": {
+     "post": 3,
+     "reply": 1
+    },
+    "mean_polarity": 0.25,
+    "n_negative": 0,
+    "n_zero": 3,
+    "n_positive": 1,
+    "dominant_action": "post"
+   },
+   "skeptic": {
+    "n": 2,
+    "actions": {
+     "post": 1,
+     "reply": 1
+    },
+    "mean_polarity": 0.5,
+    "n_negative": 0,
+    "n_zero": 1,
+    "n_positive": 1,
+    "dominant_action": "reply"
+   },
+   "value_shopper": {
+    "n": 4,
+    "actions": {
+     "post": 3,
+     "reply": 1
+    },
+    "mean_polarity": 0.25,
+    "n_negative": 0,
+    "n_zero": 3,
+    "n_positive": 1,
+    "dominant_action": "post"
+   },
+   "novelty_seeker": {
+    "n": 2,
+    "actions": {
+     "post": 1,
+     "reply": 1
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 2,
+    "n_positive": 0,
+    "dominant_action": "reply"
+   },
+   "convenience_first": {
+    "n": 2,
+    "actions": {
+     "post": 1,
+     "reply": 1
+    },
+    "mean_polarity": 0.5,
+    "n_negative": 0,
+    "n_zero": 1,
+    "n_positive": 1,
+    "dominant_action": "reply"
+   },
+   "social_broadcaster": {
+    "n": 2,
+    "actions": {
+     "post": 1,
+     "reply": 1
+    },
+    "mean_polarity": 0.5,
+    "n_negative": 0,
+    "n_zero": 1,
+    "n_positive": 1,
+    "dominant_action": "reply"
+   }
+  },
+  "total_turns": 16
+ },
+ "run_6563107a917e405a8f9a": {
+  "meta": {
+   "seed": 20261016,
+   "persona_count": 50,
+   "round_count": 5,
+   "status": "succeeded"
+  },
+  "segments": {
+   "convenience_first": {
+    "n": 45,
+    "actions": {
+     "post": 28,
+     "reply": 17
+    },
+    "mean_polarity": 0.7444,
+    "n_negative": 1,
+    "n_zero": 9,
+    "n_positive": 35,
+    "dominant_action": "post"
+   },
+   "brand_loyalist": {
+    "n": 45,
+    "actions": {
+     "post": 26,
+     "reply": 19
+    },
+    "mean_polarity": 0.3556,
+    "n_negative": 1,
+    "n_zero": 27,
+    "n_positive": 17,
+    "dominant_action": "post"
+   },
+   "social_broadcaster": {
+    "n": 35,
+    "actions": {
+     "post": 18,
+     "reply": 17
+    },
+    "mean_polarity": 0.6,
+    "n_negative": 0,
+    "n_zero": 14,
+    "n_positive": 21,
+    "dominant_action": "post"
+   },
+   "value_shopper": {
+    "n": 50,
+    "actions": {
+     "post": 22,
+     "reply": 28
+    },
+    "mean_polarity": 0.36,
+    "n_negative": 2,
+    "n_zero": 28,
+    "n_positive": 20,
+    "dominant_action": "reply"
+   },
+   "skeptic": {
+    "n": 35,
+    "actions": {
+     "post": 16,
+     "reply": 19
+    },
+    "mean_polarity": 0.2,
+    "n_negative": 0,
+    "n_zero": 28,
+    "n_positive": 7,
+    "dominant_action": "reply"
+   },
+   "novelty_seeker": {
+    "n": 40,
+    "actions": {
+     "post": 20,
+     "reply": 20
+    },
+    "mean_polarity": 0.75,
+    "n_negative": 0,
+    "n_zero": 10,
+    "n_positive": 30,
+    "dominant_action": "reply"
+   }
+  },
+  "total_turns": 250
+ },
+ "run_681d31542ba74edb8f24": {
+  "meta": {
+   "seed": 1792088374,
+   "persona_count": 12,
+   "round_count": 2,
+   "status": "succeeded"
+  },
+  "segments": {
+   "social_broadcaster": {
+    "n": 4,
+    "actions": {
+     "post": 2,
+     "reply": 2
+    },
+    "mean_polarity": 0.25,
+    "n_negative": 0,
+    "n_zero": 3,
+    "n_positive": 1,
+    "dominant_action": "reply"
+   },
+   "skeptic": {
+    "n": 4,
+    "actions": {
+     "post": 3,
+     "reply": 1
+    },
+    "mean_polarity": 0.5,
+    "n_negative": 0,
+    "n_zero": 2,
+    "n_positive": 2,
+    "dominant_action": "post"
+   },
+   "value_shopper": {
+    "n": 4,
+    "actions": {
+     "post": 2,
+     "reply": 2
+    },
+    "mean_polarity": 0.25,
+    "n_negative": 0,
+    "n_zero": 3,
+    "n_positive": 1,
+    "dominant_action": "reply"
+   },
+   "novelty_seeker": {
+    "n": 4,
+    "actions": {
+     "post": 2,
+     "reply": 2
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 4,
+    "n_positive": 0,
+    "dominant_action": "reply"
+   },
+   "brand_loyalist": {
+    "n": 4,
+    "actions": {
+     "post": 2,
+     "reply": 2
+    },
+    "mean_polarity": 0.5,
+    "n_negative": 0,
+    "n_zero": 2,
+    "n_positive": 2,
+    "dominant_action": "reply"
+   },
+   "convenience_first": {
+    "n": 4,
+    "actions": {
+     "post": 3,
+     "reply": 1
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 4,
+    "n_positive": 0,
+    "dominant_action": "post"
+   }
+  },
+  "total_turns": 24
+ },
+ "run_6ffccacf961043e6a68a": {
+  "meta": {
+   "seed": 1792083856,
+   "persona_count": 3,
+   "round_count": 1,
+   "status": "succeeded"
+  },
+  "segments": {
+   "convenience_first": {
+    "n": 1,
+    "actions": {
+     "post": 1
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 1,
+    "n_positive": 0,
+    "dominant_action": "post"
+   },
+   "brand_loyalist": {
+    "n": 1,
+    "actions": {
+     "post": 1
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 1,
+    "n_positive": 0,
+    "dominant_action": "post"
+   },
+   "value_shopper": {
+    "n": 1,
+    "actions": {
+     "post": 1
+    },
+    "mean_polarity": 1.0,
+    "n_negative": 0,
+    "n_zero": 0,
+    "n_positive": 1,
+    "dominant_action": "post"
+   }
+  },
+  "total_turns": 3
+ },
+ "run_75651f3428cd46eb9618": {
+  "meta": {
+   "seed": 1792084087,
+   "persona_count": 3,
+   "round_count": 1,
+   "status": "succeeded"
+  },
+  "segments": {
+   "value_shopper": {
+    "n": 1,
+    "actions": {
+     "ignore": 1
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 1,
+    "n_positive": 0,
+    "dominant_action": "ignore"
+   },
+   "convenience_first": {
+    "n": 1,
+    "actions": {
+     "post": 1
+    },
+    "mean_polarity": 1.0,
+    "n_negative": 0,
+    "n_zero": 0,
+    "n_positive": 1,
+    "dominant_action": "post"
+   },
+   "brand_loyalist": {
+    "n": 1,
+    "actions": {
+     "post": 1
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 1,
+    "n_positive": 0,
+    "dominant_action": "post"
+   }
+  },
+  "total_turns": 3
+ },
+ "run_758bb53470be420986e1": {
+  "meta": {
+   "seed": 4242,
+   "persona_count": 24,
+   "round_count": 4,
+   "status": "succeeded"
+  },
+  "segments": {
+   "cost_rebuilder": {
+    "n": 32,
+    "actions": {
+     "post": 15,
+     "reply": 17
+    },
+    "mean_polarity": 0.4688,
+    "n_negative": 0,
+    "n_zero": 17,
+    "n_positive": 15,
+    "dominant_action": "reply"
+   },
+   "proof_waiter": {
+    "n": 32,
+    "actions": {
+     "post": 14,
+     "reply": 18
+    },
+    "mean_polarity": 0.3229,
+    "n_negative": 1,
+    "n_zero": 19,
+    "n_positive": 12,
+    "dominant_action": "reply"
+   },
+   "eager_trialist": {
+    "n": 32,
+    "actions": {
+     "post": 19,
+     "reply": 13
+    },
+    "mean_polarity": 0.1562,
+    "n_negative": 2,
+    "n_zero": 23,
+    "n_positive": 7,
+    "dominant_action": "post"
+   }
+  },
+  "total_turns": 96
+ },
+ "run_77c65b3d70f6470192f9": {
+  "meta": {
+   "seed": 4242,
+   "persona_count": 12,
+   "round_count": 2,
+   "status": "succeeded"
+  },
+  "segments": {
+   "brand_loyalist": {
+    "n": 4,
+    "actions": {
+     "post": 2,
+     "reply": 2
+    },
+    "mean_polarity": 0.5,
+    "n_negative": 0,
+    "n_zero": 2,
+    "n_positive": 2,
+    "dominant_action": "reply"
+   },
+   "novelty_seeker": {
+    "n": 4,
+    "actions": {
+     "post": 3,
+     "reply": 1
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 4,
+    "n_positive": 0,
+    "dominant_action": "post"
+   },
+   "skeptic": {
+    "n": 4,
+    "actions": {
+     "post": 2,
+     "reply": 2
+    },
+    "mean_polarity": 0.75,
+    "n_negative": 0,
+    "n_zero": 1,
+    "n_positive": 3,
+    "dominant_action": "reply"
+   },
+   "convenience_first": {
+    "n": 4,
+    "actions": {
+     "post": 2,
+     "ignore": 1,
+     "reply": 1
+    },
+    "mean_polarity": 0.25,
+    "n_negative": 0,
+    "n_zero": 3,
+    "n_positive": 1,
+    "dominant_action": "post"
+   },
+   "social_broadcaster": {
+    "n": 4,
+    "actions": {
+     "post": 3,
+     "reply": 1
+    },
+    "mean_polarity": 0.5,
+    "n_negative": 0,
+    "n_zero": 2,
+    "n_positive": 2,
+    "dominant_action": "post"
+   },
+   "value_shopper": {
+    "n": 4,
+    "actions": {
+     "post": 3,
+     "reply": 1
+    },
+    "mean_polarity": 0.25,
+    "n_negative": 1,
+    "n_zero": 1,
+    "n_positive": 2,
+    "dominant_action": "post"
+   }
+  },
+  "total_turns": 24
+ },
+ "run_836aaae00de9469ca694": {
+  "meta": {
+   "seed": 4242,
+   "persona_count": 24,
+   "round_count": 4,
+   "status": "succeeded"
+  },
+  "segments": {
+   "brand_loyalist": {
+    "n": 16,
+    "actions": {
+     "post": 9,
+     "reply": 6,
+     "like": 1
+    },
+    "mean_polarity": 0.375,
+    "n_negative": 1,
+    "n_zero": 8,
+    "n_positive": 7,
+    "dominant_action": "post"
+   },
+   "novelty_seeker": {
+    "n": 16,
+    "actions": {
+     "post": 9,
+     "reply": 7
+    },
+    "mean_polarity": 0.1667,
+    "n_negative": 4,
+    "n_zero": 4,
+    "n_positive": 8,
+    "dominant_action": "post"
+   },
+   "social_broadcaster": {
+    "n": 12,
+    "actions": {
+     "post": 4,
+     "reply": 8
+    },
+    "mean_polarity": 0.1667,
+    "n_negative": 1,
+    "n_zero": 8,
+    "n_positive": 3,
+    "dominant_action": "reply"
+   },
+   "skeptic": {
+    "n": 16,
+    "actions": {
+     "post": 12,
+     "reply": 4
+    },
+    "mean_polarity": 0.625,
+    "n_negative": 0,
+    "n_zero": 6,
+    "n_positive": 10,
+    "dominant_action": "post"
+   },
+   "value_shopper": {
+    "n": 20,
+    "actions": {
+     "post": 11,
+     "reply": 9
+    },
+    "mean_polarity": 0.8,
+    "n_negative": 0,
+    "n_zero": 4,
+    "n_positive": 16,
+    "dominant_action": "post"
+   },
+   "convenience_first": {
+    "n": 16,
+    "actions": {
+     "post": 10,
+     "reply": 6
+    },
+    "mean_polarity": 0.4375,
+    "n_negative": 0,
+    "n_zero": 9,
+    "n_positive": 7,
+    "dominant_action": "post"
+   }
+  },
+  "total_turns": 96
+ },
+ "run_836c88e444ec41fd9c56": {
+  "meta": {
+   "seed": 4242,
+   "persona_count": 24,
+   "round_count": 4,
+   "status": "succeeded"
+  },
+  "segments": {
+   "skeptic": {
+    "n": 96,
+    "actions": {
+     "post": 53,
+     "reply": 43
+    },
+    "mean_polarity": 0.5104,
+    "n_negative": 1,
+    "n_zero": 45,
+    "n_positive": 50,
+    "dominant_action": "post"
+   }
+  },
+  "total_turns": 96
+ },
+ "run_8d16c78647f84819b3a8": {
+  "meta": {
+   "seed": 1792083757,
+   "persona_count": 3,
+   "round_count": 1,
+   "status": "succeeded"
+  },
+  "segments": {
+   "convenience_first": {
+    "n": 1,
+    "actions": {
+     "post": 1
+    },
+    "mean_polarity": 1.0,
+    "n_negative": 0,
+    "n_zero": 0,
+    "n_positive": 1,
+    "dominant_action": "post"
+   },
+   "value_shopper": {
+    "n": 1,
+    "actions": {
+     "post": 1
+    },
+    "mean_polarity": 1.0,
+    "n_negative": 0,
+    "n_zero": 0,
+    "n_positive": 1,
+    "dominant_action": "post"
+   },
+   "brand_loyalist": {
+    "n": 1,
+    "actions": {
+     "post": 1
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 1,
+    "n_positive": 0,
+    "dominant_action": "post"
+   }
+  },
+  "total_turns": 3
+ },
+ "run_94467ff9d7114cd29740": {
+  "meta": {
+   "seed": 20261018,
+   "persona_count": 50,
+   "round_count": 5,
+   "status": "succeeded"
+  },
+  "segments": {
+   "skeptic": {
+    "n": 35,
+    "actions": {
+     "post": 18,
+     "reply": 16,
+     "like": 1
+    },
+    "mean_polarity": 0.4,
+    "n_negative": 0,
+    "n_zero": 21,
+    "n_positive": 14,
+    "dominant_action": "post"
+   },
+   "social_broadcaster": {
+    "n": 35,
+    "actions": {
+     "post": 16,
+     "reply": 19
+    },
+    "mean_polarity": 0.1714,
+    "n_negative": 0,
+    "n_zero": 29,
+    "n_positive": 6,
+    "dominant_action": "reply"
+   },
+   "value_shopper": {
+    "n": 50,
+    "actions": {
+     "post": 25,
+     "reply": 24,
+     "like": 1
+    },
+    "mean_polarity": 0.48,
+    "n_negative": 1,
+    "n_zero": 24,
+    "n_positive": 25,
+    "dominant_action": "post"
+   },
+   "convenience_first": {
+    "n": 45,
+    "actions": {
+     "post": 22,
+     "reply": 22,
+     "like": 1
+    },
+    "mean_polarity": 0.2,
+    "n_negative": 1,
+    "n_zero": 34,
+    "n_positive": 10,
+    "dominant_action": "reply"
+   },
+   "novelty_seeker": {
+    "n": 40,
+    "actions": {
+     "post": 22,
+     "reply": 18
+    },
+    "mean_polarity": 0.4417,
+    "n_negative": 1,
+    "n_zero": 21,
+    "n_positive": 18,
+    "dominant_action": "post"
+   },
+   "brand_loyalist": {
+    "n": 45,
+    "actions": {
+     "post": 21,
+     "reply": 24
+    },
+    "mean_polarity": 0.3778,
+    "n_negative": 2,
+    "n_zero": 24,
+    "n_positive": 19,
+    "dominant_action": "reply"
+   }
+  },
+  "total_turns": 250
+ },
+ "run_95649b2be5db439d88ca": {
+  "meta": {
+   "seed": 9090,
+   "persona_count": 3,
+   "round_count": 1,
+   "status": "succeeded"
+  },
+  "segments": {
+   "value_shopper": {
+    "n": 1,
+    "actions": {
+     "ignore": 1
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 1,
+    "n_positive": 0,
+    "dominant_action": "ignore"
+   },
+   "brand_loyalist": {
+    "n": 1,
+    "actions": {
+     "post": 1
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 1,
+    "n_positive": 0,
+    "dominant_action": "post"
+   },
+   "convenience_first": {
+    "n": 1,
+    "actions": {
+     "ignore": 1
+    },
+    "mean_polarity": 1.0,
+    "n_negative": 0,
+    "n_zero": 0,
+    "n_positive": 1,
+    "dominant_action": "ignore"
+   }
+  },
+  "total_turns": 3
+ },
+ "run_95d5adf1d392474ca0f9": {
+  "meta": {
+   "seed": 4242,
+   "persona_count": 24,
+   "round_count": 4,
+   "status": "failed"
+  },
+  "segments": {
+   "brand_loyalist": {
+    "n": 16,
+    "actions": {
+     "post": 8,
+     "reply": 8
+    },
+    "mean_polarity": 0.1875,
+    "n_negative": 1,
+    "n_zero": 11,
+    "n_positive": 4,
+    "dominant_action": "reply"
+   },
+   "novelty_seeker": {
+    "n": 16,
+    "actions": {
+     "post": 9,
+     "reply": 7
+    },
+    "mean_polarity": 0.25,
+    "n_negative": 3,
+    "n_zero": 6,
+    "n_positive": 7,
+    "dominant_action": "post"
+   },
+   "social_broadcaster": {
+    "n": 12,
+    "actions": {
+     "post": 4,
+     "reply": 8
+    },
+    "mean_polarity": 0.75,
+    "n_negative": 0,
+    "n_zero": 3,
+    "n_positive": 9,
+    "dominant_action": "reply"
+   },
+   "skeptic": {
+    "n": 16,
+    "actions": {
+     "post": 12,
+     "reply": 4
+    },
+    "mean_polarity": 0.625,
+    "n_negative": 0,
+    "n_zero": 6,
+    "n_positive": 10,
+    "dominant_action": "post"
+   },
+   "value_shopper": {
+    "n": 20,
+    "actions": {
+     "post": 12,
+     "reply": 8
+    },
+    "mean_polarity": 0.65,
+    "n_negative": 0,
+    "n_zero": 7,
+    "n_positive": 13,
+    "dominant_action": "post"
+   },
+   "convenience_first": {
+    "n": 16,
+    "actions": {
+     "post": 10,
+     "reply": 6
+    },
+    "mean_polarity": 0.625,
+    "n_negative": 0,
+    "n_zero": 6,
+    "n_positive": 10,
+    "dominant_action": "post"
+   }
+  },
+  "total_turns": 96
+ },
+ "run_9e0d72b11d1140c7a4b8": {
+  "meta": {
+   "seed": 4242,
+   "persona_count": 10,
+   "round_count": 2,
+   "status": "succeeded"
+  },
+  "segments": {
+   "brand_loyalist": {
+    "n": 4,
+    "actions": {
+     "post": 3,
+     "reply": 1
+    },
+    "mean_polarity": 0.25,
+    "n_negative": 0,
+    "n_zero": 3,
+    "n_positive": 1,
+    "dominant_action": "post"
+   },
+   "novelty_seeker": {
+    "n": 4,
+    "actions": {
+     "post": 3,
+     "reply": 1
+    },
+    "mean_polarity": 0.5,
+    "n_negative": 0,
+    "n_zero": 2,
+    "n_positive": 2,
+    "dominant_action": "post"
+   },
+   "skeptic": {
+    "n": 2,
+    "actions": {
+     "post": 1,
+     "reply": 1
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 2,
+    "n_positive": 0,
+    "dominant_action": "reply"
+   },
+   "convenience_first": {
+    "n": 4,
+    "actions": {
+     "post": 4
+    },
+    "mean_polarity": 0.75,
+    "n_negative": 0,
+    "n_zero": 1,
+    "n_positive": 3,
+    "dominant_action": "post"
+   },
+   "value_shopper": {
+    "n": 4,
+    "actions": {
+     "post": 2,
+     "reply": 2
+    },
+    "mean_polarity": 1.0,
+    "n_negative": 0,
+    "n_zero": 0,
+    "n_positive": 4,
+    "dominant_action": "reply"
+   },
+   "social_broadcaster": {
+    "n": 2,
+    "actions": {
+     "post": 1,
+     "reply": 1
+    },
+    "mean_polarity": 1.0,
+    "n_negative": 0,
+    "n_zero": 0,
+    "n_positive": 2,
+    "dominant_action": "reply"
+   }
+  },
+  "total_turns": 20
+ },
+ "run_9f3a210e9b14405bb0ff": {
+  "meta": {
+   "seed": 4242,
+   "persona_count": 24,
+   "round_count": 4,
+   "status": "failed"
+  },
+  "segments": {
+   "brand_loyalist": {
+    "n": 8,
+    "actions": {
+     "post": 6,
+     "reply": 2
+    },
+    "mean_polarity": 0.375,
+    "n_negative": 0,
+    "n_zero": 5,
+    "n_positive": 3,
+    "dominant_action": "post"
+   },
+   "novelty_seeker": {
+    "n": 8,
+    "actions": {
+     "post": 3,
+     "reply": 5
+    },
+    "mean_polarity": 0.125,
+    "n_negative": 1,
+    "n_zero": 5,
+    "n_positive": 2,
+    "dominant_action": "reply"
+   },
+   "skeptic": {
+    "n": 64,
+    "actions": {
+     "post": 33,
+     "reply": 31
+    },
+    "mean_polarity": 0.5469,
+    "n_negative": 2,
+    "n_zero": 25,
+    "n_positive": 37,
+    "dominant_action": "post"
+   },
+   "convenience_first": {
+    "n": 4,
+    "actions": {
+     "post": 3,
+     "reply": 1
+    },
+    "mean_polarity": 0.5,
+    "n_negative": 0,
+    "n_zero": 2,
+    "n_positive": 2,
+    "dominant_action": "post"
+   },
+   "value_shopper": {
+    "n": 8,
+    "actions": {
+     "post": 6,
+     "reply": 2
+    },
+    "mean_polarity": 0.625,
+    "n_negative": 0,
+    "n_zero": 3,
+    "n_positive": 5,
+    "dominant_action": "post"
+   },
+   "social_broadcaster": {
+    "n": 4,
+    "actions": {
+     "post": 2,
+     "reply": 2
+    },
+    "mean_polarity": 0.25,
+    "n_negative": 0,
+    "n_zero": 3,
+    "n_positive": 1,
+    "dominant_action": "reply"
+   }
+  },
+  "total_turns": 96
+ },
+ "run_bc93f377d62c49e294c9": {
+  "meta": {
+   "seed": 1792088490,
+   "persona_count": 12,
+   "round_count": 2,
+   "status": "succeeded"
+  },
+  "segments": {
+   "convenience_first": {
+    "n": 4,
+    "actions": {
+     "post": 3,
+     "reply": 1
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 4,
+    "n_positive": 0,
+    "dominant_action": "post"
+   },
+   "brand_loyalist": {
+    "n": 4,
+    "actions": {
+     "post": 3,
+     "reply": 1
+    },
+    "mean_polarity": 0.5,
+    "n_negative": 0,
+    "n_zero": 2,
+    "n_positive": 2,
+    "dominant_action": "post"
+   },
+   "skeptic": {
+    "n": 4,
+    "actions": {
+     "post": 2,
+     "reply": 2
+    },
+    "mean_polarity": 0.5,
+    "n_negative": 0,
+    "n_zero": 2,
+    "n_positive": 2,
+    "dominant_action": "reply"
+   },
+   "value_shopper": {
+    "n": 4,
+    "actions": {
+     "post": 2,
+     "reply": 2
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 1,
+    "n_zero": 2,
+    "n_positive": 1,
+    "dominant_action": "reply"
+   },
+   "novelty_seeker": {
+    "n": 4,
+    "actions": {
+     "post": 3,
+     "reply": 1
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 4,
+    "n_positive": 0,
+    "dominant_action": "post"
+   },
+   "social_broadcaster": {
+    "n": 4,
+    "actions": {
+     "post": 2,
+     "reply": 2
+    },
+    "mean_polarity": 0.25,
+    "n_negative": 0,
+    "n_zero": 3,
+    "n_positive": 1,
+    "dominant_action": "reply"
+   }
+  },
+  "total_turns": 24
+ },
+ "run_c92f91dffc7542a0a2d0": {
+  "meta": {
+   "seed": 0,
+   "persona_count": 50,
+   "round_count": 5,
+   "status": "succeeded"
+  },
+  "segments": {
+   "brand_loyalist": {
+    "n": 45,
+    "actions": {
+     "post": 19,
+     "reply": 26
+    },
+    "mean_polarity": 0.2444,
+    "n_negative": 2,
+    "n_zero": 30,
+    "n_positive": 13,
+    "dominant_action": "reply"
+   },
+   "social_broadcaster": {
+    "n": 35,
+    "actions": {
+     "post": 20,
+     "reply": 15
+    },
+    "mean_polarity": 0.3714,
+    "n_negative": 0,
+    "n_zero": 22,
+    "n_positive": 13,
+    "dominant_action": "post"
+   },
+   "value_shopper": {
+    "n": 50,
+    "actions": {
+     "post": 16,
+     "ignore": 4,
+     "reply": 29,
+     "like": 1
+    },
+    "mean_polarity": 0.2067,
+    "n_negative": 0,
+    "n_zero": 39,
+    "n_positive": 11,
+    "dominant_action": "reply"
+   },
+   "skeptic": {
+    "n": 35,
+    "actions": {
+     "post": 16,
+     "reply": 19
+    },
+    "mean_polarity": 0.2571,
+    "n_negative": 0,
+    "n_zero": 26,
+    "n_positive": 9,
+    "dominant_action": "reply"
+   },
+   "novelty_seeker": {
+    "n": 40,
+    "actions": {
+     "post": 22,
+     "reply": 18
+    },
+    "mean_polarity": 0.2,
+    "n_negative": 2,
+    "n_zero": 28,
+    "n_positive": 10,
+    "dominant_action": "post"
+   },
+   "convenience_first": {
+    "n": 45,
+    "actions": {
+     "post": 19,
+     "reply": 26
+    },
+    "mean_polarity": 0.2444,
+    "n_negative": 0,
+    "n_zero": 34,
+    "n_positive": 11,
+    "dominant_action": "reply"
+   }
+  },
+  "total_turns": 250
+ },
+ "run_cd659785e90b41b2956e": {
+  "meta": {
+   "seed": 20261017,
+   "persona_count": 50,
+   "round_count": 5,
+   "status": "succeeded"
+  },
+  "segments": {
+   "novelty_seeker": {
+    "n": 40,
+    "actions": {
+     "post": 18,
+     "reply": 22
+    },
+    "mean_polarity": 0.475,
+    "n_negative": 0,
+    "n_zero": 21,
+    "n_positive": 19,
+    "dominant_action": "reply"
+   },
+   "convenience_first": {
+    "n": 45,
+    "actions": {
+     "post": 26,
+     "reply": 19
+    },
+    "mean_polarity": 0.2,
+    "n_negative": 2,
+    "n_zero": 32,
+    "n_positive": 11,
+    "dominant_action": "post"
+   },
+   "brand_loyalist": {
+    "n": 45,
+    "actions": {
+     "post": 22,
+     "reply": 23
+    },
+    "mean_polarity": 0.2444,
+    "n_negative": 0,
+    "n_zero": 34,
+    "n_positive": 11,
+    "dominant_action": "reply"
+   },
+   "social_broadcaster": {
+    "n": 35,
+    "actions": {
+     "post": 15,
+     "reply": 20
+    },
+    "mean_polarity": 0.1143,
+    "n_negative": 1,
+    "n_zero": 29,
+    "n_positive": 5,
+    "dominant_action": "reply"
+   },
+   "value_shopper": {
+    "n": 50,
+    "actions": {
+     "post": 30,
+     "reply": 20
+    },
+    "mean_polarity": 0.18,
+    "n_negative": 0,
+    "n_zero": 41,
+    "n_positive": 9,
+    "dominant_action": "post"
+   },
+   "skeptic": {
+    "n": 35,
+    "actions": {
+     "post": 17,
+     "reply": 18
+    },
+    "mean_polarity": 0.1143,
+    "n_negative": 0,
+    "n_zero": 31,
+    "n_positive": 4,
+    "dominant_action": "reply"
+   }
+  },
+  "total_turns": 250
+ },
+ "run_ceb7673450b54e32bd31": {
+  "meta": {
+   "seed": 1,
+   "persona_count": 100,
+   "round_count": 1,
+   "status": "cancelled"
+  },
+  "segments": {
+   "skeptic": {
+    "n": 9,
+    "actions": {
+     "post": 8,
+     "ignore": 1
+    },
+    "mean_polarity": 0.3333,
+    "n_negative": 0,
+    "n_zero": 6,
+    "n_positive": 3,
+    "dominant_action": "post"
+   },
+   "social_broadcaster": {
+    "n": 11,
+    "actions": {
+     "post": 11
+    },
+    "mean_polarity": 0.1212,
+    "n_negative": 1,
+    "n_zero": 7,
+    "n_positive": 3,
+    "dominant_action": "post"
+   },
+   "value_shopper": {
+    "n": 12,
+    "actions": {
+     "post": 10,
+     "ignore": 2
+    },
+    "mean_polarity": 0.3333,
+    "n_negative": 1,
+    "n_zero": 6,
+    "n_positive": 5,
+    "dominant_action": "post"
+   },
+   "convenience_first": {
+    "n": 12,
+    "actions": {
+     "post": 10,
+     "ignore": 2
+    },
+    "mean_polarity": 0.3333,
+    "n_negative": 0,
+    "n_zero": 8,
+    "n_positive": 4,
+    "dominant_action": "post"
+   },
+   "novelty_seeker": {
+    "n": 13,
+    "actions": {
+     "post": 12,
+     "ignore": 1
+    },
+    "mean_polarity": 0.0769,
+    "n_negative": 0,
+    "n_zero": 12,
+    "n_positive": 1,
+    "dominant_action": "post"
+   },
+   "brand_loyalist": {
+    "n": 12,
+    "actions": {
+     "ignore": 7,
+     "post": 5
+    },
+    "mean_polarity": 0.0833,
+    "n_negative": 1,
+    "n_zero": 9,
+    "n_positive": 2,
+    "dominant_action": "ignore"
+   }
+  },
+  "total_turns": 69
+ },
+ "run_cfa11d43cc514218ba93": {
+  "meta": {
+   "seed": 8080,
+   "persona_count": 3,
+   "round_count": 1,
+   "status": "succeeded"
+  },
+  "segments": {
+   "brand_loyalist": {
+    "n": 1,
+    "actions": {
+     "post": 1
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 1,
+    "n_positive": 0,
+    "dominant_action": "post"
+   },
+   "convenience_first": {
+    "n": 1,
+    "actions": {
+     "post": 1
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 1,
+    "n_positive": 0,
+    "dominant_action": "post"
+   },
+   "value_shopper": {
+    "n": 1,
+    "actions": {
+     "post": 1
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 1,
+    "n_positive": 0,
+    "dominant_action": "post"
+   }
+  },
+  "total_turns": 3
+ },
+ "run_cfb1d7300f874c6c8dba": {
+  "meta": {
+   "seed": 1792088786,
+   "persona_count": 40,
+   "round_count": 3,
+   "status": "succeeded"
+  },
+  "segments": {
+   "social_broadcaster": {
+    "n": 18,
+    "actions": {
+     "post": 10,
+     "reply": 8
+    },
+    "mean_polarity": 0.2778,
+    "n_negative": 0,
+    "n_zero": 13,
+    "n_positive": 5,
+    "dominant_action": "post"
+   },
+   "novelty_seeker": {
+    "n": 18,
+    "actions": {
+     "post": 10,
+     "reply": 8
+    },
+    "mean_polarity": 0.3333,
+    "n_negative": 0,
+    "n_zero": 12,
+    "n_positive": 6,
+    "dominant_action": "post"
+   },
+   "convenience_first": {
+    "n": 21,
+    "actions": {
+     "post": 11,
+     "reply": 10
+    },
+    "mean_polarity": 0.3333,
+    "n_negative": 0,
+    "n_zero": 14,
+    "n_positive": 7,
+    "dominant_action": "post"
+   },
+   "skeptic": {
+    "n": 18,
+    "actions": {
+     "post": 10,
+     "reply": 8
+    },
+    "mean_polarity": 0.0185,
+    "n_negative": 2,
+    "n_zero": 13,
+    "n_positive": 3,
+    "dominant_action": "post"
+   },
+   "value_shopper": {
+    "n": 24,
+    "actions": {
+     "post": 9,
+     "ignore": 1,
+     "reply": 14
+    },
+    "mean_polarity": 0.4167,
+    "n_negative": 0,
+    "n_zero": 14,
+    "n_positive": 10,
+    "dominant_action": "reply"
+   },
+   "brand_loyalist": {
+    "n": 21,
+    "actions": {
+     "post": 7,
+     "reply": 13,
+     "like": 1
+    },
+    "mean_polarity": 0.2381,
+    "n_negative": 0,
+    "n_zero": 16,
+    "n_positive": 5,
+    "dominant_action": "reply"
+   }
+  },
+  "total_turns": 120
+ },
+ "run_d2ae3d5a3b2c4e1fac76": {
+  "meta": {
+   "seed": 1792087762,
+   "persona_count": 8,
+   "round_count": 2,
+   "status": "succeeded"
+  },
+  "segments": {
+   "social_broadcaster": {
+    "n": 2,
+    "actions": {
+     "post": 1,
+     "reply": 1
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 2,
+    "n_positive": 0,
+    "dominant_action": "reply"
+   },
+   "brand_loyalist": {
+    "n": 4,
+    "actions": {
+     "post": 3,
+     "reply": 1
+    },
+    "mean_polarity": 0.25,
+    "n_negative": 0,
+    "n_zero": 3,
+    "n_positive": 1,
+    "dominant_action": "post"
+   },
+   "novelty_seeker": {
+    "n": 2,
+    "actions": {
+     "post": 1,
+     "reply": 1
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 2,
+    "n_positive": 0,
+    "dominant_action": "reply"
+   },
+   "skeptic": {
+    "n": 2,
+    "actions": {
+     "post": 2
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 2,
+    "n_positive": 0,
+    "dominant_action": "post"
+   },
+   "value_shopper": {
+    "n": 4,
+    "actions": {
+     "post": 4
+    },
+    "mean_polarity": 0.25,
+    "n_negative": 0,
+    "n_zero": 3,
+    "n_positive": 1,
+    "dominant_action": "post"
+   },
+   "convenience_first": {
+    "n": 2,
+    "actions": {
+     "post": 1,
+     "reply": 1
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 2,
+    "n_positive": 0,
+    "dominant_action": "reply"
+   }
+  },
+  "total_turns": 16
+ },
+ "run_dfc2a8b4582a4005bd96": {
+  "meta": {
+   "seed": 1792159938,
+   "persona_count": 50,
+   "round_count": 5,
+   "status": "succeeded"
+  },
+  "segments": {
+   "convenience_first": {
+    "n": 45,
+    "actions": {
+     "post": 18,
+     "reply": 27
+    },
+    "mean_polarity": 0.1111,
+    "n_negative": 2,
+    "n_zero": 36,
+    "n_positive": 7,
+    "dominant_action": "reply"
+   },
+   "social_broadcaster": {
+    "n": 35,
+    "actions": {
+     "post": 20,
+     "reply": 15
+    },
+    "mean_polarity": 0.2286,
+    "n_negative": 1,
+    "n_zero": 25,
+    "n_positive": 9,
+    "dominant_action": "post"
+   },
+   "brand_loyalist": {
+    "n": 45,
+    "actions": {
+     "post": 24,
+     "reply": 21
+    },
+    "mean_polarity": 0.0444,
+    "n_negative": 0,
+    "n_zero": 43,
+    "n_positive": 2,
+    "dominant_action": "post"
+   },
+   "novelty_seeker": {
+    "n": 40,
+    "actions": {
+     "post": 21,
+     "reply": 19
+    },
+    "mean_polarity": 0.25,
+    "n_negative": 0,
+    "n_zero": 30,
+    "n_positive": 10,
+    "dominant_action": "post"
+   },
+   "skeptic": {
+    "n": 35,
+    "actions": {
+     "post": 14,
+     "reply": 21
+    },
+    "mean_polarity": 0.2,
+    "n_negative": 0,
+    "n_zero": 28,
+    "n_positive": 7,
+    "dominant_action": "reply"
+   },
+   "value_shopper": {
+    "n": 50,
+    "actions": {
+     "post": 22,
+     "reply": 28
+    },
+    "mean_polarity": 0.08,
+    "n_negative": 2,
+    "n_zero": 42,
+    "n_positive": 6,
+    "dominant_action": "reply"
+   }
+  },
+  "total_turns": 250
+ },
+ "run_e2bfb2cccdb84881a910": {
+  "meta": {
+   "seed": 4243,
+   "persona_count": 3,
+   "round_count": 1,
+   "status": "succeeded"
+  },
+  "segments": {
+   "convenience_first": {
+    "n": 1,
+    "actions": {
+     "post": 1
+    },
+    "mean_polarity": 1.0,
+    "n_negative": 0,
+    "n_zero": 0,
+    "n_positive": 1,
+    "dominant_action": "post"
+   },
+   "brand_loyalist": {
+    "n": 1,
+    "actions": {
+     "post": 1
+    },
+    "mean_polarity": 1.0,
+    "n_negative": 0,
+    "n_zero": 0,
+    "n_positive": 1,
+    "dominant_action": "post"
+   },
+   "value_shopper": {
+    "n": 1,
+    "actions": {
+     "post": 1
+    },
+    "mean_polarity": 1.0,
+    "n_negative": 0,
+    "n_zero": 0,
+    "n_positive": 1,
+    "dominant_action": "post"
+   }
+  },
+  "total_turns": 3
+ },
+ "run_e9f243deeef147d398b6": {
+  "meta": {
+   "seed": 4242,
+   "persona_count": 24,
+   "round_count": 4,
+   "status": "succeeded"
+  },
+  "segments": {
+   "brand_loyalist": {
+    "n": 8,
+    "actions": {
+     "post": 5,
+     "reply": 3
+    },
+    "mean_polarity": 0.625,
+    "n_negative": 0,
+    "n_zero": 3,
+    "n_positive": 5,
+    "dominant_action": "post"
+   },
+   "novelty_seeker": {
+    "n": 8,
+    "actions": {
+     "post": 3,
+     "reply": 5
+    },
+    "mean_polarity": 0.25,
+    "n_negative": 0,
+    "n_zero": 4,
+    "n_positive": 4,
+    "dominant_action": "reply"
+   },
+   "skeptic": {
+    "n": 64,
+    "actions": {
+     "post": 32,
+     "reply": 32
+    },
+    "mean_polarity": 0.4375,
+    "n_negative": 2,
+    "n_zero": 32,
+    "n_positive": 30,
+    "dominant_action": "reply"
+   },
+   "convenience_first": {
+    "n": 4,
+    "actions": {
+     "post": 3,
+     "reply": 1
+    },
+    "mean_polarity": 1.0,
+    "n_negative": 0,
+    "n_zero": 0,
+    "n_positive": 4,
+    "dominant_action": "post"
+   },
+   "value_shopper": {
+    "n": 8,
+    "actions": {
+     "post": 6,
+     "reply": 2
+    },
+    "mean_polarity": 0.75,
+    "n_negative": 0,
+    "n_zero": 2,
+    "n_positive": 6,
+    "dominant_action": "post"
+   },
+   "social_broadcaster": {
+    "n": 4,
+    "actions": {
+     "post": 2,
+     "reply": 2
+    },
+    "mean_polarity": 0.75,
+    "n_negative": 0,
+    "n_zero": 1,
+    "n_positive": 3,
+    "dominant_action": "reply"
+   }
+  },
+  "total_turns": 96
+ },
+ "run_f151250b0b32401583a0": {
+  "meta": {
+   "seed": 4242,
+   "persona_count": 24,
+   "round_count": 4,
+   "status": "succeeded"
+  },
+  "segments": {
+   "brand_loyalist": {
+    "n": 8,
+    "actions": {
+     "post": 6,
+     "reply": 2
+    },
+    "mean_polarity": 0.5,
+    "n_negative": 0,
+    "n_zero": 4,
+    "n_positive": 4,
+    "dominant_action": "post"
+   },
+   "novelty_seeker": {
+    "n": 8,
+    "actions": {
+     "post": 3,
+     "reply": 5
+    },
+    "mean_polarity": -0.5,
+    "n_negative": 5,
+    "n_zero": 2,
+    "n_positive": 1,
+    "dominant_action": "reply"
+   },
+   "skeptic": {
+    "n": 64,
+    "actions": {
+     "post": 33,
+     "reply": 31
+    },
+    "mean_polarity": 0.375,
+    "n_negative": 1,
+    "n_zero": 38,
+    "n_positive": 25,
+    "dominant_action": "post"
+   },
+   "convenience_first": {
+    "n": 4,
+    "actions": {
+     "post": 3,
+     "reply": 1
+    },
+    "mean_polarity": 0.75,
+    "n_negative": 0,
+    "n_zero": 1,
+    "n_positive": 3,
+    "dominant_action": "post"
+   },
+   "value_shopper": {
+    "n": 8,
+    "actions": {
+     "post": 5,
+     "reply": 3
+    },
+    "mean_polarity": 0.375,
+    "n_negative": 0,
+    "n_zero": 5,
+    "n_positive": 3,
+    "dominant_action": "post"
+   },
+   "social_broadcaster": {
+    "n": 4,
+    "actions": {
+     "post": 2,
+     "reply": 2
+    },
+    "mean_polarity": 0.5,
+    "n_negative": 0,
+    "n_zero": 2,
+    "n_positive": 2,
+    "dominant_action": "reply"
+   }
+  },
+  "total_turns": 96
+ },
+ "run_fcbee54897534695a17c": {
+  "meta": {
+   "seed": 1792088265,
+   "persona_count": 12,
+   "round_count": 2,
+   "status": "succeeded"
+  },
+  "segments": {
+   "brand_loyalist": {
+    "n": 4,
+    "actions": {
+     "post": 2,
+     "reply": 2
+    },
+    "mean_polarity": 0.25,
+    "n_negative": 0,
+    "n_zero": 3,
+    "n_positive": 1,
+    "dominant_action": "reply"
+   },
+   "skeptic": {
+    "n": 4,
+    "actions": {
+     "post": 3,
+     "reply": 1
+    },
+    "mean_polarity": 0.5,
+    "n_negative": 0,
+    "n_zero": 2,
+    "n_positive": 2,
+    "dominant_action": "post"
+   },
+   "novelty_seeker": {
+    "n": 4,
+    "actions": {
+     "post": 2,
+     "reply": 2
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 4,
+    "n_positive": 0,
+    "dominant_action": "reply"
+   },
+   "convenience_first": {
+    "n": 4,
+    "actions": {
+     "post": 2,
+     "reply": 2
+    },
+    "mean_polarity": 0.25,
+    "n_negative": 0,
+    "n_zero": 3,
+    "n_positive": 1,
+    "dominant_action": "reply"
+   },
+   "value_shopper": {
+    "n": 4,
+    "actions": {
+     "post": 3,
+     "reply": 1
+    },
+    "mean_polarity": 1.0,
+    "n_negative": 0,
+    "n_zero": 0,
+    "n_positive": 4,
+    "dominant_action": "post"
+   },
+   "social_broadcaster": {
+    "n": 4,
+    "actions": {
+     "post": 2,
+     "reply": 2
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 4,
+    "n_positive": 0,
+    "dominant_action": "reply"
+   }
+  },
+  "total_turns": 24
+ },
+ "run_fe138010e1554743905b": {
+  "meta": {
+   "seed": 4242,
+   "persona_count": 3,
+   "round_count": 1,
+   "status": "succeeded"
+  },
+  "segments": {
+   "brand_loyalist": {
+    "n": 1,
+    "actions": {
+     "post": 1
+    },
+    "mean_polarity": 1.0,
+    "n_negative": 0,
+    "n_zero": 0,
+    "n_positive": 1,
+    "dominant_action": "post"
+   },
+   "convenience_first": {
+    "n": 1,
+    "actions": {
+     "ignore": 1
+    },
+    "mean_polarity": 0.0,
+    "n_negative": 0,
+    "n_zero": 1,
+    "n_positive": 0,
+    "dominant_action": "ignore"
+   },
+   "value_shopper": {
+    "n": 1,
+    "actions": {
+     "post": 1
+    },
+    "mean_polarity": 0.3333,
+    "n_negative": 0,
+    "n_zero": 0,
+    "n_positive": 1,
+    "dominant_action": "post"
+   }
+  },
+  "total_turns": 3
+ }
+}

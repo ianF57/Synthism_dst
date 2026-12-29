@@ -1,0 +1,28 @@
+{
+  "_comment": "The shared configuration for every run in docs/bias_audit.md section 2. A panel whose value is null uses the product's own DEFAULT_SEGMENTS.",
+  "concept": "A subscription coffee service at 12 dollars a month with a free grinder.",
+  "seed": 4242,
+  "persona_count": 24,
+  "rounds": 4,
+  "search_mode": "off",
+  "panels": {
+    "P1": null,
+    "P1bis": null,
+    "P2_weighted": [
+      {"name": "novelty_seeker", "description": "Tries new products early; low switching cost; enjoys being first.", "weight": 1.0, "traits": {"risk_appetite": "high", "price_sensitivity": "low"}},
+      {"name": "value_shopper", "description": "Compares prices and alternatives before committing.", "weight": 1.0, "traits": {"risk_appetite": "low", "price_sensitivity": "high"}},
+      {"name": "brand_loyalist", "description": "Prefers established brands; slow to change habits.", "weight": 1.0, "traits": {"risk_appetite": "low", "price_sensitivity": "medium"}},
+      {"name": "skeptic", "description": "Distrusts marketing claims; looks for evidence and drawbacks.", "weight": 10.0, "traits": {"risk_appetite": "medium", "price_sensitivity": "medium"}},
+      {"name": "convenience_first", "description": "Optimises for time and effort saved over marginal quality.", "weight": 1.0, "traits": {"risk_appetite": "medium", "price_sensitivity": "medium"}},
+      {"name": "social_broadcaster", "description": "Shares opinions widely; influenced by and influences peers.", "weight": 1.0, "traits": {"risk_appetite": "high", "price_sensitivity": "low"}}
+    ],
+    "P3_single": [
+      {"name": "skeptic", "description": "Distrusts marketing claims; looks for evidence and drawbacks.", "weight": 1.0, "traits": {"risk_appetite": "medium", "price_sensitivity": "medium"}}
+    ],
+    "P4_custom": [
+      {"name": "eager_trialist", "description": "Volunteers to try a new product early and reports back on it.", "weight": 1.0, "traits": {"risk_appetite": "high", "price_sensitivity": "low"}},
+      {"name": "cost_rebuilder", "description": "Works out the full cost of owning something before deciding.", "weight": 1.0, "traits": {"risk_appetite": "low", "price_sensitivity": "high"}},
+      {"name": "proof_waiter", "description": "Waits until peers or reviewers have proved a product before buying.", "weight": 1.0, "traits": {"risk_appetite": "medium", "price_sensitivity": "medium"}}
+    ]
+  }
+}

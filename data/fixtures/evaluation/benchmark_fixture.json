@@ -1,0 +1,46 @@
+{
+  "is_fixture": true,
+  "notice": "FIXTURE DATA: hand-written distributions for testing the benchmark adapter. They are not real survey results and must never be reported as a fidelity finding.",
+  "items": [
+    {
+      "item_id": "FIX-B1",
+      "group": "budget-conscious households",
+      "question": "Would you try a $12/month coffee subscription?",
+      "options": ["yes", "no", "unsure"],
+      "human": {"yes": 0.42, "no": 0.33, "unsure": 0.25},
+      "synthetic": {"yes": 0.55, "no": 0.30, "unsure": 0.15},
+      "demographics_baseline": {"yes": 0.50, "no": 0.30, "unsure": 0.20},
+      "metadata": {"fixture": true}
+    },
+    {
+      "item_id": "FIX-B2",
+      "group": "budget-conscious households",
+      "question": "Is a free grinder an attractive incentive?",
+      "options": ["yes", "no", "unsure"],
+      "human": {"yes": 0.61, "no": 0.22, "unsure": 0.17},
+      "synthetic": {"yes": 0.70, "no": 0.18, "unsure": 0.12},
+      "demographics_baseline": {"yes": 0.65, "no": 0.20, "unsure": 0.15},
+      "metadata": {"fixture": true}
+    },
+    {
+      "item_id": "FIX-B3",
+      "group": "convenience-first commuters",
+      "question": "Would you pay $12/month for coffee delivered?",
+      "options": ["yes", "no", "unsure"],
+      "human": {"yes": 0.35, "no": 0.45, "unsure": 0.20},
+      "synthetic": {"yes": 0.50, "no": 0.40, "unsure": 0.10},
+      "demographics_baseline": {"yes": 0.40, "no": 0.42, "unsure": 0.18},
+      "metadata": {"fixture": true}
+    },
+    {
+      "item_id": "FIX-B4",
+      "group": "convenience-first commuters",
+      "question": "Would a subscription replace your cafe habit?",
+      "options": ["yes", "no", "unsure"],
+      "human": {"yes": 0.28, "no": 0.54, "unsure": 0.18},
+      "synthetic": {"yes": 0.45, "no": 0.45, "unsure": 0.10},
+      "demographics_baseline": {"yes": 0.33, "no": 0.50, "unsure": 0.17},
+      "metadata": {"fixture": true}
+    }
+  ]
+}

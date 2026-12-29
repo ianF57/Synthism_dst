@@ -1,0 +1,442 @@
+                                      GCRO DATA BRIEF
+                                             # NO. 17
+
+
+
+
+COVID-19 AND VACCINE HESITANCY
+           FINDINGS FROM THE GCRO’S
+     QUALITY OF LIFE SURVEY 7 (2023/24)
+                                              OCTOBER 2024
+                                                      Authors:
+                       Fiona Els, Yashena Naidoo and Gillian Maree
+                                       The GCRO comprises a partnership of:
+
+
+
+
+COVID-19 AND VACCINE HESITANCY
+FINDING S FROM THE G C RO ’ S QUA LIT Y OF LIFE SURV E Y 7 (202 3/ 24)
+
+
+OCTOBER 2024                                               Copyright 2024 © Gauteng City-Region Observatory
+DOI: https://doi.org/10.36634/PEUC6950                     Published by the Gauteng City-Region Observatory
+Written by: Fiona Els, Yashena Naidoo and Gillian Maree    (GCRO), a partnership of the University of
+Edited by: Richard Ballard and Mamokete Modiba             Johannesburg, the University of the Witwatersrand,
+Design: Breinstorm Architects                              Johannesburg, the Gauteng Provincial Government
+Cover typesetting: Lumina Datamatics                       and organised local government in Gauteng (SALGA).
+Cover photographs: Magnifical Productions\Shutterstock
+(top), Tshepiso Seleka (bottom)
+COVID-19 AND VACCINE HESITANCY
+FINDINGS FROM THE GCRO’S
+QUALITY OF LIFE SURVEY 7 (2023/24)
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+Contents
+     Figures .................................................................................................................................................................................... ii
+     Tables ...................................................................................................................................................................................... ii
+PREFACE ................................................................................................................................................................................ iii
+HEADLINE FINDINGS...................................................................................................................................................... iv
+1.        INTRODUCTION........................................................................................................................................................ 1
+2.        COVID-19 IN HOUSEHOLDS ............................................................................................................................... 2
+3.        HEALTHCARE BEHAVIOUR............................................................................................................................... 3
+4.        COVID-19 VACCINATION..................................................................................................................................... 4
+5.        NEXT PANDEMIC ..................................................................................................................................................... 7
+6.        VACCINE ATTITUDES ........................................................................................................................................... 8
+     References ............................................................................................................................................................................ 9
+     About the authors............................................................................................................................................................. 10
+
+
+
+Figures
+Figure 1: Health-seeking behaviour in Gauteng during the COVID-19 pandemic ....................................... 3
+Figure 2: COVID-19 vaccine coverage in Gauteng .................................................................................................... 4
+Figure 3: Demographic breakdown of those vaccinated against COVID-19 in Gauteng ........................... 5
+Figure 4: Reasons for taking/not taking the COVID-19 vaccine in Gauteng .................................................. 5
+Figure 5: Demographic breakdown of reasons for taking the COVID-19 vaccine in Gauteng ................ 6
+Figure 6: Attitudes in Gauteng towards vaccines during a pandemic ............................................................... 7
+Figure 7: Vaccine attitudes in Gauteng .......................................................................................................................... 8
+
+
+Tables
+Table 1: COVID-19 in Gauteng households over two survey iterations ............................................................ 2
+
+
+
+
+                                                                                                 ii
+                                                               COVID-19 AND VACCINE HESITANCY
+
+
+
+
+PREFACE
+The Quality of Life (QoL) Survey, conducted every two years, has become the flagship project of the
+Gauteng City-Region Observatory (GCRO). The QoL Survey is designed to provide a regular
+understanding of the quality of life, socio-economic circumstances, satisfaction with service
+delivery, psycho-social attitudes, values and other characteristics of residents in Gauteng. It serves
+as a tracking and diagnostic tool, affording a rich information resource for those people in policy-
+making, business, civil society and the public wanting to see where progress is being made, and
+where concerns remain.
+
+The QoL Survey is a household-based survey with randomly selected adults (18+ years of age) as
+respondents. The GCRO has conducted seven QoL surveys since its inception in 2009:
+
+    •   QoL I (2009) with 5 836 respondents in Gauteng and a total of 6 636 across the wider
+        Gauteng City-Region (GCR).
+    •   QoL II (2011) with 16 729 respondents in Gauteng.
+    •   QoL III (2013/14) with 27 490 respondents in Gauteng.
+    •   QoL IV (2015/16) with 30 002 respondents in Gauteng.
+    •   QoL V (2017/18) with 24 889 respondents in Gauteng.
+    •   QoL 6 (2020/21) with 13 616 respondents in Gauteng.
+    •   QoL 7 (2023/24) with 13 795 respondents in Gauteng.
+
+Each QoL sample is designed to be representative of the Gauteng population and each municipality
+within the province. The data is weighted on the basis of population, gender and race distributions
+provided by Statistics South Africa. The large sample size enables the GCRO to analyse, map and
+model the data through a range of innovative methods with a high degree of confidence and
+precision. The QoL sample is also designed to be geographically representative and therefore
+includes respondents from each of the 529 wards in Gauteng.
+
+This publication is one of a series of thematic GCRO Data Briefs showcasing the results of the QoL 7
+(2023/24) Survey. These Data Briefs are based in part on an update of the QoL 6 (2020/21)
+Overview Report and may use text and figures from that report (de Kadt et al., 2021).
+
+Additional information on the QoL Survey can be found on the GCRO website.
+
+
+
+
+                                                  iii
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+HEADLINE FINDINGS
+●   More than three years after the arrival of COVID-19, the proportion of respondents who
+    reported in the Quality of Life 7 (2023/24) Survey (QoL 7) that a member of their household had
+    been infected with the virus (7.3%) is far lower than the likely infection rate (41%) (Table 1).
+    Many people are unaware that they were infected by COVID-19 as a result of a variety of factors
+    such as asymptomatic infections and limited access to testing.
+
+●   More than three out of every five respondents have been vaccinated against COVID-19. Among
+    those who did get vaccinated, the most cited reason was to protect themselves or their family
+    (Figure 4).
+
+●   Almost two out of every five respondents did not get vaccinated against COVID-19. When
+    respondents who did not get a vaccine were asked the reason, more than half felt that it was not
+    safe, and 12.9% said that they did not have time to get vaccinated. One in ten respondents who
+    did not get a vaccine felt that there was no such thing as COVID-19 and that it was a hoax
+    (Figure 4).
+
+●   When asked whether they would get a vaccine to protect themselves and their families if there
+    was another pandemic, 55.2% said that they would (Figure 6). Only 56.4% of respondents felt
+    that vaccines in general were effective and 54.6% felt that they were safe (Figure 7).
+
+
+
+
+                                                 iv
+                                                             COVID-19 AND VACCINE HESITANCY
+
+
+
+
+    1. INTRODUCTION
+With the launch of the Quality of Life 7 (2023/24) Survey (QoL 7), there are now two waves of the
+survey series that capture the impact of the COVID-19 pandemic. QoL 6 (2020/21) contained a
+number of questions on COVID-19 and its impacts in the first year of the pandemic. The GCRO
+published a Data Brief on this information (Maree et al., 2021).
+
+QoL 7 (2023/24) allowed for an assessment of the pandemic more than three years after it began.
+Questions were asked about the prevalence of SARS-CoV-2 in households, whether respondents
+had been vaccinated and their attitudes to vaccines. This Data Brief gives an overview of
+respondents’ experiences related to COVID-19 and their opinions on vaccines.
+
+
+
+
+Photograph by Magnifical Productions\Shutterstock
+
+
+
+
+                                                    1
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+     2. COVID-19 IN HOUSEHOLDS
+QoL 6 collected data from October 2020 to May 2021, roughly six months to a year into the
+pandemic. In that survey, we asked respondents whether they (or members of their household) had
+COVID-19. In response, 2.7% of participants responded that they, or a member of their household,
+had had COVID-19. In QoL 7, which ran from late August 2023 to April 2024, more than three years
+after the start of the pandemic, 7.3% of respondents said that they or a member of their household
+had been infected with COVID-19 (see Table 1).
+
+In a separate seroprevalence study, researchers tested blood to look at the levels of antibodies to
+pathogens in the population and found that 41% of an urban community had been infected with
+COVID-19 (Kleynhans et al., 2021). The difference between infections reported in the QoL survey
+and the seroprevalence study could be the result of various factors including that infected
+individuals were asymptomatic or that they had limited access to testing.
+Table 1: COVID-19 in Gauteng households over two survey iterations
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+
+
+
+                                                                 2
+                                                             COVID-19 AND VACCINE HESITANCY
+
+
+
+
+    3. HEALTHCARE BEHAVIOUR
+Another question in the survey asked respondents: ‘The last time you had any COVID-like
+symptoms (cough, fever, difficulty breathing, sore throat, persistent headache), how did you deal
+with it?’ Possible answers were:
+
+   •    I thought I had COVID-19 but did not seek medical care;
+   •    I thought I had COVID-19 but treated myself at home (self-medicated);
+   •    I thought I had COVID-19, sought medical care, and tested positive;
+   •    I thought I had COVID-19, sought medical care, but tested negative;
+   •    I thought I had COVID-19, sought medical care, but did not get tested;
+   •    I did not think I had COVID-19 and did not seek care;
+   •    I have not had any of those symptoms (not shown).
+
+When asked how respondents dealt with having had COVID-19 symptoms, 27.5% respondents
+indicated they had COVID-19-like symptoms. Of these,11.4% of respondents sought medical care,
+but tested negative for COVID-19. Another 6.7% sought medical care and tested positive for
+COVID-19, and 1.1% sought medical care but did not test for COVID-19. Some respondents (7.0%)
+only used home treatments when they had COVID-19 symptoms. Only using home treatments
+suggests that symptoms may not have been severe enough for medical intervention, or that
+households might not have had money/time to seek medical care from a healthcare professional.
+Figure 1: Health-seeking behaviour in Gauteng during the COVID-19 pandemic
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+In QoL 6 (2020/21), respondents were asked how their lives were impacted during the pandemic,
+such as whether they struggled to access healthcare or were refused a COVID-19 test. During that
+period, 7% of respondents struggled to access healthcare. During the 2020/21 survey, only a small
+proportion of Gauteng residents were able to access the COVID-19 vaccination. QoL 7 (2023/24)
+presented the opportunity to understand respondents’ perceptions of vaccinations in the post-
+pandemic era.
+
+
+
+
+                                                 3
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+   4. COVID-19 VACCINATION
+COVID-19 vaccination was implemented in stages from 17 May 2021 (GCIS, 2021). Whereas QoL 6
+(2020/21) was carried out before vaccines were available, QoL 7 (2023/24) was completed after
+vaccines had been administered and can give a good indication of the general response to vaccine
+programmes. Since information on the type of vaccine was not collected in the survey, respondents
+could have been vaccinated with either the Johnson & Johnson or Pfizer vaccines.
+
+According to the survey, 37.8% of the respondents (who are all 18 years and above) reported that
+they had not received the vaccine, while 62.1% reported that they were vaccinated with at least one
+dose. A third of all respondents (33.6%) had received at least two doses (Figure 2).
+Figure 2: COVID-19 vaccine coverage in Gauteng
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+Female respondents (64.6%) were more likely than male respondents (59.7%) to have been given at
+least one dose of the vaccine. When comparing population groups, 80.6% of Indian/Asian
+respondents took the vaccine, followed by 74.8% of White respondents. Lower proportions of Black
+African and Coloured respondents took the vaccine (59.8% and 61.7%, respectively) (Figure 3).
+
+Of those respondents who were vaccinated with at least one dose, 67.7% indicated that they got the
+vaccine to protect themselves, 14.4% wanted to protect their family and 11.4% were forced by their
+workplace (Figure 4). Respondents who did not get the vaccine indicated that safety was the biggest
+concern (51.0%), or they did not have time to get vaccinated (12.9%). Notably, 10.6% of respondents
+said that they believed COVID-19 was a hoax and therefore they did not need a vaccine.
+
+
+
+
+                                                 4
+                                                              COVID-19 AND VACCINE HESITANCY
+
+
+
+Figure 3: Demographic breakdown of those vaccinated against COVID-19 in Gauteng
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+Figure 4: Reasons for taking/not taking the COVID-19 vaccine in Gauteng
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                  5
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+Figure 5 shows that 15.2% of Coloured respondents who got vaccinated did so because they were
+forced to do so by their workplace, followed by Black African respondents (11.7%), Indian/Asian
+respondents (9.9%) and White respondents (9.3%). Compared to 13.6% of male respondents, 15.2%
+of female respondents got the vaccine to protect others.
+Figure 5: Demographic breakdown of reasons for taking the COVID-19 vaccine in Gauteng
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                6
+                                                              COVID-19 AND VACCINE HESITANCY
+
+
+
+
+    5. NEXT PANDEMIC
+The COVID-19 pandemic shone a light on infectious diseases. The response brought about a lot of
+fear, uncertainty and misinformation. There is increasing visibility of the spread of other diseases,
+such as measles or mpox. When asked whether they would get vaccinated to protect themselves and
+their family if there was another pandemic, 55.2% of respondents said they would, while 30.6% said
+that they would not and 14.2% were ambivalent.
+Figure 6: Attitudes in Gauteng towards vaccines during a pandemic
+
+Data sources: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                  7
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+    6. VACCINE ATTITUDES
+Only 56.4% of respondents felt that vaccines were effective and 54.6% felt that they were safe. As
+Figure 4 showed, there are extensive concerns about vaccine safety among respondents in Gauteng,
+echoing similar public sentiment elsewhere in the world (Vulpe and Rughiniş, 2021; Gidengil et al.,
+2019). Attitudes to vaccines should impact and guide future healthcare interventions.
+Figure 7: Vaccine attitudes in Gauteng
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                 8
+                                                              COVID-19 AND VACCINE HESITANCY
+
+
+
+
+References
+de Kadt, J., Hamann, C., Mkhize, S.P. and Parker, A. (2021). Quality of Life Survey 6 (2020/21):
+   Overview report. Johannesburg: Gauteng City-Region Observatory.
+   https://doi.org/10.36634/2021.db.1
+
+GCIS (Department of Government Communication and Information System). (2021). ‘COVID-19
+  vaccination messaging guideline’ [Webpage]. https://www.gcis.gov.za/vaccine-guideline
+
+GCRO (Gauteng City-Region Observatory). (2021). Quality of Life 6 (2020/21) Survey [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/wemz-vf31
+
+GCRO (Gauteng City-Region Observatory). (2024). Quality of Life 7 (2023/24) Survey [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://www.datafirst.uct.ac.za/dataportal/index.php/collections/GCRO
+
+Gidengil, C., Chen, C., Parker, A.M., Nowak, S. and Matthews, L. (2019). ‘Beliefs around childhood
+   vaccines in the United States: A systematic review’. Vaccine, 37(45), 6793–6802.
+   https://doi.org/10.1016/j.vaccine.2019.08.068
+
+Kleynhans, J., Tempia, S., Wolter, N., von Gottberg, A., Bhiman, J.N., Buys, A. … Cohen, C. (2021).
+   ‘SARS-CoV-2 seroprevalence in a rural and urban household cohort during first and second
+   waves of infections, South Africa, July 2020–March 2021’. Emerging Infectious Diseases, 27(12),
+   3020–3029. https://doi.org/10.3201%2Feid2712.211465
+
+Maree, G., Culwick Fatti, C., Götz, G., Hamann, C. and Parker, A. (2021). Effects of the COVID-19
+  pandemic on the Gauteng City-Region: Findings from the GCRO’S Quality of Life Survey 6
+  (2020/21). GCRO Data Brief. No. 11. Johannesburg: Gauteng City-Region Observatory.
+  https://doi.org/10.36634/2021.db.2
+
+Parker, A., Götz, G., Hamann, C. and Maree, G. (2021). ‘The impact of COVID-19’. In J. de Kadt et al.
+   (Eds.), Quality of Life Survey 6 (2020/21): Overview report (Section 2). Johannesburg: Gauteng
+   City-Region Observatory. https://doi.org/10.36634/2021.db.1
+
+Vulpe, S.N. and Rughiniş, C. (2021). ‘Social amplification of risk and “probable vaccine damage”: A
+  typology of vaccination beliefs in 28 European countries’. Vaccine, 39(10), 1508–1515.
+  https://doi.org/10.1016/j.vaccine.2021.01.063
+
+
+
+
+                                                  9
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+About the authors
+Fiona Els | https://orcid.org/0000-0002-4169-813X
+
+Fiona has a foundation in biological and environmental sciences, with academic qualifications
+including a BSc in Biological and Environmental Science, a BSc Hons in Aquatic Health Science, an
+MSc in Biochemistry and an MSc in Epidemiology and Biostatistics. She gained valuable experience
+in respiratory diseases while working at the National Institute for Communicable Diseases (NICD)
+for three years and have contributed to the field through several publications. Currently, Fiona
+works as an epidemiologist on the Sewersheds Project at the GCRO, in collaboration with Centre
+for Vaccines and Immunology at the NICD on efforts to enhance disease prevention and control
+using wastewater surveillance.
+
+Yashena Naidoo | https://orcid.org/0000-0003-3171-448X
+
+Yashena Naidoo is a Junior Researcher at the GCRO, where her work focuses on data science and
+the use of data to understand urban issues. She obtained her Master’s in Geoinformatics with
+distinction from the University of Pretoria. Yashena’s current research focuses on the use of spatial
+analysis and remote sensing techniques to broaden understanding of socio-economic realities in
+urban environments, and she is interested in the use of data-driven approaches that can inform
+policy. She also has a keen interest in the use of machine learning and analytics to leverage open
+data within the geospatial domain to inform better decision-making.
+
+Gillian Maree | https://orcid.org/0000-0002-7952-6659
+
+Gillian Maree is a GCRO Senior Researcher with more than 20 years’ experience in urban
+environmental planning, governance and sustainability. Her research interests lie at the
+intersection of research and policy-making, and her work focuses on water security, water
+governance, food security and urban environmental planning.
+
+
+
+
+                                                 10
+GAUTENG CITY-REGION OBSERVATORY
+
+
+                 6th Floor University Corner
+  11 Jorissen St (Cnr Jorissen and Jan Smuts)
+                               Braamfontein
+                              Johannesburg
+                      Gauteng, South Africa
+
+
+                         tel +27 11 717 7280
+                      email info@gcro.ac.za
+                             www.gcro.ac.za
+

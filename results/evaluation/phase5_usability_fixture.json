@@ -1,0 +1,78 @@
+{
+  "ratings": 60,
+  "dimensions": [
+    {
+      "dimension": "clarity",
+      "n_ratings": 12,
+      "mean": 4.0,
+      "sd": 0.7385489458759964,
+      "ci_low": 3.5833333333333335,
+      "ci_high": 4.416666666666667,
+      "icc_1_1": -0.07368421052631571,
+      "krippendorff_alpha": -0.11111111111111116
+    },
+    {
+      "dimension": "confidence_calibration",
+      "n_ratings": 12,
+      "mean": 3.0,
+      "sd": 0.7385489458759964,
+      "ci_low": 2.5833333333333335,
+      "ci_high": 3.4166666666666665,
+      "icc_1_1": -0.073684210526316,
+      "krippendorff_alpha": -0.11111111111111116
+    },
+    {
+      "dimension": "decision_relevance",
+      "n_ratings": 12,
+      "mean": 4.166666666666667,
+      "sd": 0.7177405625652734,
+      "ci_low": 3.75,
+      "ci_high": 4.5,
+      "icc_1_1": -0.2,
+      "krippendorff_alpha": -0.25
+    },
+    {
+      "dimension": "traceability",
+      "n_ratings": 12,
+      "mean": 4.333333333333333,
+      "sd": 0.6513389472789296,
+      "ci_low": 4.0,
+      "ci_high": 4.666666666666667,
+      "icc_1_1": -0.040000000000000265,
+      "krippendorff_alpha": 0.0
+    },
+    {
+      "dimension": "would_act",
+      "n_ratings": 12,
+      "mean": 4.166666666666667,
+      "sd": 0.7177405625652734,
+      "ci_low": 3.75,
+      "ci_high": 4.583333333333333,
+      "icc_1_1": 0.257142857142857,
+      "krippendorff_alpha": 0.375
+    }
+  ],
+  "decision_change": {
+    "n": 12,
+    "changed": 2,
+    "rate": 0.16666666666666666,
+    "ci_low": 0.04696514218385378,
+    "ci_high": 0.4480308622529734
+  },
+  "paired_comparison": {
+    "dimension": "would_act",
+    "baseline": "direct_llm",
+    "treatment": "simulation",
+    "n_pairs": 6,
+    "mean_baseline": 3.6666666666666665,
+    "mean_treatment": 4.666666666666667,
+    "mean_difference": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0,
+    "caveat": "A paired difference in a blinded human rating. It is not a prediction-accuracy result."
+  },
+  "caveat": "Human usefulness ratings, not a validation of the report's claims. Inter-rater reliability must be read before the means.",
+  "status": "DESCRIPTIVE",
+  "is_fixture": true,
+  "notice": "FIXTURE DATA: hand-written usefulness ratings for testing the Phase 5 scorer. Not a human study."
+}

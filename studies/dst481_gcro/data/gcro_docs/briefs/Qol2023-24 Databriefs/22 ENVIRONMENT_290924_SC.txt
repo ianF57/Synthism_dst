@@ -1,0 +1,558 @@
+                                             GCRO DATA BRIEF
+                                                    # NO. 22
+
+
+
+
+ENVIRONMENT, EXTREME EVENTS
+              AND DISASTERS
+          FINDINGS FROM THE GCRO’S
+    QUALITY OF LIFE SURVEY 7 (2023/24)
+                                                     OCTOBER 2024
+                                                             Authors:
+                Samkelisiwe Khanyile, Gillian Maree and Phemelo Mahamuza
+                                       The GCRO comprises a partnership of:
+
+
+
+
+ENVIRONMENT, EXTREME EVENTS AND DISASTERS
+FINDING S FROM THE G C RO ’ S QUA LIT Y OF LIFE SURV E Y 7 (202 3/ 24)
+
+
+OCTOBER 2024                                               Copyright 2024 © Gauteng City-Region Observatory
+DOI: https://doi.org/10.36634/DZYO7741                     Published by the Gauteng City-Region Observatory
+Written by: Samkelisiwe Khanyile, Gillian Maree            (GCRO), a partnership of the University of
+and Phemelo Mahamuza                                       Johannesburg, the University of the Witwatersrand,
+Edited by: Richard Ballard and Mamokete Modiba             Johannesburg, the Gauteng Provincial Government
+Design: Breinstorm Architects                              and organised local government in Gauteng (SALGA).
+Cover typesetting: Lumina Datamatics
+Cover photographs: Andiswa Mkosi (top),
+Tshepiso Seleka
+ENVIRONMENT, EXTREME EVENTS
+AND DISASTERS
+FINDINGS FROM THE GCRO’S
+QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+
+                     i
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+Contents
+     Figures .................................................................................................................................................................................... ii
+PREFACE ................................................................................................................................................................................ iii
+HEADLINE FINDINGS...................................................................................................................................................... iv
+1.        INTRODUCTION........................................................................................................................................................ 1
+2.        PERCEPTIONS OF THE ENVIRONMENT ................................................................................................... 2
+3. EXPERIENCES WITH EXTREME ENVIRONMENTAL EVENTS AND DISASTERS
+ACROSS GAUTENG............................................................................................................................................................. 3
+4.        HOUSEHOLD EXPERIENCES WITH EXTREME EVENTS AND DISASTERS .......................... 7
+     References .......................................................................................................................................................................... 11
+     About the authors............................................................................................................................................................. 13
+
+
+
+Figures
+Figure 1: Percentage of respondents who agreed or disagreed that Gauteng is going to run out of
+water over survey iterations ............................................................................................................................................... 2
+Figure 2: Percentage of respondents who reported that environmental events and disasters had
+caused harm or damage to their households ................................................................................................................ 3
+Figure 3: Percentage of respondents who agreed that environmental events and disasters have
+caused harm or damage to their households ................................................................................................................ 4
+Figure 4: Percentage of respondents whose households have been affected by natural
+environmental events and disasters that caused harm or damage to their household, by
+metropolitan and district municipalities ...................................................................................................................... 5
+Figure 5: Percentage of respondents whose households have been affected by human-induced
+environmental events and disasters that caused harm or damage to their household, by
+metropolitan and district municipalities ...................................................................................................................... 6
+Figure 6: Percentage of respondents in formal and informal dwellings whose households have been
+affected by environmental events and disasters ........................................................................................................ 7
+Figure 7: Percentage of respondents whose households have been affected by environmental events
+and disasters, by income category .................................................................................................................................... 8
+Figure 8: Percentage of respondents whose households had been affected by environmental events
+and disasters and whether they have insurance for household assets .............................................................. 9
+Figure 9: Percentage of respondents whose households had been affected by environmental events
+and disasters and whether they had access to social support during emergencies.................................... 10
+
+
+
+
+                                                                                                ii
+                                         ENVIRONMENT, EXTREME EVENTS AND DISASTERS
+
+
+
+PREFACE
+The Quality of Life (QoL) Survey, conducted every two years, has become the flagship project of the
+Gauteng City-Region Observatory (GCRO). The QoL Survey is designed to provide a regular
+understanding of the quality of life, socio-economic circumstances, satisfaction with service
+delivery, psycho-social attitudes, values and other characteristics of residents in Gauteng. It serves
+as a tracking and diagnostic tool, affording a rich information resource for those people in policy-
+making, business, civil society and the public wanting to see where progress is being made, and
+where concerns remain.
+
+The QoL Survey is a household-based survey with randomly selected adults (18+ years of age) as
+respondents. The GCRO has conducted seven QoL surveys since its inception in 2009:
+
+    ●   QoL I (2009) with 5 836 respondents in Gauteng and a total of 6 636 across the wider
+        Gauteng City-Region (GCR).
+    ●   QoL II (2011) with 16 729 respondents in Gauteng.
+    ●   QoL III (2013/14) with 27 490 respondents in Gauteng.
+    ●   QoL IV (2015/16) with 30 002 respondents in Gauteng.
+    ●   QoL V (2017/18) with 24 889 respondents in Gauteng.
+    ●   QoL 6 (2020/21) with 13 616 respondents in Gauteng.
+    ●   QoL 7 (2023/24) with 13 795 respondents in Gauteng.
+
+Each QoL sample is designed to be representative of the Gauteng population and each municipality
+within the province. The data is weighted on the basis of population gender and race distributions
+provided by Statistics South Africa. The large sample size enables the GCRO to analyse, map and
+model the data through a range of innovative methods with a high degree of confidence and
+precision. The QoL sample is also designed to be geographically representative and therefore
+includes respondents from each of the 529 wards in Gauteng.
+
+This publication is one of a series of thematic GCRO Data Briefs showcasing the results of the QoL 7
+(2023/24) Survey. These Data Briefs are based in part on an update of the QoL 6 (2020/21)
+Overview Report and may use text and figures from that report (de Kadt et al., 2021).
+
+Additional information on the QoL Survey can be found on the GCRO website.
+
+
+
+
+                                                  iii
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+HEADLINE FINDINGS
+   ●   Over half (64%) of the Quality of Life 7 (2023/24) Survey (QoL 7) respondents reported that
+       they were worried that Gauteng would run out of water, an increase from 44% in QoL 6
+       (2020/21) (Figure 1).
+   ●   Over half of the respondents (55%) reported that their household had been severely affected
+       by an extreme environmental event or disaster in the past 12 months (Figure 2).
+   ●   For the province as a whole, the most common extreme environmental events and disasters
+       that have caused harm or damage to households are heat waves (27%), water and sewage
+       pipe bursts (19%), air pollution (16%), flooding (14%) and lightning storms (12%) (Figure 3).
+   ●   Proportions of respondents who reported that they had been severely affected by such
+       events varied by municipality. Respondents in the City of Johannesburg reported that they
+       had been affected by heat waves (37%), lightning (19%), flooding (19%), hail (14%), air
+       pollution (19%) and tremors or sinkholes (17%) (Figure 4). By contrast, respondents in
+       Sedibeng municipality were more likely to report that they had been affected by water and
+       sewage pipe bursts (34%) or water pollution (9%) (Figure 5).
+   ●   These proportions also varied by dwelling type. Respondents in informal dwellings reported
+       experiencing harm or damage from flooding (29%), heat waves (28%) and air pollution
+       (24%), while respondents in formal dwellings reported that they were affected by heat
+       waves (27%) and water and sewage pipe bursts (19%) (Figure 6).
+   ●   Seventy percent of respondents who experienced extreme environmental events that caused
+       harm or damage reported that they did not have any insurance for their household assets
+       (Figure 8).
+   ●   Although around three quarters of all respondents agreed with the statement that ‘there are
+       people I can count on for social support in an emergency’, respondents who had experienced
+       harm or damage from extreme environmental events and disasters in the past year were
+       slightly less likely to agree with the statement than those who did not report being severely
+       affected by any such event (Figure 9).
+
+
+
+
+                                                iv
+    1. INTRODUCTION
+Over the past few decades, extreme environmental events and disaster occurrences have increased
+globally (UNISDR, 2015). This increase is attributed to a range of factors such as climatic changes,
+population growth and increased pressures on the environment. Various studies have also noted
+increased disaster risk in South Africa, particularly noting the recent flood events in various parts of
+the country, such as eThekwini (in KwaZulu-Natal province) and the drought and dry spell
+experienced by the Western, Eastern and Northern Cape (Maree et al., 2018).
+
+Regionally, Gauteng has been reporting record temperature and rainfall changes in recent years
+(Engelbrecht et al., 2015). Climate modelling for Gauteng also predicts that temperatures will rise
+higher than global averages, and storm events may become more severe (GDARD, 2020). These
+changes are further compounded by rapid urbanisation, population growth and poorly planned and
+designed settlements that characterise the province, posing a significant disaster risk (Maree et al.,
+2018). While the province had a severe drought in 2016, other parts of the province regularly
+experience flooding from intense thunderstorms. For example, flooding from 10 to 11 December
+2022 affected areas such as Soweto, Johannesburg, Vereeniging and Brakpan (IFRC, 2022).
+
+People’s quality of life and livelihoods are linked to their environment. As such, it is important to
+consider more systematically environmental disaster risk and vulnerability in the province. This
+Data Brief explores questions in the Quality of Life 7 (2023/24) Survey (QoL 7) on perceptions of
+water security and environmental events and disasters that have caused harm or damage to
+respondents. In some sections, these findings are compared to results obtained in previous QoL
+surveys.
+
+
+
+
+                                                   1
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+     2. PERCEPTIONS OF THE ENVIRONMENT
+Access to water is essential for life. Gauteng confronts water security challenges, including the need
+to balance demands for limited water resources, ensure access to water for all residents, address
+pollution and flooding, meet infrastructural upgrade requirements and address inadequate
+sanitation. Some of the most significant challenges include water interruptions within the province
+in October 2022. During this period, Rand Water, the region’s bulk water provider, imposed level 2
+water restrictions 1 to manage a shortfall of supply to municipal reservoirs (Dlamini et al., 2022).
+Water supply issues were also experienced during an intense period of loadshedding across the
+country, in 2022 and 2023, affecting many communities (Culwick Fatti and Khanyile, 2023).
+
+In QoL 7 (2023/24), respondents were asked whether they were worried about Gauteng running out
+of water. Fieldwork for the survey was conducted during a period when the province was facing
+critical water supply issues, especially towards late 2023 (Fraser, 2023). Of the total survey
+respondents, 64% reported that they believed Gauteng was going to run out of water, which is 20
+percentage points more than in QoL 6 (2020/21). This reverses the trend seen in previous QoL
+surveys in which there was increasing confidence in water supply to Gauteng (Dlamini et al., 2022).
+The percentage of respondents saying that they were worried that Gauteng would run out of water
+fell from 56% in QoL IV (2015/16) to 44% in QoL 6 (2020/21) (Figure 1).
+Figure 1: Percentage of respondents who agreed or disagreed that Gauteng is going to run out of water
+          over survey iterations
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); QoL V (2017/18); QoL IV (2015/16)
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+
+1
+ These are water supply restrictions implemented by Rand Water and Johannesburg Water, the City of Johannesburg
+water entity, divided into four levels. Level 2 of the restrictions is enforced once water levels in dams and reservoirs reach
+a below-standard point and aims to save 20% in water usage. Residents are prohibited from watering gardens between
+06h00 and 18h00, filling swimming pools, washing vehicles or cleaning pavements. Residents are also asked to use
+buckets when watering their gardens (City of Johannesburg, n.d.; DA Joburg South, n.d.).
+
+
+
+
+                                                              2
+                                         ENVIRONMENT, EXTREME EVENTS AND DISASTERS
+
+
+
+    3. EXPERIENCES WITH EXTREME ENVIRONMENTAL
+       EVENTS AND DISASTERS ACROSS GAUTENG
+In QoL 6 (2020/21), 60% of respondents in Gauteng indicated that they had experienced an
+environmental event or disaster, and 20% reported that these events had caused injury or damage to
+their households. These questions have been merged in QoL 7 (2023/24).
+
+In QoL 7 (2023/24), respondents were asked ‘Has your household been severely affected (e.g.
+experienced, damage, injury or harm) by any of the following in the last 12 months? Flood, air
+pollution, fire, heat wave, severe winds or tornado, lightning, hail, tremor or sinkholes, water
+pollution/water borne diseases, water and sewage pipe bursts’. Figure 2 shows that 55% of
+respondents across Gauteng reported that they had been severely affected by one or more of these
+events.
+Figure 2: Percentage of respondents who reported that environmental events and disasters had caused
+          harm or damage to their households
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                 3
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+More than a quarter of respondents (27%) reported that they had been severely affected by heat
+waves (Figure 3). Other commonly reported environmental events that had caused harm or damage
+to households in Gauteng were water and sewage pipe bursts (19% of households), air pollution
+(16%), flooding (14%), lightning storms (12%), hail (9%) and severe wind (9%), tremors and
+sinkholes (8%), water pollution (7%) and fire (5%).
+Figure 3: Percentage of respondents who agreed that environmental events and disasters have caused
+          harm or damage to their households
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                 4
+                                         ENVIRONMENT, EXTREME EVENTS AND DISASTERS
+
+
+
+These results vary between municipalities (Figure 4). In Johannesburg, 37% of respondents
+reported that they had been severely affected by heatwaves, followed by lightning (19%), floods
+(19%) and hail (14%). Fire was most frequently reported in Sedibeng. Severe wind and tornadoes
+were most likely to have severely affected respondents in Tshwane (15%).
+Figure 4: Percentage of respondents whose households have been affected by natural environmental
+          events and disasters that caused harm or damage to their household, by metropolitan and
+          district municipalities
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                 5
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+A closer look at the environmental events and disasters that may be human-induced (Figure 5)
+shows that respondents in Sedibeng were the most likely to be severely affected by water and
+sewage pipe bursts (34% of households). Johannesburg respondents were most likely to be severely
+affected by air pollution (19%), and tremors and sinkholes (17%). Respondents who were more likely
+to experience water pollution were from Tshwane and Sedibeng (9%) in QoL 7 (2023/24).
+Figure 5: Percentage of respondents whose households have been affected by human-induced
+          environmental events and disasters that caused harm or damage to their household, by
+          metropolitan and district municipalities
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                  6
+                                           ENVIRONMENT, EXTREME EVENTS AND DISASTERS
+
+
+
+    4. HOUSEHOLD EXPERIENCES WITH EXTREME
+       EVENTS AND DISASTERS
+Questions around environmental events and disasters were further dissected based on household
+circumstances (Maree et al., 2018). First, this data was analysed against the types of dwellings
+respondents lived in. The QoL 7 (2023/24) results show that despite formal dwellings being built to
+withstand natural events and protect occupants from their effects, respondents in formal dwellings
+may also be impacted, although not to the same scale as those in informal dwellings.
+
+Figure 6 shows that respondents who live in informal dwellings were far more likely to experience
+harm or damage from an extreme environmental event or disaster. They were more than twice as
+likely to experience flooding (29% of households) and fires (10%) than those in formal dwellings
+(11% and 4%, respectively). Furthermore, greater proportions of respondents living in informal
+dwellings reported being severely affected by air and water pollution than those living in formal
+dwellings. In the case of air pollution, this is related in part to the use of alternate fuels (e.g. wood
+and paraffin) used for cooking and heating. There was little difference between the proportions of
+formal and informally accommodated respondents on being severely affected by heat waves, which
+highlights the indiscriminate effects of climate change. Similar proportions of respondents in
+formal and informal dwellings reported being severely affected by hail (9% and 10%, respectively),
+and tremors or sinkholes (9% and 8%, respectively).
+Figure 6: Percentage of respondents in formal and informal dwellings whose households have been
+          affected by environmental events and disasters
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                    7
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+Figure 7 further shows that over half of respondents across all income categories reported
+experiencing environmental events and disasters that caused harm or damage to their household in
+the past 12 months. Once again, this underscores the indiscriminate nature of extreme
+environmental events and disasters. Nevertheless, it is important to note that the experience of
+environmental events and disasters, which further leads to harm or damage to households, despite
+being common across all income categories, does not have the same impact. While a higher
+proportion of respondents (51%) in the R1–R800 income category reported experiencing
+environmental events compared to 53% in the R51 201 and more category, the latter may have the
+resources to shield themselves from the adverse effects resulting from an environmental event or
+disaster. In contrast, the impact of these events in lower income groups may further be compounded
+by other factors, such as existing socio-economic challenges.
+Figure 7: Percentage of respondents whose households have been affected by environmental events and
+          disasters, by income category
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                 8
+                                         ENVIRONMENT, EXTREME EVENTS AND DISASTERS
+
+
+
+Figure 8 shows that 70% of households that have been severely affected by extreme environmental
+events and disasters do not have any insurance for household assets. In other words, these
+households have had to manage the impact of such shocks without the cushioning of insurance, and
+therefore, in some cases, may not have fully recovered from them.
+Figure 8: Percentage of respondents whose households had been affected by environmental events and
+          disasters and whether they have insurance for household assets
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+The impacts of environmental events and disasters vary based on several factors, such as the
+magnitude of the event and the vulnerability or resilience of the communities experiencing these
+events. Typically, those who are affected by the event need support, including social support.
+Studies such as Kaniasty (2020) and Lee (2022) posit that access to social support is necessary for
+resilience after a disaster, especially where the environmental event has resulted in significant
+damage. As such, the question of access to social support by those who experienced and were
+harmed by environmental events and disasters in the past 12 months was investigated.
+
+
+
+
+                                                 9
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+Although around three quarters of respondents agreed with the statement that ‘there are people I
+can count on for social support in an emergency’, those who had reported being severely affected by
+environmental events and disasters were slightly less confident in their ability to turn to others in
+an emergency (Figure 9).
+Figure 9: Percentage of respondents whose households had been affected by environmental events and
+          disasters and whether they had access to social support during emergencies
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+These results indicate that many households experience impacts from extreme weather and
+human-induced environmental events and disasters, especially in the West Rand and Sedibeng
+municipalities. Climate change is likely to increase the number of extreme weather events and
+disasters that occur in Gauteng and the percentage of respondents reporting damage or harm from
+heat-related events is concerning. Climate change increases the likelihood of extreme
+environmental events and disasters, and the data points to particular areas and challenges in future-
+proofing our cities and households.
+
+
+
+
+                                                 10
+                                          ENVIRONMENT, EXTREME EVENTS AND DISASTERS
+
+
+
+References
+City of Johannesburg. (n.d.). ‘Water restrictions in the City of Johannesburg’ [Webpage].
+   https://joburg.org.za/media_/Pages/Media/Media%20Statements/2021%20Media%20Stateme
+   nts/March/Water-Restrictions-in-the-City-of-Johannesburg.aspx
+
+Culwick Fatti, C. and Khanyile, S. (2023). ‘South Africa’s power crisis: Going off the grid works for
+  the wealthy – but could deepen injustice for the poor’. The Conversation, 24 February.
+  http://theconversation.com/south-africas-power-crisis-going-off-the-grid-works-for-the-
+  wealthy-but-could-deepen-injustice-for-the-poor-200288
+
+DA (Democratic Alliance) Joburg South. (n.d.). ‘Water restrictions’ [Webpage].
+  https://dajoburgsouth.co.za/information/
+
+de Kadt, J., Hamann, C., Mkhize, S.P. and Parker, A. (2021). Quality of Life Survey 6 (2020/21):
+   Overview report. Johannesburg: Gauteng City-Region Observatory.
+   https://doi.org/10.36634/2021.db.1
+
+Dlamini, L., Maree, G. and Petersen, C. (2022). Water Interruptions in Gauteng. GCRO Map of the
+   Month, November. Johannesburg: Gauteng City-Region Observatory.
+   https://doi.org/10.36634/EEUU8751
+
+Engelbrecht, F., Adegoke, J., Bopape, M.-J., Naidoo, M., Garland, R., Marcus Thatcher, McGregor, J.,
+  Katzfey, J., Werner, M., Ichoku, C. and Gatebe, C. (2015). ‘Projections of rapidly rising surface
+  temperatures over Africa under low mitigation’. Environmental Research Letters, 10(8).
+  https://doi.org/10.1088/1748-9326/10/8/085004
+
+Fraser, L. (2023). ‘Water crisis for Joburg residents’. BusinessTech, 18 September.
+   https://businesstech.co.za/news/lifestyle/719238/water-crisis-for-joburg-residents/
+
+GCRO (Gauteng City-Region Observatory). (2016). Quality of Life Survey IV (2015/16) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/w490-a496
+
+GCRO (Gauteng City-Region Observatory). (2019). Quality of Life Survey V (2017/18) [Dataset].
+  Version 1.1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/8yf7-9261
+
+GCRO (Gauteng City-Region Observatory). (2021). Quality of Life Survey 6 (2020/21) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/wemz-vf31
+
+GCRO (Gauteng City-Region Observatory). (2024). Quality of Life Survey 7 (2023/24) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://www.datafirst.uct.ac.za/dataportal/index.php/collections/GCRO
+
+GDARD (Gauteng Department of Agriculture and Rural Development). (2020). Gauteng City-
+  Region Over-arching Climate Change Response Strategy and Action Plan (March 2020).
+  [GT/GDARD/155/2016]. Johannesburg: GDARD.
+
+
+
+
+                                                  11
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+IFRC (International Federation of Red Cross and Red Crescent Societies). (2022). ‘ZAF: Flood –
+  2022-12 – Flash floods in Gauteng and North West province’ [Webpage].
+  https://go.ifrc.org/emergencies/6295/details
+
+Kaniasty, K. (2020). ‘Social support, interpersonal, and community dynamics following disasters
+  caused by natural hazards’. Current Opinion in Psychology, 32, 105–109.
+  https://doi.org/10.1016/j.copsyc.2019.07.026
+
+Lee, D.W. (2022). ‘The effects of social support on disaster resilience: Focusing on disaster victims’.
+  International Journal of Public Administration, 47(2), 106–116.
+  https://doi.org/10.1080/01900692.2022.2093365.
+
+Maree, G., Culwick, C., Khanyile, S., Maree, G., Bakwunye, N., Leroy, M., Phoka, M., Sebei, N. and
+  Taviv, R. (2018). Mapping vulnerability in Gauteng. GCRO Map of the Month, March.
+  Johannesburg: Gauteng City-Region Observatory. https://doi.org/10.36634/VKNX9633
+
+UNISDR (United Nations International Strategy for Disaster Reduction). (2015). Sendai
+  Framework for Disaster Risk Reduction 2015–2030 (A/CONF.224/CRP.1). Geneva: UNISDR.
+
+
+
+
+                                                  12
+                                        ENVIRONMENT, EXTREME EVENTS AND DISASTERS
+
+
+
+About the authors
+Samkelisiwe Khanyile | https://orcid.org/0000-0002-7620-7628
+Samkelisiwe Khanyile is a Researcher at the GCRO. She holds a PhD from the University of the
+Witwatersrand in Geography. She has experience working in the fields of geography, sustainability,
+GIS and Remote Sensing. Her research interests centre around investigating the applications of
+GIS, remote sensing and similar data analytics technologies for informing sustainable and just
+urban development and planning.
+
+Gillian Maree | https://orcid.org/0000-0002-7952-6659
+
+Gillian Maree is a Senior Researcher at the GCRO with more than 20 years’ experience in urban
+environmental planning, governance and sustainability. Her research interests lie at the
+intersection of research and policy-making, and her work focuses on water security, water
+governance, food security and urban environmental planning.
+
+Phemelo Hope Mahamuza | https://orcid.org/0000-0002-8901-1536
+
+Phemelo Mahamuza is a GIS and research intern at the GCRO, where her work focuses on
+geoinformatics and data analytics applications. Her interests vary, from projects investigating
+COVID-19 within sewerage systems and rivers near informal settlements to the classification and
+use of the post-mining landscape and applications of satellite imagery for spatially validating
+healthcare infrastructure in Gauteng. Phemelo recently completed her Master’s degree in GIS and
+Remote Sensing from the University of the Witwatersrand (with distinction). Her research report
+focused on the application of various machine learning algorithms and their ability to handle data
+complexities when working with satellite imagery.
+
+
+
+
+                                                13
+GAUTENG CITY-REGION OBSERVATORY
+
+
+                 6th Floor University Corner
+  11 Jorissen St (Cnr Jorissen and Jan Smuts)
+                               Braamfontein
+                              Johannesburg
+                      Gauteng, South Africa
+
+
+                         tel +27 11 717 7280
+                      email info@gcro.ac.za
+                             www.gcro.ac.za
+

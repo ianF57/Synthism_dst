@@ -1,0 +1,202 @@
+{
+  "personas": 100000,
+  "rounds": 1,
+  "turns_expected": 100000,
+  "provider": "stub-inprocess",
+  "run_id": "run_10622fab11dc4bd081ac",
+  "status": "succeeded",
+  "error": null,
+  "wall_s": 1091.763,
+  "turns_measured": 100000,
+  "turns_per_second": 91.59,
+  "ms_per_turn": 10.918,
+  "peak_rss_mb": 1041.3,
+  "final_rss_mb": 538.8,
+  "tokens": {
+    "prompt_tokens": 11930054,
+    "completion_tokens": 2152546,
+    "total_tokens": 14082600,
+    "llm_calls": 100001,
+    "cost_usd": null,
+    "latency_ms": 0.0
+  },
+  "ledger": {
+    "agent_turn": {
+      "calls": 100000,
+      "prompt_tokens": 11929968,
+      "completion_tokens": 2152528,
+      "total_tokens": 14082496,
+      "cost_usd": 0.0,
+      "prompt_mean": 119,
+      "completion_mean": 21,
+      "latency_mean": 0.0,
+      "latency_min": 0.0,
+      "latency_max": 0.0,
+      "latency_p50": 0.0,
+      "latency_p95": 0.0
+    },
+    "overview": {
+      "calls": 1,
+      "prompt_tokens": 86,
+      "completion_tokens": 18,
+      "total_tokens": 104,
+      "cost_usd": 0.0,
+      "prompt_mean": 86,
+      "completion_mean": 18,
+      "latency_mean": 0.0,
+      "latency_min": 0.0,
+      "latency_max": 0.0,
+      "latency_p50": 0.0,
+      "latency_p95": 0.0
+    }
+  },
+  "run_turns_rows": 100000,
+  "token_ledger_rows": 100001,
+  "run_turns_bytes": 52879360,
+  "token_ledger_bytes": 32153600,
+  "traces_bytes": 7290880,
+  "reports_bytes": 81920,
+  "runs_bytes": 114688,
+  "trace_json_bytes": 6959450,
+  "database_bytes": 101693107,
+  "mem_available_at_start_mb": 3658.5,
+  "samples": [
+    {
+      "t_s": 1068.529,
+      "rss_mb": 905.3,
+      "available_mb": 2763.9,
+      "seq": 100000
+    },
+    {
+      "t_s": 1069.585,
+      "rss_mb": 991.0,
+      "available_mb": 2636.1,
+      "seq": 100000
+    },
+    {
+      "t_s": 1070.621,
+      "rss_mb": 1013.2,
+      "available_mb": 2622.4,
+      "seq": 100000
+    },
+    {
+      "t_s": 1071.631,
+      "rss_mb": 1013.3,
+      "available_mb": 2604.5,
+      "seq": 100000
+    },
+    {
+      "t_s": 1073.137,
+      "rss_mb": 1014.2,
+      "available_mb": 2604.7,
+      "seq": 100000
+    },
+    {
+      "t_s": 1074.174,
+      "rss_mb": 1015.8,
+      "available_mb": 2628.1,
+      "seq": 100000
+    },
+    {
+      "t_s": 1075.7,
+      "rss_mb": 1016.5,
+      "available_mb": 2621.1,
+      "seq": 100000
+    },
+    {
+      "t_s": 1076.734,
+      "rss_mb": 1017.5,
+      "available_mb": 2624.6,
+      "seq": 100000
+    },
+    {
+      "t_s": 1077.737,
+      "rss_mb": 1020.6,
+      "available_mb": 2614.7,
+      "seq": 100000
+    },
+    {
+      "t_s": 1079.045,
+      "rss_mb": 1020.8,
+      "available_mb": 2612.7,
+      "seq": 100000
+    },
+    {
+      "t_s": 1080.075,
+      "rss_mb": 1022.0,
+      "available_mb": 2601.4,
+      "seq": 100000
+    },
+    {
+      "t_s": 1081.843,
+      "rss_mb": 1023.4,
+      "available_mb": 2615.3,
+      "seq": 100000
+    },
+    {
+      "t_s": 1082.865,
+      "rss_mb": 1024.6,
+      "available_mb": 2612.9,
+      "seq": 100000
+    },
+    {
+      "t_s": 1084.087,
+      "rss_mb": 1025.4,
+      "available_mb": 2608.1,
+      "seq": 100000
+    },
+    {
+      "t_s": 1085.106,
+      "rss_mb": 1026.8,
+      "available_mb": 2608.0,
+      "seq": 100000
+    },
+    {
+      "t_s": 1087.255,
+      "rss_mb": 975.8,
+      "available_mb": 2519.2,
+      "seq": 100000
+    },
+    {
+      "t_s": 1088.27,
+      "rss_mb": 975.8,
+      "available_mb": 2482.0,
+      "seq": 100000
+    },
+    {
+      "t_s": 1089.275,
+      "rss_mb": 975.8,
+      "available_mb": 2542.7,
+      "seq": 100000
+    },
+    {
+      "t_s": 1090.297,
+      "rss_mb": 935.0,
+      "available_mb": 2549.1,
+      "seq": 100000
+    },
+    {
+      "t_s": 1091.374,
+      "rss_mb": 863.3,
+      "available_mb": 2593.2,
+      "seq": 100000
+    }
+  ],
+  "exit_code": 0,
+  "driver_wall_s": 1094.912,
+  "driver_peak_rss_mb": 1040.6,
+  "killed_for_rss": false,
+  "timed_out": false,
+  "progress": {
+    "phase": "done",
+    "run_id": "run_10622fab11dc4bd081ac",
+    "seq": 100000,
+    "personas": 100000,
+    "rounds": 1,
+    "personas_wall_s": 3.018,
+    "rss_after_personas_mb": 270.3,
+    "personas_built": 100000,
+    "rss_at_engine_start_mb": 270.3
+  },
+  "stderr_tail": "2026-10-18T16:46:16 WARNING synthsim.overview: overview model output for run run_10622fab11dc4bd081ac was not a JSON object (80 chars); using the counted overview instead\n{\n  \"personas\": 100000,\n  \"rounds\": 1,\n  \"turns_expected\": 100000,\n  \"provider\": \"stub-inprocess\",\n  \"run_id\": \"run_10622fab11dc4bd081ac\",\n  \"status\": \"succeeded\",\n  \"error\": null,\n  \"wall_s\": 1091.763,\n  \"turns_measured\": 100000,\n  \"turns_per_second\": 91.59,\n  \"ms_per_turn\": 10.918,\n  \"peak_rss_mb\": 1041.3,\n  \"final_rss_mb\": 538.8,\n  \"tokens\": {\n    \"prompt_tokens\": 11930054,\n    \"completion_tokens\": 2152546,\n    \"total_tokens\": 14082600,\n    \"llm_calls\": 100001,\n    \"cost_usd\": null,\n    \"latency_ms\": 0.0\n  },\n  \"ledger\": {\n    \"agent_turn\": {\n      \"calls\": 100000,\n      \"prompt_tokens\": 11929968,\n      \"completion_tokens\": 2152528,\n      \"total_tokens\": 14082496,\n      \"cost_usd\": 0.0,\n      \"prompt_mean\": 119,\n      \"completion_mean\": 21,\n      \"latency_mean\": 0.0,\n      \"latency_min\": 0.0,\n      \"latency_max\": 0.0,\n      \"latency_p50\": 0.0,\n      \"latency_p95\": 0.0\n    },\n    \"overview\": {\n      \"calls\": 1,\n      \"prompt_tokens\": 86,\n      \"completion_tokens\": 18,\n      \"total_tokens\": 104,\n      \"cost_usd\": 0.0,\n      \"prompt_mean\": 86,\n      \"completion_mean\": 18,\n      \"latency_mean\": 0.0,\n      \"latency_min\": 0.0,\n      \"latency_max\": 0.0,\n      \"latency_p50\": 0.0,\n      \"latency_p95\": 0.0\n    }\n  },\n  \"run_turns_rows\": 100000,\n  \"token_ledger_rows\": 100001,\n  \"run_turns_bytes\": 52879360,\n  \"token_ledger_bytes\": 32153600,\n  \"traces_bytes\": 7290880,\n  \"reports_bytes\": 81920,\n  \"runs_bytes\": 114688,\n  \"trace_json_bytes\": 6959450,\n  \"database_bytes\": 101693107,\n  \"mem_available_at_start_mb\": 3658.5\n}\n"
+}

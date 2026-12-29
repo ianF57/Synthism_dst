@@ -1,0 +1,453 @@
+{
+  "age": {
+    "variable": "age",
+    "label": "Q14.2 - RECODE - How old are you?",
+    "n": 13795,
+    "categories": [
+      {
+        "label": "18-19",
+        "count": 494,
+        "p": 0.03581007611453425
+      },
+      {
+        "label": "20-24",
+        "count": 1275,
+        "p": 0.09242479159115621
+      },
+      {
+        "label": "25-29",
+        "count": 1473,
+        "p": 0.10677781805001813
+      },
+      {
+        "label": "30-34",
+        "count": 1638,
+        "p": 0.11873867343240305
+      },
+      {
+        "label": "35-39",
+        "count": 1750,
+        "p": 0.12685755708590069
+      },
+      {
+        "label": "40-44",
+        "count": 1556,
+        "p": 0.11279449075752083
+      },
+      {
+        "label": "45-49",
+        "count": 1268,
+        "p": 0.09191736136281262
+      },
+      {
+        "label": "50-54",
+        "count": 1049,
+        "p": 0.0760420442189199
+      },
+      {
+        "label": "55-59",
+        "count": 933,
+        "p": 0.0676332004349402
+      },
+      {
+        "label": "60-64",
+        "count": 821,
+        "p": 0.059514316781442554
+      },
+      {
+        "label": "65+",
+        "count": 1538,
+        "p": 0.11148967017035158
+      }
+    ]
+  },
+  "sex": {
+    "variable": "sex",
+    "label": "QA2 - What is the sex of the respondent?",
+    "n": 13795,
+    "categories": [
+      {
+        "label": "Male",
+        "count": 6713,
+        "p": 0.48662558898151503
+      },
+      {
+        "label": "Female",
+        "count": 7082,
+        "p": 0.5133744110184849
+      }
+    ]
+  },
+  "education": {
+    "variable": "education",
+    "label": "Q14.1 - RECODE - What is the highest level of education you have completed?",
+    "n": 13703,
+    "categories": [
+      {
+        "label": "No education",
+        "count": 220,
+        "p": 0.01605487849376049
+      },
+      {
+        "label": "Primary only",
+        "count": 1068,
+        "p": 0.07793913741516456
+      },
+      {
+        "label": "Secondary incomplete",
+        "count": 3980,
+        "p": 0.2904473472962125
+      },
+      {
+        "label": "Matric",
+        "count": 4518,
+        "p": 0.3297088228854995
+      },
+      {
+        "label": "More",
+        "count": 3917,
+        "p": 0.2858498139093629
+      }
+    ]
+  },
+  "household_size": {
+    "variable": "household_size",
+    "label": "Q14.5 - RECODE - How many people, including you, live in this household? Please",
+    "n": 13795,
+    "categories": [
+      {
+        "label": "1",
+        "count": 3031,
+        "p": 0.21971728887278
+      },
+      {
+        "label": "2",
+        "count": 2621,
+        "p": 0.18999637549836898
+      },
+      {
+        "label": "3",
+        "count": 2358,
+        "p": 0.17093149691917361
+      },
+      {
+        "label": "4",
+        "count": 2335,
+        "p": 0.16926422616890177
+      },
+      {
+        "label": "5",
+        "count": 1566,
+        "p": 0.11351939108372598
+      },
+      {
+        "label": "6",
+        "count": 841,
+        "p": 0.06096411743385285
+      },
+      {
+        "label": "7+",
+        "count": 1043,
+        "p": 0.07560710402319681
+      }
+    ]
+  },
+  "income_band": {
+    "variable": "income_band",
+    "label": "Q15.3 - RECODE - What is the total amount of money brought into the household pe",
+    "n": 13795,
+    "categories": [
+      {
+        "label": "R1 - R800",
+        "count": 332,
+        "p": 0.024066690830010874
+      },
+      {
+        "label": "R801 - R3 200",
+        "count": 2968,
+        "p": 0.21515041681768757
+      },
+      {
+        "label": "R3 201 - R12 800",
+        "count": 3851,
+        "p": 0.279159115621602
+      },
+      {
+        "label": "R12 801 - R25 600",
+        "count": 1280,
+        "p": 0.09278724175425879
+      },
+      {
+        "label": "R25 601 - R51 200",
+        "count": 702,
+        "p": 0.050888002899601305
+      },
+      {
+        "label": "R51 201 and more",
+        "count": 419,
+        "p": 0.03037332366799565
+      },
+      {
+        "label": "No income/Prefer not to answer/Dont know",
+        "count": 4243,
+        "p": 0.3075752084088438
+      }
+    ]
+  },
+  "housing": {
+    "variable": "a3_dwelling_type_recode",
+    "label": "Dwelling type (coarsened)",
+    "n": 13795,
+    "categories": [
+      {
+        "label": "Formal dwelling",
+        "count": 11755,
+        "p": 0.8521203334541501
+      },
+      {
+        "label": "Informal dwelling",
+        "count": 1867,
+        "p": 0.1353388909025009
+      },
+      {
+        "label": "Other",
+        "count": 173,
+        "p": 0.01254077564334904
+      }
+    ]
+  },
+  "water_source": {
+    "variable": "q1_4_water",
+    "label": "Water source (coarsened)",
+    "n": 13795,
+    "categories": [
+      {
+        "label": "Piped into dwelling",
+        "count": 10019,
+        "p": 0.7262776368249366
+      },
+      {
+        "label": "Piped into yard",
+        "count": 2687,
+        "p": 0.19478071765132293
+      },
+      {
+        "label": "Public tap or street standpipe",
+        "count": 702,
+        "p": 0.050888002899601305
+      },
+      {
+        "label": "Other source",
+        "count": 387,
+        "p": 0.02805364262413918
+      }
+    ]
+  },
+  "electricity": {
+    "variable": "Any_electricity",
+    "label": "Electricity access (coarsened)",
+    "n": 13603,
+    "categories": [
+      {
+        "label": "Has electricity",
+        "count": 13063,
+        "p": 0.9603028743659486
+      },
+      {
+        "label": "No electricity",
+        "count": 540,
+        "p": 0.03969712563405131
+      }
+    ]
+  },
+  "sanitation": {
+    "variable": "q1_10_toilet_type",
+    "label": "Sanitation (coarsened)",
+    "n": 13795,
+    "categories": [
+      {
+        "label": "Flush toilet connected to sewer",
+        "count": 11461,
+        "p": 0.8308082638637188
+      },
+      {
+        "label": "Flush septic or chemical toilet",
+        "count": 1072,
+        "p": 0.07770931496919174
+      },
+      {
+        "label": "Pit latrine",
+        "count": 1078,
+        "p": 0.07814425516491483
+      },
+      {
+        "label": "Other or no access",
+        "count": 184,
+        "p": 0.013338166002174702
+      }
+    ]
+  },
+  "language": {
+    "variable": "language",
+    "label": "Q14.9 - What is the home language of the respondent?",
+    "n": 13795,
+    "categories": [
+      {
+        "label": "Afrikaans",
+        "count": 1418,
+        "p": 0.10279086625588982
+      },
+      {
+        "label": "English",
+        "count": 2008,
+        "p": 0.14555998550199348
+      },
+      {
+        "label": "IsiNdebele",
+        "count": 290,
+        "p": 0.021022109459949256
+      },
+      {
+        "label": "IsiXhosa",
+        "count": 967,
+        "p": 0.0700978615440377
+      },
+      {
+        "label": "IsiZulu",
+        "count": 2889,
+        "p": 0.20942370424066692
+      },
+      {
+        "label": "Sepedi",
+        "count": 1152,
+        "p": 0.08350851757883292
+      },
+      {
+        "label": "Sesotho",
+        "count": 1931,
+        "p": 0.13997825299021385
+      },
+      {
+        "label": "Setswana",
+        "count": 1401,
+        "p": 0.10155853570134106
+      },
+      {
+        "label": "Sign language",
+        "count": 2,
+        "p": 0.00014498006524102936
+      },
+      {
+        "label": "SiSwati",
+        "count": 147,
+        "p": 0.010656034795215657
+      },
+      {
+        "label": "Tshivenda",
+        "count": 280,
+        "p": 0.02029720913374411
+      },
+      {
+        "label": "Xitsonga",
+        "count": 782,
+        "p": 0.05668720550924248
+      },
+      {
+        "label": "Other",
+        "count": 528,
+        "p": 0.03827473722363175
+      }
+    ]
+  },
+  "municipality": {
+    "variable": "municipality",
+    "label": "Municipality Name",
+    "n": 13795,
+    "categories": [
+      {
+        "label": "City of Ekurhuleni",
+        "count": 2718,
+        "p": 0.1970279086625589
+      },
+      {
+        "label": "City of Johannesburg",
+        "count": 3942,
+        "p": 0.2857557085900689
+      },
+      {
+        "label": "City of Tshwane",
+        "count": 2637,
+        "p": 0.1911562160202972
+      },
+      {
+        "label": "Emfuleni",
+        "count": 915,
+        "p": 0.06632837984777093
+      },
+      {
+        "label": "Lesedi",
+        "count": 625,
+        "p": 0.04530627038782167
+      },
+      {
+        "label": "Midvaal",
+        "count": 726,
+        "p": 0.05262776368249366
+      },
+      {
+        "label": "Merafong",
+        "count": 678,
+        "p": 0.04914824211670895
+      },
+      {
+        "label": "Mogale City",
+        "count": 824,
+        "p": 0.0597317868793041
+      },
+      {
+        "label": "Rand West",
+        "count": 730,
+        "p": 0.052917723812975714
+      }
+    ]
+  },
+  "employment": {
+    "variable": "derived_q10_2_q10_4",
+    "label": "Employment status (derived from Q10.2 and Q10.4)",
+    "n": 13795,
+    "categories": [
+      {
+        "label": "Employed",
+        "count": 6616,
+        "p": 0.4795940558173251
+      },
+      {
+        "label": "Unemployed and looking for work",
+        "count": 3517,
+        "p": 0.2549474447263501
+      },
+      {
+        "label": "Not in the labour force",
+        "count": 3662,
+        "p": 0.26545849945632477
+      }
+    ]
+  },
+  "area_cluster": {
+    "variable": "derived_municipality_coded",
+    "label": "Area cluster (metropolitan vs district municipality)",
+    "n": 13795,
+    "categories": [
+      {
+        "label": "Metropolitan municipality",
+        "count": 9297,
+        "p": 0.673939833272925
+      },
+      {
+        "label": "District municipality",
+        "count": 4498,
+        "p": 0.32606016672707505
+      }
+    ]
+  }
+}

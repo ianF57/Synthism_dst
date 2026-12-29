@@ -1,0 +1,128 @@
+{
+  "joburg": {
+    "municipality": "City of Johannesburg",
+    "n_profiles": 260,
+    "n": 195,
+    "responses": 1032,
+    "mean_js": 0.15923568630574794,
+    "domain_js": {
+      "D1_life_satisfaction": 0.16789123185243024,
+      "D2_trust_national_government": 0.20104076279927674,
+      "D3_basic_services_water": 0.17877219800132377,
+      "D4_household_financial_situation": 0.08923855256996097
+    },
+    "mode_life": "Dissatisfied"
+  },
+  "ekurhuleni": {
+    "municipality": "City of Ekurhuleni",
+    "n_profiles": 178,
+    "n": 147,
+    "responses": 710,
+    "mean_js": 0.15526054817753968,
+    "domain_js": {
+      "D1_life_satisfaction": 0.16804563791391114,
+      "D2_trust_national_government": 0.2213612873920893,
+      "D3_basic_services_water": 0.16364138561102573,
+      "D4_household_financial_situation": 0.06799388179313257
+    },
+    "mode_life": "Dissatisfied"
+  },
+  "tshwane": {
+    "municipality": "City of Tshwane",
+    "n_profiles": 179,
+    "n": 144,
+    "responses": 708,
+    "mean_js": 0.1693588607340081,
+    "domain_js": {
+      "D1_life_satisfaction": 0.15856709523844317,
+      "D2_trust_national_government": 0.21422745834331774,
+      "D3_basic_services_water": 0.22602820575431376,
+      "D4_household_financial_situation": 0.07861268359995773
+    },
+    "mode_life": "Dissatisfied"
+  },
+  "emfuleni": {
+    "municipality": "Emfuleni",
+    "n_profiles": 57,
+    "n": 52,
+    "responses": 222,
+    "mean_js": 0.1791883678522431,
+    "domain_js": {
+      "D1_life_satisfaction": 0.19987060622418842,
+      "D2_trust_national_government": 0.2303269299786727,
+      "D3_basic_services_water": 0.20259212499486223,
+      "D4_household_financial_situation": 0.08396381021124899
+    },
+    "mode_life": "Dissatisfied"
+  },
+  "lesedi": {
+    "municipality": "Lesedi",
+    "n_profiles": 41,
+    "n": 38,
+    "responses": 163,
+    "mean_js": 0.1697372452128541,
+    "domain_js": {
+      "D1_life_satisfaction": 0.18254324318411808,
+      "D2_trust_national_government": 0.24555319022838484,
+      "D3_basic_services_water": 0.1633915497366143,
+      "D4_household_financial_situation": 0.08746099770229915
+    },
+    "mode_life": "Dissatisfied"
+  },
+  "midvaal": {
+    "municipality": "Midvaal",
+    "n_profiles": 39,
+    "n": 35,
+    "responses": 155,
+    "mean_js": 0.16125209481125646,
+    "domain_js": {
+      "D1_life_satisfaction": 0.19620659717350292,
+      "D2_trust_national_government": 0.19046965797418797,
+      "D3_basic_services_water": 0.16535907304780934,
+      "D4_household_financial_situation": 0.09297305104952572
+    },
+    "mode_life": "Dissatisfied"
+  },
+  "merafong": {
+    "municipality": "Merafong",
+    "n_profiles": 46,
+    "n": 41,
+    "responses": 182,
+    "mean_js": 0.17463416225280728,
+    "domain_js": {
+      "D1_life_satisfaction": 0.24295116840396347,
+      "D2_trust_national_government": 0.20734959774282616,
+      "D3_basic_services_water": 0.1793963204721624,
+      "D4_household_financial_situation": 0.06883956239227715
+    },
+    "mode_life": "Dissatisfied"
+  },
+  "mogale": {
+    "municipality": "Mogale City",
+    "n_profiles": 52,
+    "n": 50,
+    "responses": 206,
+    "mean_js": 0.18403019814901111,
+    "domain_js": {
+      "D1_life_satisfaction": 0.16505712964440855,
+      "D2_trust_national_government": 0.32601704437638834,
+      "D3_basic_services_water": 0.16881849441333668,
+      "D4_household_financial_situation": 0.07622812416191094
+    },
+    "mode_life": "Satisfied"
+  },
+  "randwest": {
+    "municipality": "Rand West",
+    "n_profiles": 48,
+    "n": 46,
+    "responses": 192,
+    "mean_js": 0.17002899877022845,
+    "domain_js": {
+      "D1_life_satisfaction": 0.19841742430372353,
+      "D2_trust_national_government": 0.20260440274871336,
+      "D3_basic_services_water": 0.1996957069987352,
+      "D4_household_financial_situation": 0.07939846102974168
+    },
+    "mode_life": "Dissatisfied"
+  }
+}

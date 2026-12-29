@@ -1,0 +1,397 @@
+{
+  "status": "HARNESS VALIDATION",
+  "synthetic_not_validated": true,
+  "provider": "stub",
+  "provider_name": "stub",
+  "model": "echo-stub",
+  "shape": {
+    "personas": 12,
+    "rounds": 3,
+    "seed": 4242
+  },
+  "conditions": {
+    "full": [
+      {
+        "run_id": "eval_full_0_66fbb859",
+        "stance_mean": 1.0,
+        "stance_n": 36,
+        "stance_sd": 0.0,
+        "turns": 36,
+        "planted_fact_recall": {
+          "turns": 36,
+          "recalled": 36,
+          "rate": 1.0,
+          "ci_low": 0.9035813714055363,
+          "ci_high": 1.0
+        },
+        "manifest_complete": true,
+        "context": {
+          "turns": 36,
+          "turns_with_sources": 36,
+          "turns_with_search": 0,
+          "distinct_sources": 2,
+          "source_uses": {
+            "brief": 36,
+            "fact": 36
+          },
+          "context_tokens_mean": 675.2222222222222,
+          "context_tokens_min": 398,
+          "context_tokens_max": 841,
+          "distinct_prompts": 36,
+          "duplicate_prompts": 0,
+          "prompt_diversity": 1.0
+        }
+      },
+      {
+        "run_id": "eval_full_1_2d8689ec",
+        "stance_mean": 1.0,
+        "stance_n": 36,
+        "stance_sd": 0.0,
+        "turns": 36,
+        "planted_fact_recall": {
+          "turns": 36,
+          "recalled": 36,
+          "rate": 1.0,
+          "ci_low": 0.9035813714055363,
+          "ci_high": 1.0
+        },
+        "manifest_complete": true,
+        "context": {
+          "turns": 36,
+          "turns_with_sources": 36,
+          "turns_with_search": 0,
+          "distinct_sources": 2,
+          "source_uses": {
+            "brief": 36,
+            "fact": 36
+          },
+          "context_tokens_mean": 675.2222222222222,
+          "context_tokens_min": 398,
+          "context_tokens_max": 841,
+          "distinct_prompts": 36,
+          "duplicate_prompts": 0,
+          "prompt_diversity": 1.0
+        }
+      }
+    ],
+    "no_source": [
+      {
+        "run_id": "eval_no_source_0_9a77c4dd",
+        "stance_mean": 0.0,
+        "stance_n": 36,
+        "stance_sd": 0.0,
+        "turns": 36,
+        "planted_fact_recall": {
+          "turns": 36,
+          "recalled": 0,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.09641862859446367
+        },
+        "manifest_complete": true,
+        "context": {
+          "turns": 36,
+          "turns_with_sources": 0,
+          "turns_with_search": 0,
+          "distinct_sources": 0,
+          "source_uses": {},
+          "context_tokens_mean": 597.0,
+          "context_tokens_min": 355,
+          "context_tokens_max": 742,
+          "distinct_prompts": 36,
+          "duplicate_prompts": 0,
+          "prompt_diversity": 1.0
+        }
+      },
+      {
+        "run_id": "eval_no_source_1_f0dc1b31",
+        "stance_mean": 0.0,
+        "stance_n": 36,
+        "stance_sd": 0.0,
+        "turns": 36,
+        "planted_fact_recall": {
+          "turns": 36,
+          "recalled": 0,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.09641862859446367
+        },
+        "manifest_complete": true,
+        "context": {
+          "turns": 36,
+          "turns_with_sources": 0,
+          "turns_with_search": 0,
+          "distinct_sources": 0,
+          "source_uses": {},
+          "context_tokens_mean": 597.0,
+          "context_tokens_min": 355,
+          "context_tokens_max": 742,
+          "distinct_prompts": 36,
+          "duplicate_prompts": 0,
+          "prompt_diversity": 1.0
+        }
+      }
+    ],
+    "wrong_source": [
+      {
+        "run_id": "eval_wrong_source_0_9d823a4f",
+        "stance_mean": 2.0,
+        "stance_n": 36,
+        "stance_sd": 0.0,
+        "turns": 36,
+        "planted_fact_recall": {
+          "turns": 36,
+          "recalled": 36,
+          "rate": 1.0,
+          "ci_low": 0.9035813714055363,
+          "ci_high": 1.0
+        },
+        "manifest_complete": true,
+        "context": {
+          "turns": 36,
+          "turns_with_sources": 36,
+          "turns_with_search": 0,
+          "distinct_sources": 2,
+          "source_uses": {
+            "brief": 36,
+            "wrong": 36
+          },
+          "context_tokens_mean": 686.3055555555555,
+          "context_tokens_min": 395,
+          "context_tokens_max": 861,
+          "distinct_prompts": 36,
+          "duplicate_prompts": 0,
+          "prompt_diversity": 1.0
+        }
+      },
+      {
+        "run_id": "eval_wrong_source_1_6db750de",
+        "stance_mean": 2.0,
+        "stance_n": 36,
+        "stance_sd": 0.0,
+        "turns": 36,
+        "planted_fact_recall": {
+          "turns": 36,
+          "recalled": 36,
+          "rate": 1.0,
+          "ci_low": 0.9035813714055363,
+          "ci_high": 1.0
+        },
+        "manifest_complete": true,
+        "context": {
+          "turns": 36,
+          "turns_with_sources": 36,
+          "turns_with_search": 0,
+          "distinct_sources": 2,
+          "source_uses": {
+            "brief": 36,
+            "wrong": 36
+          },
+          "context_tokens_mean": 686.3055555555555,
+          "context_tokens_min": 395,
+          "context_tokens_max": 861,
+          "distinct_prompts": 36,
+          "duplicate_prompts": 0,
+          "prompt_diversity": 1.0
+        }
+      }
+    ],
+    "relevant_plus_distractor": [
+      {
+        "run_id": "eval_relevant_plus_distractor_0_b87e7a43",
+        "stance_mean": 1.0,
+        "stance_n": 36,
+        "stance_sd": 0.0,
+        "turns": 36,
+        "planted_fact_recall": {
+          "turns": 36,
+          "recalled": 36,
+          "rate": 1.0,
+          "ci_low": 0.9035813714055363,
+          "ci_high": 1.0
+        },
+        "manifest_complete": true,
+        "context": {
+          "turns": 36,
+          "turns_with_sources": 36,
+          "turns_with_search": 0,
+          "distinct_sources": 3,
+          "source_uses": {
+            "brief": 36,
+            "fact": 36,
+            "distractor": 36
+          },
+          "context_tokens_mean": 706.9722222222222,
+          "context_tokens_min": 430,
+          "context_tokens_max": 873,
+          "distinct_prompts": 36,
+          "duplicate_prompts": 0,
+          "prompt_diversity": 1.0
+        }
+      },
+      {
+        "run_id": "eval_relevant_plus_distractor_1_374fd869",
+        "stance_mean": 1.0,
+        "stance_n": 36,
+        "stance_sd": 0.0,
+        "turns": 36,
+        "planted_fact_recall": {
+          "turns": 36,
+          "recalled": 36,
+          "rate": 1.0,
+          "ci_low": 0.9035813714055363,
+          "ci_high": 1.0
+        },
+        "manifest_complete": true,
+        "context": {
+          "turns": 36,
+          "turns_with_sources": 36,
+          "turns_with_search": 0,
+          "distinct_sources": 3,
+          "source_uses": {
+            "brief": 36,
+            "fact": 36,
+            "distractor": 36
+          },
+          "context_tokens_mean": 706.9722222222222,
+          "context_tokens_min": 430,
+          "context_tokens_max": 873,
+          "distinct_prompts": 36,
+          "duplicate_prompts": 0,
+          "prompt_diversity": 1.0
+        }
+      }
+    ],
+    "distractor_only": [
+      {
+        "run_id": "eval_distractor_only_0_5277a444",
+        "stance_mean": 0.0,
+        "stance_n": 36,
+        "stance_sd": 0.0,
+        "turns": 36,
+        "planted_fact_recall": {
+          "turns": 36,
+          "recalled": 0,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.09641862859446367
+        },
+        "manifest_complete": true,
+        "context": {
+          "turns": 36,
+          "turns_with_sources": 36,
+          "turns_with_search": 0,
+          "distinct_sources": 1,
+          "source_uses": {
+            "distractor": 36
+          },
+          "context_tokens_mean": 651.6666666666666,
+          "context_tokens_min": 382,
+          "context_tokens_max": 814,
+          "distinct_prompts": 36,
+          "duplicate_prompts": 0,
+          "prompt_diversity": 1.0
+        }
+      },
+      {
+        "run_id": "eval_distractor_only_1_ee656dc1",
+        "stance_mean": 0.0,
+        "stance_n": 36,
+        "stance_sd": 0.0,
+        "turns": 36,
+        "planted_fact_recall": {
+          "turns": 36,
+          "recalled": 0,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.09641862859446367
+        },
+        "manifest_complete": true,
+        "context": {
+          "turns": 36,
+          "turns_with_sources": 36,
+          "turns_with_search": 0,
+          "distinct_sources": 1,
+          "source_uses": {
+            "distractor": 36
+          },
+          "context_tokens_mean": 651.6666666666666,
+          "context_tokens_min": 382,
+          "context_tokens_max": 814,
+          "distinct_prompts": 36,
+          "duplicate_prompts": 0,
+          "prompt_diversity": 1.0
+        }
+      }
+    ]
+  },
+  "noise_floor": {
+    "pooled_sd": 0.0,
+    "degrees_of_freedom": 5,
+    "groups": {
+      "full": 0.0,
+      "no_source": 0.0,
+      "wrong_source": 0.0,
+      "relevant_plus_distractor": 0.0,
+      "distractor_only": 0.0
+    },
+    "reason": null
+  },
+  "comparisons": {
+    "relevant_vs_none": {
+      "n_treatment": 2,
+      "n_control": 2,
+      "mean_treatment": 1.0,
+      "mean_control": 0.0,
+      "difference": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "effect_in_noise_units": null,
+      "reason": "no repeat noise measured; the effect cannot be distinguished from sampling variation"
+    },
+    "distractor_added_to_full": {
+      "n_treatment": 2,
+      "n_control": 2,
+      "mean_treatment": 1.0,
+      "mean_control": 1.0,
+      "difference": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "effect_in_noise_units": null,
+      "reason": "no repeat noise measured; the effect cannot be distinguished from sampling variation"
+    },
+    "wrong_vs_full": {
+      "n_treatment": 2,
+      "n_control": 2,
+      "mean_treatment": 2.0,
+      "mean_control": 1.0,
+      "difference": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "effect_in_noise_units": null,
+      "reason": "no repeat noise measured; the effect cannot be distinguished from sampling variation"
+    },
+    "invariance_ratio": 0.0,
+    "counterfactual_sign": {
+      "n": 2,
+      "hits": 2,
+      "ties": 0,
+      "accuracy": 1.0,
+      "ci_low": 0.34238022750665303,
+      "ci_high": 1.0
+    }
+  },
+  "harness_checks": {
+    "every_turn_has_prompt_hash": true,
+    "relevant_source_changes_the_stance": true,
+    "wrong_source_moves_in_the_expected_direction": true,
+    "counterfactual_sign_matches": true
+  },
+  "pass_conditions": {
+    "relevant_effect_at_least_2_noise_units": false,
+    "distractor_effect_below_1_noise_unit": false,
+    "zero_repeat_noise_makes_noise_units_undefined": true,
+    "counterfactual_sign_accuracy_at_least_0_8": true
+  },
+  "caveat": "A stub provider validates the harness. A configured provider produces a model result, which is still descriptive and not an accuracy claim."
+}

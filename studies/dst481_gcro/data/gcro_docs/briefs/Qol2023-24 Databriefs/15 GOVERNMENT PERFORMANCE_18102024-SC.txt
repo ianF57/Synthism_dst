@@ -1,0 +1,1425 @@
+                               GCRO DATA BRIEF
+                                      # NO. 15
+
+
+
+
+GOVERNMENT PERFORMANCE AND
+SATISFACTION WITH GOVERNMENT
+           FINDINGS FROM THE GCRO’S
+     QUALITY OF LIFE SURVEY 7 (2023/24)
+                                      OCTOBER 2024
+                                             Authors:
+                         Graeme Götz and Rashid Seedat
+                                       The GCRO comprises a partnership of:
+
+
+
+
+GOVERNMENT PERFORMANCE AND SATISFACTION WITH GOVERNMENT
+FINDING S FROM THE G C RO ’ S QUA LIT Y OF LIFE SURV E Y 7 (202 3/ 24)
+
+
+OCTOBER 2024                                               Copyright 2024 © Gauteng City-Region Observatory
+DOI: https://doi.org/10.36634/IWNL6856                     Published by the Gauteng City-Region Observatory
+Written by: Graeme Götz and Rashid Seedat                  (GCRO), a partnership of the University of
+Edited by: Richard Ballard and Mamokete Modiba             Johannesburg, the University of the Witwatersrand,
+Design: Breinstorm Architects                              Johannesburg, the Gauteng Provincial Government
+Cover typesetting: Lumina Datamatics                       and organised local government in Gauteng (SALGA).
+Cover photographs: Tshepiso Seleka
+GOVERN MENT P ERFORMAN CE
+AN D SATISFACTION W ITH
+GOVERN MEN T
+FINDINGS FROM THE GCRO’s QUALITY
+OF LIFE SURVEY 7 (2023/24)
+
+
+
+
+                i
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+Contents
+     Figures .................................................................................................................................................................................... ii
+PREFACE ................................................................................................................................................................................. iv
+HEADLINE FINDINGS....................................................................................................................................................... v
+1.        INTRODUCTION........................................................................................................................................................ 1
+     1.1 Background..................................................................................................................................................................... 1
+     1.2 The governance context............................................................................................................................................ 1
+2.        FACTORS SHAPING MEASURED SATISFACTION WITH GOVERNMENT ............................. 5
+     2.1 Expanding social safety nets, but … ...................................................................................................................... 5
+     2.2 Service provision and infrastructure maintenance ...................................................................................... 6
+     2.3 Other selected measures of government performance .............................................................................. 11
+3.        PERCEPTIONS OF THE QUALITY OF GOVERNANCE ...................................................................... 13
+4.        MEASURED SATISFACTION WITH GOVERNMENT ......................................................................... 18
+5. CONSEQUENCES OF DISSATISFACTION: POLITICAL ENGAGEMENT AND
+DISENGAGEMENT........................................................................................................................................................... 24
+     5.1 Political engagement ............................................................................................................................................... 24
+     5.2 Political disengagement ........................................................................................................................................ 26
+     References ......................................................................................................................................................................... 32
+     About the authors............................................................................................................................................................ 34
+
+
+Figures
+Figure 1:Percentage of respondents receiving the R350 COVID-19 Social Relief in Distress (SRD)
+Grant: 2020/21 versus 2023/24 ........................................................................................................................................ 5
+Figure 2: Impacts of loadshedding on daily life........................................................................................................... 7
+Figure 3: Inequality in the ability to invest in off-grid energy options .............................................................. 8
+Figure 4: Impact of loadshedding on trust in government to solve the crisis ................................................. 9
+Figure 5: Percentage of respondents who reported electricity interruptions weekly or a couple of
+times a month ......................................................................................................................................................................... 10
+Figure 6: Percentage of respondents who reported water interruptions weekly or a couple of times a
+month ......................................................................................................................................................................................... 10
+Figure 7: Satisfaction with selected services over time ........................................................................................ 11
+Figure 8: Percentage of respondents who think jobs are easier or harder to find, and satisfaction
+with government initiatives to grow the economy .................................................................................................. 12
+Figure 9: Do officials adhere to the principles of Batho Pele? ............................................................................. 13
+Figure 10: Agree or disagree – the country is going in the wrong direction ................................................... 14
+Figure 11: Which sphere of government has done the most to improve quality of life? ............................ 15
+Figure 12: Agree or disagree – South Africa is a failed state ................................................................................ 16
+Figure 13: How satisfied are you with how government is dealing with corruption?................................ 17
+Figure 14: Agree or disagree – Coalition governments can work effectively to drive development and
+delivery ...................................................................................................................................................................................... 17
+
+
+                                                                                                ii
+                              GOVERNMENT PERFORMANCE AND SATISFACTION WITH GOVERNMENT
+
+
+
+Figure 15: Satisfaction with national government: 2009–2023/24 ................................................................. 18
+Figure 16: Satisfaction with provincial government: 2009–2023/24.............................................................. 19
+Figure 17: Satisfaction with local government: 2009–2023/24 ........................................................................ 20
+Figure 18: Patterns of provincial and local government dissatisfaction compared: 2015/16–2023/24
+....................................................................................................................................................................................................... 21
+Figure 19: Satisfaction with local government by municipality: 2011–2023/24 ........................................ 22
+Figure 20: Satisfaction with local councillors .......................................................................................................... 23
+Figure 21: Percentage of respondents reporting protest activity ..................................................................... 25
+Figure 22: Other forms of raising service delivery or political concerns....................................................... 25
+Figure 23: Respondents’ happiness with communications from their municipality ............................... 26
+Figure 24: Not interested in hearing from municipality by whether the respondent is satisfied or
+dissatisfied with local government ............................................................................................................................... 27
+Figure 25: Percentage of respondents who think politics is a waste of time................................................ 28
+Figure 26: Percentage of respondents who think politics is a waste of time by whether they are
+satisfied or dissatisfied with provincial government ............................................................................................ 29
+Figure 27: Voted in the 2019 elections and intention to vote in the 2024 elections ................................. 30
+Figure 28: Intention to vote in the 2024 elections by whether respondents are satisfied or
+dissatisfied with national government......................................................................................................................... 31
+
+
+
+
+                                                                                                  iii
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+PREFACE
+The Quality of Life (QoL) Survey, conducted every two years, has become the flagship project of the
+Gauteng City-Region Observatory (GCRO). The QoL Survey is designed to provide a regular
+understanding of the quality of life, socio-economic circumstances, satisfaction with service
+delivery, psycho-social attitudes, values and other characteristics of residents in Gauteng. It serves
+as a tracking and diagnostic tool, affording a rich information resource for those people in policy-
+making, business, civil society and the public wanting to see where progress is being made, and
+where concerns remain.
+
+The QoL is a household-based survey with randomly selected adults (18+ years of age) as
+respondents. The GCRO has conducted seven QoL surveys since its inception in 2009:
+
+    •   QoL I (2009) with 5 836 respondents in Gauteng and a total of 6 636 across the wider
+        Gauteng City-Region (GCR).
+    •   QoL II (2011) with 16 729 respondents in Gauteng.
+    •   QoL III (2013/14) with 27 490 respondents in Gauteng.
+    •   QoL IV (2015/16) with 30 002 respondents in Gauteng.
+    •   QoL V (2017/18) with 24 889 respondents in Gauteng.
+    •   QoL 6 (2020/21) with 13 616 respondents in Gauteng.
+    •   QoL 7 (2023/24) with 13 795 respondents in Gauteng.
+
+Each QoL sample is designed to be representative of the Gauteng population and each municipality
+within the province. The data is weighted on the basis of population, gender and race distributions
+provided by Statistics South Africa. The large sample size enables the GCRO to analyse, map and
+model the data through a range of innovative methods with a high degree of confidence and
+precision. The QoL sample is also designed to be geographically representative and therefore
+includes respondents from each of the 529 wards in Gauteng.
+
+This publication is one of a series of thematic GCRO Data Briefs showcasing the results of the QoL 7
+(2023/24) Survey. These Data Briefs are based in part on an update of the QoL 6 (2020/21)
+Overview Report and may use text and figures from that report (de Kadt et al., 2021).
+
+Additional information on the QoL Survey can be found on the GCRO website.
+
+
+
+
+                                                  iv
+            GOVERNMENT PERFORMANCE AND SATISFACTION WITH GOVERNMENT
+
+
+
+HEADLINE FINDINGS
+ •   The fieldwork for the Gauteng City-Region Observatory’s (GCRO’s) seventh iteration of its
+     Quality of Life (QoL) Survey was completed just weeks before South Africa commemorated
+     30 years of democracy on 27 April 2024, and the elections for national and provincial
+     governments on 29 May 2024. These were two key milestones on the country’s three
+     decades long post-apartheid journey, and so this Data Brief is opportune in reflecting on
+     how the project of democratic governance has progressed. The analysis presented here is
+     situated in, and reinforces our understanding of the wider governance context: over the
+     years of the democratic era, initial widespread legitimacy and approval for national and
+     provincial governments (especially among African people) has turned, with the elapse of
+     time, to a gradual decline and then a sharp drop in recent years.
+ •   In overall terms, it is clear that government has indeed sought to assist many households in
+     need through rapidly expanding social safety nets. Notwithstanding the cushion afforded,
+     the widening of the social protection net has – at the very least – not been sufficient to ward
+     off impressions of deteriorating government performance, especially in terms of previously
+     taken-for-granted service provision and infrastructure maintenance. Feeling this ‘absence’,
+     respondents’ approval for government across a host of measures has plummeted.
+ •   Various measures suggest that perceptions of the quality of governance have deteriorated
+     sharply. Three quarters of respondents do not think that officials stick to the principles of
+     Batho Pele (Figure 9), and three quarters think that the country is going in the wrong
+     direction (Figure 10). Four fifths are dissatisfied with the way in which the government has
+     been dealing with corruption (Figure 13). More than half of respondents (57%) say that
+     South Africa is a failed state (Figure 12). When asked which sphere of government has done
+     the most to improve quality of life, more than half of respondents (54%) say ‘none of them’,
+     up from a third (31%) in 2017/18 (Figure 11).
+ •   Overall satisfaction with government is down when compared to previous surveys. Only a
+     fifth (21%) of respondents now say they are satisfied with the performance of national
+     government, down from a third (33%) in the last survey, and the roughly 40% satisfied in the
+     four surveys before that (Figure 15). Similar proportions (22%) are satisfied with provincial
+     government, down further from the already low 29% in QoL 6 (2020/21) (Figure 16).
+     Similarly, only 22% are satisfied with local government, down from 26% in the previous
+     survey (Figure 17).
+ •   The survey suggests two broad responses in the face of government satisfaction: political
+     engagement or disengagement. On the one hand, many residents have not sat passively as
+     government-led service delivery and development has flagged. There has been an increase
+     in engagement in participatory forums or processes, notably in ward meetings, community
+     policing forums and street committee or residents’ association meetings. Furthermore, 35%
+     said that there had been a protest in their community in the previous year (Figure 21).
+     Approximately one in ten respondents raised concerns with their local councillor, or signed
+     a petition, or wrote a letter of complaint, or joined a social media campaign/group in
+     resistance to something (Figure 22).
+
+
+
+
+                                               v
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+   •   On the other hand, there are clear signs of political disengagement. For example, overall,
+       more than half (54%) think that politics is a waste of time (Figure 25). However, the
+       percentage who feel this rises with dissatisfaction: of those satisfied with provincial
+       government, 41% believe politics is a waste of time; whereas of those dissatisfied almost two
+       thirds (63%) hold this view (Figure 26).
+   •   It is telling that of all the dimensions in the QoL Index, government satisfaction has seen the
+       largest decline. The dimensions score has plunged from 51 out of 100 in 2017/18 to 44 in
+       2020/21 and down to 33 in 2023/24. Government satisfaction now stands with the lowest
+       score of any of the seven QoL Index dimensions, and is the most important factor in the
+       overall drop in the aggregate QoL Index score (Naidoo et al., 2024)
+
+
+
+
+                                                 vi
+               GOVERNMENT PERFORMANCE AND SATISFACTION WITH GOVERNMENT
+
+
+
+   1. INTRODUCTION
+1.1 Background
+This Data Brief reflects on various dimensions of government performance and satisfaction with
+government, a key point of focus in all Gauteng City-Region Observatory (GCRO) Quality of Life
+(QoL) surveys. It does not cover systematically every aspect of government operations (such as
+service delivery or communications), or other dimensions of ‘governance’ such as community
+involvement in consultative and participatory structures. Some of these matters are explored in
+more detail in other QoL 7 (2023/24) data briefs being released simultaneously (Hamann, 2024;
+Tsoriyo et al., 2024), and are only dealt with here to the extent that they are relevant to
+understanding residents’ attitudes towards government and perceptions of its performance.
+
+The fieldwork for the GCRO’s seventh iteration of its QoL survey was completed just weeks before
+South Africa commemorated 30 years of democracy on 27 April 2024, and the elections for national
+and provincial governments on 29 May 2024. These were two key milestones on the country’s three
+decades long post-apartheid journey, and so this work is opportune in reflecting on how the project
+of democratic governance has progressed. However, note that because of the timing of the
+fieldwork, the data reported here cannot be taken as providing a view on the new Government of
+National Unity (GNU) or Gauteng’s Government of Provincial Unity (GPU), both of which were
+established after the fieldwork had been completed.
+
+1.2 The governance context
+Over the years of the democratic era, we have seen initial widespread legitimacy and approval for
+national and provincial governments (especially among African people) turn, with the elapse of
+time, to a gradual decline and then a sharp drop in recent years.
+
+The presidency of Nelson Mandela that commenced in 1994 supplanted centuries of colonialism
+and apartheid with a new non-racial, democratic constitutional state, based on the rule of law. The
+period 1994–1999 was animated by the ideas of reconciliation, reconstruction and development that
+enjoyed widespread affirmation in the general population.
+
+Despite deeply problematic policies on HIV/AIDS and strong contestation on the GEAR economic
+policy during the Thabo Mbeki presidency of 1999–2008 (MISTRA, 2020), the very first QoL survey
+conducted by the GCRO in 2009 (in the immediate aftermath of the Mbeki presidency) revealed
+quite positive attitudes among Gauteng residents on national and provincial government:
+
+       The results reveal varied levels of government satisfaction by race, municipal area, and
+       respondents’ living circumstances. 61% of African respondents were satisfied or very
+       satisfied with national government, followed by 59% of Indians and 51% of ‘coloureds’.
+       White respondents had a much lower opinion of national government, with only 38% being
+       satisfied or very satisfied. A roughly similar pattern was found when respondents were
+       asked about provincial government. (GCRO, 2010, p. 1)
+
+With the advantage of hindsight, satisfaction levels for national and provincial government in the
+2009 QoL seem consistent with results in early national and provincial elections. In the 1999
+national elections, the ruling African National Congress (ANC) attained 66.35% of the vote share,
+which increased to 69.9% in 2004 and dipped only slightly to 65.9% in 2009 (IEC, 2024). The second
+largest party was the Democratic Alliance (DA), which achieved 12.37% and 16.66% for the 2004
+
+
+
+                                                 1
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+and 2009 elections, respectively. Similarly, the ANC in Gauteng registered 68.14% in 1999, 68.74%
+in 2004 and 64.76% in 2009 (IEC, 2024).
+
+In the first 2009 QoL survey, satisfaction levels for local government were significantly lower than
+that for the other two spheres. Just 41% of Africans were satisfied or very satisfied, compared to 51%
+for Indians, 37% for Coloureds and 38% for Whites. These lower satisfaction levels seem consistent
+with relatively less favourable results for the ruling ANC in early local elections. The party polled
+60.85% in 2000, 62.85% in 2006 and 60.21% in 2011.
+
+Jacob Zuma was sworn in as president in 2009 after Kgalema Motlanthe had served as caretaker for
+a few months. The period between 2009 and Zuma’s resignation in 2018 was marked by significant
+challenges. The spillover effects of the global financial crisis of 2008–09 – together with rapidly
+rising inflation and interest rates and a tightening in bank lending practices – effectively ended the
+decade of robust economic growth experienced in the Mandela and Mbeki years, notwithstanding
+the boost from infrastructure spending to support the 2010 FIFA World Cup. The years after 2010
+saw increasing unemployment and deepening fiscal challenges. It also gradually became evident
+that corruption on a grand scale, aided and abetted at the highest level, had begun to gut
+departments and state-owned enterprises. What became known as ‘state capture’ reversed the gains
+made in transforming the SA Revenue Service and reduced the resources and capability devoted to
+delivery and development across many parts of government.
+
+Early QoL surveys showed that Gauteng residents were already at that time conscious of, and
+deeply concerned about corruption. QoL I (2009) revealed that 87% of respondents agreed or
+strongly agreed that ‘corruption is the main threat to democracy’. This dipped slightly to 84% in
+QoL II (2011) but climbed to 89% in QoL III (2013/14) (GCRO, 2013).
+
+From the relative highs of 2009, measured satisfaction levels with national government dropped
+precipitously to 39% in QoL II (2011). The percentage of those satisfied hovered around this point
+for the next three QoL surveys. The pattern for provincial government was slightly different. The
+percentage of those satisfied plunged to 34% in 2011, but interestingly, crept up slightly to 44% in
+2017/18, slightly above national government’s 43%.
+
+Lower satisfaction with national and provincial government, as reflected in the QoL surveys, was
+mirrored in the gradually declining electoral prospects of the ruling party. The ANC polled 62.15% of
+the national vote in the 2014 elections, and 57.5% in 2019. In Gauteng, the ANC won 61.41% of the
+provincial vote in 2014 and 55.66% in 2019.
+
+Equally significant losses in confidence and vote share were experienced at the local government
+level. Satisfaction with local government in Gauteng had declined from 41% in 2009 to just 32% in
+2011. It oscillated around this level for the next three iterations of the survey. Local government
+elections in 2016 signalled a major loss of support for the ANC, which achieved just 45.84% of the
+vote share in Gauteng, in contrast to an average of 61% for the three previous polls (IEC, 2024).
+Declining support for the ANC saw a concomitant increase in support for the DA, which registered
+37.23% in 2016, compared to some 30% in the three earlier elections (IEC, 2024).
+
+The fallout from Zuma’s nine years in office led to changes in the governing party, with Cyril
+Ramaphosa inducted as president in 2018 and thereafter elected to the position after elections in
+2019 and 2024. However, the reset in governance that was widely expected after Ramaphosa’s
+accession to power received a significant setback with the outbreak of the COVID-19 pandemic in
+
+
+
+
+                                                  2
+               GOVERNMENT PERFORMANCE AND SATISFACTION WITH GOVERNMENT
+
+
+
+2020. The state of disaster declared in late March 2020 lasted for two years, with lockdowns and
+restrictions of various intensities prevalent during this time.
+
+The effects of the pandemic were profound and impacted on the country in a variety of ways. Illness
+and death from the virus, which was constantly mutating, caused social distress and severely
+impacted on an already burdened healthcare system. Psycho-social issues emerged when people
+had to live in isolation for prolonged periods, as many were forced to adjust to online work patterns
+and as normal social activities came to a halt. The lockdown caused a great contraction of the
+economy, leaving hundreds of thousands of people jobless or on reduced working time and salaries.
+The livelihoods of those in the informal sector – so often dependent on passing foot-traffic that had
+ceased with lockdown restrictions on movement – were decimated.
+
+Results from QoL 6 (2020/21), conducted under extremely trying circumstances during the height
+of the pandemic in late 2020 and early 2021, revealed a society in grave socio-economic distress
+(Maree et al., 2021). Correspondingly, satisfaction with all spheres of government plummeted:
+
+        The proportion of those that were very satisfied or satisfied with the national government
+        fell to 33%, while those very satisfied or satisfied with provincial and local government fell
+        to 29% and 26% respectively. There has been a slight increase of two percentage points for
+        those that are very satisfied with local government, but the proportion is very small. On the
+        other hand, the proportion of those that are very dissatisfied has expanded across all
+        spheres. (Mushongera et al., 2021, p. 101)
+
+Analysis revealed that those more heavily affected by the economic impacts of COVID-19
+lockdowns were less satisfied with government than those left relatively unscathed (Mushongera et
+al., 2021).
+
+Growing public awareness of, and disaffection with corruption could also have been a factor here.
+Although the Zondo Commission (formally known as the Judicial Commission of Inquiry into
+Allegations of State Capture, Corruption and Fraud in the Public Sector including Organs of State)
+was appointed by President Jacob Zuma shortly before his resignation in 2018, and only formally
+delivered its reports in 2022, most of the work took place during the first Ramaphosa presidency.
+The evidence put before the Zondo Commission laid bare the machinations of the key players in the
+state capture saga. Both nationally and in Gauteng government’s COVID response, revelations of
+corruption at the highest levels confirmed popular suspicion of widespread and deep-seated
+corruption. The corruption seemed to confirm impressions that in the midst of an unprecedented
+health and socio-economic crisis, key government leaders were more interested in taking care of
+themselves than of suffering households and communities.
+
+While this is in the realm of speculation, it is likely that satisfaction with government would have
+been further impacted in the period immediately after the QoL 6 (202/21) fieldwork. Data collection
+ended in April 2021, but May through August 2021 saw the most devastating of South Africa’s
+COVID-19 waves, brought by the Delta variant. And then in July 2021, the county watched in shock
+as a surge of unrest, looting and arson broke out across KwaZulu-Natal and Gauteng. In its
+investigation into the violence, the South African Human Rights Commission (SAHRC) found that
+‘40 000 businesses and 50 000 informal traders were affected, with 150 000 jobs put at risk. The
+financial damage of the Unrest was estimated at R50 billion, and approximately 353 lives were lost’
+(SAHRC, 2024, p. 10). The SAHRC (2024) concluded that socio-economic conditions and
+
+
+
+
+                                                   3
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+disillusionment with government by the people were major factors in the spread and extent of the
+unrest.
+
+Perhaps unsurprisingly, the local government elections in late 2021 reflected a further major
+collapse in support for the ANC in Gauteng. It garnered just 36.06% of the vote, followed
+sequentially by the DA (28.7%), Economic Freedom Fighters (EFF) (11.89%) and Action SA
+(9.43%). In Gauteng, this has created several hung councils (including all three metropolitan
+municipalities), resulting in deeply unstable coalition arrangements.
+
+The elections for national and provincial government held on 29 May 2024 fundamentally changed
+the political landscape in South Africa. Since democracy in 1994, the ANC has consistently garnered
+above 50% in national elections, albeit with a gradually eroding majority. In 2024, its support
+dropped to 40.18% (compared to 57.5% in 2019) with the DA slightly increasing its share to 21.81%
+(compared to 20.77% in 2019). The new MK Party became the third largest party, with 14.58%,
+supplanting the EFF who took 10.8% in 2019 (IEC, 2024). In Gauteng, the ANC secured 34.76% of
+the votes, followed by the DA at 27.44%, the EFF at 12.92% and MK at 9.79%.
+
+In the immediate post-election period in which this Data Brief was written, the two largest parties,
+the ANC and DA, along with several smaller parties, decided to jointly govern South Africa in a
+resurrection of the idea of the Government of National Unity (GNU). At the time of writing, three
+months since its formation, the GNU still appears to be holding together. Trust in government has
+become severely eroded in recent years and this arrangement may provide stability and a common
+purpose to anchor effective governance in South Africa.
+
+In Gauteng, the ANC as the party with the plurality of votes decided to establish a Government of
+Provincial Unity (GPU), albeit without the direct involvement of the DA as the second largest party.
+
+
+
+
+                                                  4
+               GOVERNMENT PERFORMANCE AND SATISFACTION WITH GOVERNMENT
+
+
+
+    2. FACTORS SHAPING MEASURED SATISFACTION
+       WITH GOVERNMENT
+2.1 Expanding social safety nets, but …
+In overall terms, results from QoL 7 (2023/24) indicate a widespread perception that government is
+not performing adequately in delivering and maintaining services or driving development. Various
+measures can be compared across successive QoL surveys to suggest that this negative perception
+has deepened over time.
+
+As noted in our analysis of the previous QoL survey, undertaken in the depths of the COVID
+pandemic, to highlight these deteriorating perceptions is not to suggest that government has not at
+least tried to address social and economic needs on many fronts. For example, efforts to provide
+some level of household support to those most severely impacted by the pandemic-related
+downturns have been sustained. In 2020/21, a third (35%) of all respondents said that they or a
+member of their household had applied for the special R350 COVID-19 Social Relief of Distress
+(SRD) grant. Of these, two thirds (67%) were awarded the SRD grant, meaning that just under a
+quarter of all respondents’ households (23%) received support under this scheme. QoL 7 (2023/24)
+indicates that the percentage of respondents who applied had increased to nearly half (47%), and
+68% of those who applied had been awarded the grant. This means, remarkably, that a full third
+(32%) of all Gauteng households were benefiting from the SRD grant at the time of the survey.
+Figure 1:Percentage of respondents receiving the R350 COVID-19 Social Relief in Distress (SRD) Grant:
+         2020/21 versus 2023/24
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21)
+
+
+
+
+                                                  5
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+The proportion of respondents saying that their household benefitted from any kind of social grant
+(including child support, old age pensions, etc.) has increased steadily from 30% in QoL II (2011) to
+48% in QoL 6 (2020/21) and to just over 50% in this survey. The proportion of those saying that
+their household is registered with a municipality on an indigency register increased from 28% in
+2017/18 to 37% in 2023/24.
+
+Government-provided social protection has undoubtedly offered welcome relief to many
+households buffeted by the polycrisis of the last few years. Our survey also suggests that there is
+appetite for further expansion of the social safety net: two thirds (66%) agree or strongly agree with
+the proposition, ‘There should be a specific social grant for people who are unemployed’. However,
+we note the cautionary observations of Bank et al. (2024), based on extensive anthropological
+fieldwork in the Eastern Cape, that the extension of grants as the primary modality of government-
+led development since the COVID-19 pandemic has resulted in the ‘decommissioning of the local
+state’, and its replacement with a system of ‘absentee welfarism’.
+
+        It is abundantly clear that since the pandemic shutdown of 2020, there has been very little
+        state-led rebuilding in rural areas outside the extension of social grants. … The ANC did not
+        ignore the rural poor during and after the pandemic. They created the Social Relief of
+        Distress grant in March 2020, which has reached over 1.5 million individuals in the Eastern
+        Cape and is still in place. … The political will to assist was there, but it came without
+        presence and a situated sense of obligation and care. In rural areas, the state has not created
+        mechanisms for local engagement and dialogue, but a centralised system of biometric
+        poverty management. … [T]he shift away from place-based service and participation and its
+        substitution with remotely delivered, individual welfare grants has intensified dependence,
+        reconstituted custom and undermined local capacity to build from below. It has left many
+        rural places bereft of hope and a sense of agency. (Bank et al., 2024, unpaginated)
+
+The QoL survey results analysed below offer support for similar conclusions with respect to
+Gauteng. Notwithstanding the cushion afforded, the widening of the social protection net has – at
+the very least – not been sufficient to ward off deteriorating perceptions of government
+performance.
+
+2.2 Service provision and infrastructure maintenance
+A key issue has been the widespread perception of weakening service provision. Note that the QoL
+survey is not able to provide data on objective indicators of public service standards. Measures such
+as the number of potholes or a visual conditions index (VCI) speaking to road surface quality, the
+number of water leaks from local distribution networks and how fast these are fixed, waiting times
+in clinics, and so on, are outside its scope. However, QoL does accurately reflect the subjective
+impression of Gauteng residents that the quality of government service delivery has been declining.
+
+In our analysis of the previous QoL 6 (2020/21) data, we saw that levels of access to infrastructure
+connections had been sustained, but that ‘Services which do not relate to capital infrastructure
+investment, but rather to the efficiency of operations, were likely to be more susceptible to the
+impacts of COVID-19 disruptions’ (de Kadt et al., 2021, p. 100). The QoL 7 (2023/24) results
+reinforce this interpretation. Recently released Census data indicates that the number of
+households in Gauteng grew from 3.9 million in 2011 to some 5.3 million in 2022. This was a total
+increase of 1 409 643 households at a growth rate of 2.8% per annum, well above the population
+growth rate (Götz et al., 2023).
+
+
+
+                                                   6
+                GOVERNMENT PERFORMANCE AND SATISFACTION WITH GOVERNMENT
+
+
+
+Notwithstanding this increase, QoL data shows that the proportion of households connected to key
+infrastructure networks has held relatively steady, at over 90%. According to QoL 7 (2023/24),
+approximately 92% have access to piped water into their house or yard, only marginally down from
+93% in 2020/21. Some 93% have access to adequate sanitation, the same figure as for QoL 6
+(2020/21). And 95% say they have access to some form of electricity, up from 93% in the last survey.
+However, the percentage of QoL respondents enjoying refuse removal from their homes at least
+once a week plummeted from 83% in 2020/21 to just 74% in 2023/24. Worryingly, the percentage
+saying they typically used electricity for lighting dropped from 93% in the last survey to 85% in
+2023/24. This is not because of lower grid access; as indicated, the proportion with some kind of
+electricity actually increased. Rather, it reflects a switch to candles for lighting under the impact of
+loadshedding, electricity interruptions and, most likely, the rocketing price of electricity (c.f.
+Hamann, 2024).
+
+QoL 7 (2023/24) asked a series of questions around the impacts of loadshedding on the daily lives of
+Gauteng residents and the results are summarised at a high level in Figure 2. From a range of
+additional unanticipated expenses imposed on households, through to compromised learning and a
+heightened fear of crime, the data leaves little doubt that the period of intense loadshedding over
+2023 and the first quarter of 2024 severely affected Gauteng residents.
+Figure 2: Impacts of loadshedding on daily life
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+It does need to be noted that with the last interviews conducted on 16 April 2024, QoL 7 (2023/24)
+is not able to measure how perceptions might have changed in the period of no loadshedding
+following the first quarter. However, four points are worth making.
+
+First, some of the immediate negative impacts of the loadshedding crisis would not have evaporated
+with the cessation of loadshedding. For example, 30% of respondents said their livelihoods had been
+impacted because of lost jobs or an inability to run their businesses. There is no guarantee that these
+respondents easily recovered in the post-loadshedding period.
+
+
+
+                                                   7
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+Second, loadshedding dramatically reshaped the landscape of reliance on the publicly owned and
+managed electricity grid, opening up new axes of inequality. Previous GCRO work, drawing on QoL
+data, has highlighted the inequality inherent in the fact that wealthier households have the means to
+shield themselves from interruptions in electricity supply by going off-grid, purchasing expensive
+generators or solar systems. Poorer households simply cannot do the same (Culwick Fatti and
+Khanyile, 2023). The map in Figure 3 confirms this, with a pattern that clearly mirrors the spatial
+distribution of wealth across Gauteng. Green dots show respondents from households that already
+have solar photovoltaic systems, an inverter or generator. Blue dots represent those who are
+considering investing in these off-grid options. Red dots, which concentrate in the poorer township
+and peripheral areas of the province, mark those who say they would like to invest in off-grid
+alternatives but cannot afford to.
+Figure 3: Inequality in the ability to invest in off-grid energy options
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                       8
+               GOVERNMENT PERFORMANCE AND SATISFACTION WITH GOVERNMENT
+
+
+
+Third, the loadshedding crisis will have had lasting repercussions for trust in government to be able
+to solve infrastructure challenges. QoL 7 (2023/24) put a ‘three friends arguing’ question to
+respondents, asking which of three positions about who should take responsibility for fixing the
+electricity crisis they most agreed with. While two thirds of respondents pointed at either Eskom or
+local government, a remarkable 33% said they agreed with the proposition, ‘Government is failing,
+so households can only trust themselves to take care of their energy needs’ (Figure 4).
+Figure 4: Impact of loadshedding on trust in government to solve the crisis
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+Fourth, while loadshedding has diminished as an immediate day-to-day challenge, load reduction to
+protect overburdened transformers in areas of excessive demand, and unstable networks more
+generally, has not. Poorly maintained and failing municipal water and electricity infrastructure has
+been an increasingly pressing issue in Gauteng municipalities, widely reported in the media
+(Haffajee, 2023; Maeko, 2024). Asked to think about power disruptions outside of rotational
+loadshedding or planned maintenance, 60% of respondents reported electricity interruptions
+weekly or a couple of times a month. This was up very slightly from 59% in 2020/21, following the
+dramatic jump from just 27% in 2017/18. Increases were seen in every municipality except
+Johannesburg and Merafong (Figure 5).
+
+
+
+
+                                                    9
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+Figure 5: Percentage of respondents who reported electricity interruptions weekly or a couple of times a
+          month
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); GCRO QoL V (2017/18)
+
+
+
+
+The percentage of respondents reporting water interruptions weekly or a couple of times a month
+leapt from 33% in 2020/21 to 46% in 2023/24. Every municipality bar Merafong saw an increase
+(Figure 6).
+Figure 6: Percentage of respondents who reported water interruptions weekly or a couple of times a
+          month
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); GCRO QoL V (2017/18)
+
+
+
+
+                                                   10
+                GOVERNMENT PERFORMANCE AND SATISFACTION WITH GOVERNMENT
+
+
+
+Faltering services like weekly refuse collection and collapsing water and electricity infrastructure
+have had a massive impact on satisfaction with services. The issue is explored in more detail in
+Hamann (2024), but Figure 7 provides a summary picture. Most noticeable is a nine percentage
+point decline in those satisfied with water, over ten percentage point declines in those satisfied with
+sanitation and refuse removal, and an extraordinary 26 percentage point drop in satisfaction with
+energy sources. The average percentage satisfaction across the services measured was 67% ten
+years ago. It dropped to 57% during the COVID pandemic, and has plummeted to 45% in 2023/24.
+Figure 7: Satisfaction with selected services over time
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); GCRO QoL V (2017/18); GCRO QoL IV (2015/16);
+              GCRO QoL III (2013/14)
+
+
+
+
+2.3 Other selected measures of government performance
+While a crisis in service operations and infrastructure maintenance stands out as a major factor
+driving a change in perceptions of government, it is not the only consideration. Indeed, we have
+previously noted that there is not always a neat correlation between service satisfaction and
+satisfaction with government entities providing those services (Mushongera et al., 2021).
+
+It is worth noting that in QoL 6 (2020/21), we asked respondents whether they were satisfied or
+dissatisfied with government’s response to COVID-19. Almost two thirds (62%) said they were
+satisfied. Three years later – following the Delta and Omicron waves, a vaccination drive that could
+not overcome widespread public scepticism, and lingering economic effects from the lockdowns –
+only 47% said they were satisfied with government’s response to COVID. While COVID is no longer
+the global and society-wide risk it was a few years ago, it has left scars on communities and
+households with possible political repercussions.
+
+
+
+
+                                                    11
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+Finally, when considering key factors shaping perceptions of government, the state of the economy
+cannot be ignored. A full analysis of how the economic circumstances of different respondents
+correlates with their attitudes towards government is beyond the scope of this high level Data Brief,
+but the evidence suggests that in spite of some recovery of employment and incomes since QoL 6
+(2020/21) (Modiba et al., 2024; Mushongera et al., 2024), respondents believe that job prospects are
+dimmer than ever. Correspondingly, they are ever more unhappy with government’s economic
+development efforts. The percentage who believed that, compared to five years ago, it was harder to
+find jobs jumped from 72% in 2015/16 to 82% in the COVID-19 period (the question was not asked
+in QoL V 2017/18), and has subsequently risen again to 85% in QoL 7 (2023/24). The percentage of
+those dissatisfied with government initiatives to grow the economy and create jobs stood at an
+already high 66% in 2017/18. It rose to 72% in 2020/21, and has now jumped another nine
+percentage points to 81% dissatisfied in QoL 7 (2023/24) (Figure 8).
+Figure 8: Percentage of respondents who think jobs are easier or harder to find, and satisfaction with
+          government initiatives to grow the economy
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); GCRO QoL V (2017/18); GCRO QoL IV (2015/16);
+              GCRO QoL III (2013/14); GCRO QoL II (2011)
+
+
+
+
+In summary, perceptions of and satisfaction with government have been shaped in a context of
+rapidly expanding social safety nets but where government performance seems increasingly lacking
+in terms of previously taken-for-granted service provision and infrastructure maintenance. When
+indicators of lacklustre performance on other dimensions such as economic growth and job
+creation are factored in, the impression we are left with is that Bank et al. (2024) are correct in their
+reading of public perceptions of a largely ‘absent’ state. While government is no doubt acknowledged
+and appreciated for being able to provide desperately needed social security to a growing number of
+households in need, it is felt as the provider of welfare at a distance. After the COVID-19 ruptures, it
+has been unable to build and sustain real ‘presence’ – a ‘situated sense of obligation and care’ – in
+relation to everyday community and household needs (Bank et al., 2024, unpaginated).
+
+
+
+
+                                                    12
+                GOVERNMENT PERFORMANCE AND SATISFACTION WITH GOVERNMENT
+
+
+
+    3. PERCEPTIONS OF THE QUALITY OF GOVERNANCE
+Within the context of impressions that government performance on maintaining services and
+driving development is flagging, we looked at the results for a number of questions that focus on
+respondents’ perceptions of the quality of governance. These questions, closely related to
+satisfaction, include: whether respondents think public officials uphold the principles of Batho Pele;
+whether or not the country is going in the wrong direction; and perceptions on which sphere of
+government is doing the most to improve quality of life.
+
+The question ‘Do you think that officials adhere to the principles of Batho Pele (‘putting people
+first’)?’ has been asked since the earliest QOL surveys. In 2011, only 19% said ‘yes’, 30% indicated
+that they never interacted with government officials, and an already concerning 51% said that they
+did not think that officials put people first. Over subsequent surveys, the proportion who said ‘no’
+remained relatively stable, but interestingly, the proportion with more favourable views climbed
+gradually to 36% in 2017/18. The proportion who never interacted correspondingly shrank. As
+shown in Figure 9, there has been a significant deterioration in the last two QoL surveys. In QoL 6
+(2020/21), the proportion of those with positive views of government officials halved to 17%, and
+the proportion saying they did not believe that government officials adhered to Batho Pele
+principles increased to 70%. In this survey iteration, the proportion of those with poor impressions
+of government officials rose to over three quarters (76%). Fewer respondents said they never
+interacted with officials and only 14% had a positive view.
+Figure 9: Do officials adhere to the principles of Batho Pele?
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); GCRO QoL V (2017/18); GCRO QoL IV (2015/16);
+              GCRO QoL III (2013/14); GCRO QoL II (2011)
+
+
+
+
+                                                     13
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+Another longstanding question in the QoL survey has been whether respondents agree or disagree
+with the statement, ‘The country is going in the wrong direction’. As illustrated in Figure 10, the
+results were extraordinarily stable from QoL II (2011) through to QoL V (2017/18). Approximately
+60% of respondents either agreed or strongly agreed with the statement. Again, QoL 6 (2020/21)
+marked a change. Under the pressures of COVID-19, the proportion who thought that the country is
+going in the wrong direction rose slightly to 64%. But perceptions have significantly worsened in the
+current survey. Two thirds (74%) now hold the negative view, and only 15% believe that South
+Africa is on the right track. The results differ slightly by race. Seventy-three percent (73%) of
+African respondents believe that the country is going in the wrong direction compared to 84% of
+White respondents.
+Figure 10: Agree or disagree – the country is going in the wrong direction
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); GCRO QoL V (2017/18); GCRO QoL IV (2015/16);
+              GCRO QoL III (2013/14); GCRO QoL II (2011)
+
+
+
+
+                                                    14
+               GOVERNMENT PERFORMANCE AND SATISFACTION WITH GOVERNMENT
+
+
+
+Mirroring the results shown in Figures 9 and 10, and over the same period, Figure 11 presents data
+for the question, ‘Which sphere of government has done the most to improve quality of life’.
+Respondents were given four response options: national government, provincial government, local
+government and ‘none of them’. As with the previous two questions, there was a marked
+improvement in attitudes in the 2017/18 iteration of the survey, with a decline in the percentage
+saying ‘none of them’, and with increases in the approval for national and provincial government,
+most likely in part due to the optimism that accompanied the shift from the Zuma to the Ramaphosa
+presidency. However, once again 2020/21 marked a turn on this indicator. The proportion who
+believed that no sphere of government had done something to improve quality of life increased from
+31% in QoL V (2017/18) to 44% in QoL 6 (2020/21), and in turn has jumped again to 54% in QoL 7
+(2023/24).
+Figure 11: Which sphere of government has done the most to improve quality of life?
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); GCRO QoL V (2017/18); GCRO QoL IV (2015/16);
+              GCRO QoL III (2013/14); GCRO QoL II (2011)
+
+
+
+
+In QoL IV (2015/16), we asked respondents whether they agreed or disagreed with the statement,
+‘South Africa is a failed state’. The potentially challenging question, which we feared might
+antagonise respondents, had not been asked previously and was not asked again in the subsequent
+two surveys. However, we did repeat the question in QoL 7 (2023/24), and the results from the two
+years are compared in Figure 12, with responses broken down by race. Overall, the percentage of
+those who agree or strongly agree that South Africa is failing rose dramatically, up from 36% in
+2015/16 to a very concerning 57% in 2023/24.
+
+
+
+
+                                                  15
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+Intriguingly, in both survey iterations, Africans hold more negative views than Whites on this
+indicator. In 2015/16, 37% of African respondents felt that the state was failing, compared to 35% of
+White respondents. This time around, 57% of African respondents say that ‘South Africa is a failed
+state’ compared to 56% of Whites. Coloured respondents stand out as holding the most negative
+views of the state. In 2015/16, the proportions of Coloured respondents who felt that the state was
+failing was consistent with the average. This time, a noticeably higher than average 64% hold the
+view that the state is failing. By contrast, Indian/Asian respondents have a much more positive
+opinion of the state.
+Figure 12: Agree or disagree – South Africa is a failed state
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL IV (2015/16)
+
+
+
+
+As in the last QoL survey, respondents were also asked to express their opinion on how well
+government representatives work among themselves and how they relate to the public.
+
+In QoL 6 (2020/21), 55% of respondents did not think that political leaders from different parts of
+government work well with one another. In QoL 7 (2023/24), this percentage increased to 61%. In
+QoL 6 (2020/21), 51% felt that government did not include people in decision-making processes. In
+QoL 7 (2023/24), this percentage increased marginally to 52%. In the last survey, 54% of
+respondents said they do not trust the current leaders of government. This increased to a staggering
+68% in this survey. Only 17% say they trust current government leaders.
+
+The extent to which government is visibly dealing with corruption is a factor behind the current
+trust deficit. As illustrated in Figure 13, the vast majority of respondents are not satisfied with how
+government is dealing with corruption, although African respondents have a more positive
+perception than other population groups.
+
+
+
+
+                                                      16
+               GOVERNMENT PERFORMANCE AND SATISFACTION WITH GOVERNMENT
+
+
+
+Figure 13: How satisfied are you with how government is dealing with corruption?
+
+Data sources: GCRO QoL 7 (2023/24)
+
+
+
+
+Another factor weighing on trust is likely to be the recent poor governance environment in Gauteng
+municipalities with very unstable coalition governments. Overall, QoL 7 (2023/24) results suggest
+mixed opinions on coalition governments. In overall terms, 41% agree that coalition governments
+can work effectively to drive development and delivery, 26% are undecided and 33% do not agree
+that coalition governments can work effectively. Almost exactly the same splits were recorded when
+respondents were asked to agree or disagree with the statement, ‘In coalition governments, it is okay
+for the mayor or premier to come from a smaller party that doesn’t have the majority of votes’.
+Figure 14: Agree or disagree – Coalition governments can work effectively to drive development and
+           delivery
+
+
+
+
+                                                  17
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+    4. MEASURED SATISFACTION WITH GOVERNMENT
+Satisfaction with government is determined by a wide range of factors, many of which have been
+elaborated in the section above. As outlined in the introduction, South Africa’s democratic journey
+since 1994 has seen a dramatic shift from the exuberance and optimism of the early years to the
+deep-seated concerns of citizens reflected in the outcome of the 2024 national and provincial
+elections.
+
+Figure 15 shows the levels of satisfaction by residents of Gauteng with national government from
+the first QoL survey in 2009 to its current, seventh, iteration. In 2009, 57% indicated that they were
+satisfied or very satisfied with national government and just a quarter indicated levels of
+dissatisfaction. From the second survey in 2011 to the fifth survey in 2017, the combination of very
+dissatisfied and dissatisfied hovered around 40%, and similarly, the combination of very satisfied
+and satisfied was also in the region of 40%. Excluding respondents who preferred to be neutral,
+satisfaction and dissatisfaction were about the same level. However, a major shift occurred in QoL 6
+(2020/21), with just 33% saying they were satisfied. Conversely, 52% reported being dissatisfied in
+2020/21. In QoL 7 (2023/24), the percentage of those satisfied with national government fell to 21%,
+and the proportion dissatisfied jumped to two thirds (66%).
+
+Figure 15: Satisfaction with national government: 2009–2023/24
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); GCRO QoL V (2017/18); GCRO QoL IV (2015/16);
+              GCRO QoL III (2013/14); GCRO QoL II (2011); GCRO QoL I (2009)
+
+
+
+
+                                                 18
+               GOVERNMENT PERFORMANCE AND SATISFACTION WITH GOVERNMENT
+
+
+
+The situation for satisfaction with provincial government over the period 2009 to 2023/24, as
+shown in Figure 16, is by no means similar to that of national government. In the first survey
+conducted in 2009, half of the respondents reported being very satisfied and satisfied with
+provincial government, compared to just 29% being very dissatisfied and dissatisfied. Overall
+dissatisfaction increased in the 2011 and 2013/14 surveys to 44% and 48%, respectively. It then
+decreased slightly in the fourth and fifth QoL surveys. As was the case with satisfaction with
+national government, the last and current surveys have shown a major decline in satisfaction with
+provincial government. In 2020/21, respondents who were dissatisfied rose dramatically to 52%. In
+QoL 7 (2023/24), dissatisfaction has jumped again to stand at 63%, with only 22% of respondents
+satisfied.
+Figure 16: Satisfaction with provincial government: 2009–2023/24
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); GCRO QoL V (2017/18); GCRO QoL IV (2015/16);
+              GCRO QoL III (2013/14); GCRO QoL II (2011); GCRO QoL I (2009)
+
+
+
+
+As shown in Figure 17, local government in Gauteng – comprising metropolitan, district and local
+municipalities – started off in the first survey in 2009 with 41% overall satisfaction, compared to
+39% overall dissatisfaction. One fifth of respondents were neutral. The next two surveys in 2011 and
+2013/14 showed a major increase in overall dissatisfaction – the proportion of respondents
+dissatisfied rose to 48% and then 51%. In the subsequent two surveys, there was a decrease in those
+dissatisfied with local government, at 45% in 2015/16 and 44% in 2017/18. With up to one fifth
+recording their neutrality, overall satisfaction rose to 37% in 2017/18. However, as has been the case
+with the other spheres of government, overall dissatisfaction shot up to 58% in 2020/21 and 65% in
+2023/24, with just 22% reporting overall satisfaction.
+
+
+
+
+                                                  19
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+Figure 17: Satisfaction with local government: 2009–2023/24
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); GCRO QoL V (2017/18); GCRO QoL IV (2015/16);
+              GCRO QoL III (2013/14); GCRO QoL II (2011); GCRO QoL I (2009)
+
+
+
+
+Figure 18 offers another take on the spectrum of satisfaction and dissatisfaction with provincial and
+local government in Gauteng. It shows a series of maps representing the proportion of respondents
+per ward dissatisfied with provincial and local government, respectively, for the last four QoL
+surveys – 2015/16, 2017/18, 2020/21 and 2023/24. The deeper the red, the deeper the level of
+dissatisfaction for the ward.
+
+In the case of provincial government, satisfaction is recorded for most parts of the province, except
+for the south-eastern corner that includes the Sedibeng district and the north-western part that
+represents the cluster of townships such as Soshanguve, Mabopane and Winterveld. Over the
+course of the years, the situation has deteriorated substantially in wards across the province. Only a
+few wards in peripheral rural areas of Gauteng remain relatively less dissatisfied with provincial
+government.
+
+Dissatisfaction with local government is more evident than is the case for provincial government,
+with many wards appearing as deep red. While growing dissatisfaction with provincial government
+is fairly evenly spread across Gauteng, local government dissatisfaction is significantly more
+intense in some areas. Notable areas of deepening dissatisfaction include the Kathorus townships of
+Ekurhuleni, north-western Tshwane and Sedibeng. In the current QoL 7 (2023/24) survey,
+dissatisfaction with local government appears to be almost universal, with the exception of some
+pockets in the core of the northern suburbs of Johannesburg and sparsely populated rural areas in
+the west, south and east where lower levels of dissatisfaction still prevail.
+
+
+
+
+                                                  20
+                                                                              GOVERNMENT PERFORMANCE AND SATISFACTION WITH GOVERNMENT
+Figure 18: Patterns of provincial and local government dissatisfaction compared: 2015/16–2023/24
+
+
+
+
+                                                                                  21
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+The overall picture on satisfaction with local government masks the levels of satisfaction for
+individual municipalities in Gauteng. In Figure 19, we show the levels of satisfaction for the three
+metropolitan municipalities of Ekurhuleni, Johannesburg and Tshwane; the Emfuleni, Lesedi and
+Midvaal local municipalities (within the Sedibeng District Municipality); and the Merafong,
+Mogale City and Rand West local municipalities (within the West Rand District Municipality). The
+scores for each of these municipalities are shown for six of the seven QoL surveys, namely 2011,
+2013/14, 2015/16, 2017/18, 2020/21 and 2023/24.
+
+If we consider 40% as a reasonable indicator for satisfaction (considering that people who are
+‘neutral’ make up to 20% of the responses), the first survey recorded satisfaction between 31% and
+38%, with the exception of Midvaal (46%) and Merafong (44%). In the case of the metros, the
+percentages increased over the next three surveys in the late 30s and early 40s. On the other hand,
+the local municipalities began to show decreases in the level of satisfaction with the exception of
+Midvaal as the outlier, showing a substantial increase in the positive direction.
+
+The Gauteng aggregate shows that satisfaction of 26% and 22% for the 2020/21 and 2023/24
+surveys, respectively – the lowest ever recorded. The metros hover between 22% and 24% for
+2023/24, the lowest recorded in each case. Midvaal and Mogale City have higher scores than the
+metros for 2023/24 at 59% and 30%, respectively, for the 2023/24 survey, while Lesedi comes in at
+23%. The rest of the local municipalities reflect very poor levels of satisfaction, with Rand West at
+17%, Merafong at 14% and Emfuleni at a dismal 5%.
+
+With the one exception, all the other municipalities have satisfaction scores of 30% or less, which
+points to a crisis for local government in Gauteng.
+Figure 19: Satisfaction with local government by municipality: 2011–2023/24
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); GCRO QoL V (2017/18); GCRO QoL IV (2015/16);
+              GCRO QoL III (2013/14); GCRO QoL II (2011)
+
+
+
+
+                                                  22
+               GOVERNMENT PERFORMANCE AND SATISFACTION WITH GOVERNMENT
+
+
+Satisfaction with local councillors is shown in Figure 20 for four QoL surveys, for 2015/16, 2017/18,
+2020/21 and 2023/24. Knowledge of their local councillor by respondents has improved over the
+course of the four surveys mentioned. In 2015/16, close to half (47%) of all respondents reported
+that they did not know their local councillor. This improved to 27% by the most recent survey
+conducted in 2023/24.
+
+The proportion of respondents who were neither satisfied nor dissatisfied with their local
+councillor has averaged around the 10% mark. Overall satisfaction (very satisfied and satisfied) has
+never exceeded 25% and it stands at 21% in 2023/24, slightly up since 2020/21. When looking at
+overall dissatisfaction (very dissatisfied and dissatisfied), the moderate levels of dissatisfaction in
+2015/16 (26%) and 2017/18 (34%) gave way to significantly higher proportions of respondents
+dissatisfied, at 42% in 2020/21 and 43% in the current iteration of the survey.
+Figure 20: Satisfaction with local councillors
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); GCRO QoL V (2017/18); GCRO QoL IV (2015/16)
+
+
+
+
+                                                  23
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+    5. CONSEQUENCES OF DISSATISFACTION:
+       POLITICAL ENGAGEMENT AND DISENGAGEMENT
+How have residents of Gauteng responded to perceptions of poor government performance, a
+declining quality of governance and sinking levels of satisfaction with government? In this section,
+we briefly consider evidence of reactions along two broad axes. On the one hand, residents have not
+simply sat passively and stewed in their unhappiness with government. Some have actively engaged
+– seeking out opportunities to bring attention to their concerns through participation in political
+platforms, protesting or raising grievances through other channels. On the other hand, many have
+simply disengaged, regarding politics as a waste of time, and wanting to have as little to do with
+government as possible. In this analysis, we do not go as far as to assess which tendency is
+dominant, but we do note that evidence of disengagement, driven by higher levels of dissatisfaction,
+is by far the more concerning. At risk is the quality of participatory democracy and the future
+legitimacy of government.
+
+5.1 Political engagement
+Tsoriyo et al. (2024) cover participation in social and political life in greater detail in a separate
+Data Brief released simultaneously with this one. Their analysis is not replicated here. They
+observe that participation in organised social activities has remained high but static, with some
+70% of respondents participating in either church or religious groups or events, sports or social
+clubs, stokvels and burial societies, trade unions, and so on.
+
+However, there has been a noticeable increase in political participation. In QoL IV (2015/16), 45%
+of respondents said they had participated in one or other kind of participatory governance structure
+such as ‘ward meetings, street committee or resident’s association meetings, community
+development forum meetings, integrated development planning meetings, mayoral imbizo
+meetings and school governing body meetings’. In QoL 6 (2020/21), this rose to 51%,
+notwithstanding COVID-19 lockdowns that would have limited the opportunity for gatherings. And
+in QoL 7 (2023/24), this jumped to 57%. The most notable increases were seen in participation in
+community policing forums (11% in 2020/21 to 18% in 2023/24); ward meetings (30% to 39%); and
+street committee or residents association meetings (33% to 43%).
+
+One of the key ways in which South African residents raise their concerns around service delivery
+or a lack of development is through engagement in community protests. Since QoL III (2013/14),
+we have asked respondents whether they have personally participated in some or other form of
+community protest – including marches, rallies or pickets – in the previous 12 months. Figure 21
+suggests that, notwithstanding a small increase between 2013/14 and 2017/18, the proportion of
+respondents who said they have protested has remained relatively constant and for this survey
+stood at 7.4% compared to 8.3% in QoL 6 (2020/21).
+
+Intriguingly, however, an increasing proportion of respondents indicate that there has been a
+protest in their community in the previous year, even if they did not personally participate. Since
+there is no way that QoL survey sampling could have pre-selected respondents less prone to engage
+in protest activity, this is most likely explained by the fact that respondents remain somewhat
+reticent to reveal their own involvement, and that actual protest activity (or at the least an
+awareness of protest activity) is growing. In QoL 7 (2023/24), 35% say that there had been a protest
+in their neighbourhood or community in the previous 12 months. The most frequently cited reasons
+for these protests, as in QoL 6 (2020/21), are grievances around electricity, other basic services and
+housing.
+
+
+                                                    24
+               GOVERNMENT PERFORMANCE AND SATISFACTION WITH GOVERNMENT
+
+
+Of course, many residents do not join in on political protest activities on the streets of their
+communities, but do feel comfortable raising their grievances and concerns through other
+channels. Figure 22 shows responses to a set of questions asked for the first time in QoL 7
+(2023/24), indicating that roughly 10% of respondents either complained to their councillor, wrote
+letters of complaint, signed a petition, or joined a social media campaign or group in resistance to
+something.
+Figure 21: Percentage of respondents reporting protest activity
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); GCRO QoL V (2017/18); GCRO QoL IV (2015/16);
+              GCRO QoL III (2013/14)
+
+
+
+
+Figure 22: Other forms of raising service delivery or political concerns
+
+Data sources: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                     25
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+5.2 Political disengagement
+While the analysis above suggests healthy engagement in forums and processes through which
+residents can claim political ‘voice’, there is also evidence in the data that many residents are
+disengaging politically. Furthermore, higher levels of dissatisfaction correlated with a greater
+propensity to disengage.
+
+Figure 23 shows responses to a question on whether respondents were happy with the
+communication from their local municipality. In overall terms, 24% say they are happy and 68% say
+they think communication from their municipality needs to improve. However, a third response
+option was offered – which has historically been one of the 33 variables making up the Quality of
+Life Index (Naidoo, et al., 2024) – namely, ‘I don’t care, I don’t want to hear from the municipality’.
+A small, but nonetheless significant 8% chose this option, rising to 14% in some municipalities such
+as Emfuleni and Lesedi.
+Figure 23: Respondents’ happiness with communications from their municipality
+
+Data sources: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                  26
+               GOVERNMENT PERFORMANCE AND SATISFACTION WITH GOVERNMENT
+
+
+This analysis is taken a step further in Figure 24, which contrasts the percentage of respondents
+choosing each of the three response options by whether they were either satisfied or alternatively
+dissatisfied with their municipality. Of those who are satisfied with their municipality, 54% are
+happy with the communication they receive and only 4% say ‘I don’t care, I don’t want to hear from
+the municipality’. Of those dissatisfied with their municipality, the proportion who are happy with
+communications drops to 12% and the percentage who are disengaged doubles to 9%.
+Figure 24: Not interested in hearing from municipality by whether the respondent is satisfied or
+          dissatisfied with local government
+
+Data sources: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                   27
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+An overall indicator of disengagement has historically been afforded by asking respondents
+whether they agree or disagree with the statement, ‘Politics is a waste of time’. The question has
+been asked in every iteration of the QoL survey except, unfortunately, QoL 6 (2020/21). Figure 25
+shows a clear trend across the survey years. In 2009, a healthy 69% disagreed or strongly disagreed
+with the proposition, and only 18% thought politics was a waste of time. Fifteen years later, the
+proportion of those who disagree has halved to 31%, and the percentage who believe that politics is a
+waste of time has tripled to 54%.
+Figure 25: Percentage of respondents who think politics is a waste of time
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL V (2017/18); GCRO QoL IV (2015/16); GCRO QoL III
+              (2013/14); GCRO QoL II (2011); GCRO QoL I (2009)
+
+
+
+
+                                                   28
+               GOVERNMENT PERFORMANCE AND SATISFACTION WITH GOVERNMENT
+
+
+Figure 26 then disaggregates the QoL 7 (2023/24) results by whether respondents are satisfied or
+dissatisfied with provincial government. Of those who are satisfied with provincial government,
+39% think politics is a waste of time (compared to the average of 54%). However, amongst those
+who are dissatisfied with provincial government, the percentage who are disengaged is noticeably
+higher than the average at 63%.
+Figure 26: Percentage of respondents who think politics is a waste of time by whether they are satisfied
+or dissatisfied with provincial government
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+Finally, every QoL survey asks respondents whether they voted in the last national/provincial or
+local election, or intend to vote in the next one, depending on which election date is closer to the
+start of fieldwork. Comparison across time is inadvisable, simply because the question may
+variously reflect respondents’ recall of whether they participated or their intention to participate
+(which may or may not translate into an actual vote on election day).
+
+
+
+
+                                                   29
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+However, indicatively, Figure 27 compares responses on questions in QoL 6 (2020/21) on whether
+respondents voted in the 2019 elections with whether they intend to vote in the 2024 elections. An
+equivalent proportion (65%) said they had voted or intended to vote. In QoL 6 (2020/21), 27% of
+respondents said they did not vote because they were not registered, and 5% said they did not vote
+because they did not think their vote would make a difference, they did not care or they did not like
+broken promises. In QoL 7 (2023/24), because fieldwork started long before voter registration for
+the 2024 elections had closed, we allowed for the fact that many respondents may yet register to
+vote, and this may be one reason that the split between those who are not registered and those who
+do not care to vote is so different. In overall terms, almost a third (28%) of QoL 7 respondents who
+were eligible voters (i.e. excluding the 10% who cannot vote) said they would not vote or were
+unsure of voting in the 2024 elections. Only a fraction of these gave as the reason that they did not
+know who to vote for. The vast majority cited reasons that indicated that they believed they had no
+power to change things, saying that their vote would not make a difference, or that they did not like
+politics and broken promises.
+Figure 27: Voted in the 2019 elections and intention to vote in the 2024 elections
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21)
+
+
+
+
+                                                    30
+               GOVERNMENT PERFORMANCE AND SATISFACTION WITH GOVERNMENT
+
+
+Figure 28 breaks down the intention to vote in the 2024 elections by whether respondents are
+satisfied or dissatisfied with national government. For the purposes of this analysis, we exclude
+those who say they cannot vote because they are not a citizen, do not have an ID or are not
+registered voters where they now live. The results are stark. Of those who are satisfied with
+national government, 84% said they intended to vote in the May 2024 elections. Only 12% indicated
+that they had no interest in voting. By contrast, of those who are dissatisfied with national
+government, 69% said they would vote, and a far higher proportion, 27%, said they would not vote
+because they felt their vote would make no difference, they did not care, or they did not like politics
+or broken promises.
+Figure 28: Intention to vote in the 2024 elections by whether respondents are satisfied or dissatisfied
+          with national government
+
+Data sources: GCRO QoL 7 (2023/24)
+
+
+
+
+In conclusion, it is clear that perceptions of government performance, perceptions of the quality of
+governance and satisfaction with government are at the lowest ebb since the QoL survey was
+initiated in 2009. The COVID-19 pandemic certainly had a dramatic impact on residents’
+impressions of whether government was doing its job properly and taking care of their needs. The
+last three years have unfortunately not seen an improvement, with what can only be described as a
+deepening spiral of dissatisfaction and political disengagement. It is telling that of all the
+dimensions in the QoL Index, government satisfaction has seen the largest decline. The dimensions
+score has plunged from 51 out of 100 in 2017/18 to 44 in 2020/21 and down to 33 in 2023/24.
+Government satisfaction now stands with the lowest score of any of the seven QoL Index
+dimensions, and is the most important factor in the overall drop in the aggregate QoL Index score
+(Naidoo et al., 2024).
+
+
+
+
+                                                    31
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+References
+Bank, L., Xego, Z. and Bank, R. (2024). ‘Opening the gate: Rural hunger and the limits of absentee
+  welfarism in South Africa’. African Arguments.
+  https://africanarguments.org/2024/07/opening-the-gate-rural-hunger-and-the-limits-of-
+  absentee-welfarism-in-south-africa/
+
+Culwick, C. (2018). Quality of Life IV survey (2015/16): City benchmarking report. GCRO
+  Occasional Paper No. 12. Johannesburg: Gauteng City Region Observatory.
+  https://doi.org/10.36634/LRNL6962
+
+Culwick Fatti, C. and Khanyile, S. (2023). ‘South Africa’s power crisis: Going off the grid works for
+  the wealthy – but could deepen injustice for the poor’. The Conversation Africa, 24 February
+  2023. https://theconversation.com/south-africas-power-crisis-going-off-the-grid-works-for-
+  the-wealthy-but-could-deepen-injustice-for-the-poor-200288
+
+de Kadt, J., Hamann, C., Mkhize, S.P. and Parker, A. (Eds.) (2021). Quality of Life Survey 6
+   (2020/21): Overview report. Johannesburg: Gauteng City-Region Observatory.
+   https://doi.org/10.36634/2021.db.1
+
+GCRO (Gauteng City-Region Observatory). (2009). Quality of Life Survey (2009) [Dataset]. Round
+  1. Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/q7gr-mh62
+
+GCRO (Gauteng City-Region Observatory). (2010). GCRO 2009 QoL Survey: Government
+  satisfaction. Johannesburg: Gauteng City-Region Observatory.
+  https://d3iy114y1zl2zq.cloudfront.net/media/documents/GCRO_2009_QoL_survey_Governme
+  nt_satisfaction_final.pdf.
+
+GCRO (Gauteng City-Region Observatory). (2011). Quality of Life Survey II (2011) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/fskh-s266
+
+GCRO (Gauteng City-Region Observatory). (2013). QoL III survey 2013: launch slides 14 August
+  2014. Johannesburg: Gauteng City Region Observatory.
+  https://d3iy114y1zl2zq.cloudfront.net/media/documents/QoL_III_2013_launch_slides_14_Aug
+  ust_2014_v2.pdf
+
+GCRO (Gauteng City-Region Observatory). (2014). Quality of Life Survey III (2013/14) [dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/gn3g-vc93
+
+GCRO (Gauteng City-Region Observatory). (2016). Quality of Life Survey IV (2015/16) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+
+https://doi.org/10.25828/w490-a496
+
+GCRO (Gauteng City-Region Observatory). (2019). Quality of Life Survey V (2017/18) [Dataset].
+  Version 1.1. Johannesburg and Cape Town: G CRO & DataFirst.
+  https://doi.org/10.25828/8yf7-9261
+
+GCRO (Gauteng City-Region Observatory). (2021). Quality of Life Survey 6 (2020/21) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/wemz-vf31
+
+
+                                                  32
+              GOVERNMENT PERFORMANCE AND SATISFACTION WITH GOVERNMENT
+
+
+GCRO (Gauteng City-Region Observatory). (2024). Quality of Life Survey 7 (2023/24) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://www.datafirst.uct.ac.za/dataportal/index.php/collections/GCRO
+
+Götz, G., Ballard, R., Hassen, E.K., Hamann, C., Mahamuza, P., Maree, G., Miles-Timotheus, S.,
+  Modiba, M., Murahwa, B., Mushongera, D., Naidoo, L., Naidoo, Y. and Ndagurwa, P. (2023).
+  Statistical surprises: Key results from Census 2022 for Gauteng. GCRO Rapid Research Paper.
+  Johannesburg: Gauteng City-Region Observatory. https://doi.org/10.36634/PTPX7414
+
+Haffajee, F. (2023). ‘Water crisis – Johannesburg is the next Eskom if we don’t act now’. Daily
+  Maverick, 27 September. https://www.dailymaverick.co.za/article/2023-09-27-water-crisis-
+  joburg-is-the-next-eskom/
+
+Hamann, C. (2024). Basic services: Findings from the GCRO’s Quality of Life Survey 7 (2023/24).
+  GCRO Data Brief No. 14, Johannesburg: Gauteng City-Region Observatory.
+  https://doi.org/10.36634/MIJQ3605
+
+IEC (Electoral Commission of South Africa). (2024). Results dashboard: 2024 national and
+  provincial elections [Web page]. https://results.elections.org.za/dashboards/npe/
+
+Maeko, T (2024). ‘News Analysis: Water crisis is now an election issue’. Business Day, 24 March.
+  https://www.businesslive.co.za/bd/national/2024-03-18-news-analysis-water-crisis-is-now-
+  an-election-issue/
+
+Maree, G., Culwick Fatti, C., Götz, G., Hamann, C. and Parker, A. (2021). Effects of the COVID-19
+  pandemic on the Gauteng City-Region: Findings from the GCRO’s Quality of Life Survey 6
+  (2020/21). GCRO Data Brief No. 11. Johannesburg: Gauteng City-Region Observatory.
+  https://doi.org/10.36634/2021.db.2
+
+MISTRA (Mapungubwe Institute for Strategic Reflection). (2020). Understanding South Africa’s
+  trajectory: A comparative analysis of post-colonial societies. Johannesburg: MISTRA.
+
+Modiba, M., Hassen, E-K, Labuschagne, H., Masinga, K., Radebe, M., Tlai, M., Erasmus, L.,
+  Nemavunde, M., Fani, N., Masango, B. and Machika, C. (2024). Inclusive economies: Findings
+  from the GCRO’s Quality of Life Survey 7 (2023/24). GCRO Data Brief No. 20. Johannesburg:
+  Gauteng City-Region Observatory. https://doi.org/10.36634/BNCK6336
+
+Mushongera, D., Gotz, G., Khanyile, S., Mkhize, T. and Mosiane, N. (2021). ‘Government
+  performance and satisfaction with government’. In J. de Kadt, C. Hamann, S.P. Mkhize and A.
+  Parker (Eds.), Quality of Life Survey 6 (2020/21): Overview Report. Johannesburg: Gauteng City-
+  Region Observatory. https://doi.org/10.36634/2021.db.1
+
+Mushongera, D., Ndagurwa, P., Miles-Timotheus, S. and Hamann, C. (2024). Poverty and inequality:
+  Findings from the GCRO’s Quality of Life Survey 7 (2023/24). GCRO Data Brief No. 13.
+  Johannesburg: Gauteng City-Region Observatory. https://doi.org/10.36634/HBXF9126
+
+Naidoo, Y., Mahamuza, P. and Naidoo, L. (2024). Quality of life and well-being: Findings from the
+  GCRO’s Quality of Life Survey 7 (2023/24). GCRO Data Brief No. 25. Johannesburg: Gauteng
+  City-Region Observatory. https://doi.org/10.36634/PJCA9220
+
+Tsoriyo, W., Mosiane, N., Mkhize, S.P. and Khanyile, S. (2024). Community and social attitudes:
+  Findings from the GCRO’s Quality of Life Survey 7 (2023/24). GCRO Data Brief No. 19.
+  Johannesburg: Gauteng City-Region Observatory. https://doi.org/10.36634/JNDF6293
+
+
+                                                 33
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+About the authors
+Graeme Götz | https://orcid.org/0000-0001-7728-5807
+
+Graeme Götz is Director of Research at the GCRO, where he works with a team of researchers to
+define and drive the institution’s research agenda. Graeme’s academic work focuses on city
+development and urban renewal, urban economic development, local government, government
+strategy, intergovernmental relations and state theory.
+
+Rashid Seedat
+
+Rashid Seedat is the Executive Director of the GCRO. Rashid joined the GCRO in June 2021 from
+the Gauteng Office of the Premier (OoP), where he had worked since 2011 as the Head of the
+Gauteng Planning Division. Rashid has a long standing intellectual interest in the history of
+minority communities’ struggles against apartheid; in the social and spatial dimensions of minority
+communities’ displacement by the Group Areas Act, and the dynamics of their gradual return to the
+suburbs in the democratic era; as well as the position of sub-national government in systems of
+intergovernmental relations. He made contributions to the Integrated Urban Development
+Framework (IUDF) and also engaged in the development of Chapter 8 of the National Development
+Plan (NDP) on the national space economy.
+
+
+
+
+                                                34
+GAUTENG CITY-REGION OBSERVATORY
+
+
+                 6th Floor University Corner
+  11 Jorissen St (Cnr Jorissen and Jan Smuts)
+                               Braamfontein
+                              Johannesburg
+                      Gauteng, South Africa
+
+
+                         tel +27 11 717 7280
+                      email info@gcro.ac.za
+                             www.gcro.ac.za
+

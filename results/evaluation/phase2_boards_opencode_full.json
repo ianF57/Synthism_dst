@@ -1,0 +1,536 @@
+{
+  "status": "MODEL RESULT",
+  "provider": "configured",
+  "shape": {
+    "personas": 21,
+    "rounds": 4,
+    "seed": 20261112
+  },
+  "run_id": "eval_boards_ecdb6eea",
+  "social": {
+    "boards": {
+      "boards": {
+        "facebook": {
+          "turns": 8,
+          "agents": 3,
+          "posts": 3,
+          "comments": 5,
+          "shares": 0,
+          "likes": 0,
+          "dislikes": 0,
+          "ignores": 0,
+          "other_actions": 0,
+          "engagement_total": 5,
+          "engagement_gini": 0.575,
+          "engagement_max": 2,
+          "engagement_top_share": 0.4,
+          "max_depth": 2,
+          "mean_depth": 0.75,
+          "stance_n": 8,
+          "stance_mean": 1.0,
+          "stance_sd": 0.0,
+          "stance_entropy": -0.0,
+          "stance_effective_categories": 1.0,
+          "polarization": 0.0,
+          "first_round_mean_stance": 1.0,
+          "last_round_mean_stance": 1.0,
+          "stance_delta": 0.0
+        },
+        "instagram": {
+          "turns": 7,
+          "agents": 2,
+          "posts": 3,
+          "comments": 3,
+          "shares": 0,
+          "likes": 0,
+          "dislikes": 0,
+          "ignores": 1,
+          "other_actions": 0,
+          "engagement_total": 3,
+          "engagement_gini": 0.5714285714285714,
+          "engagement_max": 1,
+          "engagement_top_share": 0.3333333333333333,
+          "max_depth": 1,
+          "mean_depth": 0.42857142857142855,
+          "stance_n": 7,
+          "stance_mean": 1.5714285714285714,
+          "stance_sd": 0.5345224838248488,
+          "stance_entropy": 0.9852281360342516,
+          "stance_effective_categories": 1.9796263300525185,
+          "polarization": 0.0,
+          "first_round_mean_stance": 1.5,
+          "last_round_mean_stance": 2.0,
+          "stance_delta": 0.5
+        },
+        "linkedin": {
+          "turns": 7,
+          "agents": 3,
+          "posts": 5,
+          "comments": 2,
+          "shares": 0,
+          "likes": 0,
+          "dislikes": 0,
+          "ignores": 0,
+          "other_actions": 0,
+          "engagement_total": 2,
+          "engagement_gini": 0.8571428571428572,
+          "engagement_max": 2,
+          "engagement_top_share": 1.0,
+          "max_depth": 1,
+          "mean_depth": 0.2857142857142857,
+          "stance_n": 7,
+          "stance_mean": 0.2857142857142857,
+          "stance_sd": 0.7559289460184544,
+          "stance_entropy": 1.4488156357251847,
+          "stance_effective_categories": 2.729838563103603,
+          "polarization": 15.285714285714285,
+          "first_round_mean_stance": 0.5,
+          "last_round_mean_stance": 0.5,
+          "stance_delta": 0.0
+        },
+        "reddit": {
+          "turns": 9,
+          "agents": 5,
+          "posts": 4,
+          "comments": 5,
+          "shares": 0,
+          "likes": 0,
+          "dislikes": 0,
+          "ignores": 0,
+          "other_actions": 0,
+          "engagement_total": 5,
+          "engagement_gini": 0.6222222222222222,
+          "engagement_max": 2,
+          "engagement_top_share": 0.4,
+          "max_depth": 2,
+          "mean_depth": 0.6666666666666666,
+          "stance_n": 9,
+          "stance_mean": 0.5555555555555556,
+          "stance_sd": 1.3333333333333333,
+          "stance_entropy": 1.8910611120726526,
+          "stance_effective_categories": 3.7090792977553666,
+          "polarization": 51.58333333333333,
+          "first_round_mean_stance": 0.5,
+          "last_round_mean_stance": 0.75,
+          "stance_delta": 0.25
+        },
+        "tiktok": {
+          "turns": 28,
+          "agents": 10,
+          "posts": 16,
+          "comments": 12,
+          "shares": 0,
+          "likes": 0,
+          "dislikes": 0,
+          "ignores": 0,
+          "other_actions": 0,
+          "engagement_total": 12,
+          "engagement_gini": 0.7440476190476188,
+          "engagement_max": 3,
+          "engagement_top_share": 0.25,
+          "max_depth": 2,
+          "mean_depth": 0.5357142857142857,
+          "stance_n": 28,
+          "stance_mean": 0.32142857142857145,
+          "stance_sd": 1.0559731838826993,
+          "stance_entropy": 1.456546354807554,
+          "stance_effective_categories": 2.7445057365102605,
+          "polarization": 49.60317460317461,
+          "first_round_mean_stance": 0.0,
+          "last_round_mean_stance": 0.5714285714285714,
+          "stance_delta": 0.5714285714285714
+        },
+        "x": {
+          "turns": 17,
+          "agents": 7,
+          "posts": 6,
+          "comments": 9,
+          "shares": 2,
+          "likes": 0,
+          "dislikes": 0,
+          "ignores": 0,
+          "other_actions": 0,
+          "engagement_total": 11,
+          "engagement_gini": 0.7593582887700534,
+          "engagement_max": 4,
+          "engagement_top_share": 0.36363636363636365,
+          "max_depth": 2,
+          "mean_depth": 0.8823529411764706,
+          "stance_n": 17,
+          "stance_mean": 0.058823529411764705,
+          "stance_sd": 1.3449251017851382,
+          "stance_entropy": 1.383099991189334,
+          "stance_effective_categories": 2.608282240671697,
+          "polarization": 63.30882352941177,
+          "first_round_mean_stance": 0.0,
+          "last_round_mean_stance": -0.25,
+          "stance_delta": -0.25
+        },
+        "youtube": {
+          "turns": 8,
+          "agents": 3,
+          "posts": 3,
+          "comments": 5,
+          "shares": 0,
+          "likes": 0,
+          "dislikes": 0,
+          "ignores": 0,
+          "other_actions": 0,
+          "engagement_total": 5,
+          "engagement_gini": 0.675,
+          "engagement_max": 2,
+          "engagement_top_share": 0.4,
+          "max_depth": 2,
+          "mean_depth": 0.75,
+          "stance_n": 8,
+          "stance_mean": 0.625,
+          "stance_sd": 0.5175491695067657,
+          "stance_entropy": 0.9544340029249649,
+          "stance_effective_categories": 1.9378192408783845,
+          "polarization": 0.0,
+          "first_round_mean_stance": 0.6666666666666666,
+          "last_round_mean_stance": 0.5,
+          "stance_delta": -0.16666666666666663
+        }
+      },
+      "turns": 84,
+      "caveat": "These are counts and distributions over a synthetic trace. They are not a measurement of a real platform, and a resemblance to one is not evidence that the simulation reproduces it."
+    },
+    "engagement": {
+      "turns": 84,
+      "total_engagement": 43,
+      "gini": 0.7256367663344407,
+      "top_1_share": 0.09302325581395349,
+      "caveat": "These are counts and distributions over a synthetic trace. They are not a measurement of a real platform, and a resemblance to one is not evidence that the simulation reproduces it."
+    },
+    "cascades": {
+      "turns": 84,
+      "reactions": 43,
+      "reaction_share": 0.5119047619047619,
+      "max_depth": 2,
+      "mean_depth": 0.6309523809523809,
+      "depth_entropy": 1.4148035515441018,
+      "max_thread_size": 8,
+      "mean_thread_size": 0.6547619047619048,
+      "caveat": "These are counts and distributions over a synthetic trace. They are not a measurement of a real platform, and a resemblance to one is not evidence that the simulation reproduces it."
+    },
+    "stance_diversity": {
+      "n": 84,
+      "counts": {
+        "-1": 24,
+        "0": 8,
+        "1": 39,
+        "2": 13
+      },
+      "entropy_bits": 1.7699900074362647,
+      "effective_categories": 3.4105159446741573,
+      "polarization": 40.812392426850266,
+      "sd": 1.0697826332422347,
+      "caveat": "These are counts and distributions over a synthetic trace. They are not a measurement of a real platform, and a resemblance to one is not evidence that the simulation reproduces it."
+    },
+    "herding": {
+      "n": 63,
+      "slope": 0.701849654154878,
+      "intercept": 0.1799446379274206,
+      "r2": 0.08116818787947477,
+      "caveat": "These are counts and distributions over a synthetic trace. They are not a measurement of a real platform, and a resemblance to one is not evidence that the simulation reproduces it."
+    },
+    "board_separation": {
+      "boards": 7,
+      "stance": {
+        "between_mean_tv": 0.5218420701613978,
+        "within_mean_tv": 0.29489795918367345,
+        "separation_ratio": 1.7695682655992038
+      },
+      "action": {
+        "between_mean_tv": 0.1840736294517807
+      },
+      "separation_ratio": 1.7695682655992038,
+      "reason": null,
+      "caveat": "These are counts and distributions over a synthetic trace. They are not a measurement of a real platform, and a resemblance to one is not evidence that the simulation reproduces it."
+    },
+    "caveat": "These are counts and distributions over a synthetic trace. They are not a measurement of a real platform, and a resemblance to one is not evidence that the simulation reproduces it."
+  },
+  "evaluation": {
+    "run_id": "eval_boards_ecdb6eea",
+    "study_id": null,
+    "generated_at": "2026-11-12T06:18:25.805950Z",
+    "synthetic_not_validated": true,
+    "sections": [
+      {
+        "name": "context",
+        "metrics": [
+          {
+            "metric": "context.turns",
+            "value": 84.0,
+            "n": 84,
+            "ci_low": null,
+            "ci_high": null,
+            "source": "deterministic",
+            "detail": {},
+            "caveat": null
+          },
+          {
+            "metric": "context.source_coverage",
+            "value": 1.0,
+            "n": 84,
+            "ci_low": null,
+            "ci_high": null,
+            "source": "deterministic",
+            "detail": {
+              "turns_with_sources": 84
+            },
+            "caveat": "A source in the prompt is not proof that the turn used it."
+          },
+          {
+            "metric": "context.prompt_diversity",
+            "value": 1.0,
+            "n": 84,
+            "ci_low": null,
+            "ci_high": null,
+            "source": "deterministic",
+            "detail": {
+              "distinct_prompts": 84,
+              "duplicate_prompts": 0
+            },
+            "caveat": "Low diversity can be legitimate (a small panel) or a sign of prompt collapse."
+          },
+          {
+            "metric": "context.tokens_mean",
+            "value": 791.4761904761905,
+            "n": 84,
+            "ci_low": null,
+            "ci_high": null,
+            "source": "deterministic",
+            "detail": {
+              "min": 369,
+              "max": 1307
+            },
+            "caveat": "Estimated as len(prompt)//4, not the provider's measured count."
+          },
+          {
+            "metric": "context.manifest_complete",
+            "value": 1.0,
+            "n": 84,
+            "ci_low": null,
+            "ci_high": null,
+            "source": "deterministic",
+            "detail": {
+              "turns": 84,
+              "turns_with_sources": 84,
+              "turns_with_spans": 84,
+              "turns_with_prompt_hash": 84,
+              "source_coverage": 1.0,
+              "malformed_hashes": 0,
+              "malformed_offsets": 0,
+              "orphan_spans": 0,
+              "complete": true
+            },
+            "caveat": "Structural check only; it does not verify a hash without the source text."
+          }
+        ],
+        "notes": []
+      },
+      {
+        "name": "social",
+        "metrics": [
+          {
+            "metric": "social.boards",
+            "value": 7.0,
+            "n": 7,
+            "ci_low": null,
+            "ci_high": null,
+            "source": "deterministic",
+            "detail": {},
+            "caveat": null
+          },
+          {
+            "metric": "social.turns_on_boards",
+            "value": 84.0,
+            "n": 84,
+            "ci_low": null,
+            "ci_high": null,
+            "source": "deterministic",
+            "detail": {},
+            "caveat": null
+          },
+          {
+            "metric": "social.engagement_gini",
+            "value": 0.7256367663344407,
+            "n": 84,
+            "ci_low": null,
+            "ci_high": null,
+            "source": "deterministic",
+            "detail": {
+              "turns": 84,
+              "total_engagement": 43,
+              "gini": 0.7256367663344407,
+              "top_1_share": 0.09302325581395349,
+              "caveat": "These are counts and distributions over a synthetic trace. They are not a measurement of a real platform, and a resemblance to one is not evidence that the simulation reproduces it."
+            },
+            "caveat": "These are counts and distributions over a synthetic trace. They are not a measurement of a real platform, and a resemblance to one is not evidence that the simulation reproduces it."
+          },
+          {
+            "metric": "social.max_depth",
+            "value": 2.0,
+            "n": 84,
+            "ci_low": null,
+            "ci_high": null,
+            "source": "deterministic",
+            "detail": {
+              "turns": 84,
+              "reactions": 43,
+              "reaction_share": 0.5119047619047619,
+              "max_depth": 2,
+              "mean_depth": 0.6309523809523809,
+              "depth_entropy": 1.4148035515441018,
+              "max_thread_size": 8,
+              "mean_thread_size": 0.6547619047619048,
+              "caveat": "These are counts and distributions over a synthetic trace. They are not a measurement of a real platform, and a resemblance to one is not evidence that the simulation reproduces it."
+            },
+            "caveat": "These are counts and distributions over a synthetic trace. They are not a measurement of a real platform, and a resemblance to one is not evidence that the simulation reproduces it."
+          },
+          {
+            "metric": "social.reaction_share",
+            "value": 0.5119047619047619,
+            "n": 84,
+            "ci_low": null,
+            "ci_high": null,
+            "source": "deterministic",
+            "detail": {},
+            "caveat": "These are counts and distributions over a synthetic trace. They are not a measurement of a real platform, and a resemblance to one is not evidence that the simulation reproduces it."
+          },
+          {
+            "metric": "social.stance_entropy",
+            "value": 1.7699900074362647,
+            "n": 84,
+            "ci_low": null,
+            "ci_high": null,
+            "source": "deterministic",
+            "detail": {
+              "n": 84,
+              "counts": {
+                "-1": 24,
+                "0": 8,
+                "1": 39,
+                "2": 13
+              },
+              "entropy_bits": 1.7699900074362647,
+              "effective_categories": 3.4105159446741573,
+              "polarization": 40.812392426850266,
+              "sd": 1.0697826332422347,
+              "caveat": "These are counts and distributions over a synthetic trace. They are not a measurement of a real platform, and a resemblance to one is not evidence that the simulation reproduces it."
+            },
+            "caveat": "These are counts and distributions over a synthetic trace. They are not a measurement of a real platform, and a resemblance to one is not evidence that the simulation reproduces it."
+          },
+          {
+            "metric": "social.polarization",
+            "value": 40.812392426850266,
+            "n": 84,
+            "ci_low": null,
+            "ci_high": null,
+            "source": "deterministic",
+            "detail": {
+              "n": 84,
+              "counts": {
+                "-1": 24,
+                "0": 8,
+                "1": 39,
+                "2": 13
+              },
+              "entropy_bits": 1.7699900074362647,
+              "effective_categories": 3.4105159446741573,
+              "polarization": 40.812392426850266,
+              "sd": 1.0697826332422347,
+              "caveat": "These are counts and distributions over a synthetic trace. They are not a measurement of a real platform, and a resemblance to one is not evidence that the simulation reproduces it."
+            },
+            "caveat": "These are counts and distributions over a synthetic trace. They are not a measurement of a real platform, and a resemblance to one is not evidence that the simulation reproduces it."
+          },
+          {
+            "metric": "social.herding_slope",
+            "value": 0.701849654154878,
+            "n": 63,
+            "ci_low": null,
+            "ci_high": null,
+            "source": "deterministic",
+            "detail": {
+              "n": 63,
+              "slope": 0.701849654154878,
+              "intercept": 0.1799446379274206,
+              "r2": 0.08116818787947477,
+              "caveat": "These are counts and distributions over a synthetic trace. They are not a measurement of a real platform, and a resemblance to one is not evidence that the simulation reproduces it."
+            },
+            "caveat": "An association in the trace, not a causal effect. The mood and the turn share the same routing rule."
+          },
+          {
+            "metric": "social.board_separation_ratio",
+            "value": 1.7695682655992038,
+            "n": 7,
+            "ci_low": null,
+            "ci_high": null,
+            "source": "deterministic",
+            "detail": {
+              "boards": 7,
+              "stance": {
+                "between_mean_tv": 0.5218420701613978,
+                "within_mean_tv": 0.29489795918367345,
+                "separation_ratio": 1.7695682655992038
+              },
+              "action": {
+                "between_mean_tv": 0.1840736294517807
+              },
+              "separation_ratio": 1.7695682655992038,
+              "reason": null,
+              "caveat": "These are counts and distributions over a synthetic trace. They are not a measurement of a real platform, and a resemblance to one is not evidence that the simulation reproduces it."
+            },
+            "caveat": "Between-board distance divided by within-board split-half distance. Near or below 1 means the boards are not distinguishable beyond their own noise."
+          }
+        ],
+        "notes": []
+      },
+      {
+        "name": "reliability",
+        "metrics": [
+          {
+            "metric": "reliability.distinct_prompt_hashes",
+            "value": 84.0,
+            "n": 84,
+            "ci_low": null,
+            "ci_high": null,
+            "source": "deterministic",
+            "detail": {},
+            "caveat": "One run cannot measure test-retest reliability by itself."
+          }
+        ],
+        "notes": []
+      },
+      {
+        "name": "fidelity",
+        "metrics": [],
+        "notes": []
+      }
+    ],
+    "caveats": [
+      "This is a descriptive evaluation of synthetic output, not a validation of the product.",
+      "No metric here establishes that the output represents a real population or predicts an outcome."
+    ],
+    "provenance": {
+      "engine": {
+        "name": "reference",
+        "commit": "evaluation-phase2",
+        "version": "reference-1"
+      },
+      "seed": 20261112,
+      "personas": 21,
+      "rounds": 4,
+      "grounding": {
+        "available": false,
+        "claims": 0
+      }
+    }
+  },
+  "caveat": "A stub validates the metrics. A configured provider produces a model result, which remains descriptive and is not a platform measurement.",
+  "provider_name": "opencode",
+  "model": "glm-5.3-flash",
+  "synthetic_not_validated": true
+}

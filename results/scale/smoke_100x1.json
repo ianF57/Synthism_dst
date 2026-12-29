@@ -1,0 +1,53 @@
+{
+  "personas": 100,
+  "rounds": 1,
+  "turns_expected": 100,
+  "provider": "stub-inprocess",
+  "run_id": "run_08715ed8f3b8420f9e25",
+  "status": "succeeded",
+  "error": null,
+  "wall_s": 2.69,
+  "turns_measured": 100,
+  "turns_per_second": 37.18,
+  "ms_per_turn": 26.899,
+  "peak_rss_mb": 95.1,
+  "final_rss_mb": 95.4,
+  "tokens": {
+    "prompt_tokens": 12534,
+    "completion_tokens": 2126,
+    "total_tokens": 14660,
+    "llm_calls": 101,
+    "cost_usd": null,
+    "latency_ms": 0.0
+  },
+  "run_turns_rows": 100,
+  "token_ledger_rows": 101,
+  "run_turns_bytes": 114688,
+  "token_ledger_bytes": 114688,
+  "traces_bytes": 49152,
+  "reports_bytes": 49152,
+  "runs_bytes": 114688,
+  "trace_json_bytes": 7667,
+  "database_bytes": 9516723,
+  "mem_available_at_start_mb": 0.0,
+  "samples": [
+    {
+      "t_s": 0.001,
+      "rss_mb": 90.0,
+      "available_mb": 3528.9,
+      "seq": 0
+    },
+    {
+      "t_s": 1.011,
+      "rss_mb": 90.8,
+      "available_mb": 3522.8,
+      "seq": 46
+    },
+    {
+      "t_s": 2.03,
+      "rss_mb": 91.0,
+      "available_mb": 3516.9,
+      "seq": 93
+    }
+  ]
+}

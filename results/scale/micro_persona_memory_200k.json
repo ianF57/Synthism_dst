@@ -1,0 +1,9 @@
+{
+  "name": "persona-memory",
+  "count": 200000,
+  "build_s": 7.983,
+  "rss_before_mb": 33.3,
+  "rss_after_mb": 391.9,
+  "bytes_per_persona": 1880.1,
+  "personas_built": 200000
+}

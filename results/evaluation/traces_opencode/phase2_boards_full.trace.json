@@ -1,0 +1,4409 @@
+{
+  "run_id": "eval_boards_ecdb6eea",
+  "engine": {
+    "name": "reference",
+    "commit": "evaluation-phase2",
+    "version": "reference-1"
+  },
+  "seed": 20261112,
+  "persona_count": 21,
+  "rounds": [
+    {
+      "index": 0,
+      "turns": [
+        {
+          "round": 0,
+          "turn": 0,
+          "agent_id": "5d8d8c2a4e3e8d5d",
+          "persona_id": "5d8d8c2a4e3e8d5d",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "$12 a month for coffee I didn't pick myself?? my cousin swears the free grinder alone pays for it but I've been burned by \"free\" stuff before\u2026 someone tell me if it's actually worth it",
+          "references": [],
+          "platform": "tiktok",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": -1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 401,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 57,
+            "total_tokens": 458,
+            "latency_ms": 1584.064,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "f5c0f7b78c59d9fb51a1381147a215b36d90e190756568fd67cbe56783772d63",
+          "context_tokens": 398,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 1,
+          "agent_id": "9ece0b18aff8e4d3",
+          "persona_id": "9ece0b18aff8e4d3",
+          "segment": "brand_loyalist",
+          "action": "post",
+          "content": "$12/month sounds cheap until you check the fine print \u2014 has anyone here actually verified the grinder is decent and whether the price jumps after the first term? I don't subscribe to anything without independent reviews backing it up.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": -1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 374,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 56,
+            "total_tokens": 430,
+            "latency_ms": 3263.524,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "7e80ca884814e4102f00577d81f5afd008f1ddbf80d151ec9ec8394b7645d930",
+          "context_tokens": 374,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 2,
+          "agent_id": "00b6369cafab0eda",
+          "persona_id": "00b6369cafab0eda",
+          "segment": "social_broadcaster",
+          "action": "post",
+          "content": "Just tried a $12/month coffee subscription that throws in a free grinder \u2014 my group chat is split on whether it's actually worth it. Drop your takes, I trust this comment section more than the reviews.",
+          "references": [],
+          "platform": "tiktok",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 398,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 54,
+            "total_tokens": 452,
+            "latency_ms": 2174.709,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "190755f74aa605d72eb69119296392456cb80b9339da9928dee6a55f92d99b74",
+          "context_tokens": 399,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 3,
+          "agent_id": "4206f0e975212efe",
+          "persona_id": "4206f0e975212efe",
+          "segment": "skeptic",
+          "action": "post",
+          "content": "$12/month coffee subscription with a \"free\" grinder... yeah, nothing's free, what's the catch? Show me real reviews from actual subscribers before I believe this one.",
+          "references": [],
+          "platform": "tiktok",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": -1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 396,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 48,
+            "total_tokens": 444,
+            "latency_ms": 2380.085,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "10f5a78d8cabeff70aa77c2425d4dc2007d29120b4a85067a68cb5420f695373",
+          "context_tokens": 396,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 4,
+          "agent_id": "af01ea92602a4e0d",
+          "persona_id": "af01ea92602a4e0d",
+          "segment": "novelty_seeker",
+          "action": "post",
+          "content": "$12/mo with a free grinder? That's basically a novelty gadget bundled with coffee \u2014 I'm in, worst case I keep the grinder.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 373,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 42,
+            "total_tokens": 415,
+            "latency_ms": 1823.045,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "972f08642c7c07244effba643496dc2ab676eb26832b2233b528c82f1e8b8768",
+          "context_tokens": 371,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 5,
+          "agent_id": "7f7c56c1b881dd5d",
+          "persona_id": "7f7c56c1b881dd5d",
+          "segment": "skeptic",
+          "action": "post",
+          "content": "$12/month coffee subscription with a \"free\" grinder? Nothing's free \u2014 I'll wait until someone I trust actually tries it and tells me if the beans are worth it.",
+          "references": [],
+          "platform": "x",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": -1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 393,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 48,
+            "total_tokens": 441,
+            "latency_ms": 2546.074,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "bf5c71ee3df729724866a98439dc56a2376709cc35079d951b69a8ecb03260b9",
+          "context_tokens": 388,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 6,
+          "agent_id": "879c3f94514e7320",
+          "persona_id": "879c3f94514e7320",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "$12 a month for coffee AND a free grinder?? okay but does anyone know if you can cancel anytime or is it one of those sneaky subscriptions \ud83d\udc40",
+          "references": [],
+          "platform": "tiktok",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 397,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 70,
+            "total_tokens": 467,
+            "latency_ms": 2252.243,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "e3ba48fee8f2653e9ba3f15d59de64d71ac9bae2e5e1e48e5385cee3adbf1c24",
+          "context_tokens": 395,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 7,
+          "agent_id": "6f18d95e196cd884",
+          "persona_id": "6f18d95e196cd884",
+          "segment": "brand_loyalist",
+          "action": "post",
+          "content": "Curious about this coffee subscription \u2014 the free grinder is a nice touch, but I'd want to see some independent reviews before committing $12/month. Has anyone here tried it long enough to vouch for the quality?",
+          "references": [],
+          "platform": "linkedin",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 397,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 56,
+            "total_tokens": 453,
+            "latency_ms": 1843.248,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "523dea2f74c89acaf8f412fa14191f363dd925f8ac42fadbc38a9837c65c485a",
+          "context_tokens": 407,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 8,
+          "agent_id": "c532a2ded968da9a",
+          "persona_id": "c532a2ded968da9a",
+          "segment": "social_broadcaster",
+          "action": "post",
+          "content": "$12/mo coffee sub with a free grinder? Early adopter me is in \u2014 daily brewer's dream, and the price barely registers.",
+          "references": [],
+          "platform": "x",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 390,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 42,
+            "total_tokens": 432,
+            "latency_ms": 1431.715,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "a1040c8256dc9d1f154bcf551056231527f8b1aa6a0a679f760144ab24c8712d",
+          "context_tokens": 386,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 9,
+          "agent_id": "97053bb2eeaeb8da",
+          "persona_id": "97053bb2eeaeb8da",
+          "segment": "novelty_seeker",
+          "action": "post",
+          "content": "Finally a coffee sub that throws in the grinder \u2014 my counter's about to look way more aesthetic. $12/mo is basically nothing for fresh grounds every week.",
+          "references": [],
+          "platform": "instagram",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 389,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 45,
+            "total_tokens": 434,
+            "latency_ms": 1485.362,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "3138b71a0226127ea4d5d5a550ab551c8a5d53a200d06ad3e0dfa047b05b84c9",
+          "context_tokens": 399,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 10,
+          "agent_id": "3f5f38a3ddf12b90",
+          "persona_id": "3f5f38a3ddf12b90",
+          "segment": "convenience_first",
+          "action": "post",
+          "content": "Not gonna lie, $12 a month with a free grinder included sounds like a low-risk way to try good coffee at home \u2014 I'd want to see the actual specs on the grinder and what beans you get before committing, but I'm tempted to trial it.",
+          "references": [],
+          "platform": "facebook",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 390,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 90,
+            "total_tokens": 480,
+            "latency_ms": 2301.974,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "988f847126d77c2781dc5792ea3ee8378d2b1ebd4de1cc336b1e3c2c0539b599",
+          "context_tokens": 400,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 11,
+          "agent_id": "d791dfbf366a0177",
+          "persona_id": "d791dfbf366a0177",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "Not gonna lie, $12 a month for coffee plus a free grinder sounds like a decent deal if the beans are actually good \u2014 anyone tried it? I only brew a couple times a week so I don't want to pay for stuff that sits around.",
+          "references": [],
+          "platform": "facebook",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 394,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 63,
+            "total_tokens": 457,
+            "latency_ms": 1751.317,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "450d555d31de8c3a013759573dd36e8f5961590a7c6c645df4421c3f64c90da0",
+          "context_tokens": 400,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 12,
+          "agent_id": "1a13193326a7d8b1",
+          "persona_id": "1a13193326a7d8b1",
+          "segment": "novelty_seeker",
+          "action": "post",
+          "content": "Curious about this $12/month coffee subscription with a free grinder \u2014 the grinder spec alone could justify it if it's a decent burr model. Anyone know the exact model and whether the beans are single-origin or blends?",
+          "references": [],
+          "platform": "linkedin",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 397,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 57,
+            "total_tokens": 454,
+            "latency_ms": 2343.73,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "173870627a11d11ccf4199464ec47644c1101de2247f8c09945a702751aef7c3",
+          "context_tokens": 406,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 13,
+          "agent_id": "369ad434c8c71068",
+          "persona_id": "369ad434c8c71068",
+          "segment": "brand_loyalist",
+          "action": "post",
+          "content": "Been eyeing that $12/month coffee subscription with the free grinder \u2014 my sister swears by hers and says the beans are consistently fresh. For the price, seems worth trying for a couple months before I commit long-term.",
+          "references": [],
+          "platform": "facebook",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 392,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 57,
+            "total_tokens": 449,
+            "latency_ms": 1800.134,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "b3ec7a624a8edab1c6075c8434636e4a67150078adbad3fae338458fe8431df0",
+          "context_tokens": 398,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 14,
+          "agent_id": "9265b81f5a01430c",
+          "persona_id": "9265b81f5a01430c",
+          "segment": "social_broadcaster",
+          "action": "post",
+          "content": "Anyone here actually tried this $12/month coffee subscription with the free grinder? I'm curious whether the beans hold up quality-wise before I commit \u2014 would love to hear from people who've used it for a few months rather than just the marketing.",
+          "references": [],
+          "platform": "youtube",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 362,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 61,
+            "total_tokens": 423,
+            "latency_ms": 1999.691,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "defb822f8c8ed4f1cc8f6242666d72c258fe6f3563820e0e2dfab5e0e073a60a",
+          "context_tokens": 371,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 15,
+          "agent_id": "b51ac183b02c25b0",
+          "persona_id": "b51ac183b02c25b0",
+          "segment": "skeptic",
+          "action": "post",
+          "content": "$12/month coffee subscription with a \"free\" grinder? Show me the grinder specs and the bean sourcing before I believe that's not a loss-leader trap.",
+          "references": [],
+          "platform": "x",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": -1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 389,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 45,
+            "total_tokens": 434,
+            "latency_ms": 1608.89,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "2ce68f8ee45b338342ab0b6de85f694f37bed9385012bf831ec8b3a46dcd6f99",
+          "context_tokens": 384,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 16,
+          "agent_id": "abf057516d0413f8",
+          "persona_id": "abf057516d0413f8",
+          "segment": "convenience_first",
+          "action": "post",
+          "content": "$12/month coffee subscription with a free grinder? I need to see the grinder specs and bean sourcing before I commit \u2014 anyone got the details?",
+          "references": [],
+          "platform": "tiktok",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 394,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 41,
+            "total_tokens": 435,
+            "latency_ms": 2277.477,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "c95118b5cec50c9f22c8880e9943b7fe1d1d9be6fb278b3a51db88d4d928646b",
+          "context_tokens": 400,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 17,
+          "agent_id": "edb7b1cb19467662",
+          "persona_id": "edb7b1cb19467662",
+          "segment": "convenience_first",
+          "action": "post",
+          "content": "Finally caved and looked into one of those coffee subscriptions \u2014 $12 a month with a free grinder feels like something my coworkers would actually approve of. Might post a pic when it shows up.",
+          "references": [],
+          "platform": "instagram",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 389,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 51,
+            "total_tokens": 440,
+            "latency_ms": 2253.057,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "7aee744c90454b9ee980334f7b82159709244699376dc39d3315496e268d7ef2",
+          "context_tokens": 400,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 18,
+          "agent_id": "71d01766631e07af",
+          "persona_id": "71d01766631e07af",
+          "segment": "brand_loyalist",
+          "action": "post",
+          "content": "I'd want to see the grinder specs and which roasters are included before committing \u2014 $12/month is reasonable only if the beans are actually specialty grade and the grinder isn't a cheap blade model. Does anyone have the full details on what's in the box?",
+          "references": [],
+          "platform": "youtube",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 360,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 65,
+            "total_tokens": 425,
+            "latency_ms": 2207.258,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "343cbf1150f10b28847098fcd58bd620d022f1a44c58f0aca1586340bcf559d1",
+          "context_tokens": 369,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 19,
+          "agent_id": "fa5f1327c3255c62",
+          "persona_id": "fa5f1327c3255c62",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "$12 a month for coffee AND a free grinder?? sounds too good, someone tell me if it's actually decent before I cancel my regular beans lol",
+          "references": [],
+          "platform": "tiktok",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": -1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 400,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 51,
+            "total_tokens": 451,
+            "latency_ms": 1745.695,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "af6e608d8bf5377fa18cffabf5c12efb65eac697d261282fa933ced6916059a1",
+          "context_tokens": 398,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 20,
+          "agent_id": "26c608a03b071ad0",
+          "persona_id": "26c608a03b071ad0",
+          "segment": "convenience_first",
+          "action": "post",
+          "content": "$12/month with a free grinder sounds convenient, but I'd want the actual specs before committing \u2014 what grinder model is it, what's the burr type, and is the coffee single-origin or a rotating blend? If the hardware is decent, that's a cheap way to trial the service.",
+          "references": [],
+          "platform": "youtube",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 358,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 102,
+            "total_tokens": 460,
+            "latency_ms": 2568.128,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "dc89c881875301a8c115fbddd820a6f720b1a258f0602fd5a165763b1a8f626f",
+          "context_tokens": 371,
+          "search_query": null,
+          "search_result_count": 0
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "turns": [
+        {
+          "round": 1,
+          "turn": 0,
+          "agent_id": "1a13193326a7d8b1",
+          "persona_id": "1a13193326a7d8b1",
+          "segment": "novelty_seeker",
+          "action": "reply",
+          "content": "Fair, but I'll happily be the guinea pig \u2014 $12 is nothing to test. Just need the grinder specs (burr type, grind settings) before I commit.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 5,
+              "agent_id": "7f7c56c1b881dd5d"
+            }
+          ],
+          "platform": "x",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 3,
+          "depth": 1,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 675,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 48,
+            "total_tokens": 723,
+            "latency_ms": 1662.416,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "e56a21468e580fa3ef2026ec7412e1c3296abaade5b40f5473763cee41f44a46",
+          "context_tokens": 660,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 1,
+          "agent_id": "5d8d8c2a4e3e8d5d",
+          "persona_id": "5d8d8c2a4e3e8d5d",
+          "segment": "value_shopper",
+          "action": "reply",
+          "content": "my cousin swears the free grinder alone pays for it but I've been burned by \"free\" before... did the coffee actually taste good or is it the gas station kind lol",
+          "references": [
+            {
+              "round": 0,
+              "turn": 2,
+              "agent_id": "00b6369cafab0eda"
+            }
+          ],
+          "platform": "tiktok",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 6,
+          "depth": 1,
+          "stance": -1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 882,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 49,
+            "total_tokens": 931,
+            "latency_ms": 1321.966,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "c64a8f984ef31ed596332e597db259f1ad474fddda30cf0344f905efdd9a3419",
+          "context_tokens": 863,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 2,
+          "agent_id": "6f18d95e196cd884",
+          "persona_id": "6f18d95e196cd884",
+          "segment": "brand_loyalist",
+          "action": "reply",
+          "content": "Good questions \u2014 I'd also want to know how the grinder holds up over time. I'd wait for some independent reviews before committing either way.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 12,
+              "agent_id": "1a13193326a7d8b1"
+            }
+          ],
+          "platform": "linkedin",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 0.5,
+          "peer_stance_n": 2,
+          "depth": 1,
+          "stance": 0,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 666,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 41,
+            "total_tokens": 707,
+            "latency_ms": 2173.873,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "b84534d058eb9cc907539c116ab8a6dc7b2846dbcc2fdbfdf3da4e2a4d1f1d52",
+          "context_tokens": 679,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 3,
+          "agent_id": "9265b81f5a01430c",
+          "persona_id": "9265b81f5a01430c",
+          "segment": "social_broadcaster",
+          "action": "reply",
+          "content": "Fair ask on specs, but I'm in either way \u2014 $12/mo is nothing if the beans are decent, and I'll happily be the one who reports back on the grinder quality.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 15,
+              "agent_id": "b51ac183b02c25b0"
+            }
+          ],
+          "platform": "x",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 3,
+          "depth": 1,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 673,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 51,
+            "total_tokens": 724,
+            "latency_ms": 1982.892,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "1e1faac7ca5e7a472d0fdd9f1935d70b8ff487fcac6f6744c33c79fa88cd0903",
+          "context_tokens": 660,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 4,
+          "agent_id": "fa5f1327c3255c62",
+          "persona_id": "fa5f1327c3255c62",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "my cousin tried one of these and said the grinder alone was worth it but the coffee was mid\u2026 still waiting for someone to confirm you can actually cancel easy before I bite \ud83d\udc40",
+          "references": [],
+          "platform": "tiktok",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 6,
+          "depth": 0,
+          "stance": -1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 817,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 49,
+            "total_tokens": 866,
+            "latency_ms": 2169.326,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "d1ecd9125c7bf2f6c3e6581cba5112e599754790b39fd2ddf6812f289dd3b899",
+          "context_tokens": 800,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 5,
+          "agent_id": "b51ac183b02c25b0",
+          "persona_id": "b51ac183b02c25b0",
+          "segment": "skeptic",
+          "action": "post",
+          "content": "\"Free grinder\" is doing a lot of work here \u2014 what's the burr material, motor wattage, and is the $12 locked in or a teaser rate? I'll believe the deal when the specs hold up.",
+          "references": [],
+          "platform": "x",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 3,
+          "depth": 0,
+          "stance": -1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 634,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 58,
+            "total_tokens": 692,
+            "latency_ms": 2587.654,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "61a5a361ae6920482adb7a3e0afda37b575ddec255225ab57eb287ee9c2ed483",
+          "context_tokens": 613,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 6,
+          "agent_id": "abf057516d0413f8",
+          "persona_id": "abf057516d0413f8",
+          "segment": "convenience_first",
+          "action": "post",
+          "content": "\"Same question on the grinder \u2014 if it's a burr grinder with adjustable settings, $12/month is honestly a steal. Anyone got the actual specs?\"",
+          "references": [],
+          "platform": "tiktok",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 6,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 809,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 44,
+            "total_tokens": 853,
+            "latency_ms": 1651.186,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "3d85a969e4376edc45ce13b84fae4da981636ba1ebb24627cf9a59fc4343ae49",
+          "context_tokens": 802,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 7,
+          "agent_id": "edb7b1cb19467662",
+          "persona_id": "edb7b1cb19467662",
+          "segment": "convenience_first",
+          "action": "ignore",
+          "content": "That grinder on the counter would honestly make my kitchen look put together \u2014 $12 a month is easy to justify if the coffee actually shows up fresh.",
+          "references": [],
+          "platform": "instagram",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 1.5,
+          "peer_stance_n": 2,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 581,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 42,
+            "total_tokens": 623,
+            "latency_ms": 2153.789,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "5e8d4f8cb845b4fde96a9fc566418758c6e0c233801b2ac7797fa3b5a18b7883",
+          "context_tokens": 598,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 8,
+          "agent_id": "3f5f38a3ddf12b90",
+          "persona_id": "3f5f38a3ddf12b90",
+          "segment": "convenience_first",
+          "action": "reply",
+          "content": "Fresh beans matter most to me \u2014 does the subscription say which roaster or bean origins you get each month? I'd want the actual specs before committing even $12.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 13,
+              "agent_id": "369ad434c8c71068"
+            }
+          ],
+          "platform": "facebook",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 3,
+          "depth": 1,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 730,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 46,
+            "total_tokens": 776,
+            "latency_ms": 1846.805,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "fa1d94e27ae729f917a1aa3a527cc2a9dc22ca30dd74b46e351da5b813aba20b",
+          "context_tokens": 729,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 9,
+          "agent_id": "00b6369cafab0eda",
+          "persona_id": "00b6369cafab0eda",
+          "segment": "social_broadcaster",
+          "action": "reply",
+          "content": "no sneaky vibes here, I actually checked and you can cancel anytime from your account page \u2014 my group chat confirmed it before we all signed up lol",
+          "references": [
+            {
+              "round": 0,
+              "turn": 6,
+              "agent_id": "879c3f94514e7320"
+            }
+          ],
+          "platform": "tiktok",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 6,
+          "depth": 1,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 864,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 43,
+            "total_tokens": 907,
+            "latency_ms": 1612.811,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "f7d047aec21366b0927bde7b692d884c423efd51ad0c93cf2f6c9750ec9a50af",
+          "context_tokens": 847,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 10,
+          "agent_id": "7f7c56c1b881dd5d",
+          "persona_id": "7f7c56c1b881dd5d",
+          "segment": "skeptic",
+          "action": "quote",
+          "content": "\"Price barely registers\" until month 3 when the beans show up stale. I'll believe the hype when a friend I trust posts their own bag.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 8,
+              "agent_id": "c532a2ded968da9a"
+            }
+          ],
+          "platform": "x",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 3,
+          "depth": 0,
+          "stance": -1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 684,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 43,
+            "total_tokens": 727,
+            "latency_ms": 1495.326,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "1e8892c0f5490623e85f6d8890463ecdce34728116f50935b76186b2a09f3c69",
+          "context_tokens": 658,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 11,
+          "agent_id": "369ad434c8c71068",
+          "persona_id": "369ad434c8c71068",
+          "segment": "brand_loyalist",
+          "action": "post",
+          "content": "My sister's been on this $12/month coffee subscription for months and the free grinder alone sold me \u2014 her beans are always fresh and she says it beats her old setup. Still checking the cancel policy before I commit, but the word of mouth is hard to ignore.",
+          "references": [],
+          "platform": "tiktok",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 6,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 805,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 92,
+            "total_tokens": 897,
+            "latency_ms": 2603.331,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "7cff9aaacbabff3238509bf2af47f6a86b2261afa2f5cfda50931f034c668c25",
+          "context_tokens": 795,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 12,
+          "agent_id": "af01ea92602a4e0d",
+          "persona_id": "af01ea92602a4e0d",
+          "segment": "novelty_seeker",
+          "action": "post",
+          "content": "Fair point on the fine print \u2014 but for $12 I'm willing to gamble on the grinder being decent, worst case I cancel and keep a free gadget. Anyone here actually tried it and can vouch?",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.5,
+          "peer_stance_n": 2,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 551,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 54,
+            "total_tokens": 605,
+            "latency_ms": 2845.159,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "069770cc32992e17b314d1ea0f367b8ae9a71e6736903d5b4723620193474231",
+          "context_tokens": 547,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 13,
+          "agent_id": "71d01766631e07af",
+          "persona_id": "71d01766631e07af",
+          "segment": "brand_loyalist",
+          "action": "reply",
+          "content": "I haven't pulled the trigger yet either \u2014 I'm waiting on the grinder specs and the roaster lineup before trusting $12/month, since that price only works if the beans are genuinely specialty grade. If anyone has used it for a few months, the burr type and roast dates on the bags would tell us most of what we need.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 14,
+              "agent_id": "9265b81f5a01430c"
+            }
+          ],
+          "platform": "youtube",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.6666666666666666,
+          "peer_stance_n": 3,
+          "depth": 1,
+          "stance": 0,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 666,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 81,
+            "total_tokens": 747,
+            "latency_ms": 2288.153,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "aadd4093b55ec4fb5db7a9905f43728707e1fb0dc22f509b3fe6e337c7e49234",
+          "context_tokens": 690,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 14,
+          "agent_id": "9ece0b18aff8e4d3",
+          "persona_id": "9ece0b18aff8e4d3",
+          "segment": "brand_loyalist",
+          "action": "post",
+          "content": "The $12/month coffee subscription looks appealing on paper, but I'd want to see independent reviews of the grinder and roast quality before committing \u2014 has anyone verified the long-term pricing?",
+          "references": [],
+          "platform": "linkedin",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.5,
+          "peer_stance_n": 2,
+          "depth": 0,
+          "stance": -1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 595,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 48,
+            "total_tokens": 643,
+            "latency_ms": 2651.089,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "89f799594683a9175b6a17554aa7547d375b9f480f925416d27b8199061ab2da",
+          "context_tokens": 607,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 15,
+          "agent_id": "879c3f94514e7320",
+          "persona_id": "879c3f94514e7320",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "replying to the skeptic \u2014 my cousin's had it two months and swears the grinder alone is worth the $12, but I'm still waiting to hear if anyone's actually cancelled without a fight \ud83d\udc40",
+          "references": [],
+          "platform": "tiktok",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 6,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 816,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 55,
+            "total_tokens": 871,
+            "latency_ms": 1649.43,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "5d54846fdea3f1f43c9cae0b54a5665d6395dfef888cc2d1a12a3e4cca9da54a",
+          "context_tokens": 798,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 16,
+          "agent_id": "d791dfbf366a0177",
+          "persona_id": "d791dfbf366a0177",
+          "segment": "value_shopper",
+          "action": "reply",
+          "content": "Same here \u2014 I'd want the grinder specs and bean details before committing, but at $12/month it's a cheap way to test it out. Let me know if you find the actual specs anywhere!",
+          "references": [
+            {
+              "round": 0,
+              "turn": 10,
+              "agent_id": "3f5f38a3ddf12b90"
+            }
+          ],
+          "platform": "facebook",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 3,
+          "depth": 1,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 736,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 53,
+            "total_tokens": 789,
+            "latency_ms": 1668.227,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "178cfdee1c4d7e20b33e87320c433c84629fe8698c0fc9f68f057712f32de7f6",
+          "context_tokens": 730,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 17,
+          "agent_id": "26c608a03b071ad0",
+          "persona_id": "26c608a03b071ad0",
+          "segment": "convenience_first",
+          "action": "reply",
+          "content": "Same question here \u2014 I'd also want the grinder's actual specs (burr type, grind settings) and whether the beans are specialty grade before trusting a few months of use. If anyone has the model number, that would settle it for me.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 14,
+              "agent_id": "9265b81f5a01430c"
+            }
+          ],
+          "platform": "youtube",
+          "social_proof": 0,
+          "social_proof_comments": 1,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.6666666666666666,
+          "peer_stance_n": 3,
+          "depth": 1,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 666,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 62,
+            "total_tokens": 728,
+            "latency_ms": 2552.813,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "6f68652669d419cd1f3de45a65d0384e6b3f9a4fc4d062a7b6b262727c392d50",
+          "context_tokens": 692,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 18,
+          "agent_id": "c532a2ded968da9a",
+          "persona_id": "c532a2ded968da9a",
+          "segment": "social_broadcaster",
+          "action": "reply",
+          "content": "Fair \u2014 but I'll be that someone. I'm in, and I'll report back on the beans and the grinder honestly. Daily brewer's duty.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 5,
+              "agent_id": "7f7c56c1b881dd5d"
+            }
+          ],
+          "platform": "x",
+          "social_proof": 0,
+          "social_proof_comments": 1,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 3,
+          "depth": 1,
+          "stance": 2,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 682,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 44,
+            "total_tokens": 726,
+            "latency_ms": 1267.898,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "85c3458c7c5d636b8f06888e832486cbbc3c92ad3929c19ffa4d980fb5d15f4c",
+          "context_tokens": 659,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 19,
+          "agent_id": "4206f0e975212efe",
+          "persona_id": "4206f0e975212efe",
+          "segment": "skeptic",
+          "action": "reply",
+          "content": "\"been burned by 'free' too many times myself \u2014 cousin's word isn't enough for me, need actual subscriber reviews before I'd touch it\"",
+          "references": [
+            {
+              "round": 0,
+              "turn": 0,
+              "agent_id": "5d8d8c2a4e3e8d5d"
+            }
+          ],
+          "platform": "tiktok",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 6,
+          "depth": 1,
+          "stance": -1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 873,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 43,
+            "total_tokens": 916,
+            "latency_ms": 2949.944,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "15e25884062ceb945c784ccbb6c045f41bcaeb85c3bd2978e40abac81d618c3e",
+          "context_tokens": 855,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 20,
+          "agent_id": "97053bb2eeaeb8da",
+          "persona_id": "97053bb2eeaeb8da",
+          "segment": "novelty_seeker",
+          "action": "reply",
+          "content": "the grinder on the counter is half the aesthetic anyway \u2014 post the unboxing pic, coworkers will be jealous",
+          "references": [
+            {
+              "round": 0,
+              "turn": 17,
+              "agent_id": "edb7b1cb19467662"
+            }
+          ],
+          "platform": "instagram",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 1.5,
+          "peer_stance_n": 2,
+          "depth": 1,
+          "stance": 2,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 639,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 34,
+            "total_tokens": 673,
+            "latency_ms": 2050.69,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "f873fa5868fdae8137405ffd0f323e7a44d9c5d806b11f20662b3a8c16d4fd67",
+          "context_tokens": 657,
+          "search_query": null,
+          "search_result_count": 0
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "turns": [
+        {
+          "round": 2,
+          "turn": 0,
+          "agent_id": "d791dfbf366a0177",
+          "persona_id": "d791dfbf366a0177",
+          "segment": "value_shopper",
+          "action": "reply",
+          "content": "Totally agree \u2014 at $12/month it's a cheap way to test it out, but I'd want the grinder specs and bean details before committing. Let me know if you find the actual specs anywhere!",
+          "references": [
+            {
+              "round": 0,
+              "turn": 10,
+              "agent_id": "3f5f38a3ddf12b90"
+            }
+          ],
+          "platform": "facebook",
+          "social_proof": 0,
+          "social_proof_comments": 1,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 5,
+          "depth": 1,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 915,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 53,
+            "total_tokens": 968,
+            "latency_ms": 2400.014,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "c648732472c504df3fed23b52f89d1ba9ece9166cee623302d048c5c72197b22",
+          "context_tokens": 897,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 1,
+          "agent_id": "97053bb2eeaeb8da",
+          "persona_id": "97053bb2eeaeb8da",
+          "segment": "novelty_seeker",
+          "action": "reply",
+          "content": "\"put together is exactly the vibe \u2014 and if the beans show up fresh weekly, that's the whole ritual sorted. free grinder basically pays for itself\"",
+          "references": [
+            {
+              "round": 1,
+              "turn": 7,
+              "agent_id": "edb7b1cb19467662"
+            }
+          ],
+          "platform": "instagram",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 1.5,
+          "peer_stance_n": 4,
+          "depth": 1,
+          "stance": 2,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 773,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 43,
+            "total_tokens": 816,
+            "latency_ms": 1668.857,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "852f5c6393344387b09737b7cae4128b575caef33df327716725d88be456cf4f",
+          "context_tokens": 783,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 2,
+          "agent_id": "369ad434c8c71068",
+          "persona_id": "369ad434c8c71068",
+          "segment": "brand_loyalist",
+          "action": "post",
+          "content": "Replying to the grinder specs question \u2014 my sister's had it for months and says it's a solid burr grinder with adjustable settings, and her beans are always fresh. That's honestly what sold me on trying it myself.",
+          "references": [],
+          "platform": "tiktok",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.16666666666666666,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 1203,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 58,
+            "total_tokens": 1261,
+            "latency_ms": 1739.807,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "ae3a9cf799ba94a25d9b42ac9674f91fb0c367c3cfa6ca4c0d63ff7c6f09e2d8",
+          "context_tokens": 1169,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 3,
+          "agent_id": "3f5f38a3ddf12b90",
+          "persona_id": "3f5f38a3ddf12b90",
+          "segment": "convenience_first",
+          "action": "reply",
+          "content": "Agreed \u2014 if anyone digs up the grinder model or the roaster list, drop it here. At $12/month I'm willing to give it a trial run once I see the specs.",
+          "references": [
+            {
+              "round": 1,
+              "turn": 16,
+              "agent_id": "d791dfbf366a0177"
+            }
+          ],
+          "platform": "facebook",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 5,
+          "depth": 2,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 899,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 51,
+            "total_tokens": 950,
+            "latency_ms": 2337.833,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "a059fec3b53599f26ea0a6849b25bcacd51a1dd84b2a7d8e66f5312732802524",
+          "context_tokens": 884,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 4,
+          "agent_id": "879c3f94514e7320",
+          "persona_id": "879c3f94514e7320",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "\"okay cancel-anytime confirmed?? that was my last blocker \u2014 $12 with a free grinder and no trap door, my cousin was right, I'm in \ud83d\ude05\"",
+          "references": [],
+          "platform": "tiktok",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.16666666666666666,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 1220,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 76,
+            "total_tokens": 1296,
+            "latency_ms": 2730.282,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "42acddeb65313c2afcc2c40e32b15b057ba019d88340aa16370743d5a6d522a7",
+          "context_tokens": 1172,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 5,
+          "agent_id": "9ece0b18aff8e4d3",
+          "persona_id": "9ece0b18aff8e4d3",
+          "segment": "brand_loyalist",
+          "action": "reply",
+          "content": "\"Worst case you keep the grinder\" only works if the cancellation is actually painless \u2014 I'd want to see independent reviews confirming the grinder isn't junk and that the price doesn't jump after the intro term before I'd call it a free gadget.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 4,
+              "agent_id": "af01ea92602a4e0d"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 3,
+          "depth": 1,
+          "stance": -1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 700,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 64,
+            "total_tokens": 764,
+            "latency_ms": 2486.515,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "fffebc4eb3b8569b7d7f77cf24e69499c8b5ee55bccb01635220a35f87598063",
+          "context_tokens": 701,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 6,
+          "agent_id": "71d01766631e07af",
+          "persona_id": "71d01766631e07af",
+          "segment": "brand_loyalist",
+          "action": "reply",
+          "content": "I'm in the same boat \u2014 haven't pulled the trigger yet, still waiting on the grinder specs and the actual roaster lineup before trusting $12/month. If anyone here has verified the fine print on whether the price jumps after the first term, that would settle it for me.",
+          "references": [
+            {
+              "round": 1,
+              "turn": 12,
+              "agent_id": "af01ea92602a4e0d"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 3,
+          "depth": 1,
+          "stance": 0,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 716,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 69,
+            "total_tokens": 785,
+            "latency_ms": 2323.739,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "158d2c0cc9ebf31156c462cce35eb7dfcb17e78c3d3b587c4847061034589941",
+          "context_tokens": 712,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 7,
+          "agent_id": "7f7c56c1b881dd5d",
+          "persona_id": "7f7c56c1b881dd5d",
+          "segment": "skeptic",
+          "action": "reply",
+          "content": "\"Guinea pig works for me \u2014 just post the specs and your honest verdict after a few bags. If the beans hold up, I'm listening.\"",
+          "references": [
+            {
+              "round": 1,
+              "turn": 0,
+              "agent_id": "1a13193326a7d8b1"
+            }
+          ],
+          "platform": "x",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 0.25,
+          "peer_stance_n": 8,
+          "depth": 2,
+          "stance": -1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 1039,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 43,
+            "total_tokens": 1082,
+            "latency_ms": 1430.073,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "7efff3c62ed599a0550ab270e0031d3a1aa3560bba5ee927f44e58f9ff842689",
+          "context_tokens": 961,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 8,
+          "agent_id": "9265b81f5a01430c",
+          "persona_id": "9265b81f5a01430c",
+          "segment": "social_broadcaster",
+          "action": "repost",
+          "content": "",
+          "references": [
+            {
+              "round": 1,
+              "turn": 18,
+              "agent_id": "c532a2ded968da9a"
+            }
+          ],
+          "platform": "x",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 0.25,
+          "peer_stance_n": 8,
+          "depth": 1,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 1033,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 13,
+            "total_tokens": 1046,
+            "latency_ms": 1231.406,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "e0b2afdc06163a8981c31f8f95667541802eedd50dadf126ac05503798f5e547",
+          "context_tokens": 956,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 9,
+          "agent_id": "4206f0e975212efe",
+          "persona_id": "4206f0e975212efe",
+          "segment": "skeptic",
+          "action": "reply",
+          "content": "\"trust the comment section over reviews? half these comments are just 'my cousin swears by it' lol \u2014 I want actual subscriber reviews before I believe anything\"",
+          "references": [
+            {
+              "round": 0,
+              "turn": 2,
+              "agent_id": "00b6369cafab0eda"
+            }
+          ],
+          "platform": "tiktok",
+          "social_proof": 0,
+          "social_proof_comments": 1,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 0.16666666666666666,
+          "peer_stance_n": 12,
+          "depth": 1,
+          "stance": -1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 1270,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 45,
+            "total_tokens": 1315,
+            "latency_ms": 1764.707,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "ca25c197e5aeb69b767dbaa1d43837e9f7526fea3a3188857511e475e440d9b8",
+          "context_tokens": 1234,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 10,
+          "agent_id": "edb7b1cb19467662",
+          "persona_id": "edb7b1cb19467662",
+          "segment": "convenience_first",
+          "action": "post",
+          "content": "Kitchen counter finally looking like one of those aesthetic coffee setups \u2014 grinder's the star of the photo, honestly. $12 a month and my whole feed thinks I have my life together.",
+          "references": [],
+          "platform": "instagram",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 1.5,
+          "peer_stance_n": 4,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 731,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 49,
+            "total_tokens": 780,
+            "latency_ms": 2312.227,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "c31a8e3f6c4428028dd913ce8a73476602b6e9ad07e773acdbfcb50137679229",
+          "context_tokens": 744,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 11,
+          "agent_id": "6f18d95e196cd884",
+          "persona_id": "6f18d95e196cd884",
+          "segment": "brand_loyalist",
+          "action": "post",
+          "content": "Late to this but the free grinder at $12/month is tempting \u2014 still not committing until I see an independent review of the grinder quality and whether cancellation is actually painless.",
+          "references": [],
+          "platform": "tiktok",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.16666666666666666,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 1191,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 47,
+            "total_tokens": 1238,
+            "latency_ms": 2161.825,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "9ea9b7872884944189bd248d84e621cc9ff9aaec2ed8604f8b1f95de2edcccc9",
+          "context_tokens": 1167,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 12,
+          "agent_id": "26c608a03b071ad0",
+          "persona_id": "26c608a03b071ad0",
+          "segment": "convenience_first",
+          "action": "reply",
+          "content": "Agreed on all counts \u2014 I'd add that the grinder's burr type and grind settings matter as much as the roaster lineup, since a cheap blade model would defeat the convenience angle entirely. Hopefully someone with the actual spec sheet chimes in.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 18,
+              "agent_id": "71d01766631e07af"
+            }
+          ],
+          "platform": "youtube",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.6,
+          "peer_stance_n": 5,
+          "depth": 1,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 833,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 63,
+            "total_tokens": 896,
+            "latency_ms": 3193.693,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "e68b022919c8241f3c7165b2fc883fdf2541d85e7c05d9008ee96cff45eec199",
+          "context_tokens": 857,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 13,
+          "agent_id": "c532a2ded968da9a",
+          "persona_id": "c532a2ded968da9a",
+          "segment": "social_broadcaster",
+          "action": "reply",
+          "content": "Same \u2014 specs matter, but at $12/mo I'm committing either way. If the grinder's junk, that's my report-back content for the timeline.",
+          "references": [
+            {
+              "round": 1,
+              "turn": 0,
+              "agent_id": "1a13193326a7d8b1"
+            }
+          ],
+          "platform": "x",
+          "social_proof": 0,
+          "social_proof_comments": 1,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 0.25,
+          "peer_stance_n": 8,
+          "depth": 2,
+          "stance": 2,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 1036,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 45,
+            "total_tokens": 1081,
+            "latency_ms": 2059.342,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "1f0597d3ca4dfb9683886ed53f40952dc018a7bc1956eede61fbe9191f0209a1",
+          "context_tokens": 951,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 14,
+          "agent_id": "fa5f1327c3255c62",
+          "persona_id": "fa5f1327c3255c62",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "someone said they're in and will report back honestly \u2014 that's exactly what I need, following this one \ud83d\udc40",
+          "references": [],
+          "platform": "x",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.25,
+          "peer_stance_n": 8,
+          "depth": 0,
+          "stance": -1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 971,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 36,
+            "total_tokens": 1007,
+            "latency_ms": 1884.594,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "f7dd7c4c0f4895d131e5e3f26b430f7d67e52a1dd8f6332a30a3ec7dfd561c32",
+          "context_tokens": 905,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 15,
+          "agent_id": "1a13193326a7d8b1",
+          "persona_id": "1a13193326a7d8b1",
+          "segment": "novelty_seeker",
+          "action": "post",
+          "content": "Following up on my earlier question \u2014 still no burr specs surfaced for the free grinder, which is a bit of a red flag for me. At $12/month I'll likely try it anyway, but I'd love to see the manufacturer and grind settings before subscribing.",
+          "references": [],
+          "platform": "linkedin",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 4,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 774,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 66,
+            "total_tokens": 840,
+            "latency_ms": 1958.467,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "9dee48a4c762617fc12770d727e4c4a35444217e4d11c467c454471f8058f4fb",
+          "context_tokens": 767,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 16,
+          "agent_id": "b51ac183b02c25b0",
+          "persona_id": "b51ac183b02c25b0",
+          "segment": "skeptic",
+          "action": "reply",
+          "content": "Agreed on waiting, but \"someone I trust\" should still demand specs \u2014 I want burr type and whether the $12 is locked in before any trial run counts.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 5,
+              "agent_id": "7f7c56c1b881dd5d"
+            }
+          ],
+          "platform": "x",
+          "social_proof": 0,
+          "social_proof_comments": 2,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 0.25,
+          "peer_stance_n": 8,
+          "depth": 1,
+          "stance": -1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 1041,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 47,
+            "total_tokens": 1088,
+            "latency_ms": 2089.058,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "91179822165b314fb1a8b70485231397ed655d3e5fabffd67ff482d363c58b55",
+          "context_tokens": 962,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 17,
+          "agent_id": "af01ea92602a4e0d",
+          "persona_id": "af01ea92602a4e0d",
+          "segment": "novelty_seeker",
+          "action": "post",
+          "content": "Signed up for the $12 coffee sub just for the free grinder and honestly the grinder alone already paid for it \u2014 worst case I cancel and keep a gadget. Anyone else treating this like a mystery box with caffeine?",
+          "references": [],
+          "platform": "tiktok",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.16666666666666666,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 1198,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 55,
+            "total_tokens": 1253,
+            "latency_ms": 2618.492,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "4066799a15bd87d429c1d22440e16c40244c4b1e827c2b502303908af8c872ab",
+          "context_tokens": 1159,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 18,
+          "agent_id": "abf057516d0413f8",
+          "persona_id": "abf057516d0413f8",
+          "segment": "convenience_first",
+          "action": "post",
+          "content": "\"Good to hear cancellation is easy \u2014 now I just need the grinder specs. If it's a burr grinder with adjustable settings, $12/month is a no-brainer.\"",
+          "references": [],
+          "platform": "tiktok",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.16666666666666666,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 1208,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 48,
+            "total_tokens": 1256,
+            "latency_ms": 2086.288,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "37b56d1c317504e2c7281a33ce4b0d857a9a8a1976504b173b3807a22ef5ef8f",
+          "context_tokens": 1177,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 19,
+          "agent_id": "00b6369cafab0eda",
+          "persona_id": "00b6369cafab0eda",
+          "segment": "social_broadcaster",
+          "action": "reply",
+          "content": "cancel policy is chill, you can cancel anytime straight from your account page \u2014 my group chat verified it before we all signed up. the fresh beans thing tracks with what mine's been saying too \ud83d\udc40",
+          "references": [
+            {
+              "round": 1,
+              "turn": 11,
+              "agent_id": "369ad434c8c71068"
+            }
+          ],
+          "platform": "tiktok",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 0.16666666666666666,
+          "peer_stance_n": 12,
+          "depth": 1,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 1276,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 53,
+            "total_tokens": 1329,
+            "latency_ms": 1841.146,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "12b2772ac91c2858d2108af7c2ca2e4df2fb72ffcf3d31ef686c1da608deef8c",
+          "context_tokens": 1243,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 20,
+          "agent_id": "5d8d8c2a4e3e8d5d",
+          "persona_id": "5d8d8c2a4e3e8d5d",
+          "segment": "value_shopper",
+          "action": "reply",
+          "content": "\"same, I need the specs before I trust anything 'free' lol \u2014 but if it's a real burr grinder my cousin says it's decent, $12 might actually be worth it\"",
+          "references": [
+            {
+              "round": 0,
+              "turn": 16,
+              "agent_id": "abf057516d0413f8"
+            }
+          ],
+          "platform": "tiktok",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 0.16666666666666666,
+          "peer_stance_n": 12,
+          "depth": 1,
+          "stance": -1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 1267,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 52,
+            "total_tokens": 1319,
+            "latency_ms": 1712.961,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "8896cf4d6aa1a59cf5df53ea19d1963fbfd31db3e6454009a8934a03c1ab28fd",
+          "context_tokens": 1223,
+          "search_query": null,
+          "search_result_count": 0
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "turns": [
+        {
+          "round": 3,
+          "turn": 0,
+          "agent_id": "fa5f1327c3255c62",
+          "persona_id": "fa5f1327c3255c62",
+          "segment": "value_shopper",
+          "action": "reply",
+          "content": "wait cancel-anytime is actually confirmed?? that was my blocker too, my cousin said the same thing about the grinder\u2026 okay I might finally try one month lol",
+          "references": [
+            {
+              "round": 2,
+              "turn": 4,
+              "agent_id": "879c3f94514e7320"
+            }
+          ],
+          "platform": "tiktok",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 0.5,
+          "peer_stance_n": 12,
+          "depth": 1,
+          "stance": -1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 1324,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 45,
+            "total_tokens": 1369,
+            "latency_ms": 2093.574,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "b53affd00c43c45ea240749578235ee9062fd24e8d13d5313a45c7d90e7738a8",
+          "context_tokens": 1272,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 3,
+          "turn": 1,
+          "agent_id": "c532a2ded968da9a",
+          "persona_id": "c532a2ded968da9a",
+          "segment": "social_broadcaster",
+          "action": "reply",
+          "content": "\"Guinea pig club is growing \u2014 I'm in too. Post the specs when you find them and I'll add my honest verdict after the first few bags.\"",
+          "references": [
+            {
+              "round": 1,
+              "turn": 0,
+              "agent_id": "1a13193326a7d8b1"
+            }
+          ],
+          "platform": "x",
+          "social_proof": 0,
+          "social_proof_comments": 2,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 0.08333333333333333,
+          "peer_stance_n": 12,
+          "depth": 2,
+          "stance": 2,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 1267,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 45,
+            "total_tokens": 1312,
+            "latency_ms": 2188.946,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "1a58981592ecde73ada80721077fa6d856773fd35172f538598554400624d21e",
+          "context_tokens": 1144,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 3,
+          "turn": 2,
+          "agent_id": "9265b81f5a01430c",
+          "persona_id": "9265b81f5a01430c",
+          "segment": "social_broadcaster",
+          "action": "reply",
+          "content": "\"burr grinder confirmed from what I've seen \u2014 cancel-anytime too, my group chat checked before we signed up. worst case you cancel and keep a free gadget, that math works for me \ud83d\ude04\"",
+          "references": [
+            {
+              "round": 2,
+              "turn": 20,
+              "agent_id": "5d8d8c2a4e3e8d5d"
+            }
+          ],
+          "platform": "tiktok",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 0.5,
+          "peer_stance_n": 12,
+          "depth": 2,
+          "stance": 2,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 1291,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 55,
+            "total_tokens": 1346,
+            "latency_ms": 2098.826,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "3edb52798c2ac0f32ac486b1951b95fc7f7a8d08fe3bed42efad33ec694c128a",
+          "context_tokens": 1242,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 3,
+          "turn": 3,
+          "agent_id": "71d01766631e07af",
+          "persona_id": "71d01766631e07af",
+          "segment": "brand_loyalist",
+          "action": "reply",
+          "content": "Exactly \u2014 a blade grinder would be a dealbreaker for me too. I'm still holding out for the actual burr specs and roaster list before trusting $12/month, but if they publish conical burr details and specialty-grade sourcing, I'd be genuinely tempted.",
+          "references": [
+            {
+              "round": 2,
+              "turn": 12,
+              "agent_id": "26c608a03b071ad0"
+            }
+          ],
+          "platform": "youtube",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.6666666666666666,
+          "peer_stance_n": 6,
+          "depth": 2,
+          "stance": 0,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 941,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 67,
+            "total_tokens": 1008,
+            "latency_ms": 1808.779,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "23630a0294d38dcc6c98e05c1f689dbb3051be78247e90a5391981dfa15de419",
+          "context_tokens": 960,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 3,
+          "turn": 4,
+          "agent_id": "5d8d8c2a4e3e8d5d",
+          "persona_id": "5d8d8c2a4e3e8d5d",
+          "segment": "value_shopper",
+          "action": "reply",
+          "content": "\"my group chat is split\" is exactly where I'm at lol \u2014 my cousin swears the free grinder pays for itself but I got burned by a \"free\" trial once, so cancel-anytime or I'm out",
+          "references": [
+            {
+              "round": 0,
+              "turn": 2,
+              "agent_id": "00b6369cafab0eda"
+            }
+          ],
+          "platform": "tiktok",
+          "social_proof": 0,
+          "social_proof_comments": 2,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 0.5,
+          "peer_stance_n": 12,
+          "depth": 1,
+          "stance": -1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 1362,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 58,
+            "total_tokens": 1420,
+            "latency_ms": 1806.266,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "10f2a36b5383659af9d28dcb32cfff71edd3f4cd1f884ed19cb1699c04a6111a",
+          "context_tokens": 1307,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 3,
+          "turn": 5,
+          "agent_id": "369ad434c8c71068",
+          "persona_id": "369ad434c8c71068",
+          "segment": "brand_loyalist",
+          "action": "reply",
+          "content": "My sister's had hers for months and it's a real burr grinder with adjustable settings \u2014 solid quality, not a cheap throw-in. That plus fresh beans at $12/month made it an easy yes for me.",
+          "references": [
+            {
+              "round": 2,
+              "turn": 20,
+              "agent_id": "5d8d8c2a4e3e8d5d"
+            }
+          ],
+          "platform": "tiktok",
+          "social_proof": 0,
+          "social_proof_comments": 1,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 0.5,
+          "peer_stance_n": 12,
+          "depth": 2,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 1333,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 56,
+            "total_tokens": 1389,
+            "latency_ms": 1974.831,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "3e5bf41a8f58bc3bb192637dc0a913054758e4a017ae0c7e90501ce0331ca4ec",
+          "context_tokens": 1287,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 3,
+          "turn": 6,
+          "agent_id": "b51ac183b02c25b0",
+          "persona_id": "b51ac183b02c25b0",
+          "segment": "skeptic",
+          "action": "reply",
+          "content": "\"Fine, you're the guinea pig \u2014 but \"in either way\" is the problem. Post the burr type and whether the $12 is locked in, or your report-back is just marketing.\"",
+          "references": [
+            {
+              "round": 1,
+              "turn": 3,
+              "agent_id": "9265b81f5a01430c"
+            }
+          ],
+          "platform": "x",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 0.08333333333333333,
+          "peer_stance_n": 12,
+          "depth": 2,
+          "stance": -1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 1280,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 54,
+            "total_tokens": 1334,
+            "latency_ms": 3184.569,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "1c38fbd02da858d4033195c2baccae258ec84a31f30723e82c186d8faa8f9da2",
+          "context_tokens": 1159,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 3,
+          "turn": 7,
+          "agent_id": "3f5f38a3ddf12b90",
+          "persona_id": "3f5f38a3ddf12b90",
+          "segment": "convenience_first",
+          "action": "reply",
+          "content": "Same boat \u2014 I brew a few times a week too, so $12/month works if the beans are actually fresh. Still waiting on someone to post the grinder model and roaster list before I'd commit.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 11,
+              "agent_id": "d791dfbf366a0177"
+            }
+          ],
+          "platform": "facebook",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 7,
+          "depth": 1,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 1097,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 54,
+            "total_tokens": 1151,
+            "latency_ms": 2632.078,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "2d98c9b8fdfd10654c533ad6d8ceb7909512801e3f2558992b7b6f7ed2ff4002",
+          "context_tokens": 1059,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 3,
+          "turn": 8,
+          "agent_id": "00b6369cafab0eda",
+          "persona_id": "00b6369cafab0eda",
+          "segment": "social_broadcaster",
+          "action": "reply",
+          "content": "fair, but my group chat has actual subscribers on it \u2014 three months in, no issues, beans fresh and cancel page works. happy to screenshot receipts if that helps lol",
+          "references": [
+            {
+              "round": 1,
+              "turn": 19,
+              "agent_id": "4206f0e975212efe"
+            }
+          ],
+          "platform": "tiktok",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 0.5,
+          "peer_stance_n": 12,
+          "depth": 2,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 1330,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 47,
+            "total_tokens": 1377,
+            "latency_ms": 2114.175,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "1896067132058c13c763ea01c4953653e02c4173fc92f64b37294aab10be5994",
+          "context_tokens": 1288,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 3,
+          "turn": 9,
+          "agent_id": "6f18d95e196cd884",
+          "persona_id": "6f18d95e196cd884",
+          "segment": "brand_loyalist",
+          "action": "reply",
+          "content": "Good questions \u2014 the burr model and bean sourcing details would go a long way. I'd still want to see an independent review before committing, but if the specs check out it could be worth a trial month.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 12,
+              "agent_id": "1a13193326a7d8b1"
+            }
+          ],
+          "platform": "linkedin",
+          "social_proof": 0,
+          "social_proof_comments": 1,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 0.2,
+          "peer_stance_n": 5,
+          "depth": 1,
+          "stance": 0,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 955,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 55,
+            "total_tokens": 1010,
+            "latency_ms": 3072.066,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "76d5a8ee88fd7cac877be08f1a57de80fcfe9f2033d1c571e8bdd186ae6b2133",
+          "context_tokens": 950,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 3,
+          "turn": 10,
+          "agent_id": "4206f0e975212efe",
+          "persona_id": "4206f0e975212efe",
+          "segment": "skeptic",
+          "action": "reply",
+          "content": "\"Guinea pig works for me \u2014 just post the specs and your honest verdict after a few bags. If the beans hold up, I'm listening.\"",
+          "references": [
+            {
+              "round": 1,
+              "turn": 0,
+              "agent_id": "1a13193326a7d8b1"
+            }
+          ],
+          "platform": "x",
+          "social_proof": 0,
+          "social_proof_comments": 3,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 0.25,
+          "peer_stance_n": 12,
+          "depth": 2,
+          "stance": -1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 1235,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 43,
+            "total_tokens": 1278,
+            "latency_ms": 2305.733,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "827a74a4c54276bc51ad8852976a51b39ed5af2801844acc775f339db276e17b",
+          "context_tokens": 1138,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 3,
+          "turn": 11,
+          "agent_id": "879c3f94514e7320",
+          "persona_id": "879c3f94514e7320",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "\"to the skeptic asking for real reviews \u2014 fair, but my cousin's two months in and the beans are genuinely fresh, and worst case you cancel anytime from your account page. $12 with an escape hatch is hard to beat honestly\"",
+          "references": [],
+          "platform": "tiktok",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.5,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 1294,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 60,
+            "total_tokens": 1354,
+            "latency_ms": 2549.75,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "a1129b48e7acd6a49643f3e85d00563fed366fde51c79a3a543845f650099c16",
+          "context_tokens": 1233,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 3,
+          "turn": 12,
+          "agent_id": "7f7c56c1b881dd5d",
+          "persona_id": "7f7c56c1b881dd5d",
+          "segment": "skeptic",
+          "action": "post",
+          "content": "\"Two people volunteering to report back is more than I expected. I'll follow along \u2014 if the beans hold up after a few bags, I might actually try it.\"",
+          "references": [],
+          "platform": "x",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.25,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": -1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 1212,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 46,
+            "total_tokens": 1258,
+            "latency_ms": 3234.185,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "9cbcf9adfa86498dca16c91058898acf5e009f32ce39b44d731ccf40a61fb74e",
+          "context_tokens": 1105,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 3,
+          "turn": 13,
+          "agent_id": "9ece0b18aff8e4d3",
+          "persona_id": "9ece0b18aff8e4d3",
+          "segment": "brand_loyalist",
+          "action": "reply",
+          "content": "A gamble is exactly what I'm not willing to take without independent reviews \u2014 \"worst case you cancel\" assumes the cancellation is actually painless, and nobody here has confirmed that yet. If someone can point to a verified review of the grinder and the terms, I'll reconsider.",
+          "references": [
+            {
+              "round": 1,
+              "turn": 12,
+              "agent_id": "af01ea92602a4e0d"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 1,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.4,
+          "peer_stance_n": 5,
+          "depth": 1,
+          "stance": -1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 879,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 69,
+            "total_tokens": 948,
+            "latency_ms": 2656.177,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "f428dd3c23eef305f77b5bf63dac85aa03efe527fbfa8fb7c9ed8dd9c8b5651c",
+          "context_tokens": 880,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 3,
+          "turn": 14,
+          "agent_id": "d791dfbf366a0177",
+          "persona_id": "d791dfbf366a0177",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "\"Worst case you keep the grinder\" only works if cancellation is actually painless \u2014 I'd want to see the grinder specs and confirmation the price doesn't jump after the first term before trusting $12/month.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.4,
+          "peer_stance_n": 5,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 834,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 55,
+            "total_tokens": 889,
+            "latency_ms": 1735.291,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "452d759243a79d5268851a3ac8db371c88bd4479c5ec05eed895e190e9fbc370",
+          "context_tokens": 817,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 3,
+          "turn": 15,
+          "agent_id": "1a13193326a7d8b1",
+          "persona_id": "1a13193326a7d8b1",
+          "segment": "novelty_seeker",
+          "action": "post",
+          "content": "Third update: still no burr specs after weeks of asking, so I'm going ahead and ordering anyway \u2014 at $12/month the experiment is worth it, and I'll report back on the grinder myself.",
+          "references": [],
+          "platform": "linkedin",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.2,
+          "peer_stance_n": 5,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 908,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 54,
+            "total_tokens": 962,
+            "latency_ms": 1683.471,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "2ce57cc148342b4c247bc9eff01fb0f6c8115da727f5d1f87cbe72f9535bd250",
+          "context_tokens": 881,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 3,
+          "turn": 16,
+          "agent_id": "af01ea92602a4e0d",
+          "persona_id": "af01ea92602a4e0d",
+          "segment": "novelty_seeker",
+          "action": "reply",
+          "content": "Fair \u2014 I actually signed up already and the grinder showed up fine, but I'll report back on whether the price jumps at renewal. For $12 I'm still happy to be the guinea pig here.",
+          "references": [
+            {
+              "round": 2,
+              "turn": 6,
+              "agent_id": "71d01766631e07af"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.4,
+          "peer_stance_n": 5,
+          "depth": 2,
+          "stance": 2,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 896,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 54,
+            "total_tokens": 950,
+            "latency_ms": 1699.85,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "403e72efbea9bd4355ead580fa6b1ca0c1ad163300ee724e7540e03463412bbd",
+          "context_tokens": 881,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 3,
+          "turn": 17,
+          "agent_id": "97053bb2eeaeb8da",
+          "persona_id": "97053bb2eeaeb8da",
+          "segment": "novelty_seeker",
+          "action": "reply",
+          "content": "\"grinder as the star of the photo is so real \u2014 this is exactly the setup I've been wanting. $12/mo for a feed that says 'I have my life together' is a steal\"",
+          "references": [
+            {
+              "round": 2,
+              "turn": 10,
+              "agent_id": "edb7b1cb19467662"
+            }
+          ],
+          "platform": "instagram",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 1.5,
+          "peer_stance_n": 6,
+          "depth": 1,
+          "stance": 2,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 946,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 55,
+            "total_tokens": 1001,
+            "latency_ms": 1656.169,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "b4f14b18cbe97807d78cc8697f09828071df07138a2f05553eefd55bb986ee6e",
+          "context_tokens": 955,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 3,
+          "turn": 18,
+          "agent_id": "edb7b1cb19467662",
+          "persona_id": "edb7b1cb19467662",
+          "segment": "convenience_first",
+          "action": "reply",
+          "content": "Honestly same \u2014 I only cave on stuff like this when a couple coworkers or friends have actually tried it first. If anyone here has used the grinder for a few weeks, that's what would get me to sign up, not the fine print alone.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 1,
+              "agent_id": "9ece0b18aff8e4d3"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.4,
+          "peer_stance_n": 5,
+          "depth": 1,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 872,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 62,
+            "total_tokens": 934,
+            "latency_ms": 2059.48,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "e1dd0b6470de56eee6b1ab1f5e7d5396dc74ac127ec3cb31075df1b5ebcb4571",
+          "context_tokens": 884,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 3,
+          "turn": 19,
+          "agent_id": "26c608a03b071ad0",
+          "persona_id": "26c608a03b071ad0",
+          "segment": "convenience_first",
+          "action": "reply",
+          "content": "Exactly my read \u2014 $12/month only pencils out if the grinder is a proper burr model and the roasters are legit specialty names. Until someone posts the actual specs, I'm treating this as a trial at best.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 18,
+              "agent_id": "71d01766631e07af"
+            }
+          ],
+          "platform": "youtube",
+          "social_proof": 0,
+          "social_proof_comments": 1,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.6666666666666666,
+          "peer_stance_n": 6,
+          "depth": 1,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 947,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 57,
+            "total_tokens": 1004,
+            "latency_ms": 2110.323,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "8981d4466115311ade338e4859984c929fe86c4bbeb68d447e21bc8385fa5d5a",
+          "context_tokens": 965,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 3,
+          "turn": 20,
+          "agent_id": "abf057516d0413f8",
+          "persona_id": "abf057516d0413f8",
+          "segment": "convenience_first",
+          "action": "reply",
+          "content": "\"Love the mystery box energy but I still need the grinder specs before signing \u2014 if it's a burr grinder with adjustable settings, keeping it as a gadget even after cancelling is exactly my kind of math.\"",
+          "references": [
+            {
+              "round": 2,
+              "turn": 17,
+              "agent_id": "af01ea92602a4e0d"
+            }
+          ],
+          "platform": "tiktok",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": 0,
+          "peer_stance_mean": 0.5,
+          "peer_stance_n": 12,
+          "depth": 1,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 1341,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 54,
+            "total_tokens": 1395,
+            "latency_ms": 3347.352,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "ceeef6b670a8be41d5f597ee48d021de767a95865ba964e4ed612b5196ecf466",
+          "context_tokens": 1304,
+          "search_query": null,
+          "search_result_count": 0
+        }
+      ]
+    }
+  ],
+  "started_at": "2026-11-12T06:15:26.892718Z",
+  "finished_at": null,
+  "warnings": []
+}

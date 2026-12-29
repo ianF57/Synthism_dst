@@ -1,0 +1,563 @@
+                                              GCRO DATA BRIEF
+                                                     # NO. 16
+
+
+
+
+HEALTHCARE ACCESS, SATISFACTION
+           AND DEPRESSION RISK
+            FINDINGS FROM THE GCRO’S
+      QUALITY OF LIFE SURVEY 7 (2023/24)
+                                                      OCTOBER 2024
+                                                              Authors:
+                  Shamsunisaa Miles-Timotheus and Sthembiso Pollen Mkhize
+                                       The GCRO comprises a partnership of:
+
+
+
+
+HEALTHCARE ACCESS, SATISFACTION AND DEPRESSION RISK
+FINDING S FROM THE G C RO ’ S QUA LIT Y OF LIFE SURV E Y 7 (202 3/ 24)
+
+
+OCTOBER 2024                                               Copyright 2024 © Gauteng City-Region Observatory
+DOI: https://doi.org/10.36634/YUJT3888                     Published by the Gauteng City-Region Observatory
+Written by: Shamsunisaa Miles-Timotheus and                (GCRO), a partnership of the University of
+Sthembiso Pollen Mkhize                                    Johannesburg, the University of the Witwatersrand,
+Edited by: Richard Ballard and Mamokete Modiba             Johannesburg, the Gauteng Provincial Government
+Design: Breinstorm Architects                              and organised local government in Gauteng (SALGA).
+Cover typesetting: Lumina Datamatics
+Cover photographs: Tshepiso Seleka
+HEALTHCARE ACCESS, SATISFACTION
+AND DEPRESSION RISK
+FINDINGS FROM THE GCRO’S
+QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+
+                   i
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+Contents
+     Figures .................................................................................................................................................................................... ii
+PREFACE ................................................................................................................................................................................ iii
+HEADLINE FINDINGS...................................................................................................................................................... iv
+1.        INTRODUCTION........................................................................................................................................................ 1
+2.        HEALTHCARE SERVICES USED ...................................................................................................................... 2
+3.        SATISFACTION WITH HEALTHCARE SERVICES ................................................................................ 5
+4.        SELF-REPORTED HEALTH STATUS ............................................................................................................. 7
+5.        MENTAL HEALTH.................................................................................................................................................. 10
+     References .......................................................................................................................................................................... 12
+     Acknowledgements ......................................................................................................................................................... 13
+     About the authors............................................................................................................................................................. 13
+
+
+
+Figures
+Figure 1: Percentage of respondents who report usually using each type of healthcare facility, over
+            survey iterations ............................................................................................................................................... 2
+Figure 2: Percentage of respondents who use public healthcare facilities and percentage of
+            respondents who are covered by medical aid/insurance ................................................................. 3
+Figure 3: Map of Gauteng showing percentage of respondents that usually use public healthcare
+            facilities, by metropolitan planning region and local municipality ............................................. 4
+Figure 4: Percentage of users of private and public healthcare services who are satisfied with the
+            healthcare services they use, over survey iterations ......................................................................... 5
+Figure 5: Percentage of public healthcare service users who are satisfied with these services, by
+            municipality and survey iteration ............................................................................................................. 6
+Figure 6: Percentage of respondents reporting poor or very poor health status over survey iterations,
+            by population group......................................................................................................................................... 7
+Figure 7: Percentage of respondents reporting poor or very poor health status over survey iterations,
+            by sex ..................................................................................................................................................................... 8
+Figure 8: Percentage distribution of how often health affects daily work by survey iteration ................ 9
+Figure 9: Percentage distribution of how often health affects social activities, by survey iteration .... 9
+Figure 10: Percentage of respondents at high risk of depression, by sex ........................................................ 10
+Figure 11: Percentage of respondents at high risk of depression by different socio-economic status
+            categories, compared to the provincial average ................................................................................. 11
+
+
+
+
+                                                                                                ii
+                                 HEALTHCARE ACCESS, SATISFACTION AND DEPRESSION RISK
+
+
+
+PREFACE
+The Quality of Life (QoL) Survey, conducted every two years, has become the flagship project of the
+Gauteng City-Region Observatory (GCRO). The QoL Survey is designed to provide a regular
+understanding of the quality of life, socio-economic circumstances, satisfaction with service
+delivery, psycho-social attitudes, values and other characteristics of residents in Gauteng. It serves
+as a tracking and diagnostic tool, affording a rich information resource for those people in policy-
+making, business, civil society and the public wanting to see where progress is being made, and
+where concerns remain.
+
+The QoL Survey is a household-based survey with randomly selected adults (18+ years of age) as
+respondents. The GCRO has conducted seven QoL surveys since its inception in 2009:
+
+    •   QoL I (2009) with 5 836 respondents in Gauteng and a total of 6 636 across the wider
+        Gauteng City-Region (GCR).
+    •   QoL II (2011) with 16 729 respondents in Gauteng.
+    •   QoL III (2013/14) with 27 490 respondents in Gauteng.
+    •   QoL IV (2015/16) with 30 002 respondents in Gauteng.
+    •   QoL V (2017/18) with 24 889 respondents in Gauteng.
+    •   QoL 6 (2020/21) with 13 616 respondents in Gauteng.
+    •   QoL 7 (2023/24) with 13 795 respondents in Gauteng.
+
+Each QoL sample is designed to be representative of the Gauteng population and each municipality
+within the province. The data is weighted on the basis of population, gender and race distributions
+provided by Statistics South Africa. The large sample size enables the GCRO to analyse, map and
+model the data through a range of innovative methods with a high degree of confidence and
+precision. The QoL sample is also designed to be geographically representative and therefore
+includes respondents from each of the 529 wards in Gauteng.
+
+This publication is one of a series of thematic GCRO Data Briefs showcasing the results of the QoL 7
+(2023/24) Survey. These Data Briefs are based in part on an update of the QoL 6 (2020/21)
+Overview Report and may use text and figures from that report (de Kadt et al., 2021).
+
+Additional information on the QoL survey can be found on the GCRO website.
+
+
+
+
+                                                  iii
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+HEADLINE FINDINGS
+   •   The proportion of respondents saying that they rely on public healthcare facilities increased
+       from 60% in 2015/16 to 66% in 2020/21 and 2023/24, while 23% in 2023/24 reported
+       relying on private healthcare facilities, which has not varied much over time (Figure 1).
+       Reliance on the public healthcare sector is highest among Black Africans (74%) and in
+       historically disadvantaged areas and in planning regions containing major townships.
+   •   Satisfaction with private healthcare facilities remains very high compared to satisfaction
+       with public healthcare facilities, and satisfaction with both private and public healthcare
+       facilities has increased since 2020/21 (Figure 4).
+   •   In 2017/18, prior to the COVID-19 pandemic, the proportion of respondents indicating that
+       their health is poor or very poor was 7%. This increased to 12% in 2020/21, the first year of
+       the pandemic, and has remained close to this level in 2023/24. Higher proportions of Black
+       African (12%) and female (14%) respondents reported poor or very poor health status,
+       compared to their counterparts (Figures 6 and 7).
+   •   In the Quality of Life 7 (2023/24) Survey, 15% of respondents are at high risk of depression
+       (Figure 10). This is an increase from 14% in 2020/21 and 12% in 2017/18. A higher
+       proportion of residents with ‘low’ socio-economic status are at high risk of depression
+       compared to the general sample in Gauteng (Figure 11).
+
+
+
+
+                                                iv
+                                 HEALTHCARE ACCESS, SATISFACTION AND DEPRESSION RISK
+
+
+
+
+    1. INTRODUCTION
+This Data Brief examines the Quality of Life 7 (2023/24) Survey (QoL 7) findings on healthcare
+service use, satisfaction with healthcare services, self-reported health status and mental health.
+Shifts in patterns identified in earlier iterations of the QoL surveys are also explored. Data on
+healthcare utilisation and satisfaction can guide the allocation of resources to areas with higher
+demands or lower satisfaction. Although a well-resourced private healthcare system serves the
+relatively small proportion of Gauteng’s population who can afford to pay, an under-resourced
+public healthcare sector provides care to the majority. Additionally, the results identify self-
+reported health disparities among different demographic groups in Gauteng.
+
+
+
+
+Photograph by Tshepiso Seleka
+
+
+
+
+                                                  1
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+     2. HEALTHCARE SERVICES USED
+The proportion of respondents relying on the public healthcare sector has remained the same in
+both the 2020/21 and 2023/24 surveys. In 2023/24 and 2020/21, 66% of respondents rely on the
+public healthcare sector, up from 63% in 2017/18 and 60% in 2015/16. The move towards the public
+healthcare sector is accompanied by a decrease in the use of either the private healthcare sector
+only, or the public and private sectors together (Figure 1). Consistent with previous survey
+iterations, 1% of QoL 7 (2023/24) respondents report using traditional or spiritual healers, while a
+further 4% indicate that they do not usually use healthcare services. Respondents who reported
+making use of both public and private healthcare facilities in 2023/24 (6%) have almost returned to
+the pre-COVID-19 (2017/18) proportion of 7%, from 5% in 2020/21. However, the use of private
+healthcare facilities has decreased since 2020/21 by one percentage point. The gradual increase in
+reliance on the public healthcare sector over time highlights the crucial and growing role of this
+sector for the well-being of Gauteng’s population. Ensuring that the public healthcare system can
+function optimally, through adequate resourcing and skilled management, remains a priority.
+Figure 1: Percentage of respondents who report usually using each type of healthcare facility, over survey
+          iterations
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16)
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+
+
+
+                                                                 2
+                                 HEALTHCARE ACCESS, SATISFACTION AND DEPRESSION RISK
+
+
+The QoL 7 (2023/24) results highlight the population group differences in public healthcare service
+use and medical aid/insurance coverage. Figure 2 demonstrates that 74% of Black African
+respondents rely on the public healthcare sector, compared to 57% for Coloured respondents, 18%
+for Indian/Asian respondents and 17% for White respondents. Less than one sixth (14%) of Black
+African respondents have medical aid/insurance while over four out of every six (73%) White
+respondents have medical aid/insurance coverage, surpassing the overall sample in Gauteng (23%).
+Figure 2: Percentage of respondents who use public healthcare facilities and percentage of respondents
+          who are covered by medical aid/insurance
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+The use of public healthcare services varies across local municipalities and metropolitan planning
+region levels (see Figure 3). At the municipal level, Emfuleni has the highest percentage of
+respondents who use public healthcare facilities at 78%, followed by Merafong with 74% and
+Ekurhuleni with 71%. The percentage of respondents using public healthcare facilities is lowest in
+Tshwane (60%). Mogale City and Johannesburg have the second lowest percentage, at 64%,
+respectively.
+
+
+
+
+                                                   3
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+Figure 3 also highlights substantial variation within the metropolitan municipalities when broken
+down by planning regions. The regions where public healthcare use is low (the light blue areas on
+the map) include those in the central and eastern regions of Johannesburg (including Bryanston
+and Sandton) and regions in southern Tshwane (including Centurion and Waterkloof). These areas
+are all relatively central and home to higher-income households with access to medical aid for
+private healthcare. The areas where the use of public healthcare is high (the dark blue areas on the
+map) include those in south and north-east of Ekurhuleni (including Katlehong and Daveyton) and
+those in the south of Johannesburg (including Lenasia and Sebokeng). These regions are home to
+many low-income households in large townships in Gauteng.
+Figure 3: Map of Gauteng showing percentage of respondents that usually use public healthcare
+          facilities, by metropolitan planning region and local municipality
+
+Data source: GCRO QoL 7 (2023/24); map drawn by Yashena Naidoo
+
+
+
+
+                                                  4
+                                   HEALTHCARE ACCESS, SATISFACTION AND DEPRESSION RISK
+
+
+
+    3. SATISFACTION WITH HEALTHCARE SERVICES
+In QoL 7 (2023/24), respondents were asked about their satisfaction with the healthcare services
+they usually use. We refer to those who responded with either ‘satisfied’ or ‘very satisfied’ as
+satisfied. As illustrated in Figure 4, levels of satisfaction are dramatically different for users of the
+private healthcare system (98% satisfied) and the public healthcare system (57% satisfied) in
+2023/24. Levels of satisfaction with private healthcare facilities have been relatively constant over
+time, with more than 90% of users satisfied in each survey iteration since 2015/16. Satisfaction with
+both public and private healthcare dipped in 2020/21 – the first year of the COVID-19 pandemic –
+and returned near to their pre-COVID levels by 2023/24. This suggests that while satisfaction with
+the private healthcare system remains very high compared to the public healthcare system, both
+have exhibited similar trends since 2017/18.
+Figure 4: Percentage of users of private and public healthcare services who are satisfied with the
+          healthcare services they use, over survey iterations
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16)
+
+
+
+
+                                                    5
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+Satisfaction with public healthcare facilities varies by municipality and has changed over time
+(Figure 5). Satisfaction with public healthcare services increased in six municipalities from
+2020/21 to 2023/24. However, in Johannesburg, satisfaction dropped from 54% in 2020/21 to 53%
+in 2023/24, and in Emfuleni satisfaction dropped from 51% in 2020/21 to 49% in 2023/24.
+Satisfaction in Mogale City has remained constant between 2020/21 to 2023/24, at 54%.
+Satisfaction levels in Johannesburg, Emfuleni and Mogale City are below the Gauteng average of
+57% in 2023/24.
+
+The most notable increase is seen in Merafong with a ten-percentage point difference from 58% in
+2020/21 to 68% in 2023/24. The second highest difference in level of satisfaction is Ekurhuleni,
+from 50% in 2020/21 to 57% in 2023/24.
+Figure 5: Percentage of public healthcare service users who are satisfied with these services, by
+          municipality and survey iteration
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16); GCRO QoL III (2013/14); GCRO QoL II (2011)
+
+
+
+
+                                                    6
+                                          HEALTHCARE ACCESS, SATISFACTION AND DEPRESSION RISK
+
+
+
+     4. SELF-REPORTED HEALTH STATUS
+Respondents were asked to report whether their current health status was excellent, good, poor or
+very poor. The QoL 7 (2023/24) results show that 12% of respondents reported poor or very poor
+health (Figure 6). This has remained constant between 2020/21 and 2023/24. Between 2017/18
+(before the arrival of COVID-19) and 2020/21 (the first year of the COVID-19 pandemic), the
+proportion indicating that they had poor or very poor health increased from 7% to 12%.
+
+Figure 6 shows changes in the proportion reporting poor or very poor health by population group.
+There have been improvements for Black African, Coloured and Indian respondents since 2020/21,
+although not enough to return this measure to pre-pandemic levels in the case of Black African and
+Coloured respondents. Notably, White respondents are the only population group that experienced
+an increase in poor or very poor health status, from 9% in 2020/21 to 11% in 2023/24. Indian/Asian
+respondents have experienced the most substantial decrease in reported poor or very poor health
+status of all population groups, decreasing by six percentage points from 10% in 2020/21 to 4% in
+2023/24.
+Figure 6: Percentage of respondents reporting poor or very poor health status over survey iterations, by
+          population group
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16)
+
+
+
+
+Note: Values have been rounded, hence bars may not appear level.
+
+
+
+
+                                                                   7
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+Figure 7 shows the proportion of respondents reporting poor or very poor health status by sex.
+Female respondents reported higher instances of poor or very poor health status in 2023/24 (14%)
+compared to male respondents (10%). The trend over time shows that from 2015/16 to 2023/24,
+females have, in all surveys, reported higher instances of poor or very poor health, and have been
+above Gauteng averages in all surveys.
+Figure 7: Percentage of respondents reporting poor or very poor health status over survey iterations, by
+          sex
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16)
+
+
+
+
+Respondents were asked how often the state of their health prevents them from doing daily work
+(Figure 8) and partaking in social activities (Figure 9). The proportion of respondents reporting that
+their health ‘always’ affects their daily work has varied over the years, reaching its peak at 6% in the
+2011 and 2015/16 survey iterations. However, this proportion has declined in recent years, with only
+2% of respondents in the 2023/24 survey indicating that their health always affects their ability to
+perform daily work.
+
+Similarly, 6% of respondents reported that their health always affected their ability to participate in
+social activities in 2011, followed by 5% in 2015/16. In the last three survey iterations, the figures for
+health always affecting daily work and social activities have remained consistent. However, when
+considering health affecting work and social activities ‘some of the time’, it becomes evident that
+respondents’ health is more likely to impact their social activities than their daily work.
+
+
+
+
+                                                    8
+                                           HEALTHCARE ACCESS, SATISFACTION AND DEPRESSION RISK
+
+
+Figure 8: Percentage distribution of how often health affects daily work by survey iteration
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16); GCRO QoL III (2013/14); GCRO QoL II (2011)
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+Figure 9: Percentage distribution of how often health affects social activities, by survey iteration
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16); GCRO QoL III (2013/14); GCRO QoL II (2011)
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+
+
+
+                                                                 9
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+    5. MENTAL HEALTH
+The Patient Health Questionnaire-2 (PHQ-2) score is a brief screening tool used to assess the risk
+of depression and has been validated for use in South Africa (Hunt et al., 2021; Bhana et al., 2015). It
+generates a score, ranging from 0 to 6, based on responses to two questions – ‘Over the past two
+weeks, how many days have you been bothered by little interest or pleasure in doing things?’ and
+‘Over the past two weeks, how many days have you been bothered by feeling down, depressed or
+hopeless?’ (Kroenke et al., 2003). Individuals who score three or more are at a high risk of
+depression.
+
+Figure 10 shows that there has been a gradual increase in respondents at high risk of depression
+from 12% in 2017/18 to 15% in 2023/24. Furthermore, a higher proportion of females (17%) are at
+high risk of depression than males (14%).
+Figure 10: Percentage of respondents at high risk of depression, by sex
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18)
+
+
+
+
+One of the dimensions included in the QoL Index is the socio-economic status (SES) dimension,
+which is composed of five variables: medical aid coverage; highest level of education completed;
+household internet connection; total monthly household income; and employment status (Naidoo
+and de Kadt, 2021). The SES dimension can be analysed independently of the QoL Index. The SES
+score ranges from 0 to 10, and for the bivariate analysis below, the following categories were
+created: 0 to 3.33 is classified as low SES; 3.34 to 6.77 is classified as medium SES; and 6.78 to 10 is
+classified as high SES.
+
+
+
+
+                                                   10
+                                          HEALTHCARE ACCESS, SATISFACTION AND DEPRESSION RISK
+
+
+The results (Figure 11) highlight important trends for different SES categories. The percentage of
+respondents considered to have a ‘low’ SES score and who are at high risk of depression has risen
+from 14% in 2017/18 to 19% in 2023/24. Similarly, those with a ‘medium’ SES score and at high risk
+of depression have increased from 12% in 2017/18 to 14% in 2023/24. The only category that has
+shown fluctuation is those considered to have a ‘high’ SES score. Surprisingly, their high risk of
+depression was lower during the COVID-19 period (8%) compared to 2023/24 (11%). Larger
+proportions of respondents with a ‘low’ SES score are at high risk of depression when compared to
+the sample as a whole.
+Figure 11: Percentage of respondents at high risk of depression by different socio-economic status
+          categories, compared to the provincial average
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18)
+
+
+
+
+Note: Values have been rounded, hence bars may not appear level.
+
+
+
+
+                                                                   11
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+References
+Bhana, A., Rathod, S.D., Selohilwe, O., Kathree, T. and Petersen, I. (2015). ‘The validity of the Patient
+  Health Questionnaire for screening depression in chronic care patients in primary healthcare in
+  South Africa’. BMC Psychiatry, 15(1), 1–9. https://doi.org/10.1186/s12888-015-0503-0
+
+de Kadt, J., Hamann, C., Mkhize, S.P. and Parker, A. (2021). Quality of Life Survey 6 (2020/21):
+   Overview report. Johannesburg: Gauteng City-Region Observatory.
+   https://doi.org/10.36634/2021.db.1
+
+GCRO (Gauteng City-Region Observatory). (2011). Quality of Life Survey II (2011) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/fskh-s266
+
+GCRO (Gauteng City-Region Observatory). (2014). Quality of Life Survey III (2013/14) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/gn3g-vc93
+
+GCRO (Gauteng City-Region Observatory). (2016). Quality of Life Survey IV (2015/16) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/w490-a496
+
+GCRO (Gauteng City-Region Observatory). (2019). Quality of Life Survey V (2017/18) [Dataset].
+  Version 1.1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/8yf7-9261
+
+GCRO (Gauteng City-Region Observatory). (2021). Quality of Life Survey 6 (2020/21) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/wemz-vf31
+
+GCRO (Gauteng City-Region Observatory). (2024). Quality of Life 7 (2023/24) Survey [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://www.datafirst.uct.ac.za/dataportal/index.php/collections/GCRO
+
+Hunt, X., Breet, E., Stein, D.J. and Tomlinson, M. (2021). The COVID-19 pandemic, hunger, and
+  depressed mood among South Africans. National Income Dynamics Study (NIDS) – Coronavirus
+  Rapid Mobile Survey (CRAM), Wave 5.
+
+Kroenke, K., Spitzer, R.L. and Williams, J.B. (2003). ‘The Patient Health Questionnaire-2: Validity
+  of a two-item depression screener’. Medical Care, 41(11), 1284–1292.
+  https://doi.org/10.1097/01.mlr.0000093487.78664.3c
+
+Naidoo, Y. and de Kadt, J. (2021). Quality of Life Survey 6 (2020/21): Quality of Life Index
+  methodology. Johannesburg: Gauteng City-Region Observatory.
+  https://gcro.ac.za/research/project/detail/quality-life-survey-vi-202021/
+
+
+
+
+                                                   12
+                                  HEALTHCARE ACCESS, SATISFACTION AND DEPRESSION RISK
+
+
+
+Acknowledgements
+The authors would like to acknowledge Julia de Kadt, Alexandra Parker and Yashena Naidoo for
+their insightful analysis in Section 7 of the Quality of Life survey 6 (2020/21): Overview report (de
+Kadt et al., 2021) that this data brief builds upon. Additionally, thanks to Richard Ballard and Brian
+Murahwa for double-checking the text and numbers.
+
+About the authors
+Shamsunisaa Miles-Timotheus | https://orcid.org/0000-0003-1875-2465
+
+At the time of writing this Data Brief, Shamsunisaa Miles-Timotheus was a GCRO intern working on
+the implementation of the Quality of Life 7 (2023/24) Survey. She is currently serving as a Junior
+Researcher for Quality of Life at the GCRO. Shamsunisaa obtained her Master’s degree in Health
+Demography from the University of the Witwatersrand in 2021, and she also holds an Honours in
+Psychology and a Bachelor’s degree in Sociology and Psychology, also from the University of the
+Witwatersrand.
+
+Sthembiso Pollen Mkhize | https://orcid.org/0000-0003-4360-3234
+
+Sthembiso Pollen Mkhize was a Junior Researcher at the GCRO, where he led the Queering Social
+Survey Research project. He was also a valuable member of the team responsible for overseeing the
+flagship Quality of Life Survey from 2019 to 2024. Mkhize obtained his Master’s degree in
+Population Studies from the University of KwaZulu-Natal and is currently pursuing his PhD in
+Human Geography at the University of Bristol. His passion revolves around various critical areas
+related to social justice, inclusion/exclusion, youth health, gender and sexuality, and quality of life
+and well-being.
+
+
+
+
+                                                  13
+GAUTENG CITY-REGION OBSERVATORY
+
+
+                 6th Floor University Corner
+  11 Jorissen St (Cnr Jorissen and Jan Smuts)
+                               Braamfontein
+                              Johannesburg
+                      Gauteng, South Africa
+
+
+                         tel +27 11 717 7280
+                      email info@gcro.ac.za
+                             www.gcro.ac.za
+

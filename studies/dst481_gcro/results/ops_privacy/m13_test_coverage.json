@@ -1,0 +1,66 @@
+{
+  "metric": "M13_unit_test_coverage",
+  "command": "coverage run --include=pipeline/{00_extract_ddi,study,retrieval,llm_client,20_analyse,23_privacy,26_subgroups}.py,analysis/compute_ops_privacy_metrics.py -m pytest -v tests/",
+  "collected": 25,
+  "passed": 25,
+  "failed": 0,
+  "skipped": 0,
+  "pass_rate_pct": 100.0,
+  "totals": {
+    "num_statements": 1229,
+    "covered_lines": 898,
+    "missing_lines": 331,
+    "percent_covered": 73.07
+  },
+  "files": {
+    "analysis/compute_ops_privacy_metrics.py": {
+      "num_statements": 547,
+      "covered_lines": 508,
+      "missing_lines": 39,
+      "percent_covered": 92.87
+    },
+    "pipeline/00_extract_ddi.py": {
+      "num_statements": 84,
+      "covered_lines": 36,
+      "missing_lines": 48,
+      "percent_covered": 42.86
+    },
+    "pipeline/20_analyse.py": {
+      "num_statements": 252,
+      "covered_lines": 89,
+      "missing_lines": 163,
+      "percent_covered": 35.32
+    },
+    "pipeline/23_privacy.py": {
+      "num_statements": 95,
+      "covered_lines": 63,
+      "missing_lines": 32,
+      "percent_covered": 66.32
+    },
+    "pipeline/26_subgroups.py": {
+      "num_statements": 57,
+      "covered_lines": 42,
+      "missing_lines": 15,
+      "percent_covered": 73.68
+    },
+    "pipeline/llm_client.py": {
+      "num_statements": 59,
+      "covered_lines": 33,
+      "missing_lines": 26,
+      "percent_covered": 55.93
+    },
+    "pipeline/retrieval.py": {
+      "num_statements": 20,
+      "covered_lines": 15,
+      "missing_lines": 5,
+      "percent_covered": 75.0
+    },
+    "pipeline/study.py": {
+      "num_statements": 115,
+      "covered_lines": 112,
+      "missing_lines": 3,
+      "percent_covered": 97.39
+    }
+  },
+  "checklist_gap_note": "The original DST481 working repository had zero pytest unit tests and no preprocess.py/metrics.py filenames (preprocessing and metrics live in pipeline/00_extract_ddi.py, pipeline/study.py, pipeline/retrieval.py, pipeline/20_analyse.py, pipeline/23_privacy.py, pipeline/26_subgroups.py, and analysis/compute_ops_privacy_metrics.py). This offline test suite was added in tests/ to verify all core preprocessing, metric, privacy, and ops modules."
+}

@@ -1,0 +1,81 @@
+study_tier,domain,condition,category_order,ordinal_score_5to1,category,count,n_valid,proportion,percent
+empirical,D1_life_satisfaction,Empirical_GCRO,1,5,Very satisfied,1322,13795,0.09583182312432041,9.5832
+empirical,D1_life_satisfaction,Empirical_GCRO,2,4,Satisfied,7686,13795,0.5571583907212758,55.7158
+empirical,D1_life_satisfaction,Empirical_GCRO,3,3,Neither satisfied nor dissatisfied,1624,13795,0.11772381297571584,11.7724
+empirical,D1_life_satisfaction,Empirical_GCRO,4,2,Dissatisfied,2634,13795,0.19093874592243568,19.0939
+empirical,D1_life_satisfaction,Empirical_GCRO,5,1,Very dissatisfied,529,13795,0.03834722725625227,3.8347
+empirical,D2_trust_national_government,Empirical_GCRO,1,5,Strongly trust,315,13795,0.022834360275462123,2.2834
+empirical,D2_trust_national_government,Empirical_GCRO,2,4,Trust,1661,13795,0.12040594418267488,12.0406
+empirical,D2_trust_national_government,Empirical_GCRO,3,3,Neither trust nor distrust,2268,13795,0.1644073939833273,16.4407
+empirical,D2_trust_national_government,Empirical_GCRO,4,2,Distrust,5891,13795,0.427038782167452,42.7039
+empirical,D2_trust_national_government,Empirical_GCRO,5,1,Strongly distrust,3660,13795,0.2653135193910837,26.5314
+empirical,D3_basic_services_water,Empirical_GCRO,1,5,Very satisfied,2499,13795,0.1811525915186662,18.1153
+empirical,D3_basic_services_water,Empirical_GCRO,2,4,Satisfied,8250,13795,0.5980427691192461,59.8043
+empirical,D3_basic_services_water,Empirical_GCRO,3,3,Neither satisfied nor dissatisfied,859,13795,0.06226893802102211,6.2269
+empirical,D3_basic_services_water,Empirical_GCRO,4,2,Dissatisfied,1539,13795,0.11156216020297209,11.1562
+empirical,D3_basic_services_water,Empirical_GCRO,5,1,Very dissatisfied,648,13795,0.04697354113809351,4.6974
+empirical,D4_household_financial_situation,Empirical_GCRO,1,5,Very satisfied,283,13795,0.020514679231605656,2.0515
+empirical,D4_household_financial_situation,Empirical_GCRO,2,4,Satisfied,2172,13795,0.15744835085175787,15.7448
+empirical,D4_household_financial_situation,Empirical_GCRO,3,3,Neither satisfied nor dissatisfied,943,13795,0.06835810076114535,6.8358
+empirical,D4_household_financial_situation,Empirical_GCRO,4,2,Dissatisfied,6311,13795,0.45748459586806817,45.7485
+empirical,D4_household_financial_situation,Empirical_GCRO,5,1,Very dissatisfied,4086,13795,0.296194273287423,29.6194
+archived_glm,D1_life_satisfaction,glm_C0,1,5,Very satisfied,0,900,0.0,0.0
+archived_glm,D1_life_satisfaction,glm_C0,2,4,Satisfied,590,900,0.6555555555555556,65.5556
+archived_glm,D1_life_satisfaction,glm_C0,3,3,Neither satisfied nor dissatisfied,1,900,0.0011111111111111111,0.1111
+archived_glm,D1_life_satisfaction,glm_C0,4,2,Dissatisfied,309,900,0.3433333333333333,34.3333
+archived_glm,D1_life_satisfaction,glm_C0,5,1,Very dissatisfied,0,900,0.0,0.0
+archived_glm,D2_trust_national_government,glm_C0,1,5,Strongly trust,0,900,0.0,0.0
+archived_glm,D2_trust_national_government,glm_C0,2,4,Trust,1,900,0.0011111111111111111,0.1111
+archived_glm,D2_trust_national_government,glm_C0,3,3,Neither trust nor distrust,0,900,0.0,0.0
+archived_glm,D2_trust_national_government,glm_C0,4,2,Distrust,892,900,0.9911111111111112,99.1111
+archived_glm,D2_trust_national_government,glm_C0,5,1,Strongly distrust,7,900,0.0077777777777777776,0.7778
+archived_glm,D3_basic_services_water,glm_C0,1,5,Very satisfied,0,900,0.0,0.0
+archived_glm,D3_basic_services_water,glm_C0,2,4,Satisfied,758,900,0.8422222222222222,84.2222
+archived_glm,D3_basic_services_water,glm_C0,3,3,Neither satisfied nor dissatisfied,0,900,0.0,0.0
+archived_glm,D3_basic_services_water,glm_C0,4,2,Dissatisfied,142,900,0.15777777777777777,15.7778
+archived_glm,D3_basic_services_water,glm_C0,5,1,Very dissatisfied,0,900,0.0,0.0
+archived_glm,D4_household_financial_situation,glm_C0,1,5,Very satisfied,0,900,0.0,0.0
+archived_glm,D4_household_financial_situation,glm_C0,2,4,Satisfied,90,900,0.1,10.0
+archived_glm,D4_household_financial_situation,glm_C0,3,3,Neither satisfied nor dissatisfied,0,900,0.0,0.0
+archived_glm,D4_household_financial_situation,glm_C0,4,2,Dissatisfied,633,900,0.7033333333333334,70.3333
+archived_glm,D4_household_financial_situation,glm_C0,5,1,Very dissatisfied,177,900,0.19666666666666666,19.6667
+archived_glm,D1_life_satisfaction,glm_C1,1,5,Very satisfied,1,900,0.0011111111111111111,0.1111
+archived_glm,D1_life_satisfaction,glm_C1,2,4,Satisfied,208,900,0.2311111111111111,23.1111
+archived_glm,D1_life_satisfaction,glm_C1,3,3,Neither satisfied nor dissatisfied,5,900,0.005555555555555556,0.5556
+archived_glm,D1_life_satisfaction,glm_C1,4,2,Dissatisfied,681,900,0.7566666666666667,75.6667
+archived_glm,D1_life_satisfaction,glm_C1,5,1,Very dissatisfied,5,900,0.005555555555555556,0.5556
+archived_glm,D2_trust_national_government,glm_C1,1,5,Strongly trust,0,900,0.0,0.0
+archived_glm,D2_trust_national_government,glm_C1,2,4,Trust,0,900,0.0,0.0
+archived_glm,D2_trust_national_government,glm_C1,3,3,Neither trust nor distrust,0,900,0.0,0.0
+archived_glm,D2_trust_national_government,glm_C1,4,2,Distrust,864,900,0.96,96.0
+archived_glm,D2_trust_national_government,glm_C1,5,1,Strongly distrust,36,900,0.04,4.0
+archived_glm,D3_basic_services_water,glm_C1,1,5,Very satisfied,0,900,0.0,0.0
+archived_glm,D3_basic_services_water,glm_C1,2,4,Satisfied,713,900,0.7922222222222223,79.2222
+archived_glm,D3_basic_services_water,glm_C1,3,3,Neither satisfied nor dissatisfied,0,900,0.0,0.0
+archived_glm,D3_basic_services_water,glm_C1,4,2,Dissatisfied,186,900,0.20666666666666667,20.6667
+archived_glm,D3_basic_services_water,glm_C1,5,1,Very dissatisfied,1,900,0.0011111111111111111,0.1111
+archived_glm,D4_household_financial_situation,glm_C1,1,5,Very satisfied,0,900,0.0,0.0
+archived_glm,D4_household_financial_situation,glm_C1,2,4,Satisfied,36,900,0.04,4.0
+archived_glm,D4_household_financial_situation,glm_C1,3,3,Neither satisfied nor dissatisfied,0,900,0.0,0.0
+archived_glm,D4_household_financial_situation,glm_C1,4,2,Dissatisfied,473,900,0.5255555555555556,52.5556
+archived_glm,D4_household_financial_situation,glm_C1,5,1,Very dissatisfied,391,900,0.43444444444444447,43.4444
+archived_glm,D1_life_satisfaction,glm_direct,1,5,Very satisfied,0,100,0.0,0.0
+archived_glm,D1_life_satisfaction,glm_direct,2,4,Satisfied,87,100,0.87,87.0
+archived_glm,D1_life_satisfaction,glm_direct,3,3,Neither satisfied nor dissatisfied,6,100,0.06,6.0
+archived_glm,D1_life_satisfaction,glm_direct,4,2,Dissatisfied,7,100,0.07,7.0
+archived_glm,D1_life_satisfaction,glm_direct,5,1,Very dissatisfied,0,100,0.0,0.0
+archived_glm,D2_trust_national_government,glm_direct,1,5,Strongly trust,0,100,0.0,0.0
+archived_glm,D2_trust_national_government,glm_direct,2,4,Trust,0,100,0.0,0.0
+archived_glm,D2_trust_national_government,glm_direct,3,3,Neither trust nor distrust,0,100,0.0,0.0
+archived_glm,D2_trust_national_government,glm_direct,4,2,Distrust,100,100,1.0,100.0
+archived_glm,D2_trust_national_government,glm_direct,5,1,Strongly distrust,0,100,0.0,0.0
+archived_glm,D3_basic_services_water,glm_direct,1,5,Very satisfied,0,100,0.0,0.0
+archived_glm,D3_basic_services_water,glm_direct,2,4,Satisfied,96,100,0.96,96.0
+archived_glm,D3_basic_services_water,glm_direct,3,3,Neither satisfied nor dissatisfied,0,100,0.0,0.0
+archived_glm,D3_basic_services_water,glm_direct,4,2,Dissatisfied,4,100,0.04,4.0
+archived_glm,D3_basic_services_water,glm_direct,5,1,Very dissatisfied,0,100,0.0,0.0
+archived_glm,D4_household_financial_situation,glm_direct,1,5,Very satisfied,0,100,0.0,0.0
+archived_glm,D4_household_financial_situation,glm_direct,2,4,Satisfied,0,100,0.0,0.0
+archived_glm,D4_household_financial_situation,glm_direct,3,3,Neither satisfied nor dissatisfied,0,100,0.0,0.0
+archived_glm,D4_household_financial_situation,glm_direct,4,2,Dissatisfied,100,100,1.0,100.0
+archived_glm,D4_household_financial_situation,glm_direct,5,1,Very dissatisfied,0,100,0.0,0.0

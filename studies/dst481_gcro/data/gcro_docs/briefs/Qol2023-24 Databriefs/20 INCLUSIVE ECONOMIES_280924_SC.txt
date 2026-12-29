@@ -1,0 +1,1092 @@
+                                                                   GCRO DATA BRIEF
+                                                                          # NO. 20
+
+
+
+
+                       INCLUSIVE ECONOMIES
+            FINDINGS FROM THE GCRO’S
+      QUALITY OF LIFE SURVEY 7 (2023/24)
+                                                                           OCTOBER 2024
+                                                                                   Authors:
+ Mamokete Modiba, Ebrahim-Khalil Hassen, Henri Labuschagne, Kgothatso Masinga, Mfanelo Radebe,
+
+Mpho Taldi, Lesley Erasmus, Mpho Nemavunde, Nomkita Fani, Bheki Masango and Clementine Machika
+                                       The GCRO comprises a partnership of:
+
+
+
+
+INCLUSIVE ECONOMIES
+FINDING S FROM THE G C RO ’ S QUA LIT Y OF LIFE SURV E Y 7 (202 3/ 24)
+
+
+OCTOBER 2024                                               Copyright 2024 © Gauteng City-Region Observatory
+DOI: https://doi.org/10.36634/BNCK6336                     Published by the Gauteng City-Region Observatory
+Written by: Mamokete Modiba, Ebrahim-Khalil Hassen,        (GCRO), a partnership of the University of
+Henri Labuschagne, Kgothatso Masinga, Mfanelo Radebe,      Johannesburg, the University of the Witwatersrand,
+Mpho Taldi, Lesley Erasmus, Mpho Nemavunde,                Johannesburg, the Gauteng Provincial Government
+Nomkita Fani, Bheki Masango and Clementine Machika         and organised local government in Gauteng (SALGA).
+Edited by: Richard Ballard and Mamokete Modiba
+Design: Breinstorm Architects
+Cover typesetting: Lumina Datamatics
+Cover photographs: Tshepiso Seleka
+INCLUSIVE ECONOMIES
+FINDINGS FROM THE GCRO’S
+QUALITY OF LIFE SURVEY 7 (2023/24)
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+Contents
+     Figures .................................................................................................................................................................................... ii
+     Tables .................................................................................................................................................................................... iii
+PREFACE ................................................................................................................................................................................. iv
+HEADLINE FINDINGS....................................................................................................................................................... v
+1.        INTRODUCTION........................................................................................................................................................ 1
+2.        EMPLOYMENT AND UNEMPLOYMENT .................................................................................................... 2
+3.        BUSINESS OWNERSHIP ....................................................................................................................................... 6
+4.        SOCIAL GRANTS ..................................................................................................................................................... 11
+5.        FINANCIAL WELL-BEING ................................................................................................................................. 13
+6.        COST OF LIVING AND PROSPECTS FOR THE FUTURE .................................................................. 16
+7.        DEBT ............................................................................................................................................................................... 21
+     References ......................................................................................................................................................................... 26
+     About the authors............................................................................................................................................................ 28
+
+
+
+Figures
+Figure 1: Proportion of the working age population who are employed, searching for work,
+discouraged and not economically active...................................................................................................................... 3
+Figure 2: Employed, unemployed and searching, unemployed and given up and NEA by income,
+population group, sex, education and age ...................................................................................................................... 4
+Figure 3: Compared to 5 years ago, is it easier or harder for people like you to find jobs, or is there no
+change? ........................................................................................................................................................................................ 5
+Figure 4: Proportion of respondents who own businesses in Gauteng ............................................................. 6
+Figure 5: Business registration status by municipality in Gauteng .................................................................... 7
+Figure 6: Business registration status by population group and sex .................................................................. 8
+Figure 7: Percentage of business profitability by sex, population group and business registration
+status ............................................................................................................................................................................................ 9
+Figure 8: Social grant recipients by population group ........................................................................................... 11
+Figure 9: There should be a specific social grant for people who are unemployed by population group
+....................................................................................................................................................................................................... 12
+Figure 10: How easy or difficult do you find it to save money? By income and sex .................................... 14
+Figure 11: How easy would it be for your household to borrow money in a case of emergency (e.g.
+health emergency, loss of a job)? By income, population group and sex ......................................................... 15
+Figure 12: Spending on transport by income ............................................................................................................. 16
+Figure 13: Spending on transport as a percentage of total income .................................................................... 17
+Figure 14: Are you satisfied with the amount of money you have personally available? By population
+group, sex and income ......................................................................................................................................................... 18
+Figure 15: Because our household lives day-to-day, we are unable to plan for the future, by
+population group, sex and income .................................................................................................................................. 19
+Figure 16: The breadwinners in our house are likely to have enough money for their retirement, by
+population group, sex and income ................................................................................................................................. 20
+
+
+                                                                                                   ii
+                                                                                                                                   INCLUSIVE ECONOMIES
+
+
+
+Figure 17: Do you personally owe money to any of the following? .................................................................... 21
+Figure 18: Do you personally owe money to any of the following? Clothing or furniture account debt
+by income and population group .................................................................................................................................... 22
+Figure 19: Do you personally owe money to any of the following? Informal money lender
+(mashonisa) debt by income and population group ............................................................................................... 23
+Figure 20: Do you personally owe money to any of the following? Home loan debt by income and
+population group .................................................................................................................................................................. 24
+Figure 21: Do you personally owe money to any of the following? Student loan debt by income and
+population group .................................................................................................................................................................. 25
+
+
+Tables
+Table 1: Business registration status and number of employees other than the owner ........................... 10
+Table 2: How easy or difficult do you find it to save money? How easy would it be for your household
+to borrow money in a case of emergency (e.g. health emergency, loss of a job)? ......................................... 13
+
+
+
+
+                                                                                         iii
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+PREFACE
+The Quality of Life (QoL) Survey, conducted every two to three years, has become the flagship
+project of the Gauteng City-Region Observatory (GCRO). The QoL Survey is designed to provide a
+regular understanding of the quality of life, socio-economic circumstances, satisfaction with service
+delivery, psycho-social attitudes, values and other characteristics of residents in Gauteng. It serves
+as a tracking and diagnostic tool, affording a rich information resource for those people in policy-
+making, business, civil society and the public wanting to see where progress is being made, and
+where concerns remain.
+
+The QoL Survey is a household-based survey with randomly selected adults (18+ years of age) as
+respondents. The GCRO has conducted seven QoL surveys since its inception in 2009:
+
+    •   QoL I (2009) with 5 836 respondents in Gauteng and a total of 6 636 across the wider
+        Gauteng City-Region (GCR).
+    •   QoL II (2011) with 16 729 respondents in Gauteng.
+    •   QoL III (2013/14) with 27 490 respondents in Gauteng.
+    •   QoL IV (2015/16) with 30 002 respondents in Gauteng.
+    •   QoL V (2017/18) with 24 889 respondents in Gauteng.
+    •   QoL 6 (2020/21) with 13 616 respondents in Gauteng.
+    •   QoL 7 (2023/24) with 13 795 respondents in Gauteng.
+
+Each QoL sample is designed to be representative of the Gauteng population and each municipality
+within the province. The data is weighted on the basis of population, gender and race distributions
+provided by Statistics South Africa. The large sample size enables the GCRO to analyse, map and
+model the data through a range of innovative methods with a high degree of confidence and
+precision. The QoL sample is also designed to be geographically representative and therefore
+includes respondents from each of the 529 wards in Gauteng.
+
+This publication is one of a series of thematic GCRO Data Briefs showcasing the results of the QoL 7
+(2023/24) Survey. These Data Briefs are based in part on an update of the QoL 6 (2020/21)
+Overview Report and may use text and figures from that report (de Kadt et al., 2021).
+
+Additional information on the QoL Survey can be found on the GCRO website.
+
+
+
+
+                                                  iv
+                                                                        INCLUSIVE ECONOMIES
+
+
+
+HEADLINE FINDINGS
+●   Of the working age population in the GCRO’s Quality of Life 7 (2023/24) Survey (QoL 7), 53%
+    are employed, 30% are unemployed and searching for work, 2% are unemployed and have given
+    up looking for work and 14% are not economically active (Figure 1).
+●   Proportions of unemployment are higher among lower income groups, Black African
+    respondents, females, those with incomplete education and the youth (18 to 35 years) (Figure 2).
+●   Of the total survey sample, 13% of respondents reported owning businesses (Figure 4). Over half
+    (57%) of businesses in the survey are unregistered. When comparing these proportions at a
+    municipal level, business owners in Midvaal (59%) and Mogale City (57%) are the most likely to
+    register their businesses (Figure 5).
+●   Across the province, half of respondents indicated that at least one person in the household
+    received a social grant of any type. When comparing the population groups, the proportion is
+    higher for Black African (54%) and Coloured (52%) households (Figure 8).
+●   Respondents were asked whether ‘there should be a specific social grant for people who are
+    unemployed’. Results show that 66% of respondents in Gauteng strongly agree or agree with the
+    above statement (Figure 9).
+●   A high proportion of respondents in the survey find it difficult to save money (66%) and borrow
+    money in case of an emergency (61%) (Table 2). This is more likely for low income groups and
+    female respondents (Figure 10).
+●   Low income groups use a higher proportion of their income on transport (Figure 13).
+●   Low- and middle-income earners and Black African and Coloured respondents tend to hold
+    clothing or furniture account and informal money lender debt (Figures 18 and 19). Higher-
+    income earners and White and Indian/Asian respondents tend to hold home and student loan
+    debt (Figures 20 and 21).
+
+
+
+
+                                                 v
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+
+Photograph by Tshepiso Seleka
+
+
+
+
+                                     vi
+                                                                        INCLUSIVE ECONOMIES
+
+
+
+
+   1. INTRODUCTION
+Over the last three decades various efforts have been made to support employment and economic
+growth in South Africa. In various planning documents, the government has identified inclusive
+growth and job creation as key priorities (National Planning Commission, 2012; Gauteng Provincial
+Government, 2020). The purpose of this Data Brief is to present key findings from the Quality of
+Life 7 (2023/24) Survey (QoL 7) related to the economy to provide an understanding of the nature
+and extent of challenges facing Gauteng residents. The Data Brief is important given significant
+challenges in economic and employment growth:
+
+   •   Low economic growth: South Africa is currently facing a low growth economy.
+       Subsequently, as a result, this extends to Gauteng, which has had an annual average growth
+       rate of 0.93% between 2014–2022 (South African Reserve Bank, 2024b).
+   •   Growing unemployment: Unemployment remains a significant economic challenge in the
+       country. Over the years, unemployment has been on the rise, with millions of people unable
+       to find employment opportunities. The official unemployment rate for Gauteng in the first
+       quarter of 2008 was 22.6% and the expanded unemployment rate (including discouraged
+       work seekers) was 26.7%. The official unemployment rate stands at 35.1% and the expanded
+       unemployment rate at 39.2% in the second quarter of 2024 (StatsSA, 2024a, 2024b).
+
+Given the challenges of low economic growth and rising unemployment, the critical objective is
+expanding economic opportunities to businesses and citizens in the province. The ultimate goal is to
+improve economic well-being and create an inclusive economic environment where people can earn
+incomes to sustain their livelihoods. This Data Brief presents various dimensions of inclusive
+economic development in Gauteng by exploring constraints on economic participation and how
+people generate incomes through jobs, businesses and social grants.
+
+
+
+
+                                                 1
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+    2. EMPLOYMENT AND UNEMPLOYMENT
+Unemployment remains a critical challenge in the country and affects millions of people. The
+‘official’ definition of unemployment includes people of the working age population (15 to 64 years)
+who are without work, willing and able to work, and actively looking for employment (StatsSA,
+2024a). According to this measure, Gauteng’s official unemployment rate increased from 34.2% in
+the first quarter of 2024 (StatsSA, 2024a) to 35.1% in the second quarter (StatsSA, 2024b).
+Gauteng’s unemployment rate remains higher than that of the country, which increased from 32.9%
+in the first quarter of this year to 33.5% in the second quarter (StatsSA, 2024b). The expanded
+unemployment definition encompasses unemployed people who are actively looking for work and
+includes those who are discouraged from looking for work. By this measure, Gauteng’s expanded
+unemployment rate (including discouraged worker seekers) increased from 38.9% in the first
+quarter of 2024 (StatsSA, 2024a) to 39.2% in the second quarter (StatsSA, 2024b).
+
+QoL 7 (2023/24) asked respondents ‘in the past 7 days, did you do any type of work, business, or
+activity for which you got paid or expected to be paid (even if just for one hour)?’. It also asked, ‘have
+you been appointed to a new job, but have not started yet?’. These two questions were used to derive
+the proportion of employed and unemployed respondents in Gauteng. Figure 1 shows the proportion
+of employed respondents in relation to other categories of the working age population including
+unemployed and searching for work, unemployed and given up looking for work and those who are
+not economically active (NEA). NEA encompasses respondents of the working age population who
+are neither employed or unemployed, including full-time students, retired people, homemakers,
+persons with disabilities, those caring for family members and those who do not need or want to
+work (Leaker, 2009).
+
+
+
+
+                                                    2
+                                                                                         INCLUSIVE ECONOMIES
+
+
+
+Figure 1 shows that of the working age population in the survey, 53% are employed, 30% are
+unemployed and searching for work, 2% are unemployed and have given up looking for work and
+14% are not economically active.
+
+The proportion of unemployed workers decreases as household income increases. Households
+earning R12 801 and more have lower proportions of unemployed respondents searching for jobs
+compared to those earning R1–R3200. Those in higher income households are more likely to be
+employed than unemployed.
+Figure 1: Proportion of the working age population who are employed, searching for work, discouraged
+          and not economically active
+
+Data sources: GCRO QoL 7 (2023/24)
+
+
+
+
+Notes: Figures in this chart may not add up to exactly 100% due to rounding. These calculations should not be read as the
+unemployment rate in the province. A better source is the Quarterly Labour Force Survey, which enumerates all members 15
+years and older in households selected for enumeration. The QoL survey randomly selects an adult 18 years and older in the
+household selected for an interview. Nonetheless, the QoL data does confirm trends observed in labour market surveys.
+
+
+
+
+                                                             3
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+Racial and gender disparities are evident from Figure 2. Black African respondents have the highest
+proportion of unemployed workers who are searching for work (34%), compared to Indian/Asian
+(12%) and White respondents (10%). While Black African respondents have the highest proportion
+of unemployment, Coloured respondents represent the highest proportion of respondents who have
+given up looking for work (5%). Female respondents also exhibit higher proportions of unemployed
+workers who are searching for work (36%) compared to males (25%).
+
+Respondents who have completed high school (‘matric’) and who have not completed high school
+(‘less than matric’, including those with no schooling, primary and incomplete secondary schooling)
+have the highest proportion of unemployed workers who are searching for jobs (35%) compared to
+those with tertiary qualifications (‘post matric’) (17%). The proportion of work seekers who have
+given up looking for work is relatively higher among those who have not completed high school (3%).
+With respect to age, younger respondents (18 to 34 years) are more likely to be unemployed and
+searching for work (38%). Younger respondents are less likely to have given up looking for work
+than older respondents.
+Figure 2: Employed, unemployed and searching, unemployed and given up and NEA by income,
+          population group, sex, education and age
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+
+
+
+                                                             4
+                                                                                 INCLUSIVE ECONOMIES
+
+
+
+The QoL survey asked respondents, ‘compared with 5 years ago, is it easier or harder for people like
+you to find jobs, or is there no change?’. Figure 3 shows results of this question over time. The
+proportion of respondents who believe that it is harder for people like them to find jobs has been
+increasing across the various QoL survey iterations. Between the 2011 and 2023/24 survey, the
+proportion of respondents who consider it harder for people like them to find jobs has increased
+from 70% to 85%, while those who find it easier has decreased from an already small proportion of
+7% to 3% over the same periods.
+Figure 3: Compared to 5 years ago, is it easier or harder for people like you to find jobs, or is there no
+          change?
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL IV (2015/16);
+              GCRO QoL III (2013/14); GCRO QoL II (2011)
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+
+
+
+                                                             5
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+    3. BUSINESS OWNERSHIP
+The National Development Plan envisaged an economy where small businesses are the major
+drivers of employment creation in South Africa (National Planning Commission, 2012). QoL 7
+respondents were asked a series of questions related to business ownership. In this section, we
+provide results for the number of businesses, business registration status and the number of
+persons employed.
+
+Respondents were asked ‘are you currently the owner of a business, one that you started, bought or
+inherited (even if you are not working in this business now)?’. Across the survey population, 13% of
+respondents indicated that they owned a business (Figure 4). The proportion of business ownership
+is slightly down from QoL 6 (2020/21), where 15% of respondents indicated that they owned
+businesses. This was during the COVID-19 pandemic, which forced people to be resilient and start
+businesses in an attempt to sustain their livelihoods (Modiba, 2021). As the economy is recovering,
+the data shows a return to pre-COVID levels of business ownership (13%) in the 2023/24 period.
+Figure 4: Proportion of respondents who own businesses in Gauteng
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16); GCRO QoL III (2013/14)
+
+
+
+
+                                                 6
+                                                                              INCLUSIVE ECONOMIES
+
+
+
+Figure 5 shows that the majority of businesses in Gauteng (57%) are unregistered. Higher
+proportions of respondents who indicated that their businesses are not registered are found in some
+of the local municipalities: Rand West (69%), Emfuleni (65%), Lesedi (63%) and Merafong (62%).
+The three metropolitan municipalities have relatively similar proportions of unregistered
+businesses, with Ekurhuleni and Tshwane at 57%, similar to the Gauteng average, and
+Johannesburg at 55%. Interestingly, Midvaal and Mogale City had more registered businesses (59%
+and 57%, respectively) than unregistered businesses (41% and 43%, respectively), making them the
+two municipalities with the highest proportion of registered businesses.
+Figure 5: Business registration status by municipality in Gauteng
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+
+
+
+                                                             7
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+Figure 6 indicates that Black African business owners are the least likely to have registered their
+businesses (37%), whereas 78% of White and 81% of Indian/Asian business owners have registered
+their businesses. Female business owners are less likely (36%) than male (49%) business owners to
+have registered businesses.
+Figure 6: Business registration status by population group and sex
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+
+
+
+                                                             8
+                                                                              INCLUSIVE ECONOMIES
+
+
+
+Profitability is a key measure of business success. Respondents who indicated that they own
+businesses were also asked ‘is your business profitable?’ A high proportion of the respondents
+indicated that their business is profitable (51%), followed by 41% of those who break even and 8%
+who make a loss.
+
+The analysis that follows (Figure 7) looks at profitability in relation to business registration status,
+population group and sex. A large proportion of respondents across these different variables
+indicate that businesses are either profitable or breaking even. Across the population groups,
+Indian/Asian business owners are most likely (68%) to indicate that businesses are profitable while
+Coloured respondents are least likely (44%) to report that their businesses are making a profit.
+Across all population groups, less than 10% of respondents indicated that their businesses were
+making a loss. A slightly higher proportion of female business owners reported that their businesses
+were making a loss than male business owners. An area that showed differences was profitability in
+relation to business registration status. Business profitability is slightly more likely for owners of
+registered businesses. Half of respondents whose businesses are not registered indicated that they
+make a profit compared to the 53% of the respondents that have registered their businesses.
+Figure 7: Percentage of business profitability by sex, population group and business registration status
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+
+
+
+                                                             9
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+Gauteng is faced with high levels of unemployment and over the years the government has been
+supporting the development of small businesses with the aim of driving economic growth and
+creating employment opportunities (Gauteng Provincial Government, 2020). Respondents who
+reported owning a business were asked how many employees were employed in their businesses.
+Table 1 shows the number of people employed in registered and unregistered businesses. The data
+shows that 57% of all unregistered businesses employ no one besides the owner. Registered
+businesses are more likely to employ two people or more (58%) compared to unregistered
+businesses (21%). The proportion of unregistered businesses employing between one and ten people
+is 42% compared to 59% for registered businesses. These findings mirror a range of findings on
+small businesses in South Africa (Bowmaker-Falconer and Meyer, 2022; Makgetla et al., 2023).
+Table 1: Business registration status and number of employees other than the owner
+
+Data sources: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                 10
+                                                                              INCLUSIVE ECONOMIES
+
+
+
+    4. SOCIAL GRANTS
+Social grants are provided to people in South Africa who qualify based on need. Historically, grants
+have been provided to those who were outside of working age and passed the means test (Marais,
+2022). Grants have been provided to retired people, caregivers of children and those with special
+needs. In response to the difficulties caused by COVID-19 lockdowns, the Social Relief of Distress
+Grant (SRD) was introduced in 2020 to provide grants to the unemployed (Patel et al., 2023).
+
+In QoL 7 (2023/24), respondents were asked several questions related to grants (Figure 8). Across
+Gauteng, 50% of respondents indicated that at least one person in the household received a social
+grant of any type. The distribution showed a significant difference across population groups. The
+data showed that just over half of households of Black African (54%) and Coloured (52%)
+respondents receive grants, compared to a quarter of White (27%) and Indian/Asian (24%)
+respondents.
+Figure 8: Social grant recipients by population group
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+
+
+
+                                                             11
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+One of the major changes in the grant system in South Africa has been the introduction of the SRD.
+Debate on the continuation of the grant, and the possibilities of a Universal Basic Income Grant
+(UBIG), has been a feature of our democracy post COVID-19. Respondents were asked whether
+‘there should be a specific social grant for people who are unemployed’. Results in Figure 9 show
+that 66% of respondents in Gauteng strongly agree or agree with the above statement. Support for
+the above statement is higher amongst Black African (69%) and Coloured (60%) respondents
+compared to White (52%) and Indian/Asian (47%) respondents.
+Figure 9: There should be a specific social grant for people who are unemployed by population group
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+
+
+
+                                                            12
+                                                                           INCLUSIVE ECONOMIES
+
+
+
+    5. FINANCIAL WELL-BEING
+This section explores the ability of respondents to save and borrow money. Table 2 indicates that a
+high proportion of respondents in Gauteng find it difficult or impossible to save (83%) and borrow
+(73%) money in case of an emergency. Only 17% of respondents find it very easy or easy to save
+money, while 27% find it very easy or easy to borrow money in case of an emergency.
+Table 2: How easy or difficult do you find it to save money? How easy would it be for your household to
+         borrow money in a case of emergency (e.g. health emergency, loss of a job)?
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                   13
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+Breaking this down further, we see that the ease or difficulty to save money and to borrow money in
+case of emergency is primarily shaped by income (Figure 10 and Figure 11). The analysis shows that
+the ability to save and borrow is easier for higher income bands than those in lower income bands.
+Lower income households say that they have little to no ability to save money. In the R1–R800
+category, 39% of respondents indicated that they find it impossible to save, compared to 6% of those
+in the R51 201 and more category. More than 80% of households with an income of less than
+R12 800, find it difficult to impossible to save money. Females find it more difficult (69%) to save
+money than males (63%).
+Figure 10: How easy or difficult do you find it to save money? By income and sex
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+
+
+
+                                                            14
+                                                                              INCLUSIVE ECONOMIES
+
+
+
+Respondents were asked ‘how easy would it be for your household to borrow money in a case of
+emergency (e.g. health emergency, loss of a job)?’ (Figure 11). In the lowest income band (R1–R800),
+83% find it difficult or impossible to borrow compared to 32% in the highest income band (R51 201
+and more). There are disparities in the ease or difficulty to borrow money in case of emergency
+along racial lines. The analysis reveals that households of Black African, Coloured and Indian/Asian
+respondents find it difficult to borrow money in an emergency. The data shows that three quarters
+of Black African respondents find it difficult or impossible to borrow money in an emergency.
+Females are more likely to report finding it difficult to borrow money in an emergency (63%)
+compared to males (60%).
+Figure 11: How easy would it be for your household to borrow money in a case of emergency (e.g. health
+          emergency, loss of a job)? By income, population group and sex
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+
+
+
+                                                            15
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+    6. COST OF LIVING AND PROSPECTS FOR THE FUTURE
+Although the cost of living has been a longstanding challenge for many households, post-pandemic
+inflation, high interest rates and constrained growth in income, have exacerbated the situation
+(South African Reserve Bank, 2024a). Households thus face significant challenges in making ends
+meet on a day-to-day basis and meeting longer-term goals of savings and building assets.
+
+QoL 7 (2023/24) asked a number of questions related to costs of living. In this section, we explore
+the costs of transport (questions related to food expenditure are covered in GCRO Data Brief No. 23
+[Maree, 2024]). In surveys of Gauteng commuters, the cost of transport is identified as one of the
+major challenges facing households (StatsSA, 2022). QoL 7 respondents were asked how much they
+spend on transport and the data shows that the amount of money spent by a household increases
+with income (Figure 12).
+Figure 12: Spending on transport by income
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+
+
+
+                                                            16
+                                                                         INCLUSIVE ECONOMIES
+
+
+
+Figure 13 shows that although low-income households spend less on transport, transport costs
+constitute a notably higher proportion of the household income. This is a pattern shown in other
+studies such as Turok (2014, p. 165), who shows that a 2004 national survey by the Department of
+Transport ‘found that workers in the lowest income bracket have to spend on average 35 per cent of
+their earnings on commuting’. Thus, it is possible that through the cost of transportation and likely
+disproportionate burden on lower-income households, economic exclusion can take place.
+Figure 13: Spending on transport as a percentage of total income
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                   17
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+Other data in the survey underscores a society under stress to either meet monthly bills or to save
+for the future. Over 70% of respondents indicated that they were either dissatisfied or very
+dissatisfied with the amount of money they have personally available to them (Figure 14). Those in
+the lowest income bracket (R1–800) are the most dissatisfied (60%) with the amount of money they
+have available. Satisfaction with daily amounts that are available only goes above 50% at the R51 201
+or more income bracket. Black African and Indian/Asian respondents are more likely to report
+being dissatisfied (49% and 40%, respectively).
+Figure 14: Are you satisfied with the amount of money you have personally available? By population
+         group, sex and income
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+
+
+
+                                                            18
+                                                                              INCLUSIVE ECONOMIES
+
+
+
+When respondents were asked whether they agreed or disagreed with the statement ‘because our
+household lives day-to-day, we are unable to plan for the future’, just over 50% agreed or strongly
+agreed that they were unable to plan for the future (Figure 15). Here again, income is critical to
+understanding the data, with higher-income households finding it easier to plan for the future than
+low-income households.
+Figure 15: Because our household lives day-to-day, we are unable to plan for the future, by population
+          group, sex and income
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+
+
+
+                                                            19
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+When asked whether ‘the breadwinners in our house are likely to have enough money for their
+retirement’, a large proportion of respondents agreed or strongly agreed with the statement
+(Figure 16). Just over 32% of respondents either strongly agreed or agreed that the breadwinners
+would have enough money for retirement. Half (52%) of the respondents, however, disagreed or
+strongly disagreed, indicating that many households have not planned sufficiently for retirement.
+Once again, higher-income households were more likely to say that breadwinners in the household
+were likely to have enough money to retire on.
+Figure 16: The breadwinners in our house are likely to have enough money for their retirement, by
+           population group, sex and income
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+
+
+
+                                                            20
+                                                                           INCLUSIVE ECONOMIES
+
+
+
+    7. DEBT
+While debt can be an important tool for people to acquire assets, it can also become a burden for
+individuals when they are unable to keep up with repayments. QoL 7 (2023/24) respondents were
+asked ‘many people are in debt at the moment, either from credit cards or bonds or other types of
+debt. Do you personally owe money to any of the following?’. The results (Figure 17) show that the
+most frequently cited form of debt that respondents have is clothing/furniture accounts (25%). This
+is followed by personal loan (11%), credit card/overdraft (9%) and loans from family, friends or
+employers (8%).
+Figure 17: Do you personally owe money to any of the following?
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+There are certain types of credit that could be described as contributing to an asset base for the long
+term, and credit that could be described as meeting shorter-term goals (Collins, 2008; Meniago
+et al., 2013). In the South African context, one must caution against a value judgement on the
+relative importance of shorter- versus longer-term credit (Matsebula and Yu, 2020). While some
+people might access credit to buy a school uniform in the short term and others for extravagance,
+people often resort to debt because their incomes are not sufficient to afford the basic necessities.
+Whilst motivations for debt cannot be determined from the QoL data, trends are observable and are
+discussed under longer- and shorter-term debt.
+
+
+
+
+                                                  21
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+Clothing accounts and informal money lenders (mashonisa) can be considered consumption
+supporting debt and will not necessarily enhance income in the future (even though the data does
+not say what the mashonisa debt is used for). Figures 18 and 19 show that low- and middle-income
+earners and Black African and Coloured respondents tend to be holders of this kind of debt. White
+(15%) and Indian/Asian (20%) respondents are less likely to hold a clothing or furniture account
+than Black African (26%) and Coloured (24%) respondents (Figure 18). The contrast between racial
+debt patterns is a feature that remains important for understanding how and why credit is used to
+support household consumption. Over a quarter of respondents in the middle- (R3 201–R25 600)
+and high-income (from R25 601 and more) groups have clothing or furniture account debt.
+Figure 18: Do you personally owe money to any of the following? Clothing or furniture account debt by
+           income and population group
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                  22
+                                                                         INCLUSIVE ECONOMIES
+
+
+
+Black African and Coloured respondents and lower income groups (R1–R3 200) are more likely to
+have informal money lender debt than Indian/Asian and White respondents and middle to higher
+income groups (Figure 19).
+Figure 19: Do you personally owe money to any of the following? Informal money lender (mashonisa)
+           debt by income and population group
+
+Data source: GCRO QoL 7 (2023/24).
+
+
+
+
+                                                 23
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+Home loans and student debt are considered examples of potentially desirable debt because they
+could enhance wealth and earnings in the future. Higher-income earners and White and
+Indian/Asian respondents tend to hold this type of debt (Figures 20 and 21). Buying a house can be
+an important way for households to build longer-term assets. In South Africa, home ownership has a
+long and complex history that has been shaped by apartheid and efforts since 1994 to make
+homeownership more equal (Migozzi, 2020).
+
+While 7% of respondents reported having home loans across the province, the distribution of home
+loans is differentiated across the various income and population groups (Figure 20). The survey
+data shows that White (21%) and Indian/Asian (20%) respondents have the highest proportions of
+home loans compared to Coloured (12%) and Black African (5%) respondents. Higher income bands,
+the R25 601 to R51 200 and R51 201 and more have the highest proportion of respondents with
+home loan debt at 27% and 41%, respectively.
+Figure 20: Do you personally owe money to any of the following? Home loan debt by income and
+           population group
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                24
+                                                                          INCLUSIVE ECONOMIES
+
+
+
+One pathway towards social mobility is access to student loans. Overall, the low percentage of
+student loans (4%) in Gauteng raises a question of whether there is limited access to student loans
+or that financial aid systems such as the National Student Financial Aid Scheme (NSFAS) are
+working. When analysed in terms of population group and income (Figure 21), student loans are
+mostly held by White (6%) and Indian (5%) respondents compared to Coloured (3%) and Black
+African (3%) respondents. Middle to higher income groups (R25 601 and more) are more likely to
+have student loans (10%) compared to lower income groups.
+Figure 21: Do you personally owe money to any of the following? Student loan debt by income and
+           population group
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                 25
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+References
+Bowmaker-Falconer, A. and Meyer, N. (2022). Fostering entrepreneurial ecosystem vitality: Global
+  Entrepreneurship Monitor South Africa 2021/2022. London and Stellenbosch: Global
+  Entrepreneurship Monitor and Stellenbosch Business School.
+  https://www.gemconsortium.org/report/gem-south-africa-2021-2022-report
+
+Collins, D. (2008). ‘Debt and household finance: Evidence from the Financial Diaries’. Development
+  Southern Africa, 25(4), 469–479. https://doi.org/10.1080/03768350802318605
+
+Gauteng Provincial Government. (2020). Growing Gauteng Together 2030.
+  https://www.gauteng.gov.za/Publications/PublicationDetails/%7B7AB8D1F1-9261-4E7C-
+  A4F4-ED5A0F7D6DA8%7D
+
+GCRO (Gauteng City-Region Observatory). (2015). Quality of Life Survey III (2013/14) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/gn3g-vc93
+
+GCRO (Gauteng City-Region Observatory). (2016). Quality of Life Survey IV (2015/16) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/w490-a496
+
+GCRO (Gauteng City-Region Observatory). (2019). Quality of Life Survey V (2017/18) [Dataset].
+  Version 1.1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/8yf7-9261
+
+GCRO (Gauteng City-Region Observatory). (2021). Quality of Life Survey 6 (2020/21) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/wemz-vf31
+
+GCRO (Gauteng City-Region Observatory). (2024). Quality of Life Survey 7 (2023/24) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://www.datafirst.uct.ac.za/dataportal/index.php/catalog/GCRO/
+
+Leaker, D. (2009). ‘Economic inactivity’. Economic & Labour Market Review, 3(2), 42–46.
+  http://dx.doi.org/10.1057/elmr.2009.27
+
+Makgetla, J., Moshikaro, L. and Levenson, H. (2023). Real Economy Bulletin Special Edition – The
+  state of small business in South Africa 2023. Pretoria: Trade and Industrial Policy Strategies.
+  https://www.tips.org.za/manufacturing-data/the-real-economy-bulletin/the-state-of-small-
+  business-in-south-africa/item/4511-reb-special-edition-the-state-of-small-business-in-south-
+  africa-2023
+
+Marais, H. (2022). In the balance: The case for a universal basic income in South Africa and beyond.
+  Johannesburg: Wits University Press.
+
+Maree, G. (2024). Hunger and food security: Findings from the GCRO’s Quality of Life Survey 7
+  (2023/24). GCRO Data Brief No. 23. Johannesburg: Gauteng City-Region Observatory.
+  https://doi.org/10.36634/EDDD5612
+
+Matsebula, V. and Yu, D. (2020). ‘An analysis of financial inclusion in South Africa’. African Review
+  of Economics and Finance, 12(1). https://www.ajol.info/index.php/aref/article/view/232422
+
+
+
+                                                  26
+                                                                          INCLUSIVE ECONOMIES
+
+
+
+Meniago, C., Mukuddem-Petersen, J., Petersen, M.A. and Mongale, I.P. (2013). ‘What causes
+  household debt to increase in South Africa?’ Economic Modelling, 33, 482–492.
+  http://dx.doi.org/10.1016/j.econmod.2013.04.028
+
+Migozzi, J. (2020). ‘Selecting spaces, classifying people: The financialization of housing in the South
+  African city’. Housing Policy Debate, 30(4), 640–660.
+  http://dx.doi.org/10.1080/10511482.2019.1684335
+
+Modiba, M. (2021). Dynamics of entrepreneurship in the context of COVID-19. GCRO Vignette
+  No. 42. Johannesburg: Gauteng City-Region Observatory. December 2021.
+  https://doi.org/10.36634/VLNK2740
+
+National Planning Commission. (2012). National Development Plan.
+  https://www.gov.za/sites/default/files/gcis_document/201409/ndp-2030-our-future-make-it-
+  workr.pdf
+
+Patel, L., Dikoko, V. and Archer, J. (2023). Social grants, livelihoods and poverty responses of social
+   grant beneficiaries in South Africa. Joannesburg: Centre for Social Development in Africa,
+   University of Johannesburg. https://www.uj.ac.za/wp-content/uploads/2023/02/csda-_-social-
+   grants-livelihood-_-research-brief-_-a4-_-jan-2023_5-1.pdf
+
+South African Reserve Bank. (2024a). Monetary policy review: April 2024. South African Reserve
+  Bank. https://www.resbank.co.za/content/dam/sarb/publications/monetary-policy-
+  review/2024/Monetary%20Policy%20Review%20April%202024.pdf
+
+South African Reserve Bank. (2024b). Quarterly Bulletin (June 2024) (No. 312). South African
+  Reserve Bank.
+
+StatsSA (Statistics South Africa). (2022). National Household Travel Survey. Pretoria. StatsSA.
+   https://www.statssa.gov.za/publications/P0320/P03202020.pdf
+
+StatsSA (Statistics South Africa). (2024a). Quarterly Labour Force Survey (QLFS) [Q1:2024].
+   Pretoria: StatsSA. https://www.statssa.gov.za/publications/P02111stQuarter2024.pdf
+
+StatsSA (Statistics South Africa). (2024b). Quarterly Labour Force Survey (QLFS) [Q2:2024].
+   Pretoria: StatsSA.
+   https://www.statssa.gov.za/publications/P0211/Presentation%20QLFS%20Q2%202024.pdf.
+
+Turok, I. (2014). ‘South Africa’s tortured urbanisation and the complications of reconstruction’. In
+  G. McGranahan and G. Martine (Eds.), Urban growth in emerging economies: Lessons from the
+  BRICS (pp 143–190). Abingdon: Routledge.
+
+
+
+
+                                                  27
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+About the authors
+Mamokete Modiba | https://orcid.org/0000-0001-6353-4948
+
+Mamokete Modiba is a Senior Researcher and thematic lead for the Inclusive Economies Research
+Programme at the GCRO. She holds a PhD from the University of the Witwatersrand. With a
+background in urban planning, her research interests span across a variety of areas including local
+economic development, urban governance, informal and township economies and the economic
+inclusion of marginalised groups. She is mainly interested in the dynamics of the informal economy,
+particularly its governance and the interface between the state and non-state actors.
+
+Ebrahim-Khalil Hassen | https://orcid.org/0000-0002-6914-8578
+
+Ebrahim-Khalil Hassen is a Senior Researcher on the GCRO’s ‘Inclusive economies’ research
+programme, where he is part of a team working on understanding the impact of current policies
+aimed at economic inclusion, and in developing policy options. He has worked in diverse areas
+including social security, small business development and urban renewal. The underlying theme of
+his work is the search for policy options that address structural inequalities in South Africa.
+
+Henri Labuschagne | https://orcid.org/0009-0004-7480-5714
+
+Henri Labuschagne is the Deputy Director: Economic and Statistic Indicators within the Economic
+Intelligence Division of the City of Tshwane. He holds a MCom Economics from the University of
+Pretoria, focusing on policy evaluation in the motor industry utilising non-parametric statistics. He
+has an extensive background in economics within the developmental and local government space.
+His research interests are varied but focus on the role of evidence-based decision-making within
+the economic and policy space, with a strong focus on quantitative analytics and the role of data in
+government.
+
+Kgothatso Masinga | https://orcid.org/0009-001-1073-0627
+
+Kgothatso Masinga is an Assistant Director within the Economic Policy and Planning Unit at the
+Gauteng Department of Economic Development, where she is responsible for developing macro-
+economic strategies for the department. She holds a Master’s of Management degree in Public
+Policy from the University of the Witwatersrand. She is interested in understanding South Africa’s
+Special Economic Zone model and its implementation, and the role of Special Economic Zones in
+advancing economic development.
+
+Mfanelo Radebe | https://orcid.org/0009-0004-3421-8777
+
+Mfanelo Radebe is a Junior Researcher for the Research and Knowledge Management Unit at the
+Gauteng Department of Economic Development. He holds a BCom in Economics and International
+Trade from North-West University and is currently pursuing a BCom Honours in Economics at the
+University of South Africa (UNISA). His research interests lie in macro-economic analysis and the
+application of Geographic Information Systems (GIS) to inform economic development,
+particularly in the context of provincial growth and development. He has a keen interest in
+exploring the intersection of economic variables and spatial analysis to drive informed decision-
+making.
+
+
+
+
+                                                 28
+                                                                        INCLUSIVE ECONOMIES
+
+
+
+Mpho Tladi | https://orcid.org/0000-0003-0474-7294
+
+Mpho Tladi is a specialist in strategy and research at the City of Johannesburg Metropolitan
+Municipality. He leverages his Hague Academy for Local Governance, NSG, and SAS certifications,
+as well as his PhD studies in Political Studies, to enhance customer experience and organisational
+performance. With over 11 years of experience in applied socio-economic and development
+research, political and governance reform, and M&E design and implementation across both public
+and private sectors, his work focuses on designing and conducting research projects that inform the
+strategic direction and policy recommendations for the city. He also collaborates with stakeholders,
+partners and experts to promote dialogue and disseminate research findings.
+
+Lesley Erasmus | https://orcid.org/0009-0009-3120-5125
+
+Lesley Erasmus is an economist at the Gauteng Department of Economic Development. He holds an
+MCom from the University of Johannesburg and an MSc from the University of Pretoria. With a
+strong background in macro-economic analysis as well as exposure to the banking sector, he is
+focusing on economic policy development. He is currently pursuing a Doctor of Business
+Management (DBM) degree in Environmental Economics at Regenesys Business School.
+
+Mpho Nemavunde | https://orcid.org/0009-0001-2755-6426
+
+Mpho Nemavunde is a specialist in quantitative analysis at the City of Johannesburg Metropolitan
+Municipality. He holds a BSc Honours (Applied Mathematics) from the University of the
+Witwatersrand. He has a background in data analysis and process automation within the asset
+management and consumer goods industries.
+
+Nomkita Fani | https://orcid.org/0009-0005-3347-3845
+
+Nomkita Fani is a senior development planning practitioner with over 20 years’ experience
+gathered in local government – metropolitan, district and local municipalities; national government;
+private sector and international development partner organisations. Nomkita has held various key
+positions and led various integrated urban development programmes and projects at the national
+and local government scale. Currently, Nomkita is the Executive Manager for Economic
+Development Services in Mogale City Local Municipality. She is tasked with driving programmes
+that are aimed at attaining a vibrant, innovative and sustainable economy for the City.
+
+Bheki Masango | https://orcid.org/0009-0007-0647-0803
+
+Bheki Masango is currently an Assistant Director responsible for Research and Policy Development
+in the Gauteng Office of the Premier within the Policy Research and Advisory Services Branch. He
+has eight years of working experience in the public sector in the provincial government. He
+contributed to crafting, and securing the approval of, the Gauteng provincial research agenda
+(2022–2024), facilitated a co-production of the Growing Gauteng Together (GGT) 2030 Evidence
+Matrix, collaborated with ACE (UJ) and forged strategic research partnerships, entity oversight and
+assessed the impact of public policies, legislation and regulations through the Socio-economic
+Impact Assessment System (SEIAS) – an ex-ante policy analysis tool. He holds an Honours degree
+(Public Management & Governance) at the University of Johannesburg. He is currently pursuing a
+Master of Management in Public Policy at the University of the Witwatersrand.
+
+
+
+
+                                                 29
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+Clementine Machika | https://orcid.org/0009-0008-3602-6241
+
+Clementine Machika is an Assistant Analyst in the City Intelligence and Long-Term Planning
+Department of the City of Ekurhuleni Metropolitan Municipality. She has a BCom in Statistics from
+the University of Pretoria. She has a wealth of experience in the areas of data analysis, statistical
+methods, survey methodology and research. Her primary research interests are platforms designed
+to offer data-informed insights that facilitate decision-making, thereby enhancing operational
+efficiencies and resource allocation in the delivery of local government services.
+
+
+
+
+                                                 30
+GAUTENG CITY-REGION OBSERVATORY
+
+
+                 6th Floor University Corner
+  11 Jorissen St (Cnr Jorissen and Jan Smuts)
+                               Braamfontein
+                              Johannesburg
+                      Gauteng, South Africa
+
+
+                         tel +27 11 717 7280
+                      email info@gcro.ac.za
+                             www.gcro.ac.za
+

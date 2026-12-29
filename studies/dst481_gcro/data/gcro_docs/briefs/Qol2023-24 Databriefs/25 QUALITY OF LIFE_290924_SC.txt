@@ -1,0 +1,622 @@
+                                          GCRO DATA BRIEF
+                                                 # NO. 25
+
+
+
+
+QUALITY OF LIFE AND WELL-BEING
+           FINDINGS FROM THE GCRO’S
+     QUALITY OF LIFE SURVEY 7 (2023/24)
+                                                  OCTOBER 2024
+                                                          Authors:
+                   Yashena Naidoo, Phemelo Mahamuza and Laven Naidoo
+                                       The GCRO comprises a partnership of:
+
+
+
+
+QUALITY OF LIFE AND WELL-BEING
+FINDING S FROM THE G C RO ’ S QUA LIT Y OF LIFE SURV E Y 7 (202 3/ 24)
+
+
+OCTOBER 2024                                               Copyright 2024 © Gauteng City-Region Observatory
+DOI: https://doi.org/10.36634/PJCA9220                     Published by the Gauteng City-Region Observatory
+Written by: Yashena Naidoo, Phemelo Mahamuza               (GCRO), a partnership of the University of
+and Laven Naidoo                                           Johannesburg, the University of the Witwatersrand,
+Edited by: Richard Ballard and Mamokete Modiba             Johannesburg, the Gauteng Provincial Government
+Design: Breinstorm Architects                              and organised local government in Gauteng (SALGA).
+Cover typesetting: Lumina Datamatics
+Cover photographs: Tshepiso Seleka
+QUALITY OF LIFE AND WELL-BEING
+FINDINGS FROM THE GCRO’S
+QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+
+                   i
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+Contents
+     Figures .................................................................................................................................................................................... ii
+PREFACE ................................................................................................................................................................................ iii
+HEADLINE FINDINGS...................................................................................................................................................... iv
+1.        INTRODUCTION........................................................................................................................................................ 1
+2.        SUBJECTIVE WELL-BEING ................................................................................................................................ 2
+3.        THE QoL INDEX ......................................................................................................................................................... 3
+4.        OVERALL QoL INDEX SCORES OVER TIME.............................................................................................. 5
+5.        QoL INDEX DIMENSIONS..................................................................................................................................... 6
+6.        QoL INDEX ACROSS MUNICIPALITIES ....................................................................................................... 8
+7.        QoL INDEX ACROSS MUNICIPALITIES OVER TIME ......................................................................... 10
+8.        QoL INDEX BY POPULATION GROUP AND SEX .................................................................................... 11
+     References .......................................................................................................................................................................... 13
+     Acknowledgements ......................................................................................................................................................... 14
+     About the authors............................................................................................................................................................. 14
+
+
+
+Figures
+Figure 1: Respondent satisfaction with life as a whole, over survey iterations ............................................. 2
+Figure 2: Diagram of the seven dimensions of the QoL Index, where the size of each dimension
+indicates its relative weight in the final QoL Index score....................................................................................... 3
+Figure 3: Variables comprising each dimension of the QoL Index ..................................................................... 4
+Figure 4: Average QoL Index score for Gauteng respondents, over survey iterations ................................ 5
+Figure 5: Gauteng average QoL Index dimension scores, over survey iterations ......................................... 7
+Figure 6: Municipal average QoL Index scores ........................................................................................................... 8
+Figure 7: Map of Gauteng showing average QoL Index score, by metropolitan planning region and
+local municipality ................................................................................................................................................................... 9
+Figure 8: Average QoL Index scores, by municipality and survey iteration .................................................. 10
+Figure 9: Average QoL Index scores, by population group and survey iteration ......................................... 11
+Figure 10: Average QoL Index scores, by sex and survey iteration ................................................................... 12
+
+
+
+
+                                                                                                ii
+                                                            QUALITY OF LIFE AND WELL-BEING
+
+
+
+PREFACE
+The Quality of Life (QoL) Survey, conducted every two years, has become the flagship project of the
+Gauteng City-Region Observatory (GCRO). The QoL Survey is designed to provide a regular
+understanding of the quality of life, socio-economic circumstances, satisfaction with service
+delivery, psycho-social attitudes, values and other characteristics of residents in Gauteng. It serves
+as a tracking and diagnostic tool, affording a rich information resource for those people in policy-
+making, business, civil society and the public wanting to see where progress is being made, and
+where concerns remain.
+
+The QoL is a household-based survey with randomly selected adults (18+ years of age) as
+respondents. The GCRO has conducted seven QoL surveys since its inception in 2009:
+
+    •   QoL I (2009) with 5 836 respondents in Gauteng and a total of 6 636 across the wider
+        Gauteng City-Region (GCR).
+    •   QoL II (2011) with 16 729 respondents in Gauteng.
+    •   QoL III (2013/14) with 27 490 respondents in Gauteng.
+    •   QoL IV (2015/16) with 30 002 respondents in Gauteng.
+    •   QoL V (2017/18) with 24 889 respondents in Gauteng.
+    •   QoL 6 (2020/21) with 13 616 respondents in Gauteng.
+    •   QoL 7 (2023/24) with 13 795 respondents in Gauteng.
+
+Each QoL sample is designed to be representative of the Gauteng population and each municipality
+within the province. The data is weighted on the basis of population, gender and race distributions
+provided by Statistics South Africa. The large sample size enables the GCRO to analyse, map and
+model the data through a range of innovative methods with a high degree of confidence and
+precision. The QoL sample is also designed to be geographically representative and therefore
+includes respondents from each of the 529 wards in Gauteng.
+
+This publication is one of a series of thematic GCRO Data Briefs showcasing the results of the QoL 7
+(2023/24) Survey. These Data Briefs are based in part on an update of the QoL 6 (2020/21)
+Overview Report and may use text and figures from that report (de Kadt et al., 2021).
+
+Additional information on the QoL Survey can be found on the GCRO website.
+
+
+
+
+                                                  iii
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+HEADLINE FINDINGS
+●   The Quality of Life 7 (2023/24) Survey (QoL 7) reveals a decrease in overall well-being since
+    the last time the survey was run (2020/21). When asked ‘how satisfied are you with your life as a
+    whole these days?’, one in four respondents indicated that they were dissatisfied, a higher
+    proportion than in the pre-COVID-19 pandemic surveys (Figure 1).
+
+●   A multidimensional index of well-being, known as the Quality of Life (QoL) Index, decreased for
+    a second time. It decreased from its high point of 64 before the pandemic in 2017/18 to 61 during
+    the pandemic in 2020/21. It has decreased again in 2023/24 to 60 (Figure 4).
+
+●   The QoL Index combines 33 questions grouped into seven dimensions. The decrease in overall
+    QoL Index scores was driven by a particularly sharp decline in the government satisfaction
+    dimension, along with decreases in the services, safety and life satisfaction dimensions.
+
+●   Five out of the nine municipalities in Gauteng have seen a decrease in their overall QoL Index
+    scores (Figure 6). Notably, all metropolitan municipalities (Ekurhuleni, Johannesburg and
+    Tshwane) have recorded their lowest scores ever, continuing the declining trend since 2017/18.
+
+●   On average, Black African respondents continue to have the lowest QoL Index scores of all
+    population groups. Black African respondents are the only group to have seen their scores
+    decline below 2013/14 levels, and Coloured and White respondents’ QoL Index scores have also
+    dropped to just above their 2013/14 value (Figure 9).
+
+●   Following the trend in 2017/18, the mean QoL Index score for female and male respondents was
+    equal. The score for female and male respondents is the same as the Gauteng average and is the
+    lowest score yet for both sexes (Figure 10).
+
+
+
+
+                                                 iv
+                                                            QUALITY OF LIFE AND WELL-BEING
+
+
+
+
+    1. INTRODUCTION
+In the context of 30 years of South African democracy, it is essential to understand the current state
+of the well-being of people across the country. Over the past three decades, South Africa has
+experienced significant social, economic and political transformations. Such pivotal events include
+hosting the 2010 FIFA World Cup, the #FeesMustFall protests in 2015, the severe impact of the
+COVID-19 pandemic in 2020 and incidents of social unrest in 2021. In recent years, South Africa
+has also grappled with ailing infrastructure and lack of service delivery as evidenced by the severe
+power crisis that resulted in large bouts of loadshedding, which had significant impacts on the
+economy and the quality of life for South African citizens.
+
+To understand the effects these events have had on Gauteng, the Quality of Life (QoL) Survey
+provides valuable insights into how these changes, both past and present, have impacted residents’
+well-being. Using this rich data, we are able to construct the QoL Index, which combines 33 survey
+questions that provide a multidimensional sense of overall quality of life experienced by Gauteng
+residents. This index provides a valuable perspective to understand the overall impact of economic
+conditions, ongoing service delivery challenges (e.g. loadshedding) and an evolving political
+landscape on Gauteng residents.
+
+
+
+
+Photograph by Tshepiso Seleka
+
+
+
+
+                                                  1
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+    2. SUBJECTIVE WELL-BEING
+Before turning to the Index, we provide data on a single question in the survey which asks
+respondents how satisfied or dissatisfied they were with their lives as a whole. The response to this
+question provides a subjective measure of individual well-being. The red and pink bars of Figure 1
+show an increasing proportion of respondents indicating that they were dissatisfied with life as a
+whole. In 2015/16, 17% of respondents said that they were dissatisfied or very dissatisfied with their
+life as a whole. By 2020/21, this had increased to 25%. Once again, in 2023/24, one in four
+respondents indicated that they were dissatisfied or very dissatisfied with life as a whole. The dark
+and light blue bars show the proportion who said that they were satisfied, which peaked in 2013/14
+at 70% and has declined to 64% in the most recent survey (2023/24).
+
+Satisfaction with life as a whole is strongly correlated with income and population group and
+increases with increasing household income. Notably, satisfaction persistently reflects the legacy of
+apartheid policies: in 2020/21, 88% of White respondents reported that they are satisfied with their
+life as a whole, compared to just 58% of Black African respondents. In 2023/24, 85.8% of White
+respondents reported that they were satisfied with life as a whole compared to a marginal increase
+of 59.8% of Black African respondents.
+Figure 1: Respondent satisfaction with life as a whole, over survey iterations
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16); GCRO QoL III (2013/14); GCRO QoL II (2011)
+
+
+
+
+                                                     2
+                                                                        QUALITY OF LIFE AND WELL-BEING
+
+
+
+    3. THE QoL INDEX
+The GCRO’s QoL Index combines responses to 33 survey questions, grouped into seven dimensions,
+using weights generated by the data to provide a single score out of 100 representing overall quality
+of life. The QoL Index is guided by an understanding that quality of life is multidimensional,
+reflecting both material and subjective factors (Katumba et al., 2019). The selected survey variables,
+the way they have been grouped into dimensions and how they are weighted when combined into a
+single score, are all based on the results of extensive analysis of the data from QoL 7 (2023/24),
+QoL 6 (2020/21), QoL V (2017/18), QoL IV (2014/15) and QoL III (2013/14). 1
+
+Figure 2 provides an overview of the seven dimensions included in the QoL Index and their
+aggregation into a single score.
+Figure 2: Diagram of the seven dimensions of the QoL Index, where the size of each dimension indicates
+          its relative weight in the final QoL Index score
+
+
+
+
+1 As part of the QoL ten-year review process, the previously used QoL Index (scored out of ten) was substantially refined.
+
+All QoL Index scores presented here, including those for previous survey iterations, use the refined methodology.
+Although the results of the previous and refined QoL indices are broadly similar, scores calculated using the refined
+approach are not directly comparable with the Index scores reported in previous outputs. Please contact the GCRO if you
+require further information.
+
+
+                                                             3
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+The seven dimensions are: services, socio-economic status, government satisfaction, life
+satisfaction, health, safety and participation. The scores for these dimensions are combined to give
+an overall QoL Index score out of 100, where quality of life increases with increasing scores. 2
+Figure 3 illustrates the variables which feed into each dimension of the Index.
+Figure 3: Variables comprising each dimension of the QoL Index
+
+
+
+
+Note: Questions within each indicator may be asked differently across iterations
+
+
+
+
+2 Further methodological details regarding the QoL Index development and calculation are available in Naidoo and de
+
+Kadt (2021).
+
+
+
+
+                                                             4
+                                                              QUALITY OF LIFE AND WELL-BEING
+
+
+
+    4. OVERALL QoL INDEX SCORES OVER TIME
+In any composite index derived from a large number of variables, with responses from many
+respondents, scores typically shift by only very small degrees over time or between groups.
+Consequently, shifts of only one or two points reflect quite substantial changes in overall quality of
+life. It is, therefore, significant that the QoL Index score for 2023/24 is lower than in 2020/21, falling
+from 61 to 60, and is the lowest recorded QoL Index score across iterations. This decline represents
+a reversal of the previously observed gradual upward trend in QoL Index scores between 2013/14
+and 2017/18. As is evident in Figure 4, the most recent QoL Index score is lower than the 2013/14
+score, which was the lowest score over time before the 2023/23 survey iteration.
+Figure 4: Average QoL Index score for Gauteng respondents, over survey iterations
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16); GCRO QoL III (2013/14)
+
+
+
+
+                                                    5
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+    5. QoL INDEX DIMENSIONS
+To better understand the decrease in the overall QoL Index for 2023/24, it is helpful to look at how
+the scores for each of the seven component index dimensions have shifted over time. Figure 5
+illustrates these changes.
+
+There has been a decrease in the overall QoL Index score for the services, government satisfaction,
+life satisfaction and safety dimensions. Most striking is the marked decrease in the government
+satisfaction dimension, which has dropped by seven points since 2020/21 and has been on a steep
+downward trend since 2017/18. This underscores respondents’ increasing dissatisfaction with
+government. 3
+
+The safety dimension has dropped by five points since 2020/21, in contrast to the increase between
+2017/18 and 2020/21 due to the COVID-19 lockdown measures. The safety dimension score is the
+same as it was in 2015/16, the lowest for this dimension.
+
+The services dimension has also decreased, by four points, and is lower than all previous iterations.
+This speaks to the deteriorating quality, and respondents’ access to, infrastructure and basic
+services. The increased bouts of loadshedding and water interruptions were also contributing
+factors to this decline. 4
+
+Life satisfaction has dropped by two points and continues the downward trend in this dimension
+since 2015/16. This indicates that respondents are increasingly unsatisfied with their lives and have
+not seen an improvement over time.
+
+The health dimension has not seen any changes since 2020/21, with a score of 75. 5 The
+participation dimension has also remained constant since 2020/21 and is one point lower than the
+2017/18 score. 6
+
+The socio-economic status dimension has increased by six points since 2020/21 and has reached
+the highest score yet. This increase is driven in part due to the substantial increase in respondents
+that have access to the internet and small increases in respondents who are employed. There has
+also been a shift in the distribution of respondents across income categories, and there are lower
+proportions of respondents in the ‘No income – R1600’ category in 2023/24 than in 2020/21. 7
+
+
+
+
+3
+  Refer to GCRO Data Brief No. 15 (Götz and Seedat, 2024) for a fuller examination of these variables.
+4
+  Refer to GCRO Data Brief No. 14 (Hamann, 2024).
+5
+  Refer to GCRO Data Brief No. 16 (Miles-Timotheus and Mkhize, 2024).
+6
+  Refer to GCRO Data Brief No. 19 (Tsoriyo et al., 2024).
+7
+  Refer to GCRO Data Brief No. 13 (Mushongera et al., 2024).
+
+
+                                                       6
+                                                            QUALITY OF LIFE AND WELL-BEING
+
+
+
+Figure 5: Gauteng average QoL Index dimension scores, over survey iterations
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16); GCRO QoL III (2013/14)
+
+
+
+
+                                                  7
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+    6. QoL INDEX ACROSS MUNICIPALITIES
+Figure 6 indicates that in 2023/24, Midvaal has the highest overall QoL score in comparison to the
+other municipalities, with a score of 63, three points higher than the Gauteng average of 60. Lesedi,
+Mogale City and Johannesburg all have a score of 61. Johannesburg is the only metropolitan
+municipality with a score higher than the Gauteng average. The City of Ekurhuleni and Tshwane
+both score 59, lower than the Gauteng average. The local municipalities of Merafong and Emfuleni
+also have scores lower than the Gauteng average, with Emfuleni having the lowest score of all
+municipalities at 56, which is four points lower than the provincial average.
+Figure 6: Municipal average QoL Index scores
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                  8
+                                                            QUALITY OF LIFE AND WELL-BEING
+
+
+
+Since metropolitan municipalities have populations of millions of people, an assessment of QoL
+Index scores for planning regions – regions within metros – provides a more specific breakdown of
+geographic variation (Figure 7). The City of Tshwane contains the planning region with the lowest
+QoL Index score compared to all other planning regions and local municipalities, at 53. The score for
+this region is lower than for Emfuleni, which has the lowest score of all municipalities. The range of
+scores for the City of Tshwane is from 53 to 66.
+
+By contrast, the variation across the planning regions in Ekurhuleni indicates that there has not
+been much change across planning regions within the metro; it has the smallest range of 4 (from 57
+to 61). The different scores across the planning regions in Johannesburg range from 55 to 67, which
+is lower than the 2020/21 range, from 59 to 71. The planning region with the highest score amongst
+all planning regions and local municipalities is in Johannesburg, at 67.
+Figure 7: Map of Gauteng showing average QoL Index score, by metropolitan planning region and local
+          municipality
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                  9
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+    7. QoL INDEX ACROSS MUNICIPALITIES OVER TIME
+Figure 8 shows that the overall QoL Index score has decreased in five of the nine municipalities. The
+scores for all the metropolitan municipalities, Ekurhuleni, Johannesburg and Tshwane, have
+decreased since 2017/18 and are the lowest recorded values since 2013/14. The Emfuleni QoL Index
+score, the lowest of all municipalities (Figure 6), has decreased by one point since 2020/21,
+continuing the decline since 2017/18.
+Figure 8: Average QoL Index scores, by municipality and survey iteration
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16); GCRO QoL III (2013/14)
+
+
+
+
+When comparing the QoL dimensions for 2020/21 against 2023/24, respectively, life satisfaction in
+Emfuleni dropped, from 62 to 59, during this period. Lesedi (61) has also decreased, by one point,
+since 2020/21, although this is higher than the provincial average of 60. The government
+satisfaction dimension in Lesedi dropped notably from 45 to 32, contributing to the overall QoL
+Index score decrease. Midvaal has remained the same since 2020/21, with the highest score of all
+municipalities (63) for 2023/24. Midvaal also saw an increase in the participation dimension from
+69 to 71.
+
+There have been improvements in some municipalities. As Figure 8 shows, the overall QoL Index
+score for Merafong (58) and Mogale City (61) have increased by one point since 2020/21. With
+respect to the QoL dimensions, Merafong saw notable improvements in the services (from 79 to 84)
+and health dimensions (from 64 to 77) while Mogale City saw improvements in the socio-economic
+status dimension, rising from 38 to 45, and the government satisfaction dimension, from 37 to 40.
+The overall score for Rand West has increased by two points since 2020/21, but still falls below the
+Gauteng average by one point. It is important to note that none of the municipalities reached their
+2017/18 scores, and some municipalities have decreased to their lowest ever QoL score in 2023/24
+(Ekurhuleni, Johannesburg, Tshwane and Emfuleni) since 2013/14.
+
+
+
+
+                                                  10
+                                                            QUALITY OF LIFE AND WELL-BEING
+
+
+
+    8. QoL INDEX BY POPULATION GROUP AND SEX
+The QoL Index also varies by demographics. Historically, Black African respondents have had the
+lowest QoL Index score and this latest iteration of the survey is no exception (Figure 9). Black
+African respondents have an Index score of 58, the only population group below the average of 60.
+White respondents have the highest mean QoL Index score at 70, substantially above the Gauteng
+average. In addition, both Indian/Asian and Coloured respondents have an overall QoL Index score
+that is higher than the provincial average. All four population groups have decreased from their pre-
+pandemic (2017/18) levels. Since the arrival of the COVID-19 pandemic, Black African, Coloured
+and White respondents have both seen further small decreases in their Index scores from 2020/21.
+The QoL Index score for Indian/Asian respondents has not changed since 2020/21.
+Figure 9: Average QoL Index scores, by population group and survey iteration
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16); GCRO QoL III (2013/14)
+
+
+
+
+When looking at the socio-economic status dimension, Black African respondents have the lowest
+score (38) compared to White respondents (77), who have the highest score for this dimension.
+Indian/Asian respondents have the second highest score of 72, followed by Coloured respondents
+(52). It is also interesting to note that Black African respondents have the highest score for the
+participation dimension (71) and Indian/Asian respondents have the lowest (60). From the four
+population groups, Black African respondents have the highest score for the government
+satisfaction dimension (34), followed by White and Indian/Asian respondents (31). Coloured
+respondents have the lowest score in this dimension (27).
+
+
+
+
+                                                  11
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+In Figure 10, both female and male respondents have the same QoL Index score (60) in 2023/24.
+The scores for both sexes are the same as the average score for Gauteng and is the lowest the score
+has ever been. Both male and female respondents have seen a decrease of four points since 2017/18.
+Since 2020/21, the male respondents’ score has decreased by two points compared to the one point
+decrease experienced by female respondents. Over time, male respondents have had higher scores
+in the health and safety dimensions while female respondents have had consistently higher scores
+in the life satisfaction and participation dimensions.
+Figure 10: Average QoL Index scores, by sex and survey iteration
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16); GCRO QoL III (2013/14)
+
+
+
+
+                                                   12
+                                                              QUALITY OF LIFE AND WELL-BEING
+
+
+
+References
+de Kadt, J., Hamann, C., Mkhize, S.P. and Parker, A. (2021). Quality of Life Survey 6 (2020/21):
+   Overview report. Johannesburg: Gauteng City Region Observatory.
+   https://doi.org/10.36634/2021.db.1
+
+GCRO (Gauteng City-Region Observatory). (2015). Quality of Life Survey III (2013/14) [dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/gn3g-vc93
+
+GCRO (Gauteng City-Region Observatory). (2016). Quality of Life Survey IV (2015/16) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/w490-a496
+
+GCRO (Gauteng City-Region Observatory). (2019). Quality of Life Survey V (2017/18) [Dataset].
+  Version 1.1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/8yf7-9261
+
+GCRO (Gauteng City-Region Observatory). (2021). Quality of Life Survey 6 (2020/21) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/wemz-vf31
+
+GCRO (Gauteng City-Region Observatory). (2024). Quality of Life Survey 7 (2020/21) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://www.datafirst.uct.ac.za/dataportal/index.php/collections/GCRO
+
+Hamann, C. (2024). Basic Services: Findings from the GCRO’s Quality of Life Survey 14 (2023/24).
+  GCRO Data Brief No. 14. Johannesburg: Gauteng City Region Observatory.
+  https://doi.org/10.36634/MIJQ3605
+
+Katumba, S., de Kadt, J., Orkin, M. and Fatti, P. (2022). ‘Construction of a reflective quality of life
+  index for Gauteng province in South Africa’. Social Indicators Research, 164, 373–408.
+  https://doi.org/10.1007/s11205-022-02945-2
+
+Miles-Timotheus, S. and Mkhize, S.P. (2024). Healthcare access, satisfaction and depression risk:
+  Findings from the GCRO’s Quality of Life Survey 7 (2023/24). GCRO Data Brief No. 16.
+  Johannesburg: Gauteng City-Region Observatory. https://doi.org/10.36634/YUJT3888
+
+Mushongera, D., Ndagurwa, P., Miles-Timotheus, S. and Hamann, C. (2024) Poverty and inequality:
+  Findings from the GCRO’s Quality of Life Survey 7 (2023/23). GCRO Data Brief No. 13.
+  Johannesburg: Gauteng City-Region Observatory. https://doi.org/10.36634/HBXF9126
+
+Naidoo, Y. and de Kadt, J. (2021). GCRO Quality of Life Survey 6: Quality of Life Index methodology.
+  Johannesburg: Gauteng City-Region Observatory.
+  https://gcro.ac.za/research/project/detail/quality-life-survey-vi-202021/
+
+Tsoriyo, W., Mosiane, N., Mkhize, S.P. and Khanyile, S. (2024). Community and social attitudes:
+  Findings from the GCRO’s Quality of Life Survey 7 (2023/23). GCRO Data Brief No. 19.
+  Johannesburg: Gauteng City-Region Observatory. https://doi.org/10.36634/JNDF6293
+
+
+
+
+                                                    13
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+Acknowledgements
+This data brief is in part an update of Section 13 of the 20/21 Overview Report (de Kadt et al., 2021)
+that was also authored by Christina Culwick Fatti, Julia de Kadt, Yashena Naidoo and Alexandra
+Parker.
+
+About the authors
+Yashena Naidoo | https://orcid.org/0000-0003-3171-448X
+
+Yashena Naidoo is a Junior Researcher at the GCRO, where her work focuses on data science and
+the use of data to understand urban issues. She obtained her Master’s in Geoinformatics with
+distinction from the University of Pretoria. Yashena’s current research focuses on the use of spatial
+analysis and remote sensing techniques to broaden the understanding of the socio-economic
+realities in urban environments, and she is interested in the use of data-driven approaches that can
+inform policy. She also has a keen interest in the use of machine learning and analytics to leverage
+open data within the geospatial domain to inform better decision making.
+
+Phemelo Hope Mahamuza | https://orcid.org/0000-0002-8901-1536
+
+Phemelo Mahamuza is a GIS and Research Intern at the GCRO, where her work focuses on
+geoinformatics and data analytics applications Her interests vary, from projects investigating
+COVID-19 within sewerage systems and rivers near informal settlements to the classification and
+use of the post-mining landscape and applications of satellite imagery for spatially validating
+healthcare infrastructure in Gauteng. She has also done work that focuses on the application of
+satellite imagery for spatially validating healthcare infrastructure with the Gauteng province.
+Phemelo recently completed her Master’s degree in GIS and Remote Sensing at the University of
+the Witwatersrand (with distinction). Her thesis focused on the application of various machine
+learning algorithms and their ability to handle data complexities when working with satellite
+imagery.
+
+Laven Naidoo | https://orcid.org/0000-0002-7091-0566
+Dr Laven Naidoo is a Senior Researcher at the GCRO and is the lead of the ‘Data analytics,
+informatics and visualisation’ research theme. He completed his PhD in Geoinformatics at the
+University of Pretoria in 2017 and specialised in using earth observation technologies to monitor
+savannah, forest and wetland vegetation. He has expanded his areas of interest into savannah tree
+species mapping using hyperspectral and Light Detection and Ranging (LiDAR) airborne sensors
+and assessing soil moisture and grass biomass in Afromontane wetlands using SAR technologies.
+Within the GCRO, his research is focused on the development of advanced AI/machine learning
+techniques, geospatial data science approaches and novel remote sensing applications within the
+urban environment and UN Sustainable Development Goal space. He is also currently a Y-rated
+scientist by the South African National Research Foundation and an extraordinary lecturer at the
+University of Pretoria’s Geography, Geoinformatics and Meteorology Department.
+
+
+
+
+                                                  14
+GAUTENG CITY-REGION OBSERVATORY
+
+
+                 6th Floor University Corner
+  11 Jorissen St (Cnr Jorissen and Jan Smuts)
+                               Braamfontein
+                              Johannesburg
+                      Gauteng, South Africa
+
+
+                         tel +27 11 717 7280
+                      email info@gcro.ac.za
+                             www.gcro.ac.za
+

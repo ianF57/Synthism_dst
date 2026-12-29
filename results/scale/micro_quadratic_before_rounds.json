@@ -1,0 +1,44 @@
+{
+  "name": "quadratic",
+  "sizes": [
+    100,
+    200,
+    400,
+    800
+  ],
+  "rounds": 30,
+  "results": [
+    {
+      "personas": 100,
+      "rounds": 30,
+      "turns": 3000,
+      "wall_s": 1.158,
+      "ms_per_turn": 0.3859,
+      "peak_rss_mb": 47.6
+    },
+    {
+      "personas": 200,
+      "rounds": 30,
+      "turns": 6000,
+      "wall_s": 6.746,
+      "ms_per_turn": 1.1244,
+      "peak_rss_mb": 55.5
+    },
+    {
+      "personas": 400,
+      "rounds": 30,
+      "turns": 12000,
+      "wall_s": 23.298,
+      "ms_per_turn": 1.9415,
+      "peak_rss_mb": 71.5
+    },
+    {
+      "personas": 800,
+      "rounds": 30,
+      "turns": 24000,
+      "wall_s": 98.93,
+      "ms_per_turn": 4.1221,
+      "peak_rss_mb": 103.5
+    }
+  ]
+}

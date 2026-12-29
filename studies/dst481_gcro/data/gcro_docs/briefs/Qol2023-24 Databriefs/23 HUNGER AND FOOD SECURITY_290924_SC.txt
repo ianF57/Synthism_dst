@@ -1,0 +1,544 @@
+                        GCRO DATA BRIEF
+                               # NO. 23
+
+
+
+
+HUNGER AND FOOD SECURITY
+       FINDINGS FROM THE GCRO’S
+ QUALITY OF LIFE SURVEY 7 (2023/24)
+                              OCTOBER 2024
+                                      Author:
+                                   Gillian Maree
+                                       The GCRO comprises a partnership of:
+
+
+
+
+HUNGER AND FOOD SECURITY
+FINDING S FROM THE G C RO ’ S QUA LIT Y OF LIFE SURV E Y 7 (202 3/ 24)
+
+
+OCTOBER 2024                                               Copyright 2024 © Gauteng City-Region Observatory
+DOI: https://doi.org/10.36634/EDDD5612                     Published by the Gauteng City-Region Observatory
+Written by: Gillian Maree                                  (GCRO), a partnership of the University of
+Edited by: Richard Ballard and Mamokete Modiba             Johannesburg, the University of the Witwatersrand,
+Design: Breinstorm Architects                              Johannesburg, the Gauteng Provincial Government
+Cover typesetting: Lumina Datamatics                       and organised local government in Gauteng (SALGA).
+Cover photographs: Tshepiso Seleka
+HUNGER AND FOOD INSECURITY
+FINDINGS FROM THE GCRO’S
+QUALITY OF LIFE SURVEY 7 (2023/24)
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+Contents
+     Figures .................................................................................................................................................................................... ii
+     Tables ...................................................................................................................................................................................... ii
+PREFACE ................................................................................................................................................................................ iii
+HEADLINE FINDINGS...................................................................................................................................................... iv
+1.        INTRODUCTION........................................................................................................................................................ 1
+2.        HUNGER ......................................................................................................................................................................... 2
+3.        UNEQUAL ACCESS TO A NUTRITIOUS BASKET OF FOOD ............................................................. 4
+4.        FOOD INSECURITY ................................................................................................................................................. 7
+     References .......................................................................................................................................................................... 12
+     About the author ............................................................................................................................................................... 13
+
+
+
+Figures
+Figure 1: Percentage of respondents living in households where adults have skipped a meal in the
+past year, and for those living in households with children, the percentage where children have
+skipped meals or benefit from a school feeding scheme, over survey iterations ........................................... 3
+Figure 2: Percentage of respondents reporting adequate grocery household expenditure for a basic
+nutritional food basket overall and by household size ............................................................................................. 5
+Figure 3: Percentage of respondents living in households experiencing food insecurity, by household
+size................................................................................................................................................................................................. 8
+Figure 4: Percentage of respondents living in households experiencing food insecurity, by
+population group ..................................................................................................................................................................... 8
+Figure 5: Percentage of respondents living in households experiencing food insecurity, by sex ........... 9
+Figure 6: Percentage of respondents living in households experiencing food insecurity, by
+municipality ............................................................................................................................................................................ 10
+Figure 7: Percentage of respondents reporting protest participation, feeling that nobody cares about
+people like them, employment status, health status and being able to save for retirement, by level of
+food insecurity in their household ................................................................................................................................. 11
+
+
+Tables
+Table 1: Cost of a basket of food to support a basic nutritional diet per household size for December
+2020 and 2023 .......................................................................................................................................................................... 6
+
+
+
+
+                                                                                                  ii
+                                                                 HUNGER AND FOOD SECURITY
+
+
+
+PREFACE
+The Quality of Life (QoL) Survey, conducted every two years, has become the flagship project of the
+Gauteng City-Region Observatory (GCRO). The QoL Survey is designed to provide a regular
+understanding of the quality of life, socio-economic circumstances, satisfaction with service
+delivery, psycho-social attitudes, values and other characteristics of residents in Gauteng. It serves
+as a tracking and diagnostic tool, affording a rich information resource for those people in policy-
+making, business, civil society and the public wanting to see where progress is being made, and
+where concerns remain.
+
+The QoL is a household-based survey with randomly selected adults (18+ years of age) as
+respondents. The GCRO has conducted seven QoL surveys since its inception in 2009:
+
+    •   QoL I (2009) with 5 836 respondents in Gauteng and a total of 6 636 across the wider
+        Gauteng City-Region (GCR).
+    •   QoL II (2011) with 16 729 respondents in Gauteng.
+    •   QoL III (2013/14) with 27 490 respondents in Gauteng.
+    •   QoL IV (2015/16) with 30 002 respondents in Gauteng.
+    •   QoL V (2017/18) with 24 889 respondents in Gauteng.
+    •   QoL 6 (2020/21) with 13 616 respondents in Gauteng.
+    •   QoL 7 (2023/24) with 13 795 respondents in Gauteng.
+
+Each QoL sample is designed to be representative of the Gauteng population and each municipality
+within the province. The data is weighted on the basis of population, gender and race distributions
+provided by Statistics South Africa. The large sample size enables the GCRO to analyse, map and
+model the data through a range of innovative methods with a high degree of confidence and
+precision. The QoL sample is also designed to be geographically representative and therefore
+includes respondents from each of the 529 wards in Gauteng.
+
+This publication is one of a series of thematic GCRO Data Briefs showcasing the results of the QoL 7
+(2023/24) Survey. These Data Briefs are based in part on an update of the QoL 6 (2020/21)
+Overview Report and may use text and figures from that report (de Kadt et al., 2021).
+
+Additional information on the QoL Survey can be found on the GCRO website.
+
+
+
+
+                                                  iii
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+HEADLINE FINDINGS
+●   Household adult hunger has increased across ten years of the Quality of Life (QoL) Survey. In
+    QoL 7 (2023/24), one in four (26%) of all respondents report that an adult in their household has
+    skipped a meal in the past year because there was not enough money to pay for food, up from
+    14% in QoL III (2013/14) (Figure 1).
+
+●   Childhood hunger remains consistent where one in five households report that children have
+    skipped a meal because there was not enough money for food. However, there is encouraging
+    evidence of increasing government support, with the number of children benefiting from school
+    feeding schemes increasing to nearly half of all children in households surveyed (48%)
+    (Figure 1).
+
+●   More than one in ten of households in Gauteng (12%) can be considered to be severely food
+    insecure (Figure 4). This is where households have reported hunger, insufficient spending on
+    nutritious food and poor access to food.
+
+●   Food insecurity is driven by the inability to afford a basic nutritious basket of food. Almost two
+    thirds of respondent households in Gauteng (65%) do not spend enough on food to secure a basic
+    basket of nutritious food. Larger households are significantly less likely to be able to buy a basic
+    nutritious food basket (Figure 2).
+
+●   Food insecurity impacts overall well-being. Respondents that live in households that are
+    severely food insecure are more likely to believe that nobody cares for them (42% of
+    respondents), be unemployed (68% of respondents), report poor health (19% of respondents)
+    and not have enough money in the home to save for retirement (63% of respondents) (Figure 7).
+
+
+
+
+                                                  iv
+                                                                HUNGER AND FOOD SECURITY
+
+
+
+
+    1. INTRODUCTION
+Since QoL III (2013/14), the QoL Survey has asked respondents whether adults and children in the
+household have skipped meals in the past year. QoL 6 (2020/21) and QoL 7 (2023/24) broadened
+those questions to include measures on access to food and food expenditure. These allow a measure
+of levels of food insecurity and access to food across Gauteng.
+
+The need for food is linked to fundamental human rights, health and a sense of self-worth (May et
+al., 2020). Reporting on hunger and food insecurity is subjective and highly emotive, and responses
+to questions about skipped meals may not be an entirely reliable indicator of hunger. For example,
+parents might not want to admit they cannot afford to feed their children. Additionally, a number of
+respondents may not be responsible for buying groceries and might not accurately know how much
+a household will spend on food. Despite these challenges, our data reveals substantial and growing
+difficulty in accessing adequate nutritious food over time. This Data Brief reports on indicators of
+hunger and household food insecurity.
+
+
+
+
+Photograph by Tshepiso Seleka
+
+
+
+
+                                                 1
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+    2. HUNGER
+In the most recent iteration of the QoL Survey (QoL 7 2023/24), trends in hunger unfortunately
+continue the downward evident in previous surveys. Figure 1 shows that the proportion of
+households in which an adult skipped a meal in the last year increased from 14% in QoL III
+(2013/14) to 26% in QoL 7 (2023/24). This is an 11 percentage point increase in ten years and an
+increase of one percentage point from the previous QoL 6 (2020/21) survey. This is a continued and
+concerning increase in adult hunger over a relatively short time and has continued post the COVID-
+19 lockdown period, where there have been high levels of inflation on basic food items and poor
+economic performance in South Africa.
+
+In QoL 7 (2023/24), one in five households with children (20%) reported a child skipping a meal in
+the past year (Figure 1). This is the same as in QoL 6 (2020/21) and levels of child hunger are not
+showing any signs of declining but have not surpassed the highest percentage obtained in QoL V
+(2017/18). This level of child hunger remains a serious concern because of the crucial role adequate
+food and nutrition play in child health and development.
+
+One positive indicator is that children’s access to school feeding schemes has continued to increase.
+In QoL 7 (2023/24), nearly half (48%) of all households surveyed reported children benefiting from
+school meals, up from 38% in QoL V (2020/21) and 29% in QoL IV (2015/16) (Figure 1). The
+question on children skipping meals was not included in QoL III (2013/14). Showing continued
+growth over time, this is a positive finding because these programmes can be an important source of
+nutrition for children, alleviate short-term hunger, improve learning capacity and serve as an
+incentive to keep children, and particularly girls, in school (May et al., 2020).
+
+
+
+
+                                                  2
+                                                                  HUNGER AND FOOD SECURITY
+
+
+
+Figure 1: Percentage of respondents living in households where adults have skipped a meal in the past
+          year, and for those living in households with children, the percentage where children have
+          skipped meals or benefit from a school feeding scheme, over survey iterations
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16); GCRO QoL III (2013/14)
+
+
+
+
+                                                   3
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+    3. UNEQUAL ACCESS TO A NUTRITIOUS BASKET OF
+       FOOD
+Access to nutritious food is an important indicator of food security. In urban areas, almost all
+household food is purchased rather than grown, and food is a significant component of household
+expenditure. Data Brief 13 in this series calculates the food poverty line, meaning the income level
+below which households would be unable to afford adequate nutrition (Mushongera et al. 2024). In
+this Data Brief we examine how much households report actually spending on food. Reported
+spending on food, combined with household size, was used to assess whether the household was
+able to access a basic nutritious food basket. The cost of a basic nutritious food basket was obtained
+from the Household Affordability Index using December 2020 prices for South Africa and linearly
+interpolated for household size (PMBEJD, 2020). The Pietermaritzburg Economic Justice and
+Dignity Group (PMBEJD) report includes Rand values for households of four, five and seven and a
+simple linear regression model was used to impute values for other household sizes.
+
+The cost estimates, presented in Figure 2, provide a useful benchmark for nutritional access in
+households. The data is calculated by comparing the reported expenditure on food to the benchmark
+for that household size. Where households are spending less than the minimum amount to be able to
+purchase nutritional food for that household size, this is reported as ‘underspending’ or as ‘spending
+enough’ to afford nutritional food. While this data was collected in QoL6 (2020/21), the changes to
+how the questions were asked means that comparison over time is not possible. 1 This measure is
+indicative as not all respondents knew how much money was spent on food in their households.
+
+Two thirds of respondent households in Gauteng (65%) do not spend enough on food to secure a
+basic basket of nutritious food (Figure 2). Larger households are significantly less likely to be able to
+buy a basic nutritious food basket: 2 only less than 6% of households with six or more people spend
+enough on groceries to do so. While some households may obtain food from other sources, such as
+vegetable gardens or community schemes, obtaining food through these programmes is unlikely to
+be an adequate sustainable or long-term solution.
+
+
+
+
+1
+  In QoL 6 (2020/2021), respondents were asked how much the household spends on food across six
+predefined ranges of ‘R0–R500, R501–R1 000, R1 001–R2 000, R2 001–R4 000, R4 001 + and Don’t know’. In
+QoL 7 2023/24, respondents were asked for an exact Rand amount with the option of ‘Don’t know’.
+2
+  This basket contains 44 basic items as set out by PMBEJD (2023), who measure this on a monthly basis for
+six cities and nationally. In households where nutritional foods are unaffordable, staples are added first to
+food baskets and nutritional foods are either dropped or reduced.
+
+
+                                                      4
+                                                                  HUNGER AND FOOD SECURITY
+
+
+
+Figure 2: Percentage of respondents reporting adequate grocery household expenditure for a basic
+          nutritional food basket overall and by household size
+
+Data source: GCRO QoL 7 (2023/24) and PMBEJD (2023) December 2023 prices
+
+
+
+
+For this report, the values for a nutritional basket of food were used from the PMBEJD report on
+food prices for December 2023. The same data source was used for QoL 6 (2020/21), and it is
+notable how much the cost of food has risen.
+
+On average, the cost to a household to buy a basic nutritious basket of food has risen by an alarming
+32% over a three year period. Food inflation (8.5% year-on-year for 2023 prices) remains higher
+than general inflation (5.1% year-on-year for 2023) and is likely driving the lack of affordability of
+nutritious food to families (BFAP, 2024). Table 1 shows the Rand value increases per household
+size. Figure 1 shows buying a basic nutritional basket of food is unobtainable for two thirds of
+households in Gauteng. Households will first prioritise non-negotiable expenses such as
+transportation, rent and electricity before spending on food, often having to cut back on what is
+purchased.
+
+
+
+
+                                                   5
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+Table 1: Cost of a basket of food to support a basic nutritional diet per household size for December
+          2020 and 2023
+
+Data sources: PMBEJD (2023; 2020)
+
+                        Household       Cost of monthly        Cost of monthly
+                          size          nutritional food        nutritional food
+                                       basket (December              basket
+                                          2023 Prices)         (December 2020
+                                                                    Prices)
+
+                             1                          R965                 R729
+
+                             2                       R1 880                 R1 418
+
+                             3                       R2 795                R2 108
+
+                             4                       R3 687                R2 779
+
+                             5                       R4 661                 R3 512
+
+                             6                       R5 541                R4 175
+
+                            7+                      R6 444                 R4 855
+
+
+
+
+                                                    6
+                                                                  HUNGER AND FOOD SECURITY
+
+
+
+    4. FOOD INSECURITY
+Food security is defined as all people having enough food at all times for an active, healthy life (FAO,
+1983). This includes access to food that is nutritious and safe, and an assured ability to procure and
+acquire food of good quality in a socially acceptable way.
+
+Combining information from four of the food-related questions asked in QoL 7 (2023/24) provides
+an index of food security. The four measures feeding into the index are:
+
+    1. Inadequate household expenditure on groceries, given the cost of a basic nutritious food
+       basket for a household of that size;
+    2. No access to a place to purchase food within a 15-minute walking distance;
+    3. Adult household member having skipped a meal due to lack of money for food in the past
+       year; and
+    4. For households with children, a child having skipped a meal in the past year due to lack of
+       money for food.
+
+The index is scored out of four for households with children, and three for those without.
+Households meeting three or four of the criteria are considered severely food insecure. Households
+meeting two of the criteria are considered as experiencing mild food insecurity. Households
+meeting one or none of the criteria are categorised as experiencing little or no food insecurity.
+
+One quarter of households in Gauteng (25%) experience mild or severe self-reported food insecurity
+(Figure 3). One in ten households (12%) report severe food insecurity, where households do not
+spend enough on groceries for a basic nutritional basket of food, have experienced adults and/or
+children skipping meals and are not able to buy food within walking distance of home.
+
+Food accessibility is high in Gauteng with most households (94%) having access to food within a 15-
+minute walk from home, which includes either a spaza shop, supermarket, mall, convenience store
+or restaurant. What drives food insecurity is hunger (adults and children skipping meals) and the
+inability to afford nutritious food. The larger the household, the higher the levels of food insecurity
+(Figure 3). Nearly a third of households with seven or more members are severely food insecure
+(28%). Single-person households are least likely to report food insecurity.
+
+
+
+
+                                                   7
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+Figure 3: Percentage of respondents living in households experiencing food insecurity, by household size
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+Levels of food insecurity also vary by population group, reflecting existing inequalities in our society
+(Figure 4). Black African (13%) and Coloured (12%) households are most likely to experience severe
+food insecurity. Most White households report little or no food insecurity (93%), and only 1% report
+severe food insecurity.
+Figure 4: Percentage of respondents living in households experiencing food insecurity, by population
+          group
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                   8
+                                                                   HUNGER AND FOOD SECURITY
+
+
+
+Households with female respondents were more likely to live in a household reporting food
+insecurity compared to households with male respondents. While differences between the sex of the
+respondent remains relatively similar for low levels of food insecurity, at severe levels of food
+insecurity there are a greater proportion of female respondents (Figure 5).
+Figure 5: Percentage of respondents living in households experiencing food insecurity, by sex
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                    9
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+Levels of food insecurity differ by municipality across Gauteng, with the higher levels of food
+insecurity reported outside of the metropolitan areas (Figure 6). Households in Merafong (19%) and
+Emfuleni (19%) are most likely to experience severe food insecurity. Severe food insecurity is also
+above average in Midvaal and Lesedi.
+Figure 6: Percentage of respondents living in households experiencing food insecurity, by municipality
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                   10
+                                                                   HUNGER AND FOOD SECURITY
+
+
+
+Food security is a good indicator of overall quality of life in households. While this data cannot
+prove causality, it is worth noting that higher levels of food security are present with other
+developmental indicators. Studies have shown that a lack of access to an adequate nutritious diet
+can impact many aspects of an individual's health, wellness and economic prospects (Maitra, 2018).
+Figure 7 explores the relationship between food security and a range of other QoL variables. In all
+cases, the most food insecure households are also the most likely to report impacts on physical and
+mental health as well as the ability to save. Respondents in food insecure households are twice as
+likely to participate in a protest and more than twice as likely to report poor health compared to food
+secure households. Only 32% of food insecure households reported earning an income in the last
+seven days compared to 50% of food secure households. The more food insecure households are, the
+more difficult it is to save, with 63% of food insecure respondents saying that breadwinners do not
+have enough money to save for retirement.
+Figure 7: Percentage of respondents reporting protest participation, feeling that nobody cares about
+          people like them, employment status, health status and being able to save for retirement, by
+          level of food insecurity in their household
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                   11
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+References
+BFAP (Bureau for Food and Agricultural Policy), (2024). Food Inflation Databrief.
+
+de Kadt, J., Hamann, C., Mkhize, S.P. and Parker, A. (2021). Quality of Life Survey 6 (2020/21):
+   Overview report. Johannesburg: Gauteng City-Region Observatory.
+   https://doi.org/10.36634/2021.db.1
+
+FAO (Food and Agriculture Organisation). (1983). Director-General's report on world food security:
+  A reappraisal of the concepts and approaches. Rome: FAO.
+
+GCRO (Gauteng City-Region Observatory). (2015). Quality of Life Survey III (2013/14) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/gn3g-vc93
+
+GCRO (Gauteng City-Region Observatory). (2016). Quality of Life Survey IV (2015/16) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/w490-a496
+
+GCRO (Gauteng City-Region Observatory). (2019). Quality of Life Survey V (2017/18) [Dataset].
+  Version 1.1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/8yf7-9261
+
+GCRO (Gauteng City-Region Observatory). (2021). Quality of Life Survey 6 (2020/21) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/wemz-vf31
+
+GCRO (Gauteng City-Region Observatory). (2024). Quality of Life Survey 7 (2023/24) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://www.datafirst.uct.ac.za/dataportal/index.php/collections/GCRO
+
+Maitra, C. (2018). A review of studies examining the link between food insecurity and malnutrition.
+  FAO Technical Paper. Rome: Food and Agriculture Organization of the United Nations.
+  http://www.fao.org/3/CA1447EN/ca1447en.pdf
+
+May, J., Witten, C. and Lake, L. (Eds.) (2020). South African Child Gauge 2020. Cape Town:
+  Children’s Institute, University of Cape Town.
+
+Mushongera, D., Ndagurwa, P. Miles-Timotheus, S., and Hamann, C. (2024) Poverty and Inequality:
+  Findings from the GCRO’s Quality of Life Survey 7 (2023/23) Data Brief 13. Johannesburg:
+  Gauteng City Region Observatory. https://doi.org/10.36634/HBXF9126
+
+PMBEJD (Pietermaritzburg Economic Justice & Dignity Group). (2020). Household Affordability
+  Index: December 2020. Pietermaritzburg: PMBEJD.
+
+PMBEJD (Pietermaritzburg Economic Justice & Dignity Group). (2023). Household Affordability
+  Index: December 2023. Pietermaritzburg: PMBEJD.
+
+
+
+
+                                                  12
+                                                               HUNGER AND FOOD SECURITY
+
+
+
+About the author
+Gillian Maree | https://orcid.org/0000-0002-7952-6659
+
+Gillian Maree is a GCRO Senior Researcher with more than 20 years’ experience in urban
+environmental planning, governance and sustainability. Her research interests lie at the
+intersection of research and policy-making, and her work focuses on water security, water
+governance, food security and urban environmental planning.
+
+
+
+
+                                                13
+GAUTENG CITY-REGION OBSERVATORY
+
+
+                 6th Floor University Corner
+  11 Jorissen St (Cnr Jorissen and Jan Smuts)
+                               Braamfontein
+                              Johannesburg
+                      Gauteng, South Africa
+
+
+                         tel +27 11 717 7280
+                      email info@gcro.ac.za
+                             www.gcro.ac.za
+

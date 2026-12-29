@@ -1,0 +1,29 @@
+{
+  "name": "components",
+  "live_turn_commit": {
+    "n": 300,
+    "wall_s": 3.809,
+    "ms_each": 12.6967
+  },
+  "cancellation_probe": {
+    "n": 300,
+    "wall_s": 1.859,
+    "ms_each": 6.1972
+  },
+  "ledger_bulk_insert": {
+    "n": 300,
+    "wall_s": 0.204,
+    "ms_each": 0.6797
+  },
+  "trace_dump": {
+    "n": 300,
+    "wall_s": 0.002,
+    "ms_each": 0.007,
+    "json_bytes": 138670
+  },
+  "stub_http_call": {
+    "n": 300,
+    "wall_s": 6.5,
+    "ms_each": 21.6651
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "phase": "engine",
+  "run_id": "run_aea1f88c5baa452fbae0",
+  "seq": 512867,
+  "personas": 1000000,
+  "rounds": 1,
+  "personas_wall_s": 25.274,
+  "rss_after_personas_mb": 1884.6,
+  "personas_built": 1000000,
+  "rss_at_engine_start_mb": 1884.6
+}

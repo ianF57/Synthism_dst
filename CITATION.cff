@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "SynthSim & DST481: Context-Grounded Generative Agent-Based Modelling and Multi-Agent Evaluation"
+message: "If you use this software, evaluation harness, or reproducible datasets in academic work, please cite it as below."
+type: software
+authors:
+  - family-names: Faasen
+    given-names: Ian
+    affiliation: "Belgium Campus iTversity"
+version: "0.2.0"
+date-released: "2026-12-29"
+license: Apache-2.0
+keywords:
+  - generative agent-based modelling
+  - multi-agent simulation
+  - synthetic populations
+  - context grounding
+  - reproducibility
+  - evaluation harness
+  - GCRO Quality of Life Survey

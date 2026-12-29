@@ -1,0 +1,188 @@
+{
+  "panel": {
+    "status": "insufficient",
+    "matched": 12,
+    "display_floor": 30,
+    "direction_n": 12,
+    "direction_hits": 12,
+    "direction_accuracy": 1.0,
+    "direction_ci_low": 0.7575059933447592,
+    "direction_ci_high": 1.0,
+    "probability_n": 12,
+    "brier_score": 0.16500000000000012,
+    "brier_ci_low": 0.1400000000000001,
+    "brier_ci_high": 0.19000000000000009,
+    "log_loss": 0.39521261389554696,
+    "ece": 0.32500000000000007,
+    "calibration_bins": [
+      {
+        "lower": 0.0,
+        "upper": 0.2,
+        "n": 0,
+        "mean_confidence": null,
+        "accuracy": null
+      },
+      {
+        "lower": 0.2,
+        "upper": 0.4,
+        "n": 0,
+        "mean_confidence": null,
+        "accuracy": null
+      },
+      {
+        "lower": 0.4,
+        "upper": 0.6,
+        "n": 0,
+        "mean_confidence": null,
+        "accuracy": null
+      },
+      {
+        "lower": 0.6,
+        "upper": 0.8,
+        "n": 12,
+        "mean_confidence": 0.6749999999999999,
+        "accuracy": 1.0
+      },
+      {
+        "lower": 0.8,
+        "upper": 1.0,
+        "n": 0,
+        "mean_confidence": null,
+        "accuracy": null
+      }
+    ],
+    "value_pairs": 0,
+    "value_mae": null,
+    "value_rmse": null,
+    "spearman": null,
+    "majority_direction": "up",
+    "majority_baseline_accuracy": 0.4166666666666667,
+    "accuracy_skill": 1.0,
+    "brier_baseline": 0.6527777777777776,
+    "brier_skill": 0.7472340425531911,
+    "per_metric": [
+      {
+        "metric": "conversion_rate",
+        "matched": 12,
+        "direction_n": 12,
+        "direction_accuracy": 1.0,
+        "direction_ci_low": 0.7575059933447592,
+        "direction_ci_high": 1.0,
+        "probability_n": 12,
+        "brier_score": 0.16500000000000012,
+        "log_loss": 0.39521261389554696,
+        "ece": 0.32500000000000007,
+        "value_pairs": 0,
+        "value_mae": null,
+        "value_rmse": null,
+        "spearman": null
+      }
+    ],
+    "caveats": [
+      "These are descriptive scores over the matched outcomes below. They are not an accuracy claim about the product and do not establish predictive power. A score is only meaningful against a representative sample of outcomes recorded after pre-registration; the cases here are not such a sample.",
+      "n=12 matched outcomes is below the 30-outcome display floor. The figures are shown so the machinery is auditable, not because they estimate anything.",
+      "FIXTURE DATA: these predictions and outcomes were written by hand to exercise the backtest machinery. They are not real predictions about a real product and the outcomes were never observed. Any accuracy figure derived from them tests the code, not the model."
+    ]
+  },
+  "baseline_name": "direct_llm",
+  "baseline": {
+    "status": "insufficient",
+    "matched": 12,
+    "display_floor": 30,
+    "direction_n": 12,
+    "direction_hits": 3,
+    "direction_accuracy": 0.25,
+    "direction_ci_low": 0.08894166839405471,
+    "direction_ci_high": 0.5323053349335657,
+    "probability_n": 12,
+    "brier_score": 0.5733499999999999,
+    "brier_ci_low": 0.5399999999999999,
+    "brier_ci_high": 0.6067,
+    "log_loss": 0.964383705036019,
+    "ece": 0.5349999999999999,
+    "calibration_bins": [
+      {
+        "lower": 0.0,
+        "upper": 0.2,
+        "n": 0,
+        "mean_confidence": null,
+        "accuracy": null
+      },
+      {
+        "lower": 0.2,
+        "upper": 0.4,
+        "n": 3,
+        "mean_confidence": 0.34,
+        "accuracy": 0.0
+      },
+      {
+        "lower": 0.4,
+        "upper": 0.6,
+        "n": 9,
+        "mean_confidence": 0.4,
+        "accuracy": 1.0
+      },
+      {
+        "lower": 0.6,
+        "upper": 0.8,
+        "n": 0,
+        "mean_confidence": null,
+        "accuracy": null
+      },
+      {
+        "lower": 0.8,
+        "upper": 1.0,
+        "n": 0,
+        "mean_confidence": null,
+        "accuracy": null
+      }
+    ],
+    "value_pairs": 0,
+    "value_mae": null,
+    "value_rmse": null,
+    "spearman": null,
+    "majority_direction": "up",
+    "majority_baseline_accuracy": 0.4166666666666667,
+    "accuracy_skill": -0.2857142857142858,
+    "brier_baseline": 0.6527777777777776,
+    "brier_skill": 0.1216765957446807,
+    "per_metric": [
+      {
+        "metric": "conversion_rate",
+        "matched": 12,
+        "direction_n": 12,
+        "direction_accuracy": 0.25,
+        "direction_ci_low": 0.08894166839405471,
+        "direction_ci_high": 0.5323053349335657,
+        "probability_n": 12,
+        "brier_score": 0.5733499999999999,
+        "log_loss": 0.964383705036019,
+        "ece": 0.5349999999999999,
+        "value_pairs": 0,
+        "value_mae": null,
+        "value_rmse": null,
+        "spearman": null
+      }
+    ],
+    "caveats": [
+      "These are descriptive scores over the matched outcomes below. They are not an accuracy claim about the product and do not establish predictive power. A score is only meaningful against a representative sample of outcomes recorded after pre-registration; the cases here are not such a sample.",
+      "n=12 matched outcomes is below the 30-outcome display floor. The figures are shown so the machinery is auditable, not because they estimate anything.",
+      "FIXTURE DATA: these predictions and outcomes were written by hand to exercise the backtest machinery. They are not real predictions about a real product and the outcomes were never observed. Any accuracy figure derived from them tests the code, not the model."
+    ]
+  },
+  "brier_delta": 0.40834999999999977,
+  "brier_skill_vs_baseline": 0.7122176680910436,
+  "accuracy_delta": 0.75,
+  "n_panel": 12,
+  "n_baseline": 12,
+  "caveat": "The baseline must be pre-registered on the same concepts and scored against the same outcomes. A post-hoc baseline is not a comparison.",
+  "planning": {
+    "n_outcomes": 12,
+    "minimum_detectable_effect": 0.8087479899175992,
+    "wilson_half_width_at_half": 0.2462184023662939,
+    "caveat": "Normal-approximation planning figures. The realised interval is the honest statement of what the study found."
+  },
+  "status": "DESCRIPTIVE",
+  "is_fixture": true,
+  "notice": "FIXTURE DATA: hand-written predictions and outcomes for testing the forecast comparison. Not real outcomes."
+}

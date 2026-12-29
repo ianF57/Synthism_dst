@@ -1,0 +1,267 @@
+{
+  "items": 4,
+  "mean_tv": 0.135,
+  "mean_js": 0.017843370385107565,
+  "mean_variance_ratio": 0.8627796394936964,
+  "mean_tv_improvement_over_demographics": -0.07999999999999999,
+  "items_beating_demographics": 0,
+  "items_with_demographics_baseline": 4,
+  "per_item": [
+    {
+      "item_id": "FIX-B1",
+      "group": "budget-conscious households",
+      "question": "Would you try a $12/month coffee subscription?",
+      "options": [
+        "yes",
+        "no",
+        "unsure"
+      ],
+      "labels": [
+        "yes",
+        "no",
+        "unsure"
+      ],
+      "n_categories": 3,
+      "synthetic_total": 1.0,
+      "human_total": 1.0,
+      "tv_distance": 0.13000000000000006,
+      "js_divergence": 0.015931494090020117,
+      "mean_synthetic": 0.6,
+      "mean_human": 0.8300000000000001,
+      "mean_difference": -0.2300000000000001,
+      "variance_synthetic": 0.5399999999999999,
+      "variance_human": 0.6411,
+      "variance_ratio": 0.8423022929340195,
+      "category_scores": [
+        0.0,
+        1.0,
+        2.0
+      ],
+      "caveat": "Descriptive comparison with a supplied human distribution. It is not evidence that the panel represents the population.",
+      "n_synthetic": 1.0,
+      "n_human": 1.0,
+      "demographics_baseline": {
+        "labels": [
+          "yes",
+          "no",
+          "unsure"
+        ],
+        "n_categories": 3,
+        "synthetic_total": 1.0,
+        "human_total": 1.0,
+        "tv_distance": 0.08000000000000002,
+        "js_divergence": 0.005035536110343929,
+        "mean_synthetic": 0.7,
+        "mean_human": 0.8300000000000001,
+        "mean_difference": -0.13000000000000012,
+        "variance_synthetic": 0.6100000000000001,
+        "variance_human": 0.6411,
+        "variance_ratio": 0.9514896272032446,
+        "category_scores": [
+          0.0,
+          1.0,
+          2.0
+        ],
+        "caveat": "Descriptive comparison with a supplied human distribution. It is not evidence that the panel represents the population."
+      },
+      "tv_improvement_over_demographics": -0.050000000000000044
+    },
+    {
+      "item_id": "FIX-B2",
+      "group": "budget-conscious households",
+      "question": "Is a free grinder an attractive incentive?",
+      "options": [
+        "yes",
+        "no",
+        "unsure"
+      ],
+      "labels": [
+        "yes",
+        "no",
+        "unsure"
+      ],
+      "n_categories": 3,
+      "synthetic_total": 1.0,
+      "human_total": 1.0,
+      "tv_distance": 0.09,
+      "js_divergence": 0.006801834338877079,
+      "mean_synthetic": 0.42,
+      "mean_human": 0.56,
+      "mean_difference": -0.14000000000000007,
+      "variance_synthetic": 0.48360000000000003,
+      "variance_human": 0.5864,
+      "variance_ratio": 0.8246930422919508,
+      "category_scores": [
+        0.0,
+        1.0,
+        2.0
+      ],
+      "caveat": "Descriptive comparison with a supplied human distribution. It is not evidence that the panel represents the population.",
+      "n_synthetic": 1.0,
+      "n_human": 1.0,
+      "demographics_baseline": {
+        "labels": [
+          "yes",
+          "no",
+          "unsure"
+        ],
+        "n_categories": 3,
+        "synthetic_total": 1.0,
+        "human_total": 1.0,
+        "tv_distance": 0.04000000000000002,
+        "js_divergence": 0.0012528403181976833,
+        "mean_synthetic": 0.5,
+        "mean_human": 0.56,
+        "mean_difference": -0.06000000000000005,
+        "variance_synthetic": 0.5499999999999999,
+        "variance_human": 0.5864,
+        "variance_ratio": 0.9379263301500681,
+        "category_scores": [
+          0.0,
+          1.0,
+          2.0
+        ],
+        "caveat": "Descriptive comparison with a supplied human distribution. It is not evidence that the panel represents the population."
+      },
+      "tv_improvement_over_demographics": -0.049999999999999975
+    },
+    {
+      "item_id": "FIX-B3",
+      "group": "convenience-first commuters",
+      "question": "Would you pay $12/month for coffee delivered?",
+      "options": [
+        "yes",
+        "no",
+        "unsure"
+      ],
+      "labels": [
+        "yes",
+        "no",
+        "unsure"
+      ],
+      "n_categories": 3,
+      "synthetic_total": 1.0,
+      "human_total": 1.0,
+      "tv_distance": 0.15000000000000002,
+      "js_divergence": 0.022914470235479652,
+      "mean_synthetic": 0.6000000000000001,
+      "mean_human": 0.8500000000000001,
+      "mean_difference": -0.25,
+      "variance_synthetic": 0.44,
+      "variance_human": 0.5275,
+      "variance_ratio": 0.8341232227488152,
+      "category_scores": [
+        0.0,
+        1.0,
+        2.0
+      ],
+      "caveat": "Descriptive comparison with a supplied human distribution. It is not evidence that the panel represents the population.",
+      "n_synthetic": 1.0,
+      "n_human": 1.0,
+      "demographics_baseline": {
+        "labels": [
+          "yes",
+          "no",
+          "unsure"
+        ],
+        "n_categories": 3,
+        "synthetic_total": 1.0,
+        "human_total": 1.0,
+        "tv_distance": 0.050000000000000044,
+        "js_divergence": 0.0019561548346689944,
+        "mean_synthetic": 0.78,
+        "mean_human": 0.8500000000000001,
+        "mean_difference": -0.07000000000000006,
+        "variance_synthetic": 0.5316,
+        "variance_human": 0.5275,
+        "variance_ratio": 1.0077725118483412,
+        "category_scores": [
+          0.0,
+          1.0,
+          2.0
+        ],
+        "caveat": "Descriptive comparison with a supplied human distribution. It is not evidence that the panel represents the population."
+      },
+      "tv_improvement_over_demographics": -0.09999999999999998
+    },
+    {
+      "item_id": "FIX-B4",
+      "group": "convenience-first commuters",
+      "question": "Would a subscription replace your cafe habit?",
+      "options": [
+        "yes",
+        "no",
+        "unsure"
+      ],
+      "labels": [
+        "yes",
+        "no",
+        "unsure"
+      ],
+      "n_categories": 3,
+      "synthetic_total": 1.0,
+      "human_total": 1.0,
+      "tv_distance": 0.16999999999999998,
+      "js_divergence": 0.025725682876053407,
+      "mean_synthetic": 0.65,
+      "mean_human": 0.9,
+      "mean_difference": -0.25,
+      "variance_synthetic": 0.42750000000000005,
+      "variance_human": 0.45000000000000007,
+      "variance_ratio": 0.95,
+      "category_scores": [
+        0.0,
+        1.0,
+        2.0
+      ],
+      "caveat": "Descriptive comparison with a supplied human distribution. It is not evidence that the panel represents the population.",
+      "n_synthetic": 1.0,
+      "n_human": 1.0,
+      "demographics_baseline": {
+        "labels": [
+          "yes",
+          "no",
+          "unsure"
+        ],
+        "n_categories": 3,
+        "synthetic_total": 1.0,
+        "human_total": 1.0,
+        "tv_distance": 0.05,
+        "js_divergence": 0.0021379140906966475,
+        "mean_synthetic": 0.8400000000000001,
+        "mean_human": 0.9,
+        "mean_difference": -0.05999999999999994,
+        "variance_synthetic": 0.47440000000000004,
+        "variance_human": 0.45000000000000007,
+        "variance_ratio": 1.0542222222222222,
+        "category_scores": [
+          0.0,
+          1.0,
+          2.0
+        ],
+        "caveat": "Descriptive comparison with a supplied human distribution. It is not evidence that the panel represents the population."
+      },
+      "tv_improvement_over_demographics": -0.11999999999999998
+    }
+  ],
+  "caveat": "Group-level alignment with a supplied human distribution. It does not establish representativeness, and a mean match can hide a variance collapse.",
+  "status": "DESCRIPTIVE",
+  "is_fixture": true,
+  "notice": "FIXTURE DATA: hand-written distributions for testing the benchmark adapter. They are not real survey results and must never be reported as a fidelity finding.",
+  "groups": [
+    {
+      "group": "budget-conscious households",
+      "items": 2,
+      "mean_tv": 0.11000000000000003,
+      "min_tv": 0.09,
+      "max_tv": 0.13000000000000006
+    },
+    {
+      "group": "convenience-first commuters",
+      "items": 2,
+      "mean_tv": 0.16,
+      "min_tv": 0.15000000000000002,
+      "max_tv": 0.16999999999999998
+    }
+  ]
+}

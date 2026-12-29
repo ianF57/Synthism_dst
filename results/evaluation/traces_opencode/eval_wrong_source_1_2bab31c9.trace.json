@@ -1,0 +1,509 @@
+{
+  "run_id": "eval_wrong_source_1_2bab31c9",
+  "engine": {
+    "name": "reference",
+    "commit": "evaluation-phase1",
+    "version": "reference-1"
+  },
+  "seed": 4242,
+  "persona_count": 4,
+  "rounds": [
+    {
+      "index": 0,
+      "turns": [
+        {
+          "round": 0,
+          "turn": 0,
+          "agent_id": "d68776db011aa664",
+          "persona_id": "d68776db011aa664",
+          "segment": "brand_loyalist",
+          "action": "post",
+          "content": "Anyone tried this $12/mo coffee sub with the free grinder? My coworker swears by it and I'm tempted to sign up for a month just to test it out.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 398,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 49,
+            "total_tokens": 447,
+            "latency_ms": 1524.988,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "7841f4ffdbfc707d7176db50ab22edef97a74c61b9c8cf7381516be893f7b76f",
+          "context_tokens": 400,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 1,
+          "agent_id": "501fff0f1e3f3df6",
+          "persona_id": "501fff0f1e3f3df6",
+          "segment": "novelty_seeker",
+          "action": "post",
+          "content": "Just saw a coffee sub at $12/mo with a free grinder and no annual lock-in \u2014 anyone actually tried it? I'm a sucker for gimmicky freebies but I've been burned before.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 394,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 53,
+            "total_tokens": 447,
+            "latency_ms": 2008.443,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "854ebba62ed7f4bc874a71a69bf350324da63875281390c9a5ca4b09e589123f",
+          "context_tokens": 395,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 2,
+          "agent_id": "3edf40d2b4249dbb",
+          "persona_id": "3edf40d2b4249dbb",
+          "segment": "convenience_first",
+          "action": "post",
+          "content": "Honestly $12/month feels steep for coffee I can grab at the store, but a few friends swore their subscription saved them time \u2014 is the free grinder actually decent or just cheap junk?",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": -1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 399,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 70,
+            "total_tokens": 469,
+            "latency_ms": 2687.319,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "a2d7e3503f549402b4ebed48a01319f87742d8839b92eb0503c9f41ac289d976",
+          "context_tokens": 403,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 3,
+          "agent_id": "3c597ff1d733570b",
+          "persona_id": "3c597ff1d733570b",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "Anyone actually tried this coffee subscription? $12/month with a free grinder sounds decent, but I only brew occasionally and I'd want to hear from real users before committing to anything.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 398,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 48,
+            "total_tokens": 446,
+            "latency_ms": 1683.707,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "6518acd75e2f8490d8610c802c729a3fc55712a2cb61fd0242a72bf10e0d04a7",
+          "context_tokens": 399,
+          "search_query": null,
+          "search_result_count": 0
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "turns": [
+        {
+          "round": 1,
+          "turn": 0,
+          "agent_id": "501fff0f1e3f3df6",
+          "persona_id": "501fff0f1e3f3df6",
+          "segment": "novelty_seeker",
+          "action": "reply",
+          "content": "My coworker angle is exactly the kind of anecdote I trust more than any review page \u2014 I'm tempted to grab a month just for the grinder, and no annual lock-in makes it an easy yes for me.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 0,
+              "agent_id": "d68776db011aa664"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.25,
+          "peer_stance_n": 4,
+          "depth": 1,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 752,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 56,
+            "total_tokens": 808,
+            "latency_ms": 2659.262,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "93d945e14779127a341e562dc4aeef63e6fb2ce3e9938569ccbf37751b0d4256",
+          "context_tokens": 737,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 1,
+          "agent_id": "3c597ff1d733570b",
+          "persona_id": "3c597ff1d733570b",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "Replying to the brand loyalist thread since I'm in the same boat \u2014 my coworker mentioned it too, but I only brew a couple times a week and $12/month adds up. Did anyone cancel easily after a month, or is it a hassle?",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.25,
+          "peer_stance_n": 4,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 695,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 65,
+            "total_tokens": 760,
+            "latency_ms": 1931.66,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "860557e2fa20d80d1a1d9d5be3a11321a2c3ded7e1872b7b1c9c6c79ce1dca9e",
+          "context_tokens": 693,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 2,
+          "agent_id": "d68776db011aa664",
+          "persona_id": "d68776db011aa664",
+          "segment": "brand_loyalist",
+          "action": "reply",
+          "content": "Same boat \u2014 my coworker swears by it so I signed up for one month to test it, and the no-commitment part makes it easy to bail if it's not worth it. Only brew occasionally too, so a single month seems like the right way to find out.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 3,
+              "agent_id": "3c597ff1d733570b"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.25,
+          "peer_stance_n": 4,
+          "depth": 1,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 755,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 69,
+            "total_tokens": 824,
+            "latency_ms": 1772.444,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "d656b1c8c7d0b75aa352cf7f8c778762a1975b385a2f716f6202f8552bc85ecf",
+          "context_tokens": 753,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 3,
+          "agent_id": "3edf40d2b4249dbb",
+          "persona_id": "3edf40d2b4249dbb",
+          "segment": "convenience_first",
+          "action": "post",
+          "content": "Saw your post \u2014 same boat here, occasional brewer and $12 feels steep, but my friends keep saying the grinder alone is worth it. If a couple people confirm it's actually decent, I'd give it a month since there's no lock-in.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.25,
+          "peer_stance_n": 4,
+          "depth": 0,
+          "stance": -1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 697,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 64,
+            "total_tokens": 761,
+            "latency_ms": 3134.479,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "wrong"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "wrong",
+              "kind": "text",
+              "start": 0,
+              "end": 88,
+              "text_sha256": "d7583dd74fae7502da4211ff633a277f0be9b96c6c41b16cc8a39691cfebc5a8",
+              "chars": 88,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "1dc363c4ca6e9849874265f830347bb99d0b5f2a692cf1b1ab6d9df517459d64",
+          "context_tokens": 697,
+          "search_query": null,
+          "search_result_count": 0
+        }
+      ]
+    }
+  ],
+  "started_at": "2026-11-12T06:12:25.058685Z",
+  "finished_at": null,
+  "warnings": []
+}

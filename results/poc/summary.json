@@ -1,0 +1,189 @@
+{
+  "generated_at": "2026-10-13T16:41:49.886757+00:00",
+  "config": {
+    "engine": "reference",
+    "provider": "ollama",
+    "model": "deepseek-v4.1-flash",
+    "search_mode": "off",
+    "personas": 50,
+    "rounds": 5,
+    "seed": 20261013,
+    "runs": 3,
+    "database_url_scheme": "sqlite",
+    "price_table_set": false
+  },
+  "runs": [
+    {
+      "run_id": "run_579d3f6acd7a4e2d9f79",
+      "status": "succeeded",
+      "label": "poc-1",
+      "seed": 20261013,
+      "engine_name": "reference",
+      "engine_commit": "c84c0309f510eb2105013004c60c8e666ffbd2a0",
+      "provider": "ollama",
+      "model_id": "deepseek-v4.1-flash",
+      "model_digest": "97308b916fc3",
+      "parameters": {
+        "temperature": 0.8,
+        "top_p": 0.9,
+        "max_tokens": 256,
+        "extra": {}
+      },
+      "persona_count": 50,
+      "round_count": 5,
+      "search_mode": "off",
+      "token_totals": {
+        "prompt_tokens": 190516,
+        "completion_tokens": 17132,
+        "total_tokens": 207648,
+        "calls": 250,
+        "latency_ms": 295989.72800000006,
+        "cost_usd": null
+      },
+      "cost_usd": null,
+      "cost_basis": "price table unset \u2014 cost not computed",
+      "config_hash": "7a9bcdba1ff6083e824c8cb029b59482eae8cc88501f4e07141353baeb858168",
+      "created_at": "2026-10-13T16:24:19.500532",
+      "started_at": "2026-10-13T16:24:19.524626",
+      "finished_at": "2026-10-13T16:29:16.775311",
+      "error": null,
+      "wall_seconds": 297.5
+    },
+    {
+      "run_id": "run_bf969b991e124e73a92d",
+      "status": "succeeded",
+      "label": "poc-2",
+      "seed": 20261013,
+      "engine_name": "reference",
+      "engine_commit": "c84c0309f510eb2105013004c60c8e666ffbd2a0",
+      "provider": "ollama",
+      "model_id": "deepseek-v4.1-flash",
+      "model_digest": "97308b916fc3",
+      "parameters": {
+        "temperature": 0.8,
+        "top_p": 0.9,
+        "max_tokens": 256,
+        "extra": {}
+      },
+      "persona_count": 50,
+      "round_count": 5,
+      "search_mode": "off",
+      "token_totals": {
+        "prompt_tokens": 187985,
+        "completion_tokens": 16748,
+        "total_tokens": 204733,
+        "calls": 250,
+        "latency_ms": 282950.5139999999,
+        "cost_usd": null
+      },
+      "cost_usd": null,
+      "cost_basis": "price table unset \u2014 cost not computed",
+      "config_hash": "7a9bcdba1ff6083e824c8cb029b59482eae8cc88501f4e07141353baeb858168",
+      "created_at": "2026-10-13T16:29:17.015992",
+      "started_at": "2026-10-13T16:29:17.081526",
+      "finished_at": "2026-10-13T16:37:01.996023",
+      "error": null,
+      "wall_seconds": 465.01
+    },
+    {
+      "run_id": "run_e9022dc4d37b4ec083ac",
+      "status": "succeeded",
+      "label": "poc-3",
+      "seed": 20261013,
+      "engine_name": "reference",
+      "engine_commit": "c84c0309f510eb2105013004c60c8e666ffbd2a0",
+      "provider": "ollama",
+      "model_id": "deepseek-v4.1-flash",
+      "model_digest": "97308b916fc3",
+      "parameters": {
+        "temperature": 0.8,
+        "top_p": 0.9,
+        "max_tokens": 256,
+        "extra": {}
+      },
+      "persona_count": 50,
+      "round_count": 5,
+      "search_mode": "off",
+      "token_totals": {
+        "prompt_tokens": 190266,
+        "completion_tokens": 16996,
+        "total_tokens": 207262,
+        "calls": 250,
+        "latency_ms": 279898.9740000001,
+        "cost_usd": null
+      },
+      "cost_usd": null,
+      "cost_basis": "price table unset \u2014 cost not computed",
+      "config_hash": "7a9bcdba1ff6083e824c8cb029b59482eae8cc88501f4e07141353baeb858168",
+      "created_at": "2026-10-13T16:37:02.037356",
+      "started_at": "2026-10-13T16:37:02.043932",
+      "finished_at": "2026-10-13T16:41:43.414555",
+      "error": null,
+      "wall_seconds": 281.41
+    }
+  ],
+  "similarity": {
+    "method": {
+      "structural_identity": "fraction of (round,turn) slots agreeing on (agent_id, action)",
+      "exact_content_identity": "fraction of slots with byte-identical content",
+      "mean_token_jaccard": "mean Jaccard over stopword-stripped token sets per slot",
+      "mean_edit_similarity": "mean 1 - levenshtein/max_len over normalised content"
+    },
+    "thresholds": {
+      "structural_identity": 1.0,
+      "mean_token_jaccard": 0.85,
+      "rationale": "structural identity must be exact (no RNG in the engine); content Jaccard >= 0.85 indicates the model reproduced its own output under a fixed sampling seed"
+    },
+    "run_count": 3,
+    "pairs": 3,
+    "mean_structural_identity": 0.984,
+    "mean_exact_content_identity": 0.0,
+    "mean_token_jaccard": 0.1772226357820317,
+    "min_token_jaccard": 0.17261200835684984,
+    "mean_edit_similarity": 0.3195131633747789,
+    "pairwise": [
+      {
+        "slots": 250,
+        "structural_identity": 0.984,
+        "agent_identity": 1.0,
+        "action_identity": 0.984,
+        "exact_content_identity": 0.0,
+        "mean_token_jaccard": 0.17261200835684984,
+        "mean_edit_similarity": 0.31623850856439334,
+        "stdev_token_jaccard": 0.09907335385667276,
+        "pair": [
+          "run_579d3f6acd7a4e2d9f79",
+          "run_bf969b991e124e73a92d"
+        ]
+      },
+      {
+        "slots": 250,
+        "structural_identity": 0.992,
+        "agent_identity": 1.0,
+        "action_identity": 0.992,
+        "exact_content_identity": 0.0,
+        "mean_token_jaccard": 0.17690078568396922,
+        "mean_edit_similarity": 0.32127755846036954,
+        "stdev_token_jaccard": 0.10110940736147647,
+        "pair": [
+          "run_579d3f6acd7a4e2d9f79",
+          "run_e9022dc4d37b4ec083ac"
+        ]
+      },
+      {
+        "slots": 250,
+        "structural_identity": 0.976,
+        "agent_identity": 1.0,
+        "action_identity": 0.976,
+        "exact_content_identity": 0.0,
+        "mean_token_jaccard": 0.18215511330527606,
+        "mean_edit_similarity": 0.3210234230995739,
+        "stdev_token_jaccard": 0.10478016717897565,
+        "pair": [
+          "run_bf969b991e124e73a92d",
+          "run_e9022dc4d37b4ec083ac"
+        ]
+      }
+    ]
+  }
+}

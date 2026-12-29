@@ -1,0 +1,851 @@
+                       GCRO DATA BRIEF
+                              # NO. 14
+
+
+
+
+               BASIC SERVICES
+      FINDINGS FROM THE GCRO’S
+QUALITY OF LIFE SURVEY 7 (2023/24)
+                             OCTOBER 2024
+                                    Author:
+                            Christian Hamann
+                                       The GCRO comprises a partnership of:
+
+
+
+
+BASIC SERVICES
+FINDING S FROM THE G C RO ’ S QUA LIT Y OF LIFE SURV E Y 7 (202 3/ 24)
+
+
+OCTOBER 2024                                               Copyright 2024 © Gauteng City-Region Observatory
+DOI: https://doi.org/10.36634/MIJQ3605                     Published by the Gauteng City-Region Observatory
+Written by: Christian Hamann                               (GCRO), a partnership of the University of
+Edited by: Richard Ballard and Mamokete Modiba             Johannesburg, the University of the Witwatersrand,
+Design: Breinstorm Architects                              Johannesburg, the Gauteng Provincial Government
+Cover typesetting: Lumina Datamatics                       and organised local government in Gauteng (SALGA).
+Cover photographs: Tshepiso Seleka
+BASIC SERVICES
+FINDINGS FROM THE GCRO’S
+QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+
+                   i
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+Contents
+BASIC SERVICES ................................................................................................................................................................. i
+     Contents................................................................................................................................................................................ ii
+     Tables ................................................................................................................................................................................... iii
+     Figures ................................................................................................................................................................................. iii
+PREFACE ................................................................................................................................................................................ iv
+HEADLINE FINDINGS...................................................................................................................................................... v
+1.        INTRODUCTION....................................................................................................................................................... 1
+2.        PIPED WATER............................................................................................................................................................ 2
+     Connection to piped water ............................................................................................................................................ 2
+     Satisfaction with water and water cleanliness ..................................................................................................... 3
+3.        ELECTRICITY ............................................................................................................................................................ 6
+     Access and use of different energy sources ............................................................................................................ 6
+     Satisfaction with energy sources ................................................................................................................................ 9
+4.        SANITATION ............................................................................................................................................................ 11
+5.        REFUSE REMOVAL............................................................................................................................................... 13
+6.        OTHER SERVICES ................................................................................................................................................. 16
+     References ......................................................................................................................................................................... 18
+     About the author .............................................................................................................................................................. 19
+
+
+
+
+                                                                                                ii
+                                                                                                                                                            BASIC SERVICES
+
+
+
+Figures
+Figure 1: Percentage of respondents reporting access to key basic services in Gauteng, over survey
+           iterations ............................................................................................................................................................... 1
+Figure 2: Percentage of respondents connected to piped water in their dwelling or yard, over time .. 2
+Figure 3: Percentage of respondents connected to piped water in their dwelling or yard, by
+           municipality and over time ............................................................................................................................ 3
+Figure 4: Percentage of respondents who are satisfied with the water they have access to and who
+           always have clean water, over time ............................................................................................................ 4
+Figure 5: Percentage of respondents who say that their water is always clean by local municipality
+           and metropolitan planning region .............................................................................................................. 5
+Figure 6: Percentage of respondents who use electricity for lighting, over time ......................................... 7
+Figure 7: Types of energy sources used by respondents, over time ................................................................... 7
+Figure 8: Energy sources used for lighting, over time ............................................................................................. 8
+Figure 9: Energy sources for lighting by social class categories and over time ............................................ 9
+Figure 10: Satisfaction with energy sources over time ........................................................................................... 9
+Figure 11: Percentage of respondents who are satisfied with the energy sources they have, by
+           municipality and over time .......................................................................................................................... 10
+Figure 12: Percentage of respondents with adequate sanitation and satisfied with access to
+           sanitation, over time ....................................................................................................................................... 11
+Figure 13: Percentage of respondents with refuse removed from their homes once a week and
+           satisfied with refuse removal over time................................................................................................ 13
+Figure 14: Percentage of respondents with refuse removed from their homes once a week by local
+           municipality and metropolitan planning region ................................................................................. 15
+Figure 15: Percentage of respondents satisfied with roads, streetlights, cost of municipal services,
+           municipal billing, and state-provided safety and security services, over survey iterations
+           ................................................................................................................................................................................. 16
+
+ Tables
+Table 1: Percentage of respondents who always have clean water and who are satisfied with their
+          water, by municipality and over time ........................................................................................................ 4
+Table 2: Connection to and use of electricity, satisfaction with energy, experiences of electricity
+          interruptions, and current and planned electricity generation ...................................................... 6
+Table 3: Percentage of respondents who have access to adequate sanitation and who are satisfied
+          with sanitation services, by municipality and over time ................................................................. 12
+Table 4: Percentage of respondents with access to weekly refuse removal and who are satisfied with
+          refuse removal, by municipality and over time ................................................................................... 14
+Table 5: Percentage of respondents within each municipality with access to and satisfied with basic
+          services ................................................................................................................................................................ 17
+
+
+
+
+                                                                                              iii
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+PREFACE
+The Quality of Life (QoL) Survey, conducted every two years, has become the flagship project of the
+Gauteng City-Region Observatory (GCRO). The QoL Survey is designed to provide a regular
+understanding of the quality of life, socio-economic circumstances, satisfaction with service
+delivery, psycho-social attitudes, values and other characteristics of residents in Gauteng. It serves
+as a tracking and diagnostic tool, affording a rich information resource for those people in policy-
+making, business, civil society and the public wanting to see where progress is being made, and
+where concerns remain.
+
+The QoL is a household-based survey with randomly selected adults (18+ years of age) as
+respondents. The GCRO has conducted seven QoL surveys since its inception in 2009:
+
+    •   QoL I (2009) with 5 836 respondents in Gauteng and a total of 6 636 across the wider
+        Gauteng City-Region (GCR).
+    •   QoL II (2011) with 16 729 respondents in Gauteng.
+    •   QoL III (2013/14) with 27 490 respondents in Gauteng.
+    •   QoL IV (2015/16) with 30 002 respondents in Gauteng.
+    •   QoL V (2017/18) with 24 889 respondents in Gauteng.
+    •   QoL 6 (2020/21) with 13 616 respondents in Gauteng.
+    •   QoL 7 (2023/24) with 13 795 respondents in Gauteng.
+
+Each QoL sample is designed to be representative of the Gauteng population and each municipality
+within the province. The data is weighted on the basis of population, gender and race distributions
+provided by Statistics South Africa. The large sample size enables the GCRO to analyse, map and
+model the data through a range of innovative methods with a high degree of confidence and
+precision. The QoL sample is also designed to be geographically representative and therefore
+includes respondents from each of the 529 wards in Gauteng.
+
+This publication is one of a series of thematic GCRO Data Briefs showcasing the results of the QoL 7
+(2023/24) Survey. These Data Briefs are based in part on an update of the QoL 6 (2020/21)
+Overview Report and may use text and figures from that report (de Kadt et al., 2021).
+
+Additional information on the QoL Survey can be found on the GCRO website.
+
+
+
+
+                                                  iv
+                                                                                 BASIC SERVICES
+
+
+
+HEADLINE FINDINGS
+ •   Overall, access to basic services in Gauteng has remained stable and very high, but there are
+     significant changes in the proportion of respondents who use electricity for lighting and
+     respondents who received weekly refuse removal services (Figure 1).
+ •   The proportion of respondents who are connected to piped water remains very high (92% in
+     2023/24), but the percentage of respondents who believe that their water is ‘always clean’
+     has declined from 75% in 2020/21 to 60% in 2023/24 (Figure 2 and Figure 4).
+ •   Ninety-five percent of respondents are connected to some form of electricity supply, and
+     this has increased from 93% in 2020/21 and 2017/18 (Table 2).
+ •   However, a connection to electricity supply does not equate to actual use of electricity for
+     lighting and cooking due to factors such as loadshedding and cost. The use of ‘grid
+     electricity’ for lighting has declined substantially, which is related to a larger proportion of
+     respondents, especially poor respondents, who use candles for lighting (Figures 6 to 9).
+ •   Only 42% of respondents are satisfied with the energy sources they have access to (Figure
+     10), a decrease from 68% in 2020/21.
+ •   Challenges with electricity supply and reliability mean that 15% of respondents are now
+     generating some or all of their own electricity, an increase from 4% in 2017/18 (Table 2),
+     and 40% of QoL 7 (2023/24) respondents live in households that are considering investing,
+     or further investing, in alternative sources of energy.
+ •   Access to ‘adequate sanitation’ remains very high (93% in 2023/24), but satisfaction with
+     sanitation has declined from 73% in 2020/21 to 61% in 2023/24 and has declined in all the
+     municipalities in Gauteng (Figure 12).
+ •   Access to weekly refuse removal continued to decline (from 80% in 2011 to 64% in 2023/24)
+     but varies substantially between local municipalities and within metropolitan
+     municipalities. Only Midvaal has been able to continually improve access to weekly refuse
+     removal (Figure 13 and Table 4).
+ •   Satisfaction with roads, streetlights, the cost of municipal services, the municipal billing
+     systems as well as the safety and security services provided by government all remains very
+     low and has been declining over time (Figure 15).
+
+
+
+
+                                                v
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+
+Photograph by Tshepiso Seleka
+
+
+
+
+                                     vi
+                                                                                         BASIC SERVICES
+
+
+
+
+    1. INTRODUCTION
+Access to and satisfaction with a range of basic services and urban amenities play an important role
+in the everyday lives of residents and make important contributions to overall quality of life and
+perceptions about living in Gauteng. The Quality of Life (QoL) Survey series provides insight into
+trends in household access to water, sanitation, refuse removal and energy sources. It also gives an
+indication of perceptions of water quality, experiences of service interruptions and satisfaction
+with basic services as well as with roads, streetlights, safety services, and the cost and billing of
+municipal services.
+
+This Data Brief presents an overview of current levels of access to and satisfaction with various
+basic services in comparison to data provided by previous QoL surveys and looks at variations in
+service access and satisfaction at local municipality and metropolitan region levels. The Data Brief
+focuses on four specific basic services – water, electricity, sanitation and refuse removal. The
+following definitions are used here: ‘piped water’ refers to a piped water connection in the dwelling
+or yard; ‘adequate sanitation’ refers to access to a flush toilet (either connected to the sewerage
+system or a septic tank), a chemical toilet or a ventilated pit latrine; ‘electricity for lighting’ refers to
+households using electricity as their main source of energy for lighting; and ‘refuse removed once a
+week’ refers to households that have their refuse collected from their residence at least once a week.
+
+Figure 1 provides a summary of access to all four services over the QoL iterations since 2011. The
+two graphs contain the same information, but the graph on the right is adjusted to make the
+fluctuations on each line more evident – effectively ‘zooming in’ on the data. The figure shows that
+access to the four basic services in Gauteng has remained high and stable since 2011. However,
+there are significant changes in the proportion of respondents who use electricity for lighting and
+respondents who receive weekly refuse removal services. Possible reasons for these changes are
+discussed later in the Data Brief.
+Figure 1: Percentage of respondents reporting access to key basic services in Gauteng, over survey
+           iterations
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16); GCRO QoL III (2013/14); GCRO QoL II (2011)
+
+
+
+
+                                                      1
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+    2. PIPED WATER
+Connection to piped water
+Figure 2 shows the proportion of respondents who are connected to piped water as measured across
+the survey iterations. In the Quality of Life 7 (2023/24) Survey (QoL 7), 92% of respondents
+reported that they were connected to piped water in their dwelling or in the yard. This is a one
+percentage point decrease from 2020/21, but the proportion of respondents connected to piped
+water in their dwellings or yards has remained high since 2011.
+Figure 2: Percentage of respondents connected to piped water in their dwelling or yard, over time
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16); GCRO QoL III (2013/14); GCRO QoL II (2011)
+
+
+
+
+Ekurhuleni is the municipality with the highest proportion of respondents who are connected to
+piped water in their dwelling or yard, at 94%; and Midvaal, at 77%, has the lowest proportion (Figure
+3). In most municipalities, the proportion of respondents who are connected to piped water has
+increased in recent years. Substantial increases were evident in Merafong (increasing from 86% in
+2020/21 to 93% in 2023/24) and Rand West (increasing from 86% in 2020/21 to 94% in 2023/24).
+However, the proportion of respondents who are connected to piped water in the dwelling or yard
+has declined in Johannesburg (from 95% in 2020/21 to 91% in 2023/24) as well as in Lesedi and
+Midvaal.
+
+
+
+
+                                                   2
+                                                                                     BASIC SERVICES
+
+
+
+Figure 3: Percentage of respondents connected to piped water in their dwelling or yard, by municipality
+           and over time
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18)
+
+
+
+
+Satisfaction with water and water cleanliness
+Despite a high proportion of respondents being connected to piped water, there is a notable drop in
+the proportion of respondents who are satisfied with the water they have access to (Figure 4). In
+2023/24, 75% of respondents were satisfied with their water, a substantial decrease from 84% in
+2020/21 and the 86% peak reached in 2017/18. This is influenced, to some extent, by respondents’
+experiences of water interruptions. Thirty-six percent of respondents who experience daily or
+weekly water interruptions were dissatisfied with their water, compared to only 8% of respondents
+who rarely experienced water interruptions.
+
+A similar, but larger decline to that of satisfaction with water is evident in the proportion of
+respondents who say that their water is always clean, declining from 75% in 2020/21 to 60% in
+2023/24 (Figure 4). In 2015/16, the proportion of respondents who said that they always had clean
+water (85%) was higher than the proportion of respondents who said that they were satisfied with
+their water (83%). However, since 2017/18, respondents are less likely to say that they always had
+clean water than to say that they are satisfied with their water.
+
+Table 1 further illustrates how satisfaction with water and the perception of always having clean
+water varies by municipality. In the table, colours are used to represent the degrees of satisfaction
+relative to other municipalities and years, with green representing comparatively higher
+satisfaction and red relatively lower satisfaction. An additional column also shows the trend for
+satisfaction and perceptions of water cleanliness over the last three QoL surveys. In terms of
+satisfaction with water, Midvaal had the highest proportion of satisfied respondents (88%), while
+Tshwane and Emfuleni had the lowest proportions of satisfied respondents (both 67%). All the
+municipalities in Gauteng, except Midvaal and Merafong, saw a decline in satisfaction with water.
+
+
+
+
+                                                   3
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+Figure 4: Percentage of respondents who are satisfied with the water they have access to and who always
+          have clean water, over time
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16); GCRO QoL III (2013/14); GCRO QoL II (2011)
+
+
+
+
+Even though relatively high proportions of respondents in each municipality were connected to
+piped water and were satisfied with their water, it is clear that perceptions about water cleanliness
+were relatively low across all municipalities. In 2023/24, perceptions that water was always clean
+ranged from 49% in Emfuleni to 73% in Midvaal and Mogale City. These perceptions have declined
+in all municipalities since 2020/21, except in Mogale City. The most notable declines were seen in
+Emfuleni and Lesedi. In Emfuleni, for example, being connected to piped water in the dwelling or
+yard was 95%, but satisfaction with water only 67%, and the proportion of respondents who say that
+their water is always clean was only 49%.
+Table 1: Percentage of respondents who always have clean water and who are satisfied with their water,
+          by municipality and over time
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18)
+
+
+
+
+                                                   4
+                                                                                      BASIC SERVICES
+
+
+
+Perceptions of water cleanliness have declined substantially across the province, but there are
+important variations within the three metropolitan municipalities to take note of. In Figure 5, the
+proportion of respondents who said they always have clean water are mapped per local municipality
+and the planning regions of metropolitan municipalities. In Ekurhuleni, Johannesburg and
+Tshwane, there are areas where more than 60% of respondents said that they always have clean
+water and there are areas where less than 30% of respondents said that they always have clean
+water. The areas where the perception of clean water was very low include the north of Tshwane
+(where Hammanskraal is located and where there was a cholera outbreak in 2023), the far east of
+Tshwane (around Bronkhorstspruit), eastern Ekurhuleni between Wattville and Springs, and
+southern Johannesburg (which includes the suburbs of Johannesburg South, Ennerdale and Orange
+Farm).
+Figure 5: Percentage of respondents who say that their water is always clean by local municipality and
+           metropolitan planning region
+
+Data sources: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                    5
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+    3. ELECTRICITY
+Access and use of different energy sources
+The proportion of respondents with connections to electricity is very good and most households in
+Gauteng remain reliant on electricity from the national and local grid (Table 2). Ninety-five percent
+of respondents have some form of electricity, an increase from 93% in 2020/21 and 2017/18. Most of
+these respondents (87%) have a metered connection (which includes pre- and post-paid
+connections). There has, however, been a five percentage point decline in the proportion of
+respondents with a metered electricity connection and a decline in the proportion of respondents
+who use electricity for cooking and lighting (Table 2). Possible reasons for these decreases are
+explored in the rest of this section.
+Table 2: Connection to and use of electricity, satisfaction with energy, experiences of electricity
+          interruptions, and current and planned electricity generation
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18)
+
+
+
+
+Respondents remain less likely to use electricity for cooking than they are for lighting, but the use of
+electricity has declined in both instances (Table 2). The use of electricity for lighting is one of the
+most efficient and cost-effective ways to have lights in a home. This is why it has been used as an
+important measure to track access to electricity and quality of life over time (Figure 6). The
+proportion of respondents who use electricity for lighting decreased from 93% in 2020/21 to 85% in
+2023/24, whereas the general trend before 2020/21 was for the use of electricity for lighting to
+increase. Among municipalities in Gauteng, Ekurhuleni has the highest proportion of households
+that use electricity for lighting, at 89%, and Mogale City has the lowest proportion at 79%.
+
+
+
+
+                                                     6
+                                                                                  BASIC SERVICES
+
+
+
+Figure 6: Percentage of respondents who use electricity for lighting, over time
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16); GCRO QoL III (2013/14); GCRO QoL II (2011)
+
+
+
+
+The decline in metered connections and the use of electricity for lighting warrants further
+investigation. First, we look at how the energy sources available to households have changed over
+time (Figure 7). The use of metered electricity connections peaked at 93% in 2017/18 and declined
+incrementally since then to 86% in 2023/24. However, this could be explained by illegal electrical
+connections that residents install themselves because the delivery of grid electricity to some
+settlements in Gauteng is slow and inadequate (Sibiya, 2024). It can also be explained by the
+increase in respondents who have a connection from a neighbour’s house or a connection from
+elsewhere (Figure 7).
+Figure 7: Types of energy sources used by respondents, over time
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16); GCRO QoL III (2013/14); GCRO QoL II (2011)
+
+
+
+
+                                                    7
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+The proportion of respondents who use solar, wind, petrol or diesel generators all increased slightly,
+especially after 2017/18 when loadshedding became more frequent (The Outlier, 2024). These
+changes can potentially impact respondents’ use of electricity for lighting, but it does not provide a
+complete understanding of the resources available to respondents and the choices for lighting that
+respondents make.
+
+Secondly, we specifically look at the energy sources that respondents use for lighting (Figure 8).
+While the use of ‘grid electricity’ for lighting declined, there was an increase in the proportion of
+respondents who use solar/renewable energy for lighting (from 1% to 3% since 2020/21), an
+increase in the proportion of respondents who use candles for lighting (from 4% to 9% since
+2020/21) and an increase in the use of ‘other’ sources for lighting (from 2% to 4% since 2020/21).
+These increases signal changing practices among households in their efforts to keep lights on in
+their homes.
+Figure 8: Energy sources used for lighting, over time
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16); GCRO QoL III (2013/14); GCRO QoL II (2011)
+
+
+
+
+Although there was a decline in the use of ‘grid electricity’ for lighting across the board, the decline
+was larger for those respondents with very poor or poor scores in the socio-economic status
+dimension of the QoL Index (Figure 9). 1 The proportion of respondents who use candles for lighting
+and who have a very poor or poor socio-economic dimension score increased from 5% in 2020/21 to
+12% in 2023/24. A similar increase is not evident from those with good or excellent socio-economic
+dimension scores. These changes in the survey data suggest that poorer respondents either cannot
+afford to use electricity for lighting anymore and therefore revert to using candles or they no longer
+have access to infrastructure that allows the use of electricity for lighting. The high frequency of
+loadshedding that most residents experienced during the period of QoL 7 (2023/24) fieldwork could
+also have shifted the energy sources that poor respondents use for lighting.
+
+
+
+
+1
+    For more information on the QoL Index, refer to Naidoo et al. (2024).
+
+
+
+                                                               8
+                                                                                   BASIC SERVICES
+
+
+
+Figure 9: Energy sources for lighting by social class categories and over time
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18)
+
+
+
+
+Satisfaction with energy sources
+Despite high levels of access to various forms of electricity, only 42% of respondents were satisfied
+with the energy sources they have access to (Figure 10), down from 68% in 2020/21. One factor that
+might influence satisfaction is the frequency of electricity interruptions, outside of planned outages
+like loadshedding. About four out of ten respondents (43%) said they experience electricity
+interruptions on most days or at least every week. Of this group, only 31% are satisfied with the
+energy sources they have access to. A far smaller proportion of respondents, only 13%, never
+experience electricity interruptions. This group expressed higher satisfaction with their energy
+sources, with 58% of these respondents satisfied with their energy sources.
+Figure 10: Satisfaction with energy sources over time
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18); GCRO QoL IV
+              (2015/16); GCRO QoL III (2013/14); GCRO QoL II (2011)
+
+
+
+
+                                                     9
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+Satisfaction with energy sources across all the municipalities in Gauteng was relatively high in
+2017/18 and 2020/21 but declined drastically in 2023/24 (Figure 11). Satisfaction with energy
+sources ranged from 64% in Lesedi to 26% in Emfuleni. The overall decline in satisfaction with
+energy sources is evident in all the municipalities, especially the metropolitan municipalities, where
+satisfaction decreased by an average of 27 percentage points.
+Figure 11: Percentage of respondents who are satisfied with the energy sources they have, by
+           municipality and over time
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18)
+
+
+
+
+The low satisfaction levels presented in Figure 10 and Figure 11, along with various challenges with
+electricity supply and reliability, mean that 15% of respondents are now generating some or all of
+their own electricity (Table 2). The proportion of respondents generating some of their own
+electricity nearly doubled since 2020/21, when it was 8% of respondents. It is likely to increase
+further because 40% of QoL 7 (2023/24) respondents live in households that are considering
+investing, or further investing, in alternative sources of energy. This could have important
+implications for municipal revenue streams, and municipalities should consider adapting their
+business models in the near future to the realities of renewable energy uptake. It is still only higher-
+income households who are much more likely to generate some of their own electricity than lower-
+income households. Only 9% of households with an income of less than R6 400 per month were able
+to generate some of their own electricity, compared to 31% of households with an income of more
+than R19 201 per month.
+
+
+
+
+                                                   10
+                                                                                      BASIC SERVICES
+
+
+
+    4. SANITATION
+Figure 12 shows that, in 2023/24, 93% of respondents said that they have access to adequate
+sanitation, defined as either a flush toilet, a chemical toilet or a pit latrine with a ventilation pipe.
+This percentage has remained remarkably stable since 2011. Despite high levels of access to
+adequate sanitation, only 61% of respondents were satisfied with the sanitation infrastructure they
+have, a substantial decline from 73% in 2020/21. This is influenced by the type of toilet facility that
+respondents have – 71% of respondents with access to a flush toilet were satisfied with their
+sewerage services, compared to only 8% of respondents without access to other types of toilet
+facilities.
+Figure 12: Percentage of respondents with adequate sanitation and satisfied with access to sanitation,
+           over time
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16); GCRO QoL III (2013/14); GCRO QoL II (2011)
+
+
+
+
+Access to adequate sanitation does not vary much between municipalities (Table 3). The highest
+level of access is in Ekurhuleni at 98%, while Tshwane has the lowest proportion of respondents
+with access to adequate sanitation, at 83%. Access to adequate sanitation has also increased in most
+municipalities, except in Tshwane and Lesedi. Despite an increase that was noted in QoL 6
+(2020/21), these municipalities returned to the access levels they had in QoL V (2017/18).
+
+Satisfaction with sanitation services varies a lot more between municipalities and has declined in
+most instances. Satisfaction with sanitation services is very high in Lesedi (84%) relative to other
+municipalities, while it is very low in Merafong (46%) and Emfuleni (47%). These satisfaction levels
+have also declined in all the municipalities since 2020/21 by an average of 8 percentage points.
+
+
+
+
+                                                    11
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+Table 3: Percentage of respondents who have access to adequate sanitation and who are satisfied with
+          sanitation services, by municipality and over time
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18)
+
+
+
+
+                                                  12
+                                                                                   BASIC SERVICES
+
+
+
+    5. REFUSE REMOVAL
+It is the responsibility of municipalities to provide a basic and efficient level of waste management
+to all communities to prevent waste build-up from becoming an aesthetic problem and a serious
+health risk (CSIR, 2000). In 2023/24, 74% of respondents had their refuse removed once a week
+from their house. This proportion has decreased from 83% in 2020/21 and 2017/18 (Figure 13). This
+is also lower than other measures of basic service access presented in this Data Brief. In a similar
+way, satisfaction with refuse removal has also declined, from 75% satisfied in 2020/21 to 64% in
+2023/24. Both these measures were relatively stable between 2011 and 2015/16 but have been in
+decline since 2017/18 and this service has not recovered yet.
+Figure 13: Percentage of respondents with refuse removed from their homes once a week and satisfied
+           with refuse removal over time
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16); GCRO QoL III (2013/14); GCRO QoL II (2011)
+
+
+
+
+Part of the reason that access to weekly refuse removal is lower than access to other basic services
+might be explained by the fact that weekly waste removal is often challenging in both informal
+settlements and less densely settled areas, and may also not be necessary in all areas. Nonetheless,
+the long-term trend of decline in access to weekly waste removal is continuing, and the low levels of
+access to weekly refuse removal in municipalities like Emfuleni (as shown in Table 4) are a concern.
+This trend requires careful attention because it can negatively impact the health and well-being of
+residents and the environment. For example, since 2020/21 there was an increase in the proportion
+of respondents who place their rubbish on a rubbish dump (from 6% to 10%), burn it in a pit (from
+3% to 5%) or just throw it in the street or veldt (from 5% to 7%).
+
+
+
+
+                                                 13
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+Levels of access to weekly refuse removal vary significantly between municipalities (Table 4).
+Ekurhuleni has the highest proportion of households who have their refuse removed once a week, at
+86%. Compared to the other municipalities, access to weekly refuse removal is much lower in
+Tshwane (65%). Only 11% of respondents in Emfuleni have access to weekly refuse removal – the
+lowest of all municipalities and a further decrease from 26% in 2020/21. Access to weekly refuse
+removal in Emfuleni has declined precipitously over the last three QoL Surveys, from 80% with
+weekly refuse removal in 2015/16, to the already concerning 57% in 2017/18, and now still further.
+One of the impacts is that 38% of respondents in Emfuleni revert to throwing their refuse in the
+street or veld (an increase from 32% in 2020/21).
+
+Satisfaction with refuse removal also varies greatly between municipalities (Table 4). Emfuleni has
+by far the lowest level of satisfaction, with only 10% of respondents who are satisfied or very
+satisfied with the service (down from an already low 20% in 2020/21). Among the metropolitan
+municipalities, satisfaction with refuse removal is also much lower in Tshwane (49%) than in
+Ekurhuleni (72%) and Johannesburg (80%).
+Table 4: Percentage of respondents with access to weekly refuse removal and who are satisfied with
+          refuse removal, by municipality and over time
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18)
+
+
+
+
+                                                  14
+                                                                                  BASIC SERVICES
+
+
+
+The spatial patterns of access to weekly refuse removal also show important variations. For
+example, within Tshwane, the proportion of households with access to weekly refuse removal varies
+considerably (Figure 14). In the northern parts of Tshwane (which includes Hammanskraal and
+some farmland), only 36% of respondents live in households that have access to weekly refuse
+removal. By contrast, in the south of Tshwane (around Centurion), 82% of respondents live in
+households that have access to weekly refuse removal. Similarly, in the central parts of Ekurhuleni
+lower proportions of respondents have access to weekly refuse removal than respondents in the
+southern and northern parts of Ekurhuleni. Some parts of Johannesburg also have much better
+access to weekly refuse removal than other parts of the municipality.
+Figure 14: Percentage of respondents with refuse removed from their homes once a week by local
+           municipality and metropolitan planning region
+
+Data sources: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                 15
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+    6. OTHER SERVICES
+In addition to variables on water, electricity, sanitation and refuse removal, the QoL Survey
+contains questions on a variety of other services and functions. Figure 15 indicates overall levels of
+satisfaction for a variety of other services and functions – satisfaction with roads, streetlights, the
+cost of municipal services, the municipal billing systems as well as the safety and security services
+provided by government. Concerningly, each of these other services has seen a decline in
+satisfaction over time. Only 37% of respondents are satisfied with the roads in their area and only
+39% of respondents are satisfied with the streetlights where they live.
+
+Only 22% of 2023/24 respondents are satisfied with the cost of municipal services – a notable
+decrease from the 41% who were satisfied in 2017/18 and the 31% who were satisfied in 2020/21.
+Relatedly, only 27% of respondents in 2023/24 were satisfied with the way they are billed for
+municipal services (a further decrease from the 29% who were satisfied in 2020/21). Finally, in
+Figure 15, only 23% of respondents in 2023/24 were satisfied with the safety and security services
+provided by government where they live. This metric is one of the lowest in this selection of services
+and continues to decline from the 39% of respondents being satisfied in 2017/18 and 27% of
+respondents being satisfied in 2020/21. It is very important for all levels of government to consider
+how the safety and security services provided by the government can be improved (Mkhize and
+Booysen, 2024).
+Figure 15: Percentage of respondents satisfied with roads, streetlights, cost of municipal services,
+           municipal billing, and state-provided safety and security services, over survey iterations
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16); GCRO QoL III (2013/14); GCRO QoL II (2011)
+
+
+
+
+Table 5 provides an overview of the variations in the level of satisfaction with other services and
+functions, by municipality. Once again, colours are used to represent the degrees of satisfaction
+relative to all the other measures in the tables, with green representing comparatively higher
+satisfaction, and red relatively lower satisfaction.
+
+
+
+
+                                                     16
+                                                                                     BASIC SERVICES
+
+
+
+Table 5: Percentage of respondents within each municipality with access to and satisfied with basic
+          services
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+Satisfaction with this range of other services and municipal functions is low across all the
+municipalities in Gauteng, however, satisfaction with some of these services is dramatically lower
+in some municipalities. In Emfuleni, only 8% of respondents are satisfied with their roads while
+satisfaction with roads in other municipalities range between 30% and 50% satisfied. Midvaal has
+the highest levels of satisfaction with streetlights, at 74%, but satisfaction with streetlights is much
+lower in other municipalities - rarely above 50% satisfied. Merafong City has the lowest satisfaction
+with streetlights, at 18%.
+
+Satisfaction with the cost of municipal services also varies considerably between municipalities, for
+example, ranging from 40% in Midvaal, to 9% in Emfuleni. In the three metropolitan municipalities,
+satisfaction with the cost of municipal services are only between 22% and 24%. Satisfaction with
+the way that respondents are billed for municipal services also varies. Emfuleni has the lowest level
+of satisfaction, at 17%. The best performing municipality in this regard is Midvaal, with 48% of
+respondents who are satisfied.
+
+Satisfaction with the safety and security services provided by government is a concern in all
+municipalities. Ekurhuleni has the lowest level of satisfaction with safety and security services
+provided by government (18%). Lesedi has the highest level of satisfaction with safety services, even
+though it is only 36%. Improvements to the quality of safety and security services provided by the
+government should be a priority for all parts of government in Gauteng.
+
+Satisfaction with roads, streetlights, the cost and billing of municipal services, and safety measures
+are all very low in Emfuleni, indicating that the challenges in this municipality warrant significant
+attention.
+
+
+
+
+                                                   17
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+References
+CSIR (Council for Scientific and Industrial Research). (2000). Guidelines for human settlement
+  planning and design (Volume 2). Pretoria: CSIR.
+
+de Kadt, J., Hamann, C., Mkhize, S.P. and Parker, A. (2021). Quality of Life Survey 6 (2020/21):
+   Overview report. Johannesburg: Gauteng City-Region Observatory.
+   https://doi.org/10.36634/2021.db.1
+
+GCRO (Gauteng City-Region Observatory). (2011). Quality of Life Survey II (2011) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/fskh-s266
+
+GCRO (Gauteng City-Region Observatory). (2015). Quality of Life Survey III (2013/14) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/gn3g-vc93
+
+GCRO (Gauteng City-Region Observatory). (2016). Quality of Life Survey IV (2015/16) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/w490-a496
+
+GCRO (Gauteng City-Region Observatory). (2019). Quality of Life Survey V (2017/18) [Dataset].
+  Version 1.1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/8yf7-9261
+
+GCRO (Gauteng City-Region Observatory). (2021). Quality of Life Survey 6 (2020/21) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/wemz-vf31
+
+GCRO (Gauteng City-Region Observatory). (2024). Quality of Life Survey 7 (2023/24) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://www.datafirst.uct.ac.za/dataportal/index.php/collections/GCRO
+
+Mkhize, S.P. and Booysen, F. (2024). Experiences of violence, crime and safety: Findings from the
+  GCRO’s Quality of Life Survey 7 (2023/24). Data Brief No. 18. Johannesburg: Gauteng City-
+  Region Observatory. https://doi.org/10.36634/XRBF4904
+
+Naidoo, Y., Mahamuza, P. and Naidoo, L. (2024). Quality of Life and Well-being: Findings from the
+  GCRO Quality of Life Survey 7 (2023/24). GCRO Data Brief No. 25. Johannesburg: Gauteng City-
+  Region Observatory.
+
+Sibiya, S. (2024). ‘Joburg community plays cat and mouse with City Power over illegal connections’.
+   Daily Maverick, 1 August. https://www.dailymaverick.co.za/article/2024-08-01-joburg-
+   community-plays-cat-and-mouse-with-city-power-over-illegal-connections/
+
+The Outlier. (2024). ‘Loadshed’ [Webpage]. Powered by The Outlier and EskomSePush.
+  https://loadshed.theoutlier.co.za/
+
+
+
+
+                                                  18
+                                                                                 BASIC SERVICES
+
+
+
+About the author
+Christian Hamann | https://orcid.org/0000-0002-2129-8550
+
+Christian Hamann is a Researcher at the GCRO. He completed his undergraduate studies in Town
+and Regional Planning at the University of Pretoria before embarking on an Honours degree in
+Geography (BSocSci Hons), also at the University of Pretoria. He then enrolled for a Master’s degree
+in Geography at the University of South Africa, which he completed at the beginning 2016. His
+research interests primarily relate to the GCRO’s ‘Social change’ and ‘Spatial transformation’
+research themes, but he enjoys engaging in a variety of projects related to analytics, cartographies
+and visualisations. His most recent work focused on socio-spatial change, specifically racial-
+residential segregation and socio-economic inequality. Christian is currently a registered PhD
+student at the University of Pretoria, researching the ‘Spatial mechanisms that enable equality of
+opportunity and social mobility in Gauteng’.
+
+
+
+
+                                                19
+GAUTENG CITY-REGION OBSERVATORY
+
+
+                 6th Floor University Corner
+  11 Jorissen St (Cnr Jorissen and Jan Smuts)
+                               Braamfontein
+                              Johannesburg
+                      Gauteng, South Africa
+
+
+                         tel +27 11 717 7280
+                      email info@gcro.ac.za
+                             www.gcro.ac.za
+

@@ -1,0 +1,130 @@
+{
+  "D1_life_satisfaction": {
+    "variable": "D1_life_satisfaction",
+    "label": "Q9.9 - How satisfied are you with your life AS A WHOLE these days?",
+    "n": 13795,
+    "categories": [
+      {
+        "label": "Very satisfied",
+        "count": 1322,
+        "p": 0.09583182312432041
+      },
+      {
+        "label": "Satisfied",
+        "count": 7686,
+        "p": 0.5571583907212758
+      },
+      {
+        "label": "Neither satisfied nor dissatisfied",
+        "count": 1624,
+        "p": 0.11772381297571584
+      },
+      {
+        "label": "Dissatisfied",
+        "count": 2634,
+        "p": 0.19093874592243568
+      },
+      {
+        "label": "Very dissatisfied",
+        "count": 529,
+        "p": 0.03834722725625227
+      }
+    ]
+  },
+  "D2_trust_national_government": {
+    "variable": "D2_trust_national_government",
+    "label": "Q7.11 - How much do you trust the current leaders of our government?",
+    "n": 13795,
+    "categories": [
+      {
+        "label": "Strongly trust",
+        "count": 315,
+        "p": 0.022834360275462123
+      },
+      {
+        "label": "Trust",
+        "count": 1661,
+        "p": 0.12040594418267488
+      },
+      {
+        "label": "Neither trust nor distrust",
+        "count": 2268,
+        "p": 0.1644073939833273
+      },
+      {
+        "label": "Distrust",
+        "count": 5891,
+        "p": 0.427038782167452
+      },
+      {
+        "label": "Strongly distrust",
+        "count": 3660,
+        "p": 0.2653135193910837
+      }
+    ]
+  },
+  "D3_basic_services_water": {
+    "variable": "D3_basic_services_water",
+    "label": "Q2.2 - How satisfied are you with the water you currently have access to?",
+    "n": 13795,
+    "categories": [
+      {
+        "label": "Very satisfied",
+        "count": 2499,
+        "p": 0.1811525915186662
+      },
+      {
+        "label": "Satisfied",
+        "count": 8250,
+        "p": 0.5980427691192461
+      },
+      {
+        "label": "Neither satisfied nor dissatisfied",
+        "count": 859,
+        "p": 0.06226893802102211
+      },
+      {
+        "label": "Dissatisfied",
+        "count": 1539,
+        "p": 0.11156216020297209
+      },
+      {
+        "label": "Very dissatisfied",
+        "count": 648,
+        "p": 0.04697354113809351
+      }
+    ]
+  },
+  "D4_household_financial_situation": {
+    "variable": "D4_household_financial_situation",
+    "label": "Q9.1 - Can you tell me how satisfied or dissatisfied you are with the following",
+    "n": 13795,
+    "categories": [
+      {
+        "label": "Very satisfied",
+        "count": 283,
+        "p": 0.020514679231605656
+      },
+      {
+        "label": "Satisfied",
+        "count": 2172,
+        "p": 0.15744835085175787
+      },
+      {
+        "label": "Neither satisfied nor dissatisfied",
+        "count": 943,
+        "p": 0.06835810076114535
+      },
+      {
+        "label": "Dissatisfied",
+        "count": 6311,
+        "p": 0.45748459586806817
+      },
+      {
+        "label": "Very dissatisfied",
+        "count": 4086,
+        "p": 0.296194273287423
+      }
+    ]
+  }
+}

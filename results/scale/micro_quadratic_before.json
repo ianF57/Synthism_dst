@@ -1,0 +1,55 @@
+{
+  "name": "quadratic",
+  "sizes": [
+    1000,
+    2000,
+    4000,
+    8000,
+    16000,
+    32000
+  ],
+  "results": [
+    {
+      "turns": 1000,
+      "wall_s": 0.081,
+      "ms_per_turn": 0.0809,
+      "turns_in_trace": 1000,
+      "peak_rss_mb": 43.8
+    },
+    {
+      "turns": 2000,
+      "wall_s": 0.148,
+      "ms_per_turn": 0.0738,
+      "turns_in_trace": 2000,
+      "peak_rss_mb": 47.9
+    },
+    {
+      "turns": 4000,
+      "wall_s": 0.259,
+      "ms_per_turn": 0.0648,
+      "turns_in_trace": 4000,
+      "peak_rss_mb": 56.1
+    },
+    {
+      "turns": 8000,
+      "wall_s": 0.597,
+      "ms_per_turn": 0.0746,
+      "turns_in_trace": 8000,
+      "peak_rss_mb": 72.7
+    },
+    {
+      "turns": 16000,
+      "wall_s": 1.384,
+      "ms_per_turn": 0.0865,
+      "turns_in_trace": 16000,
+      "peak_rss_mb": 105.7
+    },
+    {
+      "turns": 32000,
+      "wall_s": 2.618,
+      "ms_per_turn": 0.0818,
+      "turns_in_trace": 32000,
+      "peak_rss_mb": 171.4
+    }
+  ]
+}

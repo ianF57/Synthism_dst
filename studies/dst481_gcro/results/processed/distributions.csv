@@ -1,0 +1,161 @@
+domain,seed,condition,category,p
+D1_life_satisfaction,pooled,C0,Very satisfied,0.0
+D1_life_satisfaction,pooled,C0,Satisfied,0.6484983314794216
+D1_life_satisfaction,pooled,C0,Neither satisfied nor dissatisfied,0.0
+D1_life_satisfaction,pooled,C0,Dissatisfied,0.3515016685205784
+D1_life_satisfaction,pooled,C0,Very dissatisfied,0.0
+D1_life_satisfaction,pooled,C1,Very satisfied,0.0
+D1_life_satisfaction,pooled,C1,Satisfied,0.44258639910813824
+D1_life_satisfaction,pooled,C1,Neither satisfied nor dissatisfied,0.0011148272017837235
+D1_life_satisfaction,pooled,C1,Dissatisfied,0.5328874024526199
+D1_life_satisfaction,pooled,C1,Very dissatisfied,0.023411371237458192
+D1_life_satisfaction,1000,C0,Very satisfied,0.0
+D1_life_satisfaction,1000,C0,Satisfied,0.6187290969899666
+D1_life_satisfaction,1000,C0,Neither satisfied nor dissatisfied,0.0
+D1_life_satisfaction,1000,C0,Dissatisfied,0.38127090301003347
+D1_life_satisfaction,1000,C0,Very dissatisfied,0.0
+D1_life_satisfaction,1000,C1,Very satisfied,0.0
+D1_life_satisfaction,1000,C1,Satisfied,0.42474916387959866
+D1_life_satisfaction,1000,C1,Neither satisfied nor dissatisfied,0.0033444816053511705
+D1_life_satisfaction,1000,C1,Dissatisfied,0.5418060200668896
+D1_life_satisfaction,1000,C1,Very dissatisfied,0.030100334448160536
+D1_life_satisfaction,1001,C0,Very satisfied,0.0
+D1_life_satisfaction,1001,C0,Satisfied,0.6833333333333333
+D1_life_satisfaction,1001,C0,Neither satisfied nor dissatisfied,0.0
+D1_life_satisfaction,1001,C0,Dissatisfied,0.31666666666666665
+D1_life_satisfaction,1001,C0,Very dissatisfied,0.0
+D1_life_satisfaction,1001,C1,Very satisfied,0.0
+D1_life_satisfaction,1001,C1,Satisfied,0.42953020134228187
+D1_life_satisfaction,1001,C1,Neither satisfied nor dissatisfied,0.0
+D1_life_satisfaction,1001,C1,Dissatisfied,0.5469798657718121
+D1_life_satisfaction,1001,C1,Very dissatisfied,0.02348993288590604
+D1_life_satisfaction,1002,C0,Very satisfied,0.0
+D1_life_satisfaction,1002,C0,Satisfied,0.6433333333333333
+D1_life_satisfaction,1002,C0,Neither satisfied nor dissatisfied,0.0
+D1_life_satisfaction,1002,C0,Dissatisfied,0.3566666666666667
+D1_life_satisfaction,1002,C0,Very dissatisfied,0.0
+D1_life_satisfaction,1002,C1,Very satisfied,0.0
+D1_life_satisfaction,1002,C1,Satisfied,0.47333333333333333
+D1_life_satisfaction,1002,C1,Neither satisfied nor dissatisfied,0.0
+D1_life_satisfaction,1002,C1,Dissatisfied,0.51
+D1_life_satisfaction,1002,C1,Very dissatisfied,0.016666666666666666
+D2_trust_national_government,pooled,C0,Strongly trust,0.0
+D2_trust_national_government,pooled,C0,Trust,0.0
+D2_trust_national_government,pooled,C0,Neither trust nor distrust,0.0
+D2_trust_national_government,pooled,C0,Distrust,0.9322222222222222
+D2_trust_national_government,pooled,C0,Strongly distrust,0.06777777777777778
+D2_trust_national_government,pooled,C1,Strongly trust,0.0
+D2_trust_national_government,pooled,C1,Trust,0.0
+D2_trust_national_government,pooled,C1,Neither trust nor distrust,0.0
+D2_trust_national_government,pooled,C1,Distrust,0.8433333333333334
+D2_trust_national_government,pooled,C1,Strongly distrust,0.15666666666666668
+D2_trust_national_government,1000,C0,Strongly trust,0.0
+D2_trust_national_government,1000,C0,Trust,0.0
+D2_trust_national_government,1000,C0,Neither trust nor distrust,0.0
+D2_trust_national_government,1000,C0,Distrust,0.93
+D2_trust_national_government,1000,C0,Strongly distrust,0.07
+D2_trust_national_government,1000,C1,Strongly trust,0.0
+D2_trust_national_government,1000,C1,Trust,0.0
+D2_trust_national_government,1000,C1,Neither trust nor distrust,0.0
+D2_trust_national_government,1000,C1,Distrust,0.8266666666666667
+D2_trust_national_government,1000,C1,Strongly distrust,0.17333333333333334
+D2_trust_national_government,1001,C0,Strongly trust,0.0
+D2_trust_national_government,1001,C0,Trust,0.0
+D2_trust_national_government,1001,C0,Neither trust nor distrust,0.0
+D2_trust_national_government,1001,C0,Distrust,0.9333333333333333
+D2_trust_national_government,1001,C0,Strongly distrust,0.06666666666666667
+D2_trust_national_government,1001,C1,Strongly trust,0.0
+D2_trust_national_government,1001,C1,Trust,0.0
+D2_trust_national_government,1001,C1,Neither trust nor distrust,0.0
+D2_trust_national_government,1001,C1,Distrust,0.8566666666666667
+D2_trust_national_government,1001,C1,Strongly distrust,0.14333333333333334
+D2_trust_national_government,1002,C0,Strongly trust,0.0
+D2_trust_national_government,1002,C0,Trust,0.0
+D2_trust_national_government,1002,C0,Neither trust nor distrust,0.0
+D2_trust_national_government,1002,C0,Distrust,0.9333333333333333
+D2_trust_national_government,1002,C0,Strongly distrust,0.06666666666666667
+D2_trust_national_government,1002,C1,Strongly trust,0.0
+D2_trust_national_government,1002,C1,Trust,0.0
+D2_trust_national_government,1002,C1,Neither trust nor distrust,0.0
+D2_trust_national_government,1002,C1,Distrust,0.8466666666666667
+D2_trust_national_government,1002,C1,Strongly distrust,0.15333333333333332
+D3_basic_services_water,pooled,C0,Very satisfied,0.0
+D3_basic_services_water,pooled,C0,Satisfied,0.2483221476510067
+D3_basic_services_water,pooled,C0,Neither satisfied nor dissatisfied,0.0
+D3_basic_services_water,pooled,C0,Dissatisfied,0.7516778523489933
+D3_basic_services_water,pooled,C0,Very dissatisfied,0.0
+D3_basic_services_water,pooled,C1,Very satisfied,0.0
+D3_basic_services_water,pooled,C1,Satisfied,0.7009132420091324
+D3_basic_services_water,pooled,C1,Neither satisfied nor dissatisfied,0.0
+D3_basic_services_water,pooled,C1,Dissatisfied,0.2990867579908676
+D3_basic_services_water,pooled,C1,Very dissatisfied,0.0
+D3_basic_services_water,1000,C0,Very satisfied,0.0
+D3_basic_services_water,1000,C0,Satisfied,0.22333333333333333
+D3_basic_services_water,1000,C0,Neither satisfied nor dissatisfied,0.0
+D3_basic_services_water,1000,C0,Dissatisfied,0.7766666666666666
+D3_basic_services_water,1000,C0,Very dissatisfied,0.0
+D3_basic_services_water,1000,C1,Very satisfied,0.0
+D3_basic_services_water,1000,C1,Satisfied,0.7054794520547946
+D3_basic_services_water,1000,C1,Neither satisfied nor dissatisfied,0.0
+D3_basic_services_water,1000,C1,Dissatisfied,0.2945205479452055
+D3_basic_services_water,1000,C1,Very dissatisfied,0.0
+D3_basic_services_water,1001,C0,Very satisfied,0.0
+D3_basic_services_water,1001,C0,Satisfied,0.2653061224489796
+D3_basic_services_water,1001,C0,Neither satisfied nor dissatisfied,0.0
+D3_basic_services_water,1001,C0,Dissatisfied,0.7346938775510204
+D3_basic_services_water,1001,C0,Very dissatisfied,0.0
+D3_basic_services_water,1001,C1,Very satisfied,0.0
+D3_basic_services_water,1001,C1,Satisfied,0.7123287671232876
+D3_basic_services_water,1001,C1,Neither satisfied nor dissatisfied,0.0
+D3_basic_services_water,1001,C1,Dissatisfied,0.2876712328767123
+D3_basic_services_water,1001,C1,Very dissatisfied,0.0
+D3_basic_services_water,1002,C0,Very satisfied,0.0
+D3_basic_services_water,1002,C0,Satisfied,0.25666666666666665
+D3_basic_services_water,1002,C0,Neither satisfied nor dissatisfied,0.0
+D3_basic_services_water,1002,C0,Dissatisfied,0.7433333333333333
+D3_basic_services_water,1002,C0,Very dissatisfied,0.0
+D3_basic_services_water,1002,C1,Very satisfied,0.0
+D3_basic_services_water,1002,C1,Satisfied,0.684931506849315
+D3_basic_services_water,1002,C1,Neither satisfied nor dissatisfied,0.0
+D3_basic_services_water,1002,C1,Dissatisfied,0.3150684931506849
+D3_basic_services_water,1002,C1,Very dissatisfied,0.0
+D4_household_financial_situation,pooled,C0,Very satisfied,0.0
+D4_household_financial_situation,pooled,C0,Satisfied,0.12555555555555556
+D4_household_financial_situation,pooled,C0,Neither satisfied nor dissatisfied,0.0
+D4_household_financial_situation,pooled,C0,Dissatisfied,0.6344444444444445
+D4_household_financial_situation,pooled,C0,Very dissatisfied,0.24
+D4_household_financial_situation,pooled,C1,Very satisfied,0.002229654403567447
+D4_household_financial_situation,pooled,C1,Satisfied,0.0379041248606466
+D4_household_financial_situation,pooled,C1,Neither satisfied nor dissatisfied,0.0011148272017837235
+D4_household_financial_situation,pooled,C1,Dissatisfied,0.5897435897435898
+D4_household_financial_situation,pooled,C1,Very dissatisfied,0.3690078037904125
+D4_household_financial_situation,1000,C0,Very satisfied,0.0
+D4_household_financial_situation,1000,C0,Satisfied,0.11333333333333333
+D4_household_financial_situation,1000,C0,Neither satisfied nor dissatisfied,0.0
+D4_household_financial_situation,1000,C0,Dissatisfied,0.6166666666666667
+D4_household_financial_situation,1000,C0,Very dissatisfied,0.27
+D4_household_financial_situation,1000,C1,Very satisfied,0.0
+D4_household_financial_situation,1000,C1,Satisfied,0.043478260869565216
+D4_household_financial_situation,1000,C1,Neither satisfied nor dissatisfied,0.0
+D4_household_financial_situation,1000,C1,Dissatisfied,0.5752508361204013
+D4_household_financial_situation,1000,C1,Very dissatisfied,0.38127090301003347
+D4_household_financial_situation,1001,C0,Very satisfied,0.0
+D4_household_financial_situation,1001,C0,Satisfied,0.14
+D4_household_financial_situation,1001,C0,Neither satisfied nor dissatisfied,0.0
+D4_household_financial_situation,1001,C0,Dissatisfied,0.6533333333333333
+D4_household_financial_situation,1001,C0,Very dissatisfied,0.20666666666666667
+D4_household_financial_situation,1001,C1,Very satisfied,0.003355704697986577
+D4_household_financial_situation,1001,C1,Satisfied,0.030201342281879196
+D4_household_financial_situation,1001,C1,Neither satisfied nor dissatisfied,0.0
+D4_household_financial_situation,1001,C1,Dissatisfied,0.5704697986577181
+D4_household_financial_situation,1001,C1,Very dissatisfied,0.3959731543624161
+D4_household_financial_situation,1002,C0,Very satisfied,0.0
+D4_household_financial_situation,1002,C0,Satisfied,0.12333333333333334
+D4_household_financial_situation,1002,C0,Neither satisfied nor dissatisfied,0.0
+D4_household_financial_situation,1002,C0,Dissatisfied,0.6333333333333333
+D4_household_financial_situation,1002,C0,Very dissatisfied,0.24333333333333335
+D4_household_financial_situation,1002,C1,Very satisfied,0.0033333333333333335
+D4_household_financial_situation,1002,C1,Satisfied,0.04
+D4_household_financial_situation,1002,C1,Neither satisfied nor dissatisfied,0.0033333333333333335
+D4_household_financial_situation,1002,C1,Dissatisfied,0.6233333333333333
+D4_household_financial_situation,1002,C1,Very dissatisfied,0.33

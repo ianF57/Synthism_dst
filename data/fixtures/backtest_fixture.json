@@ -1,0 +1,50 @@
+{
+  "is_fixture": true,
+  "note": "FIXTURE DATA — NOT REAL OUTCOMES. These three predictions and three outcomes were written by hand to exercise the BacktestHarness code path (commit -> record -> evaluate). They describe no real product. The 'observed' values were never measured anywhere; they were chosen so that two predictions hit and one misses, giving a deterministic 2/3 to assert against. Any accuracy figure derived from this file tests the machinery, not the model, and must not be reported as evidence that the system predicts anything.",
+  "predictions": [
+    {
+      "prediction_id": "FIX-1",
+      "statement": "Fixture: price mentions will increase across rounds.",
+      "metric": "price_mention_share",
+      "expected_direction": "up",
+      "expected_value": 0.25
+    },
+    {
+      "prediction_id": "FIX-2",
+      "statement": "Fixture: overall mean polarity will stay flat.",
+      "metric": "mean_polarity",
+      "expected_direction": "flat",
+      "expected_value": 0.0
+    },
+    {
+      "prediction_id": "FIX-3",
+      "statement": "Fixture: the volume of 'raw' (unparsed) turns will decrease.",
+      "metric": "raw_turn_count",
+      "expected_direction": "down",
+      "expected_value": 1.0
+    }
+  ],
+  "outcomes": [
+    {
+      "prediction_id": "FIX-1",
+      "metric": "price_mention_share",
+      "observed_value": 0.31,
+      "observed_direction": "up",
+      "source": "fixture — hand-written, not observed"
+    },
+    {
+      "prediction_id": "FIX-2",
+      "metric": "mean_polarity",
+      "observed_value": -0.12,
+      "observed_direction": "down",
+      "source": "fixture — hand-written, not observed"
+    },
+    {
+      "prediction_id": "FIX-3",
+      "metric": "raw_turn_count",
+      "observed_value": 2.0,
+      "observed_direction": "down",
+      "source": "fixture — hand-written, not observed"
+    }
+  ]
+}

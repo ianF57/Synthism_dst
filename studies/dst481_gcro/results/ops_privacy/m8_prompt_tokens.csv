@@ -1,0 +1,12 @@
+series,trace_file,condition,model,n_rows,prompt_tokens_mean,prompt_tokens_sd,prompt_tokens_median,prompt_tokens_min,prompt_tokens_max,prompt_tokens_total,completion_tokens_mean,completion_tokens_total,prompt_chars_mean,chars_per_token,system_prompt_chars,persona_header_chars,muni_household_chars,passages_or_neutral_chars,question_schema_chars,hash_match_rate
+primary_deepseek,formal_deepseek.jsonl,C0,deepseek-v4.1-flash,3600,191.79,13.14,186.0,180,217,690436,258.13,929251,770.23,4.016,0,230.98,0.0,0.0,539.25,1.0
+primary_deepseek,formal_deepseek.jsonl,C1,deepseek-v4.1-flash,3600,620.27,40.49,610.0,565,697,2232960,345.72,1244605,2665.55,4.297,0,230.98,318.58,1576.75,539.25,1.0
+primary_deepseek,direct_deepseek.jsonl,direct,deepseek-v4.1-flash,400,144.5,13.03,137.5,136,167,57800,222.73,89091,528.25,3.656,0,0.0,0.0,0.0,528.25,1.0
+primary_deepseek,ablations_deepseek.jsonl,A1_household,deepseek-v4.1-flash,600,253.74,13.33,248.0,239,283,152244,281.34,168802,1033.95,4.075,0,229.21,265.49,0.0,539.25,1.0
+primary_deepseek,ablations_deepseek.jsonl,A2_passages,deepseek-v4.1-flash,600,550.48,40.38,540.0,503,619,330288,305.89,183535,2367.21,4.3,0,229.21,0.0,1598.75,539.25,1.0
+primary_deepseek,ablations_deepseek.jsonl,A3_neutral,deepseek-v4.1-flash,600,528.34,14.32,530.0,508,551,317002,324.64,194782,2653.57,5.022,0,229.21,0.0,1885.11,539.25,1.0
+archived_glm,formal.jsonl,C0,glm-5.3-flash,3600,175.04,13.57,169.0,163,201,630136,37.15,133739,770.23,4.4,0,230.98,0.0,0.0,539.25,1.0
+archived_glm,formal.jsonl,C1,glm-5.3-flash,3600,607.55,41.13,596.0,552,685,2187184,39.42,141902,2665.55,4.387,0,230.98,318.58,1576.75,539.25,0.0
+archived_glm,direct.jsonl,direct,glm-5.3-flash,400,127.75,13.46,120.5,119,151,51100,42.16,16863,528.25,4.135,0,0.0,0.0,0.0,528.25,1.0
+archived_glm,pilot.jsonl,C0,glm-5.3-flash,80,175.15,13.67,169.0,163,201,14012,36.9,2952,770.65,4.4,0,231.4,0.0,0.0,539.25,1.0
+archived_glm,pilot.jsonl,C1,glm-5.3-flash,80,728.25,47.87,722.5,661,823,58260,39.45,3156,1086.0,1.491,0,231.4,315.35,0.0,539.25,0.0

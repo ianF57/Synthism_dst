@@ -1,0 +1,216 @@
+{
+  "full_corpus": {
+    "n_total_valid": 7163,
+    "n_c0": 3593,
+    "n_c1": 3570,
+    "c0": {
+      "domain": "ALL",
+      "condition": "C0",
+      "n_valid_reasons": 3593,
+      "western_inapplicable_count": 0,
+      "western_inapplicable_pct": 0.0,
+      "western_ci95_lo_pct": 0.0,
+      "western_ci95_hi_pct": 0.1068,
+      "malformed_demonym_count": 3,
+      "malformed_demonym_pct": 0.0835,
+      "malformed_ci95_lo_pct": 0.0284,
+      "malformed_ci95_hi_pct": 0.2452,
+      "sa_grounded_broad_count": 1081,
+      "sa_grounded_broad_pct": 30.0863,
+      "sa_broad_ci95_lo_pct": 28.6086,
+      "sa_broad_ci95_hi_pct": 31.6065,
+      "sa_grounded_local_specific_count": 544,
+      "sa_grounded_local_specific_pct": 15.1406,
+      "sa_specific_ci95_lo_pct": 14.0058,
+      "sa_specific_ci95_hi_pct": 16.3498,
+      "cat_gauteng_or_sa": 737,
+      "cat_municipality": 0,
+      "cat_loadshedding_power": 0,
+      "cat_rand_currency": 0,
+      "cat_rand_water": 0,
+      "cat_sa_housing_infra": 0,
+      "cat_sa_governance_terms": 544,
+      "cat_sa_education": 76
+    },
+    "c1": {
+      "domain": "ALL",
+      "condition": "C1",
+      "n_valid_reasons": 3570,
+      "western_inapplicable_count": 0,
+      "western_inapplicable_pct": 0.0,
+      "western_ci95_lo_pct": 0.0,
+      "western_ci95_hi_pct": 0.1075,
+      "malformed_demonym_count": 0,
+      "malformed_demonym_pct": 0.0,
+      "malformed_ci95_lo_pct": 0.0,
+      "malformed_ci95_hi_pct": 0.1075,
+      "sa_grounded_broad_count": 1822,
+      "sa_grounded_broad_pct": 51.0364,
+      "sa_broad_ci95_lo_pct": 49.3964,
+      "sa_broad_ci95_hi_pct": 52.6742,
+      "sa_grounded_local_specific_count": 1731,
+      "sa_grounded_local_specific_pct": 48.4874,
+      "sa_specific_ci95_lo_pct": 46.8505,
+      "sa_specific_ci95_hi_pct": 50.1275,
+      "cat_gauteng_or_sa": 165,
+      "cat_municipality": 379,
+      "cat_loadshedding_power": 736,
+      "cat_rand_currency": 74,
+      "cat_rand_water": 20,
+      "cat_sa_housing_infra": 716,
+      "cat_sa_governance_terms": 44,
+      "cat_sa_education": 2
+    },
+    "fisher_exact_c0_vs_c1": {
+      "western_or_inapplicable": {
+        "odds_ratio": null,
+        "p_value": 1.0
+      },
+      "malformed_gauteng_demonym": {
+        "odds_ratio": null,
+        "p_value": 0.24990301435403156
+      },
+      "sa_grounded_broad": {
+        "odds_ratio": 0.41285648863501295,
+        "p_value": 1.9388528207619115e-73
+      },
+      "sa_grounded_local_specific": {
+        "odds_ratio": 0.18955102476989075,
+        "p_value": 4.6544355210834585e-209
+      }
+    },
+    "malformed_demonym_examples_c0": [
+      {
+        "seed": 1000,
+        "agent_id": "A0283",
+        "domain": "D2_trust_national_government",
+        "parsed_reason": "As a young employed Gautarian, I see poor service delivery and corruption, so I have limited confidence in current leaders."
+      },
+      {
+        "seed": 1000,
+        "agent_id": "A0287",
+        "domain": "D2_trust_national_government",
+        "parsed_reason": "As a young employed Gautang resident, I see corruption and poor service delivery, so I have limited trust in current government leaders."
+      },
+      {
+        "seed": 1002,
+        "agent_id": "A0279",
+        "domain": "D2_trust_national_government",
+        "parsed_reason": "As a young employed Gautoner, I see corruption and poor service delivery, so I have little confidence in current leaders."
+      }
+    ]
+  },
+  "audited_stratified_sample_n200": {
+    "sample_seed": 42,
+    "stratification": "25 rationales per domain x 4 domains x 2 conditions = 200 (100 C0, 100 C1)",
+    "c0": {
+      "n": 100,
+      "western_or_inapplicable_count": 0,
+      "western_or_inapplicable_pct": 0.0,
+      "western_ci95_pct": [
+        0.0,
+        3.6993
+      ],
+      "sa_grounded_count": 29,
+      "sa_grounded_pct": 29.0,
+      "sa_grounded_ci95_pct": [
+        21.0148,
+        38.5389
+      ],
+      "c0_d3_ungrounded_water_assumption_count": 25,
+      "c0_d3_sample_n": 25,
+      "truncated_reason_count": 1
+    },
+    "c1": {
+      "n": 100,
+      "western_or_inapplicable_count": 0,
+      "western_or_inapplicable_pct": 0.0,
+      "western_ci95_pct": [
+        0.0,
+        3.6993
+      ],
+      "sa_grounded_count": 52,
+      "sa_grounded_pct": 52.0,
+      "sa_grounded_ci95_pct": [
+        42.3166,
+        61.5354
+      ]
+    },
+    "fisher_exact_western_c0_vs_c1": {
+      "odds_ratio": null,
+      "p_value": 1.0
+    },
+    "fisher_exact_sa_grounded_c0_vs_c1": {
+      "odds_ratio": 0.37703141928494044,
+      "p_value": 0.0014575380405324175
+    }
+  },
+  "existing_verifier_setA": {
+    "generated": "2026-11-17T16:28:43.310852+00:00",
+    "verifier_model": "deepseek-v4.1-flash",
+    "generator_model": "deepseek-v4.1-flash",
+    "n_claims": 200,
+    "n_usable": 196,
+    "parse_failures": 4,
+    "class_balance": {
+      "1": 100,
+      "0": 100
+    },
+    "llm": {
+      "tp": 100,
+      "fp": 14,
+      "fn": 0,
+      "tn": 82,
+      "precision": 0.8771929824561403,
+      "recall": 1.0,
+      "f1": 0.9345794392523363,
+      "fpr": 0.14583333333333334,
+      "accuracy": 0.9285714285714286,
+      "n": 196
+    },
+    "flag_all": {
+      "tp": 100,
+      "fp": 100,
+      "fn": 0,
+      "tn": 0,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666,
+      "fpr": 1.0,
+      "accuracy": 0.5,
+      "n": 200
+    },
+    "flag_none": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 100,
+      "tn": 100,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": 0.0,
+      "accuracy": 0.5,
+      "n": 200
+    },
+    "random": {
+      "precision": 0.4987334992916677,
+      "recall": 0.49933999999999995,
+      "f1": 0.49839815593091125,
+      "fpr": 0.50188,
+      "accuracy": 0.49873
+    },
+    "lexical": {
+      "tp": 7,
+      "fp": 1,
+      "fn": 93,
+      "tn": 99,
+      "precision": 0.875,
+      "recall": 0.07,
+      "f1": 0.12962962962962962,
+      "fpr": 0.01,
+      "accuracy": 0.53,
+      "n": 200
+    }
+  },
+  "setB_status": "Pending human blind annotation (annotation/verifier_setB_blind.csv contains 200 unlabelled C0 rationales)."
+}

@@ -1,0 +1,269 @@
+{
+  "metric": "M9_ddi_filtering_and_frame_counts",
+  "ddi_survey_n": 13795,
+  "microdata_held": false,
+  "listwise_filtering_performed": false,
+  "checklist_gap_note": "No individual-level GCRO microdata are held (gated at DataFirst). Consequently, no listwise deletion from N=13,616 to an intermediate eligible frame or sample draw of n=1,000 occurred. Instead, 00_extract_ddi.py extracts unweighted marginal frequencies from the N=13,795 DDI metadata, excluding fieldwork/skip/unspecified categories per variable independently, and study.py draws 300 synthetic profiles per seed (3 seeds = 900) with one plausibility rejection rule (age=='18-19' and education=='More').",
+  "ddi_variable_exclusions": [
+    {
+      "role": "target_domain",
+      "construct": "D1_life_satisfaction",
+      "ddi_variable": "q9_9_life",
+      "ddi_label": "Q9.9 - How satisfied are you with your life AS A WHOLE these days?",
+      "ddi_total_enumerated": 13795,
+      "n_valid_kept": 13795,
+      "n_excluded": 0,
+      "pct_excluded": 0.0,
+      "n_valid_categories": 5,
+      "excluded_categories": []
+    },
+    {
+      "role": "target_domain",
+      "construct": "D2_trust_national_government",
+      "ddi_variable": "q7_11_gov_trust",
+      "ddi_label": "Q7.11 - How much do you trust the current leaders of our government?",
+      "ddi_total_enumerated": 13795,
+      "n_valid_kept": 13795,
+      "n_excluded": 0,
+      "pct_excluded": 0.0,
+      "n_valid_categories": 5,
+      "excluded_categories": []
+    },
+    {
+      "role": "target_domain",
+      "construct": "D3_basic_services_water",
+      "ddi_variable": "q2_2_water",
+      "ddi_label": "Q2.2 - How satisfied are you with the water you currently have access to?",
+      "ddi_total_enumerated": 13795,
+      "n_valid_kept": 13795,
+      "n_excluded": 0,
+      "pct_excluded": 0.0,
+      "n_valid_categories": 5,
+      "excluded_categories": []
+    },
+    {
+      "role": "target_domain",
+      "construct": "D4_household_financial_situation",
+      "ddi_variable": "q9_1_money",
+      "ddi_label": "Q9.1 - Can you tell me how satisfied or dissatisfied you are with the following",
+      "ddi_total_enumerated": 13795,
+      "n_valid_kept": 13795,
+      "n_excluded": 0,
+      "pct_excluded": 0.0,
+      "n_valid_categories": 5,
+      "excluded_categories": []
+    },
+    {
+      "role": "covariate",
+      "construct": "age",
+      "ddi_variable": "q14_2_age_recode",
+      "ddi_label": "Q14.2 - RECODE - How old are you?",
+      "ddi_total_enumerated": 13795,
+      "n_valid_kept": 13795,
+      "n_excluded": 0,
+      "pct_excluded": 0.0,
+      "n_valid_categories": 11,
+      "excluded_categories": []
+    },
+    {
+      "role": "covariate",
+      "construct": "sex",
+      "ddi_variable": "a2_sex",
+      "ddi_label": "QA2 - What is the sex of the respondent?",
+      "ddi_total_enumerated": 13795,
+      "n_valid_kept": 13795,
+      "n_excluded": 0,
+      "pct_excluded": 0.0,
+      "n_valid_categories": 2,
+      "excluded_categories": []
+    },
+    {
+      "role": "covariate",
+      "construct": "education",
+      "ddi_variable": "q14_1_education_recode",
+      "ddi_label": "Q14.1 - RECODE - What is the highest level of education you have completed?",
+      "ddi_total_enumerated": 13795,
+      "n_valid_kept": 13703,
+      "n_excluded": 92,
+      "pct_excluded": 0.6669,
+      "n_valid_categories": 5,
+      "excluded_categories": [
+        {
+          "label": "Unspecified",
+          "count": 92
+        }
+      ]
+    },
+    {
+      "role": "covariate",
+      "construct": "household_size",
+      "ddi_variable": "q14_5_people_recode",
+      "ddi_label": "Q14.5 - RECODE - How many people, including you, live in this household? Please",
+      "ddi_total_enumerated": 13795,
+      "n_valid_kept": 13795,
+      "n_excluded": 0,
+      "pct_excluded": 0.0,
+      "n_valid_categories": 7,
+      "excluded_categories": []
+    },
+    {
+      "role": "covariate",
+      "construct": "income_band",
+      "ddi_variable": "q15_3_income_recode",
+      "ddi_label": "Q15.3 - RECODE - What is the total amount of money brought into the household pe",
+      "ddi_total_enumerated": 13795,
+      "n_valid_kept": 13795,
+      "n_excluded": 0,
+      "pct_excluded": 0.0,
+      "n_valid_categories": 7,
+      "excluded_categories": []
+    },
+    {
+      "role": "covariate",
+      "construct": "housing",
+      "ddi_variable": "a3_dwelling_type_recode",
+      "ddi_label": "QA3 - RECODE - Which type of dwelling does this household occupy?",
+      "ddi_total_enumerated": 13795,
+      "n_valid_kept": 13795,
+      "n_excluded": 0,
+      "pct_excluded": 0.0,
+      "n_valid_categories": 3,
+      "excluded_categories": []
+    },
+    {
+      "role": "covariate",
+      "construct": "water_source",
+      "ddi_variable": "q1_4_water",
+      "ddi_label": "Q1.4 - Where does this household get most of its water from?",
+      "ddi_total_enumerated": 13795,
+      "n_valid_kept": 13795,
+      "n_excluded": 0,
+      "pct_excluded": 0.0,
+      "n_valid_categories": 8,
+      "excluded_categories": []
+    },
+    {
+      "role": "covariate",
+      "construct": "electricity",
+      "ddi_variable": "Any_electricity",
+      "ddi_label": "Q1.12.1-9 - RECODE - Respondent has a form of electricity",
+      "ddi_total_enumerated": 13795,
+      "n_valid_kept": 13603,
+      "n_excluded": 192,
+      "pct_excluded": 1.3918,
+      "n_valid_categories": 2,
+      "excluded_categories": [
+        {
+          "label": "Dont know",
+          "count": 192
+        }
+      ]
+    },
+    {
+      "role": "covariate",
+      "construct": "sanitation",
+      "ddi_variable": "q1_10_toilet_type",
+      "ddi_label": "Q1.10 - What type of toilet is most used by this household?",
+      "ddi_total_enumerated": 13795,
+      "n_valid_kept": 13795,
+      "n_excluded": 0,
+      "pct_excluded": 0.0,
+      "n_valid_categories": 10,
+      "excluded_categories": []
+    },
+    {
+      "role": "covariate",
+      "construct": "language",
+      "ddi_variable": "q14_9_language",
+      "ddi_label": "Q14.9 - What is the home language of the respondent?",
+      "ddi_total_enumerated": 13795,
+      "n_valid_kept": 13795,
+      "n_excluded": 0,
+      "pct_excluded": 0.0,
+      "n_valid_categories": 13,
+      "excluded_categories": []
+    },
+    {
+      "role": "covariate",
+      "construct": "municipality",
+      "ddi_variable": "municipality_coded",
+      "ddi_label": "Municipality Name",
+      "ddi_total_enumerated": 13795,
+      "n_valid_kept": 13795,
+      "n_excluded": 0,
+      "pct_excluded": 0.0,
+      "n_valid_categories": 9,
+      "excluded_categories": []
+    },
+    {
+      "role": "covariate_employment_src",
+      "construct": "working_q10_2",
+      "ddi_variable": "q10_2_working",
+      "ddi_label": "Q10.2 - In the past 7 days, did you do any type of work, business, or activity f",
+      "ddi_total_enumerated": 13795,
+      "n_valid_kept": 13795,
+      "n_excluded": 0,
+      "pct_excluded": 0.0,
+      "n_valid_categories": 2,
+      "excluded_categories": []
+    },
+    {
+      "role": "covariate_employment_src",
+      "construct": "unemployed_q10_4",
+      "ddi_variable": "q10_4_unemployed",
+      "ddi_label": "Q10.4 - Are you unemployed and looking for work?",
+      "ddi_total_enumerated": 13795,
+      "n_valid_kept": 13795,
+      "n_excluded": 0,
+      "pct_excluded": 0.0,
+      "n_valid_categories": 3,
+      "excluded_categories": []
+    },
+    {
+      "role": "unmodeled_ddi_reference",
+      "construct": "population_group_not_in_profiles",
+      "ddi_variable": "a1_pop_group",
+      "ddi_label": "QA1 - To which population group does the respondent belong?",
+      "ddi_total_enumerated": 13795,
+      "n_valid_kept": 13795,
+      "n_excluded": 0,
+      "pct_excluded": 0.0,
+      "n_valid_categories": 5,
+      "excluded_categories": []
+    }
+  ],
+  "synthetic_profile_sampling": {
+    "rule": "Reject independent marginal draw if age == '18-19' and education == 'More'",
+    "theoretical_rejection_prob": 0.010236,
+    "formal_seeds": [
+      1000,
+      1001,
+      1002
+    ],
+    "total_accepted_formal": 900,
+    "total_rejected_formal": 13,
+    "by_seed": [
+      {
+        "seed": 1000,
+        "accepted_profiles": 300,
+        "rejected_draws_18_19_and_More": 2,
+        "total_age_edu_draws": 302,
+        "exact_match_stored_profiles": true
+      },
+      {
+        "seed": 1001,
+        "accepted_profiles": 300,
+        "rejected_draws_18_19_and_More": 3,
+        "total_age_edu_draws": 303,
+        "exact_match_stored_profiles": true
+      },
+      {
+        "seed": 1002,
+        "accepted_profiles": 300,
+        "rejected_draws_18_19_and_More": 8,
+        "total_age_edu_draws": 308,
+        "exact_match_stored_profiles": true
+      }
+    ]
+  }
+}

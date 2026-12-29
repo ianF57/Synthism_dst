@@ -1,0 +1,1203 @@
+{
+  "$defs": {
+    "BoardSummary": {
+      "description": "One board's activity and the signals it showed, counted from the trace.\n\nThis is the structured companion to the \"How the boards went\" claims. It\nexists so the interface can show each board without parsing prose, and so\nevery number a reader sees is the same number the claims are built from.\n\n**It is not a measurement of a real platform.** ``turns``, ``comments`` and\nthe stance means are counts over this synthetic trace. The influence\nfields are comparisons between groups in the trace, not causal effects:\nthe engine routes turns and picks reaction targets deterministically, so\nan association here is not evidence that a board would move a real person.",
+      "properties": {
+        "platform": {
+          "title": "Platform",
+          "type": "string"
+        },
+        "display_name": {
+          "title": "Display Name",
+          "type": "string"
+        },
+        "feed_mode": {
+          "default": "recency",
+          "enum": [
+            "recency",
+            "engagement"
+          ],
+          "title": "Feed Mode",
+          "type": "string"
+        },
+        "turns": {
+          "minimum": 0,
+          "title": "Turns",
+          "type": "integer"
+        },
+        "agents": {
+          "minimum": 0,
+          "title": "Agents",
+          "type": "integer"
+        },
+        "posts": {
+          "minimum": 0,
+          "title": "Posts",
+          "type": "integer"
+        },
+        "comments": {
+          "minimum": 0,
+          "title": "Comments",
+          "type": "integer"
+        },
+        "shares": {
+          "minimum": 0,
+          "title": "Shares",
+          "type": "integer"
+        },
+        "likes": {
+          "minimum": 0,
+          "title": "Likes",
+          "type": "integer"
+        },
+        "dislikes": {
+          "minimum": 0,
+          "title": "Dislikes",
+          "type": "integer"
+        },
+        "ignores": {
+          "minimum": 0,
+          "title": "Ignores",
+          "type": "integer"
+        },
+        "other_actions": {
+          "minimum": 0,
+          "title": "Other Actions",
+          "type": "integer"
+        },
+        "max_depth": {
+          "minimum": 0,
+          "title": "Max Depth",
+          "type": "integer"
+        },
+        "mean_depth": {
+          "minimum": 0.0,
+          "title": "Mean Depth",
+          "type": "number"
+        },
+        "first_round_mean_stance": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "First Round Mean Stance"
+        },
+        "final_round_mean_stance": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Final Round Mean Stance"
+        },
+        "stance_delta": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Stance Delta"
+        },
+        "stance_agents": {
+          "minimum": 0,
+          "title": "Stance Agents",
+          "type": "integer"
+        },
+        "upvoted_reaction_stance_mean": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Upvoted Reaction Stance Mean"
+        },
+        "upvoted_reaction_n": {
+          "minimum": 0,
+          "title": "Upvoted Reaction N",
+          "type": "integer"
+        },
+        "unscored_reaction_stance_mean": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Unscored Reaction Stance Mean"
+        },
+        "unscored_reaction_n": {
+          "minimum": 0,
+          "title": "Unscored Reaction N",
+          "type": "integer"
+        },
+        "movers": {
+          "minimum": 0,
+          "title": "Movers",
+          "type": "integer"
+        },
+        "moved_with_board_mood": {
+          "minimum": 0,
+          "title": "Moved With Board Mood",
+          "type": "integer"
+        },
+        "moved_against_board_mood": {
+          "minimum": 0,
+          "title": "Moved Against Board Mood",
+          "type": "integer"
+        },
+        "moved_without_board_mood": {
+          "minimum": 0,
+          "title": "Moved Without Board Mood",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "platform",
+        "display_name",
+        "turns",
+        "agents",
+        "posts",
+        "comments",
+        "shares",
+        "likes",
+        "dislikes",
+        "ignores",
+        "other_actions",
+        "max_depth",
+        "mean_depth",
+        "stance_agents",
+        "upvoted_reaction_n",
+        "unscored_reaction_n",
+        "movers",
+        "moved_with_board_mood",
+        "moved_against_board_mood",
+        "moved_without_board_mood"
+      ],
+      "title": "BoardSummary",
+      "type": "object"
+    },
+    "Claim": {
+      "description": "A single statement in the report, tied to the trace that produced it.",
+      "properties": {
+        "claim_id": {
+          "title": "Claim Id",
+          "type": "string"
+        },
+        "kind": {
+          "default": "generic",
+          "enum": [
+            "objection",
+            "highlight",
+            "intent",
+            "contrast",
+            "phrase",
+            "volume",
+            "action",
+            "stance",
+            "structure",
+            "social",
+            "generic"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "confidence": {
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "title": "Confidence",
+          "type": "string"
+        },
+        "confidence_basis": {
+          "title": "Confidence Basis",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          },
+          "minItems": 1,
+          "title": "Evidence",
+          "type": "array"
+        },
+        "caveats": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Caveats",
+          "type": "array"
+        }
+      },
+      "required": [
+        "claim_id",
+        "text",
+        "confidence",
+        "confidence_basis",
+        "evidence"
+      ],
+      "title": "Claim",
+      "type": "object"
+    },
+    "Consensus": {
+      "description": "What the panel agrees on, and how strongly.\n\n``agreement`` is allowed to be ``\"none\"``. A split trace is a finding, and\nthe model must be free to report it rather than invent a majority.",
+      "properties": {
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "agreement": {
+          "enum": [
+            "strong",
+            "mixed",
+            "none"
+          ],
+          "title": "Agreement",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/OverviewEvidence"
+          },
+          "title": "Evidence",
+          "type": "array"
+        }
+      },
+      "required": [
+        "text",
+        "agreement"
+      ],
+      "title": "Consensus",
+      "type": "object"
+    },
+    "Decision": {
+      "description": "The panel's verdict, computed from the trace before any model writes.\n\nThis is deliberately not called a consensus. A panel can be divided and\nstill produce a decision: the rule maps the final distribution to one of\nfour actions, and ``agreement`` says how divided the panel was. The verdict\nis about generated agents, not real people.",
+      "properties": {
+        "method": {
+          "title": "Method",
+          "type": "string"
+        },
+        "verdict": {
+          "enum": [
+            "proceed",
+            "proceed_with_changes",
+            "do_not_proceed",
+            "test_further"
+          ],
+          "title": "Verdict",
+          "type": "string"
+        },
+        "headline": {
+          "title": "Headline",
+          "type": "string"
+        },
+        "action": {
+          "title": "Action",
+          "type": "string"
+        },
+        "confidence": {
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "title": "Confidence",
+          "type": "string"
+        },
+        "confidence_score": {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Confidence Score",
+          "type": "number"
+        },
+        "agreement": {
+          "enum": [
+            "strong",
+            "lean",
+            "divided",
+            "none"
+          ],
+          "title": "Agreement",
+          "type": "string"
+        },
+        "trend": {
+          "enum": [
+            "improving",
+            "worsening",
+            "stable",
+            "unknown"
+          ],
+          "title": "Trend",
+          "type": "string"
+        },
+        "n_stated": {
+          "minimum": 0,
+          "title": "N Stated",
+          "type": "integer"
+        },
+        "n_agents": {
+          "minimum": 0,
+          "title": "N Agents",
+          "type": "integer"
+        },
+        "positive": {
+          "minimum": 0,
+          "title": "Positive",
+          "type": "integer"
+        },
+        "negative": {
+          "minimum": 0,
+          "title": "Negative",
+          "type": "integer"
+        },
+        "neutral": {
+          "minimum": 0,
+          "title": "Neutral",
+          "type": "integer"
+        },
+        "unstated": {
+          "minimum": 0,
+          "title": "Unstated",
+          "type": "integer"
+        },
+        "mean_stance": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Mean Stance"
+        },
+        "median_stance": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Median Stance"
+        },
+        "polarization": {
+          "default": 0.0,
+          "maximum": 100.0,
+          "minimum": 0.0,
+          "title": "Polarization",
+          "type": "number"
+        },
+        "first_mean": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "First Mean"
+        },
+        "last_mean": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Last Mean"
+        },
+        "trend_delta": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Trend Delta"
+        },
+        "dissent_share": {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Dissent Share",
+          "type": "number"
+        },
+        "drivers": {
+          "items": {
+            "$ref": "#/$defs/DecisionDriver"
+          },
+          "title": "Drivers",
+          "type": "array"
+        },
+        "clusters": {
+          "items": {
+            "$ref": "#/$defs/DecisionCluster"
+          },
+          "title": "Clusters",
+          "type": "array"
+        },
+        "movement": {
+          "items": {
+            "$ref": "#/$defs/DecisionCluster"
+          },
+          "title": "Movement",
+          "type": "array"
+        },
+        "boards": {
+          "items": {
+            "$ref": "#/$defs/DecisionBoard"
+          },
+          "title": "Boards",
+          "type": "array"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          },
+          "title": "Evidence",
+          "type": "array"
+        },
+        "caveats": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Caveats",
+          "type": "array"
+        }
+      },
+      "required": [
+        "method",
+        "verdict",
+        "headline",
+        "action",
+        "confidence",
+        "confidence_score",
+        "agreement",
+        "trend",
+        "n_stated",
+        "n_agents",
+        "positive",
+        "negative",
+        "neutral",
+        "unstated",
+        "dissent_share"
+      ],
+      "title": "Decision",
+      "type": "object"
+    },
+    "DecisionBoard": {
+      "description": "One board's final stance split and its most engaged post.",
+      "properties": {
+        "platform": {
+          "title": "Platform",
+          "type": "string"
+        },
+        "display_name": {
+          "title": "Display Name",
+          "type": "string"
+        },
+        "positive": {
+          "minimum": 0,
+          "title": "Positive",
+          "type": "integer"
+        },
+        "negative": {
+          "minimum": 0,
+          "title": "Negative",
+          "type": "integer"
+        },
+        "neutral": {
+          "minimum": 0,
+          "title": "Neutral",
+          "type": "integer"
+        },
+        "unstated": {
+          "minimum": 0,
+          "title": "Unstated",
+          "type": "integer"
+        },
+        "dominant_stance": {
+          "anyOf": [
+            {
+              "enum": [
+                "positive",
+                "negative",
+                "neutral"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Dominant Stance"
+        },
+        "top_post_quote": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Top Post Quote"
+        },
+        "top_post_score": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Top Post Score"
+        },
+        "top_segment": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Top Segment"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          },
+          "title": "Evidence",
+          "type": "array"
+        }
+      },
+      "required": [
+        "platform",
+        "display_name",
+        "positive",
+        "negative",
+        "neutral",
+        "unstated"
+      ],
+      "title": "DecisionBoard",
+      "type": "object"
+    },
+    "DecisionCluster": {
+      "description": "A group of agents that ended in the same place, or moved together.",
+      "properties": {
+        "key": {
+          "title": "Key",
+          "type": "string"
+        },
+        "label": {
+          "title": "Label",
+          "type": "string"
+        },
+        "agents": {
+          "minimum": 0,
+          "title": "Agents",
+          "type": "integer"
+        },
+        "share": {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Share",
+          "type": "number"
+        },
+        "mean_stance": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Mean Stance"
+        },
+        "representative": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Representative"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          },
+          "title": "Evidence",
+          "type": "array"
+        }
+      },
+      "required": [
+        "key",
+        "label",
+        "agents",
+        "share"
+      ],
+      "title": "DecisionCluster",
+      "type": "object"
+    },
+    "DecisionDriver": {
+      "description": "One reason behind the panel's verdict, with its citations.",
+      "properties": {
+        "label": {
+          "title": "Label",
+          "type": "string"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          },
+          "title": "Evidence",
+          "type": "array"
+        },
+        "claim_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Claim Id"
+        }
+      },
+      "required": [
+        "label",
+        "text"
+      ],
+      "title": "DecisionDriver",
+      "type": "object"
+    },
+    "EngineInfo": {
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "commit": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Commit"
+        },
+        "version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Version"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "EngineInfo",
+      "type": "object"
+    },
+    "Evidence": {
+      "description": "A citation. Every claim must carry at least one.",
+      "properties": {
+        "ref": {
+          "$ref": "#/$defs/TurnRef"
+        },
+        "quote": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Quote"
+        }
+      },
+      "required": [
+        "ref"
+      ],
+      "title": "Evidence",
+      "type": "object"
+    },
+    "Feeling": {
+      "description": "How the panel reads: its tone, and the turns that carry it.",
+      "properties": {
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "tone": {
+          "enum": [
+            "positive",
+            "negative",
+            "mixed"
+          ],
+          "title": "Tone",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/OverviewEvidence"
+          },
+          "title": "Evidence",
+          "type": "array"
+        }
+      },
+      "required": [
+        "text",
+        "tone"
+      ],
+      "title": "Feeling",
+      "type": "object"
+    },
+    "NextStep": {
+      "properties": {
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/OverviewEvidence"
+          },
+          "title": "Evidence",
+          "type": "array"
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "title": "NextStep",
+      "type": "object"
+    },
+    "Overview": {
+      "description": "The generated summary at the top of a report.\n\nEvery field below ``method`` is optional, so a synthesis that produced\nnothing usable still validates instead of failing the run. ``dropped`` is\nthe count of statements the citation check rejected: it is shown, because a\nsummary that quietly discarded a third of its own output is misleading.",
+      "properties": {
+        "generated": {
+          "default": true,
+          "title": "Generated",
+          "type": "boolean"
+        },
+        "method": {
+          "enum": [
+            "llm",
+            "deterministic_fallback"
+          ],
+          "title": "Method",
+          "type": "string"
+        },
+        "model_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Model Id"
+        },
+        "consensus": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Consensus"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "feeling": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Feeling"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "themes": {
+          "items": {
+            "$ref": "#/$defs/Theme"
+          },
+          "title": "Themes",
+          "type": "array"
+        },
+        "recommendations": {
+          "items": {
+            "$ref": "#/$defs/Recommendation"
+          },
+          "maxItems": 5,
+          "title": "Recommendations",
+          "type": "array"
+        },
+        "next_steps": {
+          "items": {
+            "$ref": "#/$defs/NextStep"
+          },
+          "title": "Next Steps",
+          "type": "array"
+        },
+        "caveats": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Caveats",
+          "type": "array"
+        },
+        "dropped": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Dropped",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "method"
+      ],
+      "title": "Overview",
+      "type": "object"
+    },
+    "OverviewEvidence": {
+      "description": "A citation from the overview: the existing evidence shape plus the claim.\n\n``claim_id`` is the anchor. The ``ref`` names one of the turns that claim\nalready cites, so a statement's provenance is ``claim -> turn`` and not a\nturn the model picked out of the air.",
+      "properties": {
+        "ref": {
+          "$ref": "#/$defs/TurnRef"
+        },
+        "quote": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Quote"
+        },
+        "claim_id": {
+          "title": "Claim Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "ref",
+        "claim_id"
+      ],
+      "title": "OverviewEvidence",
+      "type": "object"
+    },
+    "Recommendation": {
+      "description": "One ranked recommendation. ``rank`` starts at 1.",
+      "properties": {
+        "rank": {
+          "minimum": 1,
+          "title": "Rank",
+          "type": "integer"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "rationale": {
+          "title": "Rationale",
+          "type": "string"
+        },
+        "confidence": {
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "title": "Confidence",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/OverviewEvidence"
+          },
+          "title": "Evidence",
+          "type": "array"
+        }
+      },
+      "required": [
+        "rank",
+        "text",
+        "rationale",
+        "confidence"
+      ],
+      "title": "Recommendation",
+      "type": "object"
+    },
+    "Theme": {
+      "description": "A recurring subject and the number of cited turns supporting it.",
+      "properties": {
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "support": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Support",
+          "type": "integer"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/OverviewEvidence"
+          },
+          "title": "Evidence",
+          "type": "array"
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "title": "Theme",
+      "type": "object"
+    },
+    "TokenTotals": {
+      "properties": {
+        "prompt_tokens": {
+          "default": 0,
+          "title": "Prompt Tokens",
+          "type": "integer"
+        },
+        "completion_tokens": {
+          "default": 0,
+          "title": "Completion Tokens",
+          "type": "integer"
+        },
+        "total_tokens": {
+          "default": 0,
+          "title": "Total Tokens",
+          "type": "integer"
+        },
+        "calls": {
+          "default": 0,
+          "title": "Calls",
+          "type": "integer"
+        },
+        "latency_ms": {
+          "default": 0.0,
+          "title": "Latency Ms",
+          "type": "number"
+        },
+        "cost_usd": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Cost Usd"
+        }
+      },
+      "title": "TokenTotals",
+      "type": "object"
+    },
+    "TurnRef": {
+      "description": "A citation into the trace: which round, which agent-turn.",
+      "properties": {
+        "round": {
+          "minimum": 0,
+          "title": "Round",
+          "type": "integer"
+        },
+        "turn": {
+          "minimum": 0,
+          "title": "Turn",
+          "type": "integer"
+        },
+        "agent_id": {
+          "title": "Agent Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "round",
+        "turn",
+        "agent_id"
+      ],
+      "title": "TurnRef",
+      "type": "object"
+    }
+  },
+  "description": "Report produced by synthsim. Every claim cites at least one round/agent-turn in the trace it came from. Output is synthetic and not validated.",
+  "properties": {
+    "run_id": {
+      "title": "Run Id",
+      "type": "string"
+    },
+    "generated_at": {
+      "format": "date-time",
+      "title": "Generated At",
+      "type": "string"
+    },
+    "synthetic_not_validated": {
+      "default": true,
+      "title": "Synthetic Not Validated",
+      "type": "boolean"
+    },
+    "engine": {
+      "$ref": "#/$defs/EngineInfo"
+    },
+    "persona_count": {
+      "title": "Persona Count",
+      "type": "integer"
+    },
+    "round_count": {
+      "title": "Round Count",
+      "type": "integer"
+    },
+    "seed": {
+      "title": "Seed",
+      "type": "integer"
+    },
+    "token_totals": {
+      "$ref": "#/$defs/TokenTotals"
+    },
+    "cost_usd": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Cost Usd"
+    },
+    "claims": {
+      "items": {
+        "$ref": "#/$defs/Claim"
+      },
+      "title": "Claims",
+      "type": "array"
+    },
+    "boards": {
+      "items": {
+        "$ref": "#/$defs/BoardSummary"
+      },
+      "title": "Boards",
+      "type": "array"
+    },
+    "decision": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Decision"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "overview": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Overview"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "caveats": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Caveats",
+      "type": "array"
+    }
+  },
+  "required": [
+    "run_id",
+    "engine",
+    "persona_count",
+    "round_count",
+    "seed",
+    "token_totals"
+  ],
+  "title": "synthsim simulation report",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

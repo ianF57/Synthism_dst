@@ -1,0 +1,974 @@
+                                                  GCRO DATA BRIEF
+                                                         # NO. 18
+
+
+
+
+EXPERIENCES OF VIOLENCE, CRIME AND SAFETY
+                      FINDINGS FROM THE GCRO’S
+                QUALITY OF LIFE SURVEY 7 (2023/24)
+                                                          OCTOBER 2024
+                                                                  Authors:
+                                 Sthembiso Pollen Mkhize and Frederik Booysen
+                                       The GCRO comprises a partnership of:
+
+
+
+
+EXPERIENCES OF VIOLENCE, CRIME AND SAFETY
+FINDING S FROM THE G C RO ’ S QUA LIT Y OF LIFE SURV E Y 7 (202 3/ 24)
+
+
+OCTOBER 2024                                               Copyright 2024 © Gauteng City-Region Observatory
+DOI: https://doi.org/10.36634/XRBF4904                     Published by the Gauteng City-Region Observatory
+Written by: Sthembiso Pollen Mkhize and Frederik Booysen   (GCRO), a partnership of the University of
+Edited by: Richard Ballard and Mamokete Modiba             Johannesburg, the University of the Witwatersrand,
+Design: Breinstorm Architects                              Johannesburg, the Gauteng Provincial Government
+Cover typesetting: Lumina Datamatics                       and organised local government in Gauteng (SALGA).
+Cover photographs: Alet Pretorius (top),
+Tshepiso Seleka (bottom)
+EXPERIENCES OF VIOLENCE,
+CRIME AND SAFETY
+FINDINGS FROM THE GCRO’S
+QUALITY OF LIFE SURVEY 7 (2023/24)
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+Contents
+     Figures .................................................................................................................................................................................... ii
+     Table ...................................................................................................................................................................................... iii
+PREFACE ................................................................................................................................................................................. iv
+HEADLINE FINDINGS....................................................................................................................................................... v
+1.        INTRODUCTION........................................................................................................................................................ 1
+2.        METHODS ..................................................................................................................................................................... 2
+3.        VIOLENCE IN CHILDHOOD ................................................................................................................................ 5
+4.        VIOLENCE IN THE YEAR BEFORE THE SURVEY .................................................................................. 7
+5.        PREVALENCE OF PAST-YEAR VIOLENCE .............................................................................................. 10
+6.        INTIMATE PARTNER VIOLENCE ................................................................................................................. 12
+7.        EXPERIENCES OF VIOLENCE AND MENTAL HEALTH .................................................................. 14
+8.        CRIME AND SAFETY............................................................................................................................................. 15
+     References .......................................................................................................................................................................... 18
+     Acknowledgements ........................................................................................................................................................ 20
+     About the authors............................................................................................................................................................ 20
+
+
+
+Figures
+Figure 1: Percentage of respondents reporting sexual, physical or any form of childhood abuse, by
+sex .................................................................................................................................................................................................. 5
+Figure 2: Percentage of respondents reporting sexual or physical childhood abuse, by current age
+groups .......................................................................................................................................................................................... 6
+Figure 3: Percentage of respondents reporting sexual, physical or any form of childhood abuse, by
+population group ..................................................................................................................................................................... 6
+Figure 4: Percentage of respondents reporting rape, physical trauma, technology-facilitated
+violence or psychological violence, by sex..................................................................................................................... 7
+Figure 5: Percentage of respondents reporting past-year rape, physical trauma, technology-
+facilitated violence or psychological violence, by current age group ................................................................. 8
+Figure 6: Percentage of violence intensity, by municipality.................................................................................. 9
+Figure 7: Percentage of respondents reporting past-year violence, by municipality ................................ 10
+Figure 8: Percentage of respondents reporting past-year violence, by age and sex ................................... 11
+Figure 9: Percentage of respondents experiencing various forms of socio-economic vulnerabilities
+and past-year IPV, by sex ................................................................................................................................................... 12
+Figure 10: Respondent perceptions of counting on other people for social support in an emergency,
+by whether the respondent had experienced past-year IPV ................................................................................ 13
+Figure 11: Percentage of respondents reporting various forms of violence by high risk of probable
+depression, compared to the figure for the whole sample .................................................................................... 14
+Figure 12: Percentage of respondents reporting that they had been a victim of crime in the past year,
+by population group and survey iteration.................................................................................................................... 15
+
+
+
+
+                                                                                                  ii
+                                                                                    EXPERIENCES OF VIOLENCE, CRIME AND SAFETY
+
+
+
+Figure 13: Respondent perceptions of whether crime is getting worse, staying the same or
+improving, over survey iterations................................................................................................................................... 16
+Figure 14: Percentage of respondents who feel safe or fairly safe in different situations, over survey
+iterations .................................................................................................................................................................................. 17
+
+
+Tables
+Table 1: Description of measures used in the Data Brief ................................................................................... 2
+
+
+
+
+                                                                                              iii
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+PREFACE
+The Quality of Life (QoL) Survey, conducted every two years, has become the flagship project of the
+Gauteng City-Region Observatory (GCRO). The QoL Survey is designed to provide a regular
+understanding of the quality of life, socio-economic circumstances, satisfaction with service
+delivery, psycho-social attitudes, values and other characteristics of residents in Gauteng. It serves
+as a tracking and diagnostic tool, affording a rich information resource for those people in policy-
+making, business, civil society and the public wanting to see where progress is being made, and
+where concerns remain.
+
+The QoL Survey is a household-based with randomly selected adults (18+ years of age) as
+respondents. The GCRO has conducted seven QoL surveys since its inception in 2009:
+
+    •   QoL I (2009) with 5 836 respondents in Gauteng and a total of 6 636 across the wider
+        Gauteng City-Region (GCR).
+    •   QoL II (2011) with 16 729 respondents in Gauteng.
+    •   QoL III (2013/14) with 27 490 respondents in Gauteng.
+    •   QoL IV (2015/16) with 30 002 respondents in Gauteng.
+    •   QoL V (2017/18) with 24 889 respondents in Gauteng.
+    •   QoL 6 (2020/21) with 13 616 respondents in Gauteng.
+    •   QoL 7 (2023/24) with 13 795 respondents in Gauteng.
+
+Each QoL sample is designed to be representative of the Gauteng population and each municipality
+within the province. The data is weighted on the basis of population, gender and race distributions
+provided by Statistics South Africa. The large sample size enables the GCRO to analyse, map and
+model the data through a range of innovative methods with a high degree of confidence and
+precision. The QoL sample is also designed to be geographically representative and therefore
+includes respondents from each of the 529 wards in Gauteng.
+
+This publication is one of a series of thematic GCRO Data Briefs showcasing the results of the QoL 7
+(2023/24) Survey. These Data Briefs are based in part on an update of the QoL 6 (2020/21)
+Overview Report and may use text and figures from that report (de Kadt et al., 2021).
+
+Additional information on the QoL Survey can be found on the GCRO website.
+
+
+
+
+                                                  iv
+                                            EXPERIENCES OF VIOLENCE, CRIME AND SAFETY
+
+
+
+HEADLINE FINDINGS
+●   In the Quality of Life 7 (2023/24) Survey (QoL 7), more than half of all adults indicated that
+    they had experienced physical abuse during childhood, while one in every 16 adults reported
+    that they had been subjected to sexual abuse when they were children. Together, 56% of
+    respondents reported that they had been subjected to physical or sexual abuse when they were
+    children (see Figure 1).
+
+●   One out of every 27 adults reported that they had been raped in the year prior to the interview.
+    One out of every 13 respondents said that they had experienced technology-facilitated violence
+    (photos or messages that insulted, shamed or threatened them, or being pressured into sharing
+    sexual photos or information, or being hacked). One out of every seven respondents reported
+    that they had experienced past-year physical trauma. Over a quarter of respondents said that
+    they had experienced psychological violence (they had been humiliated or threatened) in the
+    year prior to the interview (Figure 4).
+
+●   A third of respondents reported experiencing some form of violence in the year before they were
+    interviewed for QoL 7. The proportion is higher for male respondents aged 18–24 years, of
+    whom almost half experienced violence in the year prior to the survey (see Figure 7). For one in
+    ten respondents in Gauteng, the experiences of violence were perpetrated by a current or former
+    intimate partner. Additionally, respondents who were economically vulnerable were more likely
+    to report experiencing intimate partner violence in the year prior to the survey interview
+    (Figure 9).
+
+●   In 2023/24, 15% of respondents are at high risk of depression, which is higher among those who
+    reported experiencing some form of violence in the year prior to QoL 7 compared to those who
+    did not (Figure 11).
+
+●   The percentage of respondents saying that they had been victims of crime in the year before
+    they were interviewed increased from 19% in 2020/21 to 21% in 2023/24 (Figure 12).
+
+●   Satisfaction with safety and security services has decreased, and a lower proportion of
+    respondents feel safe walking in their neighbourhoods or at home compared to 2020/21
+    (Figure 14).
+
+
+
+
+                                                  v
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+
+Photograph by Alet Pretorius
+
+
+
+
+                                     vi
+                                            EXPERIENCES OF VIOLENCE, CRIME AND SAFETY
+
+
+
+
+    1. INTRODUCTION
+The purpose of this Data Brief is to provide an analysis of various forms of violence and the
+experiences of crime and safety, as measured through the Gauteng City-Region Observatory’s
+(GCRO) Quality of Life (QoL) Survey. This analysis is set against the backdrop of widespread
+gender-based violence (GBV) and increasing rates of crime and murder in South Africa affecting
+homes and communities.
+
+The severity of GBV is emphasised by the fact that the rate at which women are killed by intimate
+partners in South Africa is five times higher than the global average (Govender, 2023). While most
+reported cases of violence involve women, largely due to the patriarchal nature of South African
+society (Tshoane et al., 2024), it is crucial to recognise that men also experience GBV. However,
+men often face barriers to reporting due to the stigma associated with hegemonic masculinity, as
+well as feelings of shame and embarrassment (Hogan et al., 2024). Additionally, the Prevention of
+Family Violence Act of 1993 previously overlooked the abuse of men (Tshoane et al., 2024). As a
+result, male victims of violence have remained a ‘hidden’ victim group. Recent research indicates a
+notable increase in violence against men, yet there are few programmes in place to encourage them
+to seek help (CAJPHR, 2018). In fact, Statistics South Africa (2023) found that males were more
+likely to report experiencing sexual assault than females in 2022/23.
+
+Adding to the urgency of addressing GBV, police statistics reveal that at least 7 710 people were
+murdered between October and December 2023 in South Africa, marking a 2.1% increase from the
+same period the previous year (SAPS, 2024). Gauteng contributed the highest to these murders,
+with 1 787 cases, followed by KwaZulu-Natal and the Eastern Cape. Compared to other countries
+(Govender, 2023), these alarmingly high rates of crime and murder, along with various forms of
+adult violence and childhood abuse, emphasise the urgent need for comprehensive mitigation
+measures.
+
+In response to the alarming rates of GBV, President Cyril Ramaphosa signed the Gender-Based
+Violence and Femicide (GBVF) Bill on 24 May 2024 to tackle these issues more effectively and
+strengthen efforts aimed at eradicating violence. The findings from this Data Brief aim to support
+the effectiveness of the GBVF Bill by providing critical insights into the prevalence and patterns of
+violence and crime in Gauteng, South Africa. These insights will inform targeted interventions and
+policy decisions to better address the needs of the most vulnerable individuals, including both men
+and women, experiencing any form of violence.
+
+
+
+
+                                                  1
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+      2. METHODS
+The GCRO’s Quality of Life (QoL) Survey is a multidimensional assessment that contains more
+than 200 questions. The Quality of Life 6 (2020/21) Survey (QoL 6) introduced a series of voluntary
+and self-completed 1 questions about experiences of violence during childhood 2 and over the year
+prior to the survey interview. This new dataset 3 provided essential adult population-based
+estimates of exposure to childhood abuse, past-year adult physical trauma and rape, and intimate
+partner violence (IPV) in Gauteng.
+
+In 2023/24, the Quality of Life 7 (2023/24) Survey (QoL 7) made slight changes to the violence
+questions and introduced additional measures of violence, including sexual assault, technology-
+facilitated violence and psychological violence, to expand our understanding of different forms of
+violence experienced by residents in Gauteng. The fieldworker-administered questionnaire was
+completed by 13 795 respondents aged 18 and older, whereas the self-completed section was
+completed by 10 543 individuals (unweighted), or 77% of all survey respondents (weighted). Among
+those who did complete the section, a small number chose the ‘prefer not to answer’ option for one
+or more questions. All results presented in this Data Brief are calculated as a percentage of
+respondents who answered each particular question.
+
+Furthermore, this Data Brief is primarily based on respondents’ experiences as victims, and we
+cannot ascertain whether the violence was perpetrated by male-to-female, female-to-male, male-
+to-male, or female-to-female. The analysis of violence in this Data Brief draws on findings from
+QoL 7 (2023/24). 4 However, some comparisons are made with previous iterations where the
+questions are similar enough to assess changes in responses. See Table 1 for definitions of all
+measures used in this Data Brief.
+Table 1: Description of measures used in the Data Brief
+
+    Measure                              Description
+
+    Childhood physical abuse             Respondents were asked whether they had been beaten or
+                                         physically punished at home or school (or both) with a belt, stick,
+                                         fist or something else hard, before the age of 18 years.
+
+    Childhood sexual abuse               Respondents were asked whether someone at home or school (or
+                                         both) had touched their genitals, made them touch their genitals
+                                         or had sex with them because they were frightened or forced,
+                                         before the age of 18 years.
+
+    Prevalence of childhood              This measure is based on experiencing some form of physical or
+    abuse                                sexual abuse during childhood.
+
+
+
+1
+  Due to the sensitive nature of the questions in this module, a second consent process was conducted to ensure
+respondents agreed to participate prior to being offered the tablet to complete this section on their own.
+2
+  Data on childhood abuse is the recollection of adult respondents of what happened to them when they were children.
+3
+  This dataset also includes variables on gender identity, attraction and sexual orientation. Hatcher et al. (2022) and
+Metheny et al. (2024) have used this new dataset to explore the association between experiences of violence and
+depressive symptoms among women and sexual minority respondents.
+4
+  Data users are advised to review the violence questions from both 2020/21 and 2023/24 QoL surveys to inform their
+analyses.
+
+
+                                                             2
+                                                        EXPERIENCES OF VIOLENCE, CRIME AND SAFETY
+
+
+
+    Measure                                 Description
+
+    Physical trauma                         Respondents were asked whether they were hit, beaten, kicked,
+                                            dragged, pushed, shoved, choked, burnt, or threatened with a
+                                            knife or gun in the past 12 months.
+
+    Rape                                    Respondents were asked whether they were forced to have sex
+                                            with someone against their will because they were physically
+                                            forced, coerced, threatened or afraid they might cause them
+                                            physical harm if they refused in the past 12 months. This
+                                            measure does not encompass a broader definition of sexual
+                                            violence, as it excludes sexual assault.
+
+    Technology-facilitated                  Respondents were asked whether anyone posted photos or
+    violence 5                              messages to shame or insult them, left threatening posts or
+                                            messages, pressured them into posting sexual photos or
+                                            information online or hacked their social media in the past 12
+                                            months.
+
+    Psychological violence                  Respondents were asked whether anyone had said or done
+                                            something to humiliate them in front of others or threatened to
+                                            hurt or harm them or someone close to them in the past 12
+                                            months.
+
+    Prevalence of violence                  This measure is based on experiencing any four forms of
+                                            violence (physical trauma, rape, technology-facilitated or
+                                            psychological) in the past 12 months.
+
+    Intimate partner violence               This measure (IPV) is based on experiencing any four forms of
+                                            violence (physical trauma, rape, technology-facilitated or
+                                            psychological) perpetrated by a current or former partner in the
+                                            past 12 months.
+
+    Domestic violence                       This measure is based on experiencing any four forms of
+                                            violence (physical trauma, rape, technology-facilitated or
+                                            psychological) perpetrated by a family member in the past 12
+                                            months.
+
+    Sexual assault                          Respondents were asked whether anyone had made them feel
+                                            uncomfortable by making unwanted sexual advances or
+                                            touching them in a way that made them feel uncomfortable in
+                                            the past 12 months.
+
+
+
+
+5
+    Refer to Glass et al. (2022) for more information on this measure.
+
+
+
+                                                               3
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+Measure                        Description
+
+Patient Health Questionnaire   This is not a measure for clinical depression, but a brief
+–2 score                       screening tool for the risk of depressive symptoms consisting of
+                               the frequency of two questions (i.e. symptoms) over a two-week
+                               period and has been validated for use in South Africa (Kroenke
+                               et al., 2003).
+
+                               The two symptoms assessed are: 1) little interest or pleasure in
+                               doing things, and 2) feeling down, depressed or hopeless. With
+                               combined scores of the two symptoms, the chosen cut-off score
+                               depicts a sensible screen for high risk of depression.
+
+                               This Data Brief uses a Patient Health Questionnaire-2 score
+                               (PHQ-2 score) of three or more because it shows good
+                               sensitivity suggesting a high risk of depression.
+
+Experience of crime            Respondents were asked whether they had been a victim of
+                               crime in the past 12 months.
+
+Perceptions of crime           Respondents were asked whether the crime situation was
+                               getting worse, staying the same or improving in the past 12
+                               months.
+
+Safety during the day          Respondents were asked whether they felt safe or unsafe (or
+                               neither) walking in the area where they live during the day.
+
+Safety during the night        Respondents were asked whether they felt safe or unsafe (or
+                               neither) walking in the area where they live during the night.
+
+Safety at home                 Respondents were asked whether they felt safe or unsafe (or
+                               neither) at home.
+
+Satisfaction with government   Respondents were asked whether they were satisfied or
+security services              dissatisfied (or neither) with the safety and security services
+                               provided by the government where they live.
+
+Social support                 Respondents were asked whether they agreed or disagreed (or
+                               neither) that there are people they could count on for social
+                               support in an emergency.
+
+Other measures                 This Data Brief examines how the experiences of respondents
+                               vary by demographic and socio-economic characteristics, using
+                               measures such as sex and population group (both based on
+                               fieldworker-observation), income, socio-economic status,
+                               missing debt repayment, employment status, age and education.
+
+
+
+
+                                               4
+                                              EXPERIENCES OF VIOLENCE, CRIME AND SAFETY
+
+
+
+    3. VIOLENCE IN CHILDHOOD
+In QoL 7 (2023/24), 54% of respondents indicated that they had experienced physical abuse during
+childhood, while 6% reported having been subjected to sexual abuse when they were children (see
+Figure 1). Together, 56% of respondents reported that they had been subjected to physical or sexual
+abuse when they were children.
+
+Childhood sexual abuse varies by the sex of the respondent, with 8% of female respondents
+reporting sexual abuse compared to 4% of male respondents. In contrast, male respondents are
+more likely to report childhood physical abuse, although levels are high for both sexes: 57% of male
+respondents reported physical abuse compared to 52% of female respondents. As a result, males are
+more likely to have experienced childhood abuse in any form (58%) than females (54%). Earlier
+studies reporting gender differences in abuse victimisation often found that female children were
+more likely than male children to report any form of childhood abuse, both over their lifetime and in
+the past year (Meinck et al., 2016). The results from QoL 7 (2023/24) may indicate a shift in how
+men and women recall and report any form of abuse experienced during childhood, suggesting that
+increased awareness around GBV and changing beliefs about masculinity may have made men more
+comfortable opening up about such experiences.
+Figure 1: Percentage of respondents reporting sexual, physical or any form of childhood abuse, by sex
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+In QoL 7 (2023/24), respondents were asked whether they had experienced childhood abuse at
+home, at school, or both at home and school. Almost a third (32%) indicated that they had
+experienced childhood physical abuse both at home and school. Additionally, 13% of respondents
+reported experiencing physical abuse at home only, while 10% reported physical abuse at school
+only. Encouragingly, younger respondents were less likely to report that they were physically abused
+when they were children than older respondents.
+
+Figure 2 shows that childhood physical abuse peaks at 62% for those aged 45–54 (i.e. those born in
+the 1970s) and declines with younger cohorts to 42% among those aged 18–24 (those born in the
+first half of the 2000s). This is likely to be the result of shifting norms and behaviour in society,
+backed up by legislation that prohibits corporal punishment (de Kadt et al., 2021). Childhood sexual
+
+
+                                                   5
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+abuse is also much higher among respondents aged 45–54 (8.1%) and lower among those aged 18–24
+and 55+ (both at 5.5%). While the percentages for sexual abuse do not consistently decline with age
+from 55+, there is a notable decrease from the 45–54 age group to the younger age groups.
+Figure 2: Percentage of respondents reporting sexual or physical childhood abuse, by current age groups
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+The QoL 7 (2023/24) results highlight population group differences in experiences of childhood
+abuse. Figure 3 shows that 58% of Black African respondents reported experiencing any form of
+abuse when they were children, compared to 51% of Coloured respondents, 43% of White
+respondents and 29% of Indian/Asian respondents. Indian/Asian respondents reported lower
+percentages of any form of childhood abuse, with 3% for sexual abuse and 28% for physical abuse. In
+contrast, Coloured respondents were the most likely to have experienced childhood sexual abuse
+(8%), followed by Black African and White respondents, both at 6%.
+Figure 3: Percentage of respondents reporting sexual, physical or any form of childhood abuse, by
+          population group
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                   6
+                                              EXPERIENCES OF VIOLENCE, CRIME AND SAFETY
+
+
+
+    4. VIOLENCE IN THE YEAR BEFORE THE SURVEY
+So far, the results have focused on the abuse that adult respondents experienced during their
+childhoods. The Data Brief now shifts to analysing different forms of violence that respondents
+encountered in the past 12 months leading up to the survey interview, conducted between August
+2023 and April 2024.
+
+Using adapted scales, the survey asked whether respondents had experienced specific forms of
+violence, including rape, physical trauma, technology-facilitated violence and psychological
+violence, in the year before the interview. The results show that 27% of respondents had been
+subjected to psychological violence, 14% had experienced physical trauma, 7.7% had experienced
+technology-facilitated violence and 3.7% had experienced rape in the year before the survey (see
+Figure 4).
+
+Reported past-year physical trauma has decreased from 16% in 2020/21 to 14% in 2023/24, whereas
+reported past-year rape has doubled from 1.5% in 2020/21 to 3.7% in 2023/24. Changes in how data
+on past-year rape was collected in QoL 7 (2023/24) might have led to more accurate or higher
+reporting of rape incidents compared to QoL 6 (2020/21).
+
+These results vary by sex, as male respondents are more likely to experience any form of past-year
+violence compared to female respondents. One might expect past-year rape to be more prevalent
+among female respondents, as seen in QoL 6 (2020/21). Additionally, a nationally representative
+study suggests that women are often the primary victims of rape (past-year or lifetime), and men
+have historically been less likely to report rape due to fear of stigma and prevailing gender
+stereotypes (Jina et al., 2020). However, QoL 7 (2023/24) reveals that men are also subjected to
+rape and are increasingly speaking out about their experiences.
+Figure 4: Percentage of respondents reporting rape, physical trauma, technology-facilitated violence or
+          psychological violence, by sex
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                   7
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+Figure 5 shows that all age groups experienced different forms of past-year violence. However,
+younger respondents aged 18–24 years and 25–34 years were more likely to experience any form of
+violence in the previous year before the survey compared to older age groups. A trend of decreasing
+violence with increasing age was observed for each age group. In line with recent evidence, South
+Africa has one of the world’s highest homicide rates, with a substantial peak among young adult men
+(Matzopoulos et al., 2024).
+Figure 5: Percentage of respondents reporting past-year rape, physical trauma, technology-facilitated
+          violence or psychological violence, by current age group
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                   8
+                                                         EXPERIENCES OF VIOLENCE, CRIME AND SAFETY
+
+
+
+Figure 6 demonstrates the distribution of violence intensity among respondents who reported
+experiencing at least one of four types of past-year violence, by municipality. The intensity scale
+ranges from experiencing one type of violence to experiencing all four types: rape, physical trauma,
+technology-facilitated violence and psychological violence. Overall, in Gauteng, 60% of respondents
+reported experiencing one type of past-year violence, 26% reported two types, 8% reported three
+types, and 6% reported experiencing all four types of past-year violence. The likelihood of
+experiencing all four types was highest in Johannesburg and Emfuleni (7%, each). By sex, female
+respondents (63%) were more likely than male respondents (57%) to report experiencing one type
+of past-year violence. However, 7% of male respondents reported experiencing all types of past-year
+violence, compared to 4% of female respondents.
+Figure 6: Percentage of violence intensity, by municipality
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+
+
+
+                                                                 9
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+    5. PREVALENCE OF PAST-YEAR VIOLENCE
+To determine the prevalence of past-year violence, the four types of violence (rape, physical trauma,
+technology-facilitated and psychological) were combined into a single variable. According to this
+combined measure, 33% of respondents reported experiencing some form of past-year violence –
+equivalent to one in three people in Gauteng.
+
+Figure 7 shows exposure to past-year violence across municipalities. Respondents in Lesedi were
+least likely to have experienced any form of past-year violence (16%). Past-year violence levels are
+also comparatively low in both Merafong and Rand West (26%, respectively). By contrast,
+respondents were most likely to have experienced any form of past-year violence in Emfuleni
+(40%), Tshwane (36%) and Midvaal (34%). By sex, past-year violence is more pronounced among
+male respondents across municipalities, except in Lesedi and Midvaal, where the prevalence of
+past-year violence is slightly higher for female respondents.
+Figure 7: Percentage of respondents reporting past-year violence, by municipality
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                  10
+                                             EXPERIENCES OF VIOLENCE, CRIME AND SAFETY
+
+
+
+Figure 8 shows that the prevalence of past-year violence varies by age and sex. Male respondents
+reported experiencing past-year violence at 36%, surpassing Gauteng’s average (33%) and higher
+than the 30% reported by female respondents. Additionally, the percentage of male respondents
+experiencing past-year violence was higher across all age groups compared to female respondents
+and the overall sample in Gauteng.
+Figure 8: Percentage of respondents reporting past-year violence, by age and sex
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+A trend of decreasing violence with increasing age was observed for both males and females, as well
+as in Gauteng, for each age group. Younger males (18–24 years) were particularly at high risk, with
+49% reporting past-year violence, followed by 41% of those aged 25–34 years. Although younger
+females faced a lower risk compared to their male counterparts, the exposure remained notable:
+41% of females aged 18–24 years and 35% of females aged 25-34 years reported experiencing past-
+year violence.
+
+
+
+
+                                                   11
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+    6. INTIMATE PARTNER VIOLENCE
+One in ten respondents 6 reported experiencing intimate partner violence (IPV) in the year before
+the survey. There is a strong relationship between various indicators of socio-economic stress and
+IPV. Using QoL 6 (2020/21) data, Petersen and Mkhize (2023) found that past-year IPV is higher in
+households reporting food insecurity.
+
+Figure 9 illustrates how the percentage of respondents reporting past-year IPV varies by sex and
+across different socio-economic conditions. Although past-year IPV is reported in all types of
+households, the QoL 7 (2023/24) results suggest that respondents facing socio-economic
+vulnerabilities were more likely to have experienced IPV in the previous year before the survey.
+Specifically, those with lower socio-economic status were more likely to report IPV than those with
+higher socio-economic status. Younger respondents were more likely to experience IPV than older
+ones, and those who had missed debt repayments were more likely to report IPV than those who had
+not. Unemployed respondents were more likely to experience IPV than those who were employed.
+
+Additionally, respondents in households earning less than R3 201 monthly were more likely to
+experience IPV than those in higher-earning households, and those who had not completed high
+school were more likely to report IPV than those who had. This does not vary much by sex, as past-
+year IPV remains higher for both males and females with socio-economic vulnerabilities compared
+to those without such vulnerabilities. However, female respondents who were unemployed, missed
+debt repayments or came from households with an income of less than R3 201 were more likely to
+report experiencing past-year IPV compared to male respondents with the same vulnerabilities.
+Figure 9: Percentage of respondents experiencing various forms of socio-economic vulnerabilities and
+          past-year IPV, by sex
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+6
+  Past-year IPV is three times higher in 2023/24, increasing from 3.3% in 2020/21 to 10.3%. The main reason for this
+notable increase is that the IPV measure for QoL 7 (2023/24) includes four forms of violence. However, when considering
+only physical trauma and rape, as done in QoL 6 (2020/21), IPV increases by one percentage point and remains higher for
+female respondents than males in 2023/24 (similar to the findings in QoL 2020/21). However, it decreased by 0.4
+percentage points for female respondents and increased by 2.4 percentage points for male respondents in 2023/24.
+
+
+                                                          12
+                                             EXPERIENCES OF VIOLENCE, CRIME AND SAFETY
+
+
+
+Figure 10 shows that 24% of respondents who reported past-year IPV felt they could not count on
+others for social support, compared to 18% of those who did not report this form of violence. By sex,
+25% of male victims of past-year IPV reported that they could not rely on anyone for social support,
+compared to 22% of female victims. This suggests that while more men are opening up about their
+experiences of violence, some may feel they would not receive support if they were to report
+violence perpetrated by their partners. These results suggest that individuals who experienced past-
+year IPV are more likely to perceive a lack of social support compared to those who did not
+experience past-year IPV.
+Figure 10: Respondent perceptions of counting on other people for social support in an emergency, by
+         whether the respondent had experienced past-year IPV
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                  13
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+       7. EXPERIENCES OF VIOLENCE AND MENTAL HEALTH
+The QoL 7 (2023/24) results suggest a strong relationship between experiencing various forms of
+violence and being at high risk of depression, as measured by the PHQ-2 score. 7 In Gauteng, 15% of
+respondents met the criteria for being at high risk of depression in 2023/24 (see yellow bar in
+Figure 11). This is a one percentage point increase from 2020/21.
+
+Figure 11 demonstrates that respondents who experienced any form of violence/abuse (pink bars)
+have a much higher likelihood of being at high risk of depression, with their percentages exceeding
+those who did not report some form of violence (blue bars) by five or more percentage points. Over a
+quarter of those reporting past-year rape (28%) and IPV (26%) have higher percentages of
+respondents who are at high risk of depression. While QoL data does not provide insight into the
+underlying reasons for the connection between exposure to violence and the high risk of depression,
+these figures emphasise the psychosocial complexities associated with violence.
+Figure 11: Percentage of respondents reporting various forms of violence by high risk of probable
+          depression, compared to the figure for the whole sample
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+7
+    Refer to Miles-Timotheus and Mkhize (2024) for more information on depression risk in Gauteng.
+
+
+
+                                                           14
+                                              EXPERIENCES OF VIOLENCE, CRIME AND SAFETY
+
+
+
+    8. CRIME AND SAFETY
+The results presented in this section are drawn from the fieldworker-administered questionnaire.
+Consequently, they are based on responses from the full sample of 13 795 respondents. Respondents
+were asked whether they had been a victim of crime in the 12 months prior to the interview. They
+were not provided with a definition of crime, and responses are likely to reflect a diversity of types of
+crime, including some experiences of physical trauma. Although respondents were not specifically
+asked about safety from crime, the safety questions followed directly after those on crime, meaning
+that they were likely to have been answered from this perspective.
+
+Figure 12 demonstrates that the percentage of respondents reporting that they were victims of
+crime in the past year increased from 19% in 2020/21 to 21% in 2023/24. However, this increase is
+lower than the 23% recorded in 2017/18. Experiences of crime have decreased for Coloured and
+Indian/Asian respondents, but not for Black African and White respondents. Black African
+respondents were four percentage points more likely to have experienced crime in 2023/24
+compared to 2020/21. Additionally, crime experiences have increased for both female and male
+respondents, with a more pronounced rise among females – up by four percentage points, from 17%
+in 2020/21 to 21% in 2023/24.
+Figure 12: Percentage of respondents reporting that they had been a victim of crime in the past year, by
+          population group and survey iteration
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16)
+
+
+
+
+                                                   15
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+Respondents were asked whether they thought the crime situation had improved, stayed the same
+or got worse over the 12 months before they were interviewed. Perceptions of the crime situation
+have become more negative since 2020/21. Figure 13 shows that the percentage of respondents who
+feel that the crime situation is worsening increased by five percentage points, from 43% in 2020/21
+to 48% in 2023/24. From 2015/16 to 2020/21, 21% of respondents consistently felt that the crime
+situation was improving; however, this figure dropped to 17% in 2023/24. Female respondents were
+more likely to perceive that crime was worsening (50%) compared to male respondents (46%), with
+both sexes showing a five-percentage-point increase since 2020/21.
+Figure 13: Respondent perceptions of whether crime is getting worse, staying the same or improving,
+          over survey iterations
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16)
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+Figure 14 illustrates perceptions of safety from 2015/16 through to 2023/24. In all survey iterations,
+respondents have consistently reported feeling safest at home. Although the percentage of
+respondents who feel safe (safe and fairly safe) at home increased from 75% in 2015/16 to 86% in
+2020/21, it then decreased by three percentage points in 2023/24. The increase from 2017/18 to
+2020/21 likely reflects the impact of the hard lockdown implemented by the South African
+government at the peak of the COVID-19 pandemic in 2020. During this period, there was a curfew
+and people spent more time at home, which may have influenced the increase in feelings of safety.
+Conversely, the decrease observed in 2023/24 could be related to growing fears of crime,
+exacerbated by loadshedding and high murder rates in South Africa.
+
+
+
+
+                                                            16
+                                                        EXPERIENCES OF VIOLENCE, CRIME AND SAFETY
+
+
+
+Figure 14: Percentage of respondents who feel safe or fairly safe in different situations, over survey
+         iterations
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16)
+
+
+
+
+Compared to 2020/21, there has been a five percentage point decrease in respondents feeling safe
+while walking in their area during the day. Additionally, only 14% of respondents feel safe walking
+around their area after dark in 2023/24. This percentage has consistently declined over time, from
+27% in 2015/16. Female respondents are less likely to feel safe while walking during the day (69%)
+or after dark (11%) compared to males (77% and 17%, respectively). However, both sexes have
+experienced notable declines in feelings of safety at home, during the day and at night since
+2020/21. These findings are similar to those of Statistics South Africa (2023), where most
+individuals felt safer during the day than at night, and females felt more unsafe than males when it
+was dark.
+
+Increasing concerns about safety are likely linked to decreasing satisfaction with government-
+provided safety and security services in residential areas. With the overall increase in crime in
+Gauteng, satisfaction (satisfied and very satisfied) with safety and security services has decreased
+to 23% in 2023/24, down from 27% in 2020/21 and 39% in both 2015/16 and 2017/18 (see Figure
+14). Additionally, these decreasing levels of safety and satisfaction align with the safety dimension, 8
+which fell from a 54-point score in 2020/21 to a 49-point score in 2023/24.
+
+
+
+
+8
+    Refer to Naidoo et al. (2024) for more information on the safety dimension.
+
+
+
+
+                                                              17
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+References
+CAJPHR (Centre for African Justice, Peace and Human Rights). (2018). Male domestic violence in
+  South Africa and Nigeria. The Hague: The Hague University of Applied Sciences.
+  https://centreforafricanjustice.org/male-domestic-violence-in-south-africa-and-nigeria/
+
+de Kadt, J., Hamann, C., Mkhize, S.P. and Parker, A. (2021). Quality of Life Survey 6 (2020/21):
+   Overview report. Johannesburg: Gauteng City-Region Observatory.
+   https://doi.org/10.36634/2021.db.1
+
+GCRO (Gauteng City-Region Observatory). (2016). Quality of Life Survey IV (2015/16) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/w490-a496
+
+GCRO (Gauteng City-Region Observatory). (2019). Quality of Life Survey V (2017/18) [Dataset].
+  Version 1.1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/8yf7-9261
+
+GCRO (Gauteng City-Region Observatory). (2021). Quality of Life Survey 6 (2020/21) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/3v4h-7n43
+
+GCRO (Gauteng City-Region Observatory). (2024). Quality of Life Survey 7 (2023/24) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://www.datafirst.uct.ac.za/dataportal/index.php/collections/GCRO
+
+Glass, N.E., Clough, A., Messing, J.T., Bloom, T., Brown, M.L., Eden, K.B. ... and Perrin, N.A. (2022).
+   ‘Longitudinal impact of the myPlan app on health and safety among college women experiencing
+   partner violence’. Journal of Interpersonal Violence, 37(13–14), NP11436–NP11459.
+   https://doi.org/10.1177/0886260521991880
+
+Govender, I. (2023). ‘Gender-based violence: An increasing epidemic in South Africa’. South African
+  Family Practice, 65(3), 1–2. https://doi.org/10.4102/safp.v65i1.5729
+
+Hatcher, A. M., Mkhize, S. P., Parker, A. and de Kadt, J. (2022). ‘Depressive symptoms and violence
+  exposure in a population-based sample of adult women in South Africa’. PLOS Global Public
+  Health, 2(11), 1–11. https://doi.org/10.1371/journal.pgph.0001079
+
+Hogan, K.F., Clarke, V. and Ward, T. (2024). ‘The impact of masculine ideologies on heterosexual
+  men’s experiences of intimate partner violence: A qualitative exploration’. Journal of Aggression,
+  Maltreatment & Trauma, 33(1), 123–142. https://doi.org/10.1080/10926771.2022.2061881
+
+Jina, R., Machisa, M., Labuschagne, G., Vetten, L., Loots, L. and Jewkes, R. (2020). ‘Unspoken
+   victims: A national study of male rape incidents and police investigations in South Africa’. South
+   African Medical Journal 110(9), 926–931. https://doi.org/10.7196/samj.2020.v110i9.14525
+
+Kroenke, K., Spitzer, R.L. and Williams, J.B. (2003). ‘The Patient Health Questionnaire-2: Validity
+  of a two-item depression screener’. Medical Care, 41(11), 1284–1292.
+  https://doi.org/10.1097/01.mlr.0000093487.78664.3c
+
+
+
+
+                                                  18
+                                             EXPERIENCES OF VIOLENCE, CRIME AND SAFETY
+
+
+
+Matzopoulos, R., Marineau, L., Mhlongo, S., Ketelo, A., Prinsloo, M., Dekel, B. ... and Abrahams, N.
+  (2024). ‘“Who is killing South African men?” A retrospective descriptive study of forensic and
+  police investigations into male homicide’. BMJ Global Health, 9(4), 1–9 .
+  https://doi.org/10.1136/bmjgh-2023-014912
+
+Meinck, F., Cluver, L.D., Boyes, M.E. and Loening-Voysey, H. (2016). ‘Physical, emotional and sexual
+  adolescent abuse victimisation in South Africa: Prevalence, incidence, perpetrators and
+  locations’. Journal of Epidemiology & Community Health, 70(9), 910–916.
+  https://doi.org/10.1136/jech-2015-205860
+
+Metheny, N., Mkhize, S.P., Scott, D. and Hatcher, A. (2024). ‘Violence victimization and depressive
+  symptoms among a sub-sample of sexual and gender minority adults in a population-based
+  South African study’. Journal of Interpersonal Violence, 0(0), 1-23.
+  https://doi.org/10.1177/08862605241243348
+
+Miles-Timotheus, S. and Mkhize, S.P. (2024). Healthcare access, satisfaction and depression risk.
+  GCRO Data Brief No. 16. Johannesburg: Gauteng City-Region Observatory.
+  https://doi.org/10.36634/YUJT3888
+
+Naidoo, Y., Mahamuza, P. and Naidoo, L. (2024). Quality of life and well-being. GCRO Data Brief
+  No. 25. Johannesburg: Gauteng City-Region Observatory. https://doi.org/10.36634/PJCA9220
+
+Petersen, C. and Mkhize, S.P. (2023). Intersections of intimate partner violence and food insecurity in
+   Gauteng. GCRO Vignette No. 44. Johannesburg: Gauteng City-Region Observatory.
+   https://doi.org/10.36634/ULAF7237
+
+SAPS (South African Police Service). (2024). SAPS Crimestats\Third Quarter Crime Statistics
+  2023/2024 [Webpage]. https://www.saps.gov.za/services/crimestats.php
+
+Statistics South Africa. (2023). Governance, Public Safety, and Justice Survey GPSJS 2022/23.
+   Pretoria: Statistics South Africa.
+   https://www.statssa.gov.za/publications/P0341/P03412023.pdf
+
+Tshoane, S., Olutola, A.A., Bello, P.O. and Mofokeng, J.T. (2024). ‘Domestic violence against men:
+  Unmuting the reality of the forgotten gender’. Cogent Social Sciences, 10(1), 1–14.
+  https://doi.org/10.1080/23311886.2024.2304990
+
+
+
+
+                                                  19
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+Acknowledgements
+The authors would like to acknowledge Abigail Hatcher, Julia de Kadt and Alexandra Parker for
+their insightful analysis in Section 6 of the Quality of Life survey 6 (2020/21): Overview report (de
+Kadt et al., 2021), which this data brief builds upon. Additionally, thanks to Richard Ballard,
+Shamsunisaa Miles-Timotheus and Wendy Tsoriyo for double-checking the text and numbers.
+
+About the authors
+Sthembiso Pollen Mkhize | https://orcid.org/0000-0003-4360-3234
+
+Sthembiso Pollen Mkhize was a Junior Researcher at the GCRO, where he led the Queering Social
+Survey Research project. He was also a valuable member of the team responsible for overseeing the
+flagship Quality of Life Survey from 2019 to 2024. Mkhize obtained his Master’s degree in
+Population Studies from the University of KwaZulu-Natal and is currently pursuing his PhD in
+Human Geography at the University of Bristol. His passion revolves around various critical areas
+related to social justice, inclusion/exclusion, youth health, gender and sexuality, and quality of life
+and well-being.
+
+Frederik Booysen | https://orcid.org/0000-0001-7449-3221
+
+Frederik Booysen is a Professor of Economics at the University of the Witwatersrand with research
+interests in health inequalities and access to healthcare. He holds the PPS Chair in Health
+Economics and is the co-founder of the Lelapa Consortium for the study of family health and
+development, a collaboration with the Institute for Global Health at University College London. His
+recent publications in this field include work on socio-economic status and family functioning and
+satisfaction with family life, family functioning and anti-retroviral treatment outcomes among
+people living with HIV and AIDS, and a recent commentary on the role of family in addressing
+public health challenges in the context of growing deprivation and deepening poverty.
+
+
+
+
+                                                  20
+GAUTENG CITY-REGION OBSERVATORY
+
+
+                 6th Floor University Corner
+  11 Jorissen St (Cnr Jorissen and Jan Smuts)
+                               Braamfontein
+                              Johannesburg
+                      Gauteng, South Africa
+
+
+                         tel +27 11 717 7280
+                      email info@gcro.ac.za
+                             www.gcro.ac.za
+

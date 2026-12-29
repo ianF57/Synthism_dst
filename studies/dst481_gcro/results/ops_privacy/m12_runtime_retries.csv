@@ -1,0 +1,12 @@
+run_label,archived,trace_file,condition,logical_tasks,total_api_calls,parsed_ok,parse_failed,failed_empty,failed_unparseable,rows_with_any_retry,rows_retried_succeeded,total_retry_attempts,wall_clock_min_run_total,active_min_run_total,latency_p50_ms,latency_p95_ms,prompt_tokens_total,completion_tokens_total,cost_usd
+primary_deepseek_formal,False,formal_deepseek.jsonl,C0,3600,3755,3593,7,7,0,128,121,155,1244.38,52.48,3161.72,6140.76,690436,929251,
+primary_deepseek_formal,False,formal_deepseek.jsonl,C1,3600,3943,3570,30,29,1,269,239,343,1244.38,52.48,3780.57,6770.26,2232960,1244605,
+primary_deepseek_direct,False,direct_deepseek.jsonl,direct,400,400,398,2,2,0,0,0,0,4.61,4.61,2656.13,3968.78,57800,89091,
+primary_deepseek_ablations,False,ablations_deepseek.jsonl,A1_household,600,600,586,14,14,0,0,0,0,58.19,58.1,6793.23,12446.51,152244,168802,
+primary_deepseek_ablations,False,ablations_deepseek.jsonl,A2_passages,600,600,584,16,16,0,0,0,0,58.19,58.1,7215.36,13302.27,330288,183535,
+primary_deepseek_ablations,False,ablations_deepseek.jsonl,A3_neutral,600,600,561,39,39,0,0,0,0,58.19,58.1,7275.64,15527.59,317002,194782,
+archived_glm_formal,True,formal.jsonl,C0,3600,3600,3600,0,0,0,0,0,0,38.62,38.52,2085.22,5590.23,630136,133739,
+archived_glm_formal,True,formal.jsonl,C1,3600,3600,3600,0,0,0,0,0,0,38.62,38.52,1745.14,5697.07,2187184,141902,
+archived_glm_direct,True,direct.jsonl,direct,400,400,400,0,0,0,0,0,0,1.45,1.45,1682.89,2554.07,51100,16863,
+archived_glm_pilot,True,pilot.jsonl,C0,80,80,80,0,0,0,0,0,0,1.92,1.83,5449.66,6537.5,14012,2952,
+archived_glm_pilot,True,pilot.jsonl,C1,80,80,80,0,0,0,0,0,0,1.92,1.83,5588.15,6690.75,58260,3156,

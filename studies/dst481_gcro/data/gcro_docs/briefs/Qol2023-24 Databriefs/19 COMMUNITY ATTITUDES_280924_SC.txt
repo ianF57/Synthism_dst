@@ -1,0 +1,782 @@
+                                                              GCRO DATA BRIEF
+                                                                     # NO. 19
+
+
+
+
+COMMUNITY AND SOCIAL ATTITUDES
+             FINDINGS FROM THE GCRO’S
+       QUALITY OF LIFE SURVEY 7 (2023/24)
+                                                                      OCTOBER 2024
+                                                                              Authors:
+           Wendy Tsoriyo, Ngaka Mosiane, Sthembiso Pollen Mkhize and Samkelisiwe Khanyile
+                                        The GCRO comprises a partnership of:
+
+
+
+
+COMMUNITY AND SOCIAL ATTITUDES
+FINDING S FROM THE G C RO ’ S QUA LIT Y OF LIFE SURV E Y 7 (202 3/ 24)
+
+
+OCTOBER 2024                                                Copyright 2024 © Gauteng City-Region Observatory
+DOI: https://doi.org/10.36634/JNDF6293                      Published by the Gauteng City-Region Observatory
+Written by: Wendy Tsoriyo, Ngaka Mosiane,                   (GCRO), a partnership of the University of
+Sthembiso Pollen Mkhize and Samkelisiwe Khanyile            Johannesburg, the University of the Witwatersrand,
+Edited by: Richard Ballard and Mamokete Modiba              Johannesburg, the Gauteng Provincial Government
+Design: Breinstorm Architects                               and organised local government in Gauteng (SALGA).
+Cover typesetting: Lumina Datamatics
+Cover photographs: : Richard Ballard (top),
+Tshepiso Seleka (bottom)
+COMMUNITY AND SOCIAL ATTITUDES
+FINDINGS FROM THE GCRO’S
+QUALITY OF LIFE SURVEY 7 (2023/24)
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+Contents
+     Figures .................................................................................................................................................................................... ii
+PREFACE ................................................................................................................................................................................. iv
+HEADLINE FINDINGS....................................................................................................................................................... v
+1.        INTRODUCTION........................................................................................................................................................ 1
+2.        ATTITUDES TOWARDS NEIGHBOURHOOD AND COMMUNITY................................................. 2
+3.        SOCIAL ACTIVITIES AND PARTICIPATORY GOVERNANCE ......................................................... 8
+4.        INCLUSION, EXCLUSION AND DISCRIMINATION ............................................................................ 11
+5.        SOCIAL ATTITUDES ............................................................................................................................................. 14
+     References .......................................................................................................................................................................... 17
+     Acknowledgements ......................................................................................................................................................... 18
+     About the authors............................................................................................................................................................. 18
+
+
+
+Figures
+Figure 1: Proportion of respondents who feel their neighbourhood has improved in the past 12
+months, by municipality and survey iteration............................................................................................................. 2
+Figure 2: Proportion of respondents who believe their neighbourhood is improving, by population
+group and survey iteration .................................................................................................................................................. 3
+Figure 3: Proportion of respondents who are satisfied with the neighbourhood they live in, by
+population group and survey iteration ........................................................................................................................... 4
+Figure 4: Proportion of respondents who believe most people in their neighbourhood can be trusted,
+by population group and survey iteration...................................................................................................................... 5
+Figure 5: Percentage of respondents identifying each of the five biggest neighbourhood or
+community problems, over survey iterations .............................................................................................................. 6
+Figure 6: Percentage of respondents selecting each of the five most frequently selected biggest
+neighbourhood or community problem in 2023/24, by population group ....................................................... 7
+Figure 7: Percentage of respondents participating in organised social activities or participatory
+governance in the past year ................................................................................................................................................. 8
+Figure 8: Percentage of respondents participating in organised social activities in the past year, by
+population group, monthly household income and sex, for 2020/21 and 2023/24 ...................................... 9
+Figure 9: Percentage of respondents engaging in participatory governance in the past year, by
+population group, income and sex, for 2020/21 and 2023/24 ............................................................................. 10
+Figure 10: Percentage of respondents who feel that they cannot influence community
+developments, nobody cares about people like them, and they do not belong, along with the
+percentage of respondents falling into each category of the exclusion index............................................... 11
+Figure 11: Percentage of respondents falling into each exclusion index category, by age and
+population group ................................................................................................................................................................... 12
+Figure 12: Percentage of respondents reporting frequency of racial discrimination, by population
+group and highest level of formal education .............................................................................................................. 13
+Figure 13: Respondent beliefs on the acceptability of violence towards ‘gays and lesbians’ and
+‘foreigners’ ............................................................................................................................................................................... 14
+
+
+
+                                                                                                ii
+                                                                                                     COMMUNITY AND SOCIAL ATTITUDES
+
+
+
+Figure 14: Proportion of respondents agreeing that ‘Blacks and Whites will never trust each other’,
+by population group and survey iteration.................................................................................................................... 15
+Figure 15: Respondent perceptions on whether the country is going in the wrong direction, over
+survey iterations .................................................................................................................................................................... 16
+
+
+
+
+                                                                                          iii
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+PREFACE
+The Quality of Life (QoL) Survey, conducted every two years, has become the flagship project of the
+Gauteng City-Region Observatory (GCRO). The QoL Survey is designed to provide a regular
+understanding of the quality of life, socio-economic circumstances, satisfaction with service
+delivery, psycho-social attitudes, values and other characteristics of residents in Gauteng. It serves
+as a tracking and diagnostic tool, affording a rich information resource for those people in policy-
+making, business, civil society and the public wanting to see where progress is being made, and
+where concerns remain.
+
+The QoL is a household-based survey with randomly selected adults (18+ years of age) as
+respondents. The GCRO has conducted seven QoL surveys since its inception in 2009:
+
+    •   QoL I (2009) with 5 836 respondents in Gauteng and a total of 6 636 across the wider
+        Gauteng City-Region (GCR).
+    •   QoL II (2011) with 16 729 respondents in Gauteng.
+    •   QoL III (2013/14) with 27 490 respondents in Gauteng.
+    •   QoL IV (2015/16) with 30 002 respondents in Gauteng.
+    •   QoL V (2017/18) with 24 889 respondents in Gauteng.
+    •   QoL 6 (2020/21) with 13 616 respondents in Gauteng.
+    •   QoL 7 (2023/24) with 13 795 respondents in Gauteng.
+
+Each QoL sample is designed to be representative of the Gauteng population and each municipality
+within the province. The data is weighted on the basis of population, gender and race distributions
+provided by Statistics South Africa. The large sample size enables the GCRO to analyse, map and
+model the data through a range of innovative methods with a high degree of confidence and
+precision. The QoL sample is also designed to be geographically representative and therefore
+includes respondents from each of the 529 wards in Gauteng.
+
+This publication is one of a series of thematic GCRO Data Briefs showcasing the results of the QoL 7
+(2023/24) Survey. These Data Briefs are based in part on an update of the QoL 6 (2020/21)
+Overview Report and may use text and figures from that report (de Kadt et al., 2021).
+
+Additional information on the QoL Survey can be found on the GCRO website.
+
+
+
+
+                                                  iv
+                                                        COMMUNITY AND SOCIAL ATTITUDES
+
+
+
+HEADLINE FINDINGS
+●   According to the Quality of Life 7 (2023/24) Survey (QoL 7), 30% of the respondents believe
+    that most people in their community can be trusted (Figure 4). Levels of trust are particularly
+    low among Coloured and Black Africans respondents.
+
+●   When asked ‘what is the biggest problem facing your neighbourhood or community’, over a third
+    of respondents (36%) indicate that crime is the biggest problem. Unemployment was the second
+    most frequently cited problem (21%), followed by a lack of basic services (16%) (Figure 5).
+
+●   Seven out of every ten respondent stated that they had participated in organised social activities
+    in the past year (Figure 7). These include church or religious groups or events, sports or social
+    clubs, stokvels and burial societies, community association or neighbourhood watch, political
+    party or trade union meetings, and other clubs and organisations.
+
+●   Participation in organised social activities has increased for respondents from higher income
+    households and decreased for respondents from lower income households (Figure 8).
+
+●   There has been an increase in participatory/local governance engagement (57%), rising by six
+    percentage points in QoL 7 (2023/24) from the previous survey in 2020/21 (Figure 7).
+    Participation in local governance has increased for Black Africans while it has decreased for
+    other groups (Figure 9). This measure includes participation in ward meetings, street
+    committee or residents’ association meetings, community development forum meetings,
+    integrated development planning meetings, mayoral imbizo meetings and school governing
+    body meetings.
+
+●   One in three respondents (34%) feel they cannot influence community developments, one in
+    three (31%) feels that nobody cares about them and one in five (21%) feel that they do not belong
+    where they live (Figure 10). More than half of Gauteng respondents experience at least one of
+    these feelings.
+
+●   Attitudes towards ‘gays and lesbians’ has continued to soften over time. Only 4% of respondents
+    agreed that it was acceptable to be violent to gays and lesbians, down from 15% in 2015/16
+    (Figure 13).
+
+●   In the 2023/24 survey 62% of respondents agree with the statement ‘Blacks and Whites will
+    never trust each other’, an increase of 4% since 2015/16 (Figure 14).
+
+
+
+
+                                                  v
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+
+Photograph by Tshepiso Seleka
+
+
+
+
+                                     vi
+                                                      COMMUNITY AND SOCIAL ATTITUDES
+
+
+
+    1. INTRODUCTION
+Data collection for the Quality of Life 7 (2023/24) Survey (QoL 7) took place from August 2023 to
+April 2024. This Data Brief presents findings on how residents of Gauteng felt about their
+neighbourhoods and communities, their engagement and connections with others, and their social
+attitudes and beliefs. The results present a mixed picture, with some indicators providing hope
+while others are flagging areas of concern. Concerns about crime and unemployment, widespread
+feelings of powerlessness, not being cared for, not belonging and reduced social engagement suggest
+that many residents of Gauteng feel somewhat abandoned. The positive findings on civic
+engagement and growing tolerance highlight the ways that residents of Gauteng are coping in this
+context.
+
+These findings help deepen our understanding of society and the underlying structural issues
+within the Gauteng province. This understanding is crucial for developing interventions to address
+concerns such as crime, unemployment, social isolation and feelings of abandonment. Additionally,
+the positive findings on civic engagement and growing tolerance highlight areas that can be further
+nurtured to strengthen the social fabric of residents in Gauteng. This Data Brief unpacks
+community and social attitudes, focusing on how people relate to social situations and their
+interactions with others. In many cases we compare QoL 7 (2023/24) results with previous survey
+iterations where similar questions were asked to assess trends in respondents’ attitudes towards
+society and their community.
+
+
+
+
+Photograph by Richard Ballard
+
+
+
+
+                                                 1
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+    2. ATTITUDES TOWARDS NEIGHBOURHOOD AND
+       COMMUNITY
+Over the various QoL Survey iterations, respondents have been asked whether they have seen an
+improvement or deterioration in their neighbourhood or community in the last 12 months. Figure 1
+shows that the proportion who say that they have seen an improvement has decreased over time
+from 31% in QoL IV (2015/16) to 15% in QoL 7 (2023/24).
+
+These perceptions vary between municipalities. Since QoL 6 (2020/21), they have declined
+substantially by 11% in Rand West, five percentage points in Lesedi local municipalities and six
+percentage points in Ekurhuleni Metropolitan Municipality. However, Midvaal Local Municipality
+has seen an increase in respondents who feel that there is an improvement in their neighbourhood,
+with a two percentage point increase from QoL 6 (2020/21) to QoL 7 (2023/24). There was also a
+ten percentage point increase from QoL V (2017/18) to QoL 7 (2023/24). In general, these results
+continue to be consistent with the decrease in satisfaction with basic services (Data Brief 14,
+Hamann 2024) and perceptions of decreased safety (Data Brief 18, Mkhize and Booysen 2024).
+
+Figure 1: Proportion of respondents who feel their neighbourhood has improved in the past 12 months,
+          by municipality and survey iteration
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16)
+
+
+
+
+                                                  2
+                                                        COMMUNITY AND SOCIAL ATTITUDES
+
+
+Breaking down responses about neighbourhood improvement, neighbourhood satisfaction and
+community trust by population group reveals some interesting variations. The perception of
+improved neighbourhoods or communities has declined for the Black African and Coloured
+respondents since 2015/16 (Figure 2). For Black African respondents, the perception decreased
+from 19% in QoL 6 (2020/21) to 14% in QoL 7 (2023/24). Similarly, Coloured respondents saw a
+percentage point decrease in neighbourhood improvement during the same period. However,
+having declined from 38% in 2017/18, the perception of the Indian/Asian respondents remain
+constant at 17% between 2020/21 and 2023/24. For White respondents, the proportion of those
+perceiving neighbourhood improvement grew slightly between QoL IV (2015/16) and QoL V
+(2017/18). However, this dropped substantially in QoL 6 (2020/21) and slightly improved by three
+percentage points in QoL 7 (2023/24).
+Figure 2: Proportion of respondents who believe their neighbourhood is improving, by population group
+          and survey iteration
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16)
+
+
+
+
+                                                  3
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+When asked ‘how satisfied are you with the area or neighbourhood where you live now?’, the
+proportion saying that they are satisfied or very satisfied has declined (Figure 3). Indian/Asian,
+Coloured and White respondents had a considerable drop in satisfaction by nine, seven and five
+percentage points, respectively, from QoL 6 (2020/21) to QoL 7 (2023/24). The neighbourhood
+satisfaction for the Indian/Asian respondents dropped from 88% in QoL 6 (2020/21) to 79% in
+QoL 7 (2023/24), marking the largest drop in satisfaction level since QoL IV (2015/16) for any
+population group. From QoL IV (2015/16), satisfaction levels among Black African respondents
+have consistently been lower than those of other population groups, rising above the Coloured
+respondents from QoL 6 (2020/21). Although Black African respondents’ neighbourhood
+satisfaction continues to decline, it is now higher than that of the Coloured respondents in QoL 7
+(2023/24).
+Figure 3: Proportion of respondents who are satisfied with the neighbourhood they live in, by population
+          group and survey iteration
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16)
+
+
+
+
+                                                   4
+                                                        COMMUNITY AND SOCIAL ATTITUDES
+
+
+The level of trust in one’s neighbourhood or community is a crucial factor in determining people’s
+sense of safety and overall well-being. When asked ‘do you think that most people in your
+neighbourhood or community can be trusted or that you need to be very careful when dealing with
+people in your neighbourhood’ only 30% said ‘Most people can be trusted’. Figure 4 suggests that
+perceptions of trust increased during COVID-19 (2020/21) but that this was temporary. The
+increase in trust during the lockdown period can be attributed to the shared experience of facing a
+common threat that may have brought communities closer together, fostering a sense of unity and
+solidarity. The data from the lockdown period in QoL 6 (2020/21) demonstrates the potential for
+trust to grow in times of adversity and collective hardship. Declines since the pandemic have been
+particularly steep among White, Indian/Asian and Black African population groups, which
+experienced drops of ten, seven and six percentage points, respectively.
+Figure 4: Proportion of respondents who believe most people in their neighbourhood can be trusted, by
+          population group and survey iteration
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16)
+
+
+
+
+                                                  5
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+Since QoL IV (2015/16), respondents were asked about the biggest problem facing their
+neighbourhood or community. Figure 5 shows the top five biggest perceived problems. Crime is the
+most frequently cited problem, named by 36% of respondents in QoL 7 (2023/24), up from from
+32% in QoL 6 (2020/21). Unemployment has surprisingly shifted from a continuous upward trend
+since QoL IV (2015/16), with a three percentage point decrease since QoL 6 (2020/21). This change
+can be attributed to the fact that individuals who were laid off during the COVID-19 lockdown
+period are gradually returning to work. Concern over the lack of basic services has increased
+gradually, while the lack of maintenance of basic services and the abuse of drugs and alcohol
+remained constant.
+Figure 5: Percentage of respondents identifying each of the five biggest neighbourhood or community
+          problems, over survey iterations
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16)
+
+
+
+
+Responses about the biggest problem facing their neighbourhood or community vary notably by
+population groups (Figure 6) and income. The proportion of Indian/Asian and White respondents
+citing crime is high (44% and 37% respectively) but has declined in each case from the previous
+survey. Among Black African respondents, 35% see crime as the most pressing problem, marking a
+five percentage point increase from the previous QoL 6 (2020/21) iteration.
+
+
+
+
+                                                  6
+                                                         COMMUNITY AND SOCIAL ATTITUDES
+
+
+Figure 6: Percentage of respondents selecting each of the five most frequently selected biggest
+          neighbourhood or community problem in 2023/24, by population group
+
+Data source: GCRO QoL 7 (2023/24); QoL 6 (2020/21)
+
+
+
+
+Unemployment remains a concern, particularly among the Black African population group, at 24%
+in QoL 7 (2023/24). Lack of basic services and service maintenance have progressively increased
+among Indian/Asian and Coloured respondents between QoL 6 (2020/21) and QoL 7 (2023/24).
+The dissatisfaction with lack of basic services rose from four to eight percentage points among the
+former and six to eight percentage points among the latter. For service maintenance, the
+dissatisfaction went up from nine to 12 percentage points among Indian/Asian respondents and
+from three to four percentage points among Coloured respondents.
+
+The dissatisfaction with all these services remained constant amongst the Black African
+respondents in QoL 6 (2020/21) and QoL 7 (2023/24) in contrast to White respondents whose
+dissatisfaction dropped from 15% to 14% during the same period. Additionally, drugs or alcohol
+abuse as the biggest neighbourhood problems have gradually increased among the Black African,
+Indian/Asian and White respondents and reduced substantially among the Coloured population
+group.
+
+
+
+
+                                                   7
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+    3. SOCIAL ACTIVITIES AND PARTICIPATORY
+       GOVERNANCE
+Gauteng residents are actively engaged in social activities and in participatory governance. Social
+activities include church or religious groups or events, sports or social clubs, stokvels and burial
+societies, community association or neighbourhood watch, political party or trade union meetings
+or any other club/organisation. Participatory or local governance includes ward meetings, street
+committee or residents’ association meetings, community development forum meetings, integrated
+development planning (IDP) meetings, mayoral imbizo meetings and school governing body
+meetings. While rates of participation in organised social activities are at a similar proportion
+across the two surveys, participatory governance gradually increased from 51% in QoL 6 (2020/21)
+to 57% in QoL 7 (2023/24) (Figure 7). These figures indicate that Gauteng respondents have
+improved their participation in local governance activities after the pandemic. The increase in
+participation in local governance activities after the COVID-19 pandemic can be attributed to
+several factors. The reduction in restrictions and safety concerns post-COVID allowed for greater
+in-person participation, leading to increased involvement in local governance initiatives.
+Presumably, there were fewer or no IDP meetings, community development forums, mayoral
+izimbizos and other related activities during the pandemic.
+Figure 7: Percentage of respondents participating in organised social activities or participatory
+          governance in the past year
+
+Data sources: GCRO QoL 7(2023/24); GCRO QoL 6 (2020/21)
+
+
+
+
+                                                     8
+                                                           COMMUNITY AND SOCIAL ATTITUDES
+
+
+The data shows that there have been varying shifts in participating in organised social activities
+among different population groups from QoL 6 (2020/21) to QoL 7 (2023/24). The proportion of
+Indian/Asian, Coloured and White respondents who participated in organised social activities,
+while the proportion decreased for Black African respondents (Figure 8). Female respondents were
+more likely to participate in social activities compared to male respondents, although there was a
+slight decrease in female participation in QoL 7 (2023/24). Male participation remained constant
+in both periods. Additionally, there was a decrease in participation among respondents from lower-
+income households, while participation increased among those from medium to high-income
+households.
+Figure 8: Percentage of respondents participating in organised social activities in the past year, by
+          population group, monthly household income and sex, for 2020/21 and 2023/24
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21)
+
+
+
+
+                                                     9
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+The proportion of respondents participating in local governance has increased to 57% in QoL 7
+(2023/24), from 51% in QoL 6 (2020/21). The low participation in QoL 6 (2020/21) may have been
+impacted by COVID-19 restrictions on gatherings, which could have affected how individuals
+participate in local governance. The subsequent increase in QoL 7 (2023/24) indicates that
+communities have adapted after the pandemic and are actively engaging in democratic
+participation in governance processes. Levels of engagement in participatory governance increased
+particularly for the Black African population group, by six percentage points from 56% to 62%. The
+White population group saw a slight increase by one percentage point, from 29%. However, for the
+Coloured and Indian/Asian respondents, participation in governance has declined from higher and
+moderate levels by ten and nine percentage points, respectively (Figure 9).
+
+Engagement in participatory governance has increased across almost all income groups in QoL 7
+(2023/24), although it is highest amongst respondents with lower household incomes. Both male
+and female respondents have increased their participation in governance activities over the past
+year. The increase was higher for male respondents, who saw a six percentage point increase. The
+increase in participatory governance indicates that many of Gauteng’s respondents are eager to
+participate in shaping local governance.
+Figure 9: Percentage of respondents engaging in participatory governance in the past year, by population
+          group, income and sex, for 2020/21 and 2023/24
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21)
+
+
+
+
+                                                  10
+                                                                    COMMUNITY AND SOCIAL ATTITUDES
+
+
+    4. INCLUSION, EXCLUSION AND DISCRIMINATION
+A number of our survey questions tap into feelings of exclusion. These include whether respondents
+feel that they cannot influence community development, that nobody cares about people like them,
+and that they do not belong in the area where they live. There has been a notable increase in the
+number of people feeling excluded, but an even higher decrease in those feeling included (Figure
+10). This means that more and more Gauteng people feel excluded.
+
+One in three respondents feel they cannot influence community developments, an increase from
+32% in QoL 6 (2020/21) to 34% in QoL 7 (2023/24). Similarly, there is an increase in the proportion
+of people feeling that nobody cares about them, from 26% in QoL 6 (2020/21) to 31% in QoL 7
+(2023/24). Furthermore, one in five respondents feel that they do not belong in the area where they
+live, an increase from 17% in QoL 6 (2020/21) to 21% in QoL 7 (2023/24).
+
+We generated an exclusion index based on responses to these questions. Those who reported all
+these feelings are categorised as ‘excluded’ (only 3%); those who reported two are ‘somewhat
+excluded’ (18%); those reporting only one are ‘somewhat included’ (39%), and those reporting none
+are ‘included’ (39%). Just fewer than two thirds of Gauteng residents (61%) expressed experiencing
+at least one of these feelings.
+Figure 10: Percentage of respondents who feel that they cannot influence community developments,
+         nobody cares about people like them, and they do not belong, along with the percentage of
+         respondents falling into each category of the exclusion index
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16)
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+
+
+
+                                                            11
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+Levels of inclusion and exclusion, as defined by the above index, vary by age, population group,
+income and education level. The proportion of younger respondents who are more likely to be
+categorised as excluded or somewhat excluded has increased in QoL 7 (2023/24). Those who are
+between the ages of 18 and 24 increased by five percentage points from 56% and those between 25
+and 34 increased by an even higher seven percentage points from 50% in 2020/21 to 2023/24 (for
+2020/21 data see de Kadt et al. 2021). White respondents were the least likely to feel excluded, while
+the proportion of Coloured respondents feeling excluded has increased by ten percentage points
+from 27% (Figure 11). The proportion of all income groups feeling excluded or somewhat excluded
+hover around 50%, with those in the highest category being the largest at 59%. Similarly, the
+proportion of households with more formal education feeling excluded is higher than those with
+limited formal education. There are no significant differences between the sexes on feelings of
+exclusion and inclusion, with 55% and 54% of male and female respondents respectively feeling
+excluded. Respondents who are categorised as somewhat or very excluded are more likely to be at
+high risk of depression (19% and 22%, respectively) when compared to those who feel somewhat or
+very included (16% and 13%, respectively).
+Figure 11: Percentage of respondents falling into each exclusion index category, by age and population
+          group
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+Respondents were also asked about their experiences with racial discrimination. There is an
+improvement in the proportion of Gauteng residents experiencing racial discrimination, with the
+proportion of those not experiencing any of that increasing from 51% in QoL 6 (2020/21) to 54% in
+QoL 7 (2023/24). Those that report experiencing some racial discrimination have decreased from
+32% to 30%; those reporting frequent racial discrimination reduced from 11% to 8%, and those that
+report constant discrimination went down from 6% to 4% (Figure 12).
+
+
+
+
+                                                            12
+                                                                    COMMUNITY AND SOCIAL ATTITUDES
+
+
+Figure 12: Percentage of respondents reporting frequency of racial discrimination, by population group
+          and highest level of formal education
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+The experiences of racism have variously reduced across all population groups. The Coloured
+respondents have reported the highest decrease in experiences of racial discrimination, although
+they remain the highest to report on this. It is markedly notable that the proportion of Indian/Asian
+respondents being less likely than other groups to report not experiencing any racial discrimination
+has increased across all response categories. The responses of White and Black African
+respondents not experiencing racism remain strikingly the same, increasing respectively from 51%
+and 52% in QoL 6 (2020/21) to 55% in QoL 7 (2023/24) for both. However, in QoL 7 (2023/24),
+differences between these two groups were observed in other response categories. In the
+‘sometimes experience racism’ category, 3% of Black African respondents reported that they
+sometimes experience racism more than White respondents. In the ‘experiencing racism more
+often’ category, 3% of White respondents reported encountering racism more often than Black
+African respondents. Lastly, in the ‘always experiencing racism’ category, 2% of Black African
+respondents reported always experiencing racism more than White respondents.
+
+Encounters of racial discrimination also vary across respondents’ education status, decreasing
+across almost all education levels in QoL 7 (2023/24) compared to QoL 6(2020/21). Interestingly,
+respondents with primary education are least likely to report experiencing any racial
+discrimination, while those with higher levels of education are most likely to do so. The proportion
+of those with no education experiencing racism has increased from 3% in QoL 6 (2020/21) to 8% in
+QoL 7 (2023/24).
+
+
+
+
+                                                            13
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+    5. SOCIAL ATTITUDES
+This section explores respondent beliefs on the acceptability of violence and interracial trust, and
+their optimism regarding South Africa’s future. Respondents were asked whether they agree that it
+is acceptable to be violent to ‘gays and lesbians’ or to ‘foreigners’. The proportion of respondents
+saying that it is acceptable to be violent towards ‘gays and lesbians’ has decreased from 15% in
+2015/16 to 4% in 2023/24. The proportion of respondents saying it is acceptable to be violent
+towards ‘foreigners’ was 8% in 2017/18, decreased to 6% in 2020/21 and increased to 9% in
+2023/24.
+Figure 13: Respondent beliefs on the acceptability of violence towards ‘gays and lesbians’ and ‘foreigners’
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16)
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+
+
+
+                                                            14
+                                                          COMMUNITY AND SOCIAL ATTITUDES
+
+
+Sentiment around interracial trust in Gauteng has been fluctuating since QoL IV (2015/16). The
+proportion of respondents who agree or strongly agree with the statement ‘Blacks and Whites will
+never trust each other’ has increased from 58% in 2015/16 to 62% in 2023/24 (Figure 14). Among
+White and Indian/Asian respondents, the proportion who think that blacks and whites will never
+trust each other is low and falling. A higher proportion of Coloured and Black African respondents
+think that blacks and whites will never trust each other.
+Figure 14: Proportion of respondents agreeing that ‘Blacks and Whites will never trust each other’, by
+         population group and survey iteration
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16)
+
+
+
+
+                                                   15
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+The proportion of respondents who agree or strongly agree with the statement ‘The country is going
+in the wrong direction’ has hovered around the 60% mark from QoL III (2013/14) to QoL V
+(2017/18) (Figure 15). However, this figure has increased by two percentage points in QoL 6
+(2020/21) and spiked by 12 points in QoL 7 (2023/24). The proportion of those who disagree or
+strongly disagree with the statement (and are consequently feeling most hopeful about the future of
+South Africa) is at an all-time low since QoL III (2013/14), declining to 15% in QoL 7 (2023/24)
+from 20% in QoL 6 (2020/21). This deeply concerning as trend may reflect underlying challenges or
+concerns within the community and society that are influencing people’s perceptions of the
+country’s direction.
+Figure 15: Respondent perceptions on whether the country is going in the wrong direction, over survey
+          iterations
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18); GCRO QoL IV
+              (2015/16)
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+Responses vary by population groups. In QoL 7 (2023/24), well over three quarters (79%) of
+Coloured respondents said that they think that the country is going in the wrong direction, as did
+84% of White respondents. This is a three and 11 percentage point increase, respectively. Although
+Black African and Indian/Asian respondents were relatively more optimistic in QoL 6 (2020/21),
+that has dropped by nine percentage points from 23% to 16% and ten percentage points from 18% to
+8%, respectively.
+
+
+
+
+                                                            16
+                                                        COMMUNITY AND SOCIAL ATTITUDES
+
+
+References
+Abrahams, C. (2014). Social attitudes in the GCR. GCRO Vignette No. 21. Johannesburg: Gauteng
+  City-Region Observatory. https://doi.org/10.36634/RCEY9853
+
+Abrahams, C., Bobbins, K. and Trangoš, G. (2015). Social isolation in the GCR. GCRO Vignette No.
+  23. Johannesburg: Gauteng City-Region Observatory. https://doi.org/10.36634/FBKF1135
+
+Ballard, R. and Hamann, C. (2018). Quality of Life Survey IV (2015/16): Social cohesion. GCRO Data
+   Brief No. 8. Johannesburg: Gauteng City-Region Observatory.
+   https://doi.org/10.36634/UFNS2627
+
+de Kadt, J., Hamann, C., Mkhize, S.P. and Parker, A. (2021). Quality of Life Survey 6 (2020/21):
+   Overview report. Johannesburg: Gauteng City-Region Observatory.
+   https://doi.org/10.36634/2021.db.1
+
+Everatt, D. (2011). Participation, civil society and religiosity. GCRO Vignette No. 4. Johannesburg:
+  Gauteng City-Region Observatory. https://doi.org/10.36634/VQKI5351
+
+GCRO (Gauteng City-Region Observatory). (2015). Quality of Life Survey III (2013/14) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/gn3g-vc93
+
+GCRO (Gauteng City-Region Observatory). (2016). Quality of Life Survey IV (2015/16) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/w490-a496
+
+GCRO (Gauteng City-Region Observatory). (2019). Quality of Life Survey V (2017/18) [Dataset].
+  Version 1.1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/8yf7-9261
+
+GCRO (Gauteng City-Region Observatory). (2021). Quality of Life Survey 6 (2020/21) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/wemz-vf31
+
+GCRO (Gauteng City-Region Observatory). (2024). Quality of Life Survey 7 (2023/24) [Dataset].
+  Version 3. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://www.datafirst.uct.ac.za/dataportal/index.php/collections/GCRO
+
+Hamann, C. (2024). Basic services: Findings from the GCRO’s Quality of Life Survey 14 (2023/24).
+  GCRO Data Brief No. 14. Johannesburg: Gauteng City-Region Observatory.
+  https://doi.org/10.36634/MIJQ3605
+
+Mkhize, S. P., and Booysen, F. (2024). Experiences of violence, crime and safety: Findings from the
+  GCRO’s Quality of Life Survey 7 (2023/24). GCRO Data Brief No. 18. Johannesburg: Gauteng
+  City Region Observatory. https://doi.org/10.36634/XRBF4904
+
+Mushongera, D. and Khanyile, S. (2019). Participation in Integrated Development Planning. GCRO
+  Map of the Month, November 2019. Johannesburg: Gauteng City-Region Observatory.
+  https://doi.org/10.36634/ENUA9057
+
+
+
+
+                                                  17
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+Acknowledgements
+The authors would like to acknowledge Anthea Dallimore, Julia de Kadt and Alexandra Parker for
+their insightful analysis in Section 8 of the Quality of Life survey 6 (2020/21): Overview report (de
+Kadt et al., 2021), upon which this Data Brief builds.
+
+About the authors
+Wendy Tsoriyo | https://orcid.org/0000-0003-3913-8464
+
+Wendy Tsoriyo is a Postdoctoral Researcher at the GCRO, involved in multidisciplinary research.
+Her research interests are in the fields of social and spatial justice, participatory planning, climate-
+resilient cities, and urban design and management. Wendy has an academic and professional
+background in urban and regional planning.
+
+Ngaka Mosiane | https://orcid.org/0000-0002-5001-5601
+
+Ngaka Mosiane, a Senior Researcher at the GCRO, is an urban geographer using the idea and
+practices of ‘livelihoods’ as entry points into understanding the dynamics of city life, including its
+transformative potential. He has taught Human Geography in several institutions across South
+Africa (universities, teachers training college and high school). In the last decade, he has been
+focusing on research specifically, drawing research material from the northern Gauteng City-
+Region to develop an understanding of city life through the space of the urban periphery and
+displaced urbanisms. Ngaka is currently focusing on the mining and industrial landscapes in the
+southern Gauteng City-Region, exploring other dynamics that shape how the city-region is
+changing.
+
+Sthembiso Pollen Mkhize | https://orcid.org/0000-0003-4360-3234
+
+Sthembiso Pollen Mkhize was a Junior Researcher at the GCRO, where he led the Queering Social
+Survey Research project. He was also a valuable member of the team responsible for overseeing the
+flagship Quality of Life Survey from 2019 to 2024. Mkhize obtained his Master’s degree in
+Population Studies from the University of KwaZulu-Natal and is currently pursuing his PhD in
+Human Geography at the University of Bristol. His passion revolves around various critical areas
+related to social justice, inclusion/exclusion, youth health, gender and sexuality, and quality of life
+and well-being.
+
+Samkelisiwe Khanyile | https://orcid.org/0000-0002-7620-7628
+
+Samkelisiwe Khanyile is a Researcher at the GCRO. She has over eight years’ experience working in
+the fields of geography, sustainability, GIS and remote sensing. Her research interests centre
+around investigating the applications of GIS, remote sensing and similar data analytics
+technologies for informing sustainable and just urban development and planning.
+
+
+
+
+                                                   18
+GAUTENG CITY-REGION OBSERVATORY
+
+
+                 6th Floor University Corner
+  11 Jorissen St (Cnr Jorissen and Jan Smuts)
+                               Braamfontein
+                              Johannesburg
+                      Gauteng, South Africa
+
+
+                         tel +27 11 717 7280
+                      email info@gcro.ac.za
+                             www.gcro.ac.za
+

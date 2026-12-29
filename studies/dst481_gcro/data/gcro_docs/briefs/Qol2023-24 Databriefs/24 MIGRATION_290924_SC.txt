@@ -1,0 +1,686 @@
+                                                     GCRO DATA BRIEF
+                                                            # NO. 24
+
+
+
+
+MIGRATION AND MOVING HOME
+        FINDINGS FROM THE GCRO’S
+  QUALITY OF LIFE SURVEY 7 (2023/24)
+                                                              OCTOBER 2024
+                                                                      Authors:
+        Richard Ballard, Christian Hamann, Samkelisiwe Khanyile, Mamokete Modiba,
+
+                                            Thembani Mkhize and Yashena Naidoo
+                                        The GCRO comprises a partnership of:
+
+
+
+
+MIGRATION AND MOVING HOME
+FINDING S FROM THE G C RO ’ S QUA LIT Y OF LIFE SURV E Y 7 (202 3/ 24)
+
+
+OCTOBER 2024                                                Copyright 2024 © Gauteng City-Region Observatory
+DOI: https://doi.org/10.36634/OEOU3518                      Published by the Gauteng City-Region Observatory
+Written by: : Richard Ballard, Christian Hamann,            (GCRO), a partnership of the University of
+Samkelisiwe Khanyile, Mamokete Modiba, Thembani Mkhize      Johannesburg, the University of the Witwatersrand,
+and Yashena Naidoo                                          Johannesburg, the Gauteng Provincial Government
+Edited by: Richard Ballard and Mamokete Modiba              and organised local government in Gauteng (SALGA).
+Design: Breinstorm Architects
+Cover typesetting: Lumina Datamatics
+Cover photographs: Alet Pretorius (top),
+Tshepiso Seleka (bottom)
+MIGRATION AND MOVING HOME
+FINDINGS FROM THE GCRO’S
+QUALITY OF LIFE SURVEY 7 (2023/24)
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY
+
+
+
+Contents
+     Figures .................................................................................................................................................................................... ii
+     Tables ...................................................................................................................................................................................... ii
+PREFACE ................................................................................................................................................................................ iii
+HEADLINE FINDINGS...................................................................................................................................................... iv
+1.        INTRODUCTION........................................................................................................................................................ 1
+2.        BACKGROUND............................................................................................................................................................ 2
+3.        PROPORTION OF RESPONDENTS BORN OUTSIDE THE PROVINCE ........................................ 3
+4.        TIMING OF MIGRATION TO GAUTENG ..................................................................................................... 5
+5.        AGE CATEGORIES AND MIGRATION STATUS ....................................................................................... 7
+6.        MIGRANT BUSINESS OWNERSHIP AND EMPLOYMENT ................................................................ 9
+7.        MOVEMENTS AT NEIGHBOURHOOD LEVEL ....................................................................................... 10
+8.        DESIRE TO MIGRATE, TIES TO GAUTENG AND ELSEWHERE ................................................... 13
+     References .......................................................................................................................................................................... 15
+     About the authors............................................................................................................................................................. 16
+
+
+
+Figures
+Figure 1: Percentage of respondents (who are all 18 and older) born in Gauteng, another province
+and another country, overall and by metropolitan and district municipality................................................. 3
+Figure 2: Breakdown of birth province of Gauteng’s residents ............................................................................ 4
+Figure 3: Gauteng residents born outside the province by year of arrival ....................................................... 5
+Figure 4: Percentage of respondents born in Gauteng, in another province or in another country, by
+age.................................................................................................................................................................................................. 7
+Figure 5: Age and sex pyramids by migration status ................................................................................................. 8
+Figure 6: Percentage of respondents reporting that they work in the informal sector or they
+currently own a business, by migration status ............................................................................................................ 9
+Figure 7: Percentage of respondents having lived in their current neighbourhood for various
+durations................................................................................................................................................................................... 10
+Figure 8: Main reason for moving to the current neighbourhood ..................................................................... 11
+Figure 9: Changing housing categories for those who have moved into a neighbourhood in Gauteng –
+excluding ‘other’ housing categories ............................................................................................................................. 12
+Figure 10: Would you migrate tomorrow if you could? .......................................................................................... 13
+Figure 11: Remittances and investments in property in Gauteng and elsewhere ....................................... 14
+
+
+Tables
+Table 1: Age of arrival in Gauteng for current residents born outside the province and average years
+lived in Gauteng ....................................................................................................................................................................... 6
+
+
+
+
+                                                                                                  ii
+                                                              MIGRATION AND MOVING HOME
+
+
+
+PREFACE
+The Quality of Life (QoL) Survey, conducted every two to three years, has become the flagship
+project of the Gauteng City-Region Observatory (GCRO). The QoL Survey is designed to provide a
+regular understanding of the quality of life, socio-economic circumstances, satisfaction with service
+delivery, psycho-social attitudes, values and other characteristics of residents in Gauteng. It serves
+as a tracking and diagnostic tool, affording a rich information resource for those people in policy-
+making, business, civil society and the public wanting to see where progress is being made, and
+where concerns remain.
+
+The QoL Survey is a household-based survey with randomly selected adults (18+ years of age) as
+respondents. The GCRO has conducted seven QoL surveys since its inception in 2009:
+
+    •   QoL I (2009) with 5 836 respondents in Gauteng and a total of 6 636 across the wider
+        Gauteng City-Region (GCR).
+    •   QoL II (2011) with 16 729 respondents in Gauteng.
+    •   QoL III (2013/14) with 27 490 respondents in Gauteng.
+    •   QoL IV (2015/16) with 30 002 respondents in Gauteng.
+    •   QoL V (2017/18) with 24 889 respondents in Gauteng.
+    •   QoL 6 (2020/21) with 13 616 respondents in Gauteng.
+    •   QoL 7 (2023/24) with 13 795 respondents in Gauteng.
+
+Each QoL sample is designed to be representative of the Gauteng population and each municipality
+within the province. The data is weighted on the basis of population, gender and race distributions
+provided by Statistics South Africa. The large sample size enables the GCRO to analyse, map and
+model the data through a range of innovative methods with a high degree of confidence and
+precision. The QoL sample is also designed to be geographically representative and therefore
+includes respondents from each of the 529 wards in Gauteng.
+
+This publication is one of a series of thematic GCRO Data Briefs showcasing the results of the QoL 7
+(2023/24) Survey. These Data Briefs are based in part on an update of the QoL 6 (2020/21)
+Overview Report and may use text and figures from that report (de Kadt et al., 2021).
+
+Additional information on the QoL Survey can be found on the GCRO website.
+
+
+
+
+                                                 iii
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY
+
+
+
+HEADLINE FINDINGS
+●   Of the 13 795 respondents interviewed in the Quality of Life Survey 7 (2023/24) (all of whom
+    are adults), 45% were born outside of Gauteng (Figure 1).
+
+●   Over one third of all respondents (36%) were born elsewhere in South Africa and moved to
+    Gauteng at some point in their lives. The single largest proportion of migrants was born in
+    Limpopo province (11%) (Figure 2).
+
+●   Ten percent of Gauteng’s adult residents were born in countries outside South Africa (Figure 1).
+
+●   Most migrants from other provinces or other countries have been living in the Gauteng province
+    for more than a decade (Figure 3).
+
+●   Respondents that were born in other countries were more likely than those born in South Africa
+    to own a business or to work in the informal economy (Figure 5).
+
+●   When asked whether they would migrate tomorrow if they could, 70% of Gauteng residents said
+    that they would not leave the province, 17% said they would move to another province in South
+    Africa, and 12% said they would move to another country (Figure 9). The desire to migrate
+    increases with household income and decreases with age. Migrants were more likely to say that
+    they would like to move, presumably to return to their provinces and countries of origin in most
+    cases.
+
+
+
+
+                                                 iv
+                                                              MIGRATION AND MOVING HOME
+
+
+
+
+    1. INTRODUCTION
+The Gauteng City-Region Observatory’s Quality of Life 7 (2023/24) Survey (GCRO QoL 7) is a large
+social survey of Gauteng which contains more than 200 questions. Included in this question set are
+specific variables that relate to migration. This Data Brief offers an initial descriptive analysis of
+these findings, focusing on the proportions of Gauteng’s population that were born outside the
+province, the years in which they moved to Gauteng, and their demographic and economic
+characteristics. It also contains data on movements at the neighbourhood level, the desire to
+migrate, and financial ties and investments in other places.
+
+
+
+
+Photograph by Tshepiso Seleka
+
+
+
+
+                                                  1
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY
+
+
+
+    2. BACKGROUND
+Major conurbations around the world are characterised by processes of urbanisation whereby
+people migrate to cities from the hinterlands of the country within which a city is located, and from
+beyond the borders of that country. Urban populations are often dominated by migrants and
+therefore it is not unusual for large cities to have significant foreign-born populations. For example,
+46% of Toronto’s population and 39% of Sydney’s population are foreign born (Migration Data
+Portal, 2022).
+
+In South Africa, labour migration has been shaped by ideologies of race. On one hand, plantations,
+mines and industry depended on labour and had, at times, to compel labour to migrate when they did
+not have enough workers. This included populations of indentured labour from India, labour from
+China, and labour supplying processes from South Africa’s neighbouring countries and rural
+regions. On the other, White minority governments did not want African people to migrate to cities
+unless they were required for labour, and even those who were permitted to do so were not meant to
+settle permanently. Policies of influx control attempted to contain the pace of urbanisation.
+Meanwhile, the apartheid state gave preferential immigration treatment to migrants from Europe
+to boost the size of the White population (Conway and Leonard, 2014).
+
+There have been enormous movements in the last four decades, following the 1986 abandonment of
+the policy of influx control. The proportion of South Africans living in urban areas increased
+markedly (Turok, 2014). Cross-border migration continued in new forms, with push factors
+including war in the Democratic Republic of the Congo and ongoing political and economic crises in
+Zimbabwe. The legacy of inhospitality to migrants has continued in new forms in the post-apartheid
+period, ranging from prejudicial treatment to violent attacks on ‘foreigners’, and even some
+lingering sympathy for the idea of influx control (Hamann and Ballard, 2018).
+
+For their part, many migrants retain strong attachments to their homes elsewhere, where they
+invest and, in some cases, return (Bank et al., 2020). Out migration has also occurred among affluent
+groups as a result of emigration to other countries and ‘semigration’ to other parts of South Africa.
+Semigration is a colloquial adaptation of the term emigration. Following the transition to
+democracy, many higher-income White households emigrated to Australia, New Zealand, Canada,
+the US and the UK, due to their uncertainties about the future of South Africa. Whereas emigration
+required migrants to leave the country, semigration is the process of migrating within South Africa,
+notably to the Western Cape, in search of what are considered better governed and safer regions
+(Ballard, 2004).
+
+
+
+
+                                                   2
+                                                                              MIGRATION AND MOVING HOME
+
+
+
+    3. PROPORTION OF RESPONDENTS BORN OUTSIDE
+       THE PROVINCE
+According to Census 2022, 65% of Gauteng’s residents are born in Gauteng, 27% were born in other
+provinces in South Africa and have migrated to Gauteng and 8% were born outside South Africa and
+have migrated to Gauteng (Götz et al., 2023). Furthermore, the Census results show that the
+proportion of Gauteng residents born in the province increased between 2011 and 2022. In other
+words, the proportion of migrants from other provinces and countries that make up Gauteng’s
+population is decreasing.
+
+QoL 7 (2023/24) respondents were similarly asked whether they were born in Gauteng, another
+province, or another country. The survey was only administered to adults, and the dataset does not
+contain information on the migration status of those under the age of 18. As shown in Figure 1, 55%
+of adults living in Gauteng were born in Gauteng, 36% were born in another province and the
+remaining 10% were born in another country.
+Figure 1: Percentage of respondents (who are all 18 and older) born in Gauteng, another province and
+          another country, overall and by metropolitan and district municipality
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+The proportion of migrants varies across the province’s municipalities. Ekurhuleni and Tshwane
+have higher proportions of migrants than the provincial average, and this is driven by higher
+proportions of South African migrants from other provinces. Johannesburg has the highest
+proportion of cross-border migrants in the province (13%) while Sedibeng has the lowest (5%).
+
+
+
+
+                                                             3
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY
+
+
+
+The survey offers further specificity on the birth province of Gauteng residents. Figure 2 shows that
+Limpopo was the most significant sending province, with 11% of respondents having been born
+there. This was followed by KwaZulu-Natal (7%), the Eastern Cape (4%) and Mpumalanga (4%).
+Figure 2: Breakdown of birth province of Gauteng’s residents
+
+Data source: GCRO QoL 7 (2023/24).
+
+
+
+
+                                                   4
+                                                                MIGRATION AND MOVING HOME
+
+
+
+    4. TIMING OF MIGRATION TO GAUTENG
+In the survey, respondents born outside of Gauteng were asked to provide the year in which they
+moved to the province. If they moved back and forth to Gauteng, the survey captured their most
+recent arrival. Figure 3 provides the projections of numbers of migrants by year of arrival in
+Gauteng using a weighted three-year average. The arrival of migrants born in other South African
+provinces is shown in blue, while the arrival of migrants born outside of the country is shown in red.
+
+Since the QoL Survey only interviews people who are currently resident in Gauteng, the data does
+not include migrants who moved to Gauteng in a particular year but have since left or died. In other
+words, Figure 3 is not a direct indication of increases or decreases in migration over the years – the
+results reflect a combination of in-migration, out-migration and mortality. What we do know from
+the Census, however, is that net migration into the province was far higher from 2001 to 2011 than it
+was from 2011 to 2022 (Götz et al, 2023). This is due to a decrease in in-migration rather than any
+changes to out-migration over this period. According to Census figures, half the number of people
+migrated into the province from 2011 to 2022 than migrated in from 2001 to 2011, whereas out
+migration was similar in each period.
+
+The QoL 7 (2023/24) data shows that more migrants from other provinces moved to Gauteng and
+stayed each year from 1999 to 2010 than in the years since. From 1999–2010, an average of around
+103 000 people moved to Gauteng from other provinces each year and are still resident in the
+province. From 2011–2023, an average of 91 000 people moved to Gauteng from other South African
+provinces each year and are still residing in Gauteng. Figure 3 shows that many migrants from other
+provinces have been in Gauteng for a long time. Around three-quarters of migrants from other
+provinces had settled in Gauteng by 2013, a decade before the survey.
+Figure 3: Gauteng residents born outside the province by year of arrival
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                    5
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY
+
+
+
+Between 2008 and 2023, an average of 42 000 migrants from other countries moved to Gauteng
+each year and are still resident in the province. The average for the preceding decade (1997–2007)
+was 18 000 per year, less than half. The significance of 2008 of course is that more than 60 people
+were killed and tens of thousands were displaced in anti-foreigner pogroms (Mlilo and Misago,
+2019). Some of those displaced left South Africa altogether. Nevertheless, many foreign-born
+residents of Gauteng have been living in the province for a long time. Three out of every five cross-
+border migrants living in Gauteng said they had been living in the province for a decade or more.
+
+Table 1 provides an analysis of the age at which respondents who were born outside Gauteng arrived
+in the province. Migrants were most likely to have arrived in Gauteng in their late teens and early
+twenties – the years immediately following high school – with the result that 32% of residents born
+outside the province arrived in the 11–20 age range, and 39% arrived in the 21–30 age range. The
+third column underscores the way in which many adult migrants in Gauteng have been living in the
+province for a long time, particularly those who arrived when they were young. Those who arrived
+when they were 0–10 years old have been living in Gauteng for an average of 34 years and those who
+arrived aged 11–20 have been living in Gauteng for an average of 23 years.
+Table 1: Age of arrival in Gauteng for current residents born outside the province and average years lived
+          in Gauteng
+
+Data source: GCRO QoL 7 (2023/24), unweighted calculation
+
+     Age of arrival in Gauteng       % of migrants by age of arrival    Average years lived in Gauteng
+                                                                         for each age of arrival range
+              0–10                                 11                                 34
+              11–20                                32                                 23
+              21–30                                39                                 18
+              31–40                                13                                 15
+              41–50                                 4                                 13
+               51+                                  2                                 10
+
+
+
+
+                                                    6
+                                                                              MIGRATION AND MOVING HOME
+
+
+
+    5. AGE CATEGORIES AND MIGRATION STATUS
+Figure 4 shows variations of migration status across age categories. Younger age categories – up to
+29 years – have above average proportions of Gauteng-born residents, and proportions of migrants
+in these age groups are lower than the average (i.e. the yellow portion of the line extends below the
+upper red dashed reference line, which shows the average proportion of migrants in Gauteng). By
+contrast, migrants are over-represented in age categories from 30–54 (the blue and red portions of
+the graph combined extend above the upper red reference line).
+Figure 4: Percentage of respondents born in Gauteng, in another province or in another country, by age
+
+Data source: GCRO QoL 7 (2023/24).
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+
+
+
+                                                             7
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY
+
+
+
+Figure 5 examines the population pyramid for each group separately. The Gauteng-born population
+is 51% female and 49% male. It shows that Gauteng-born residents fit into a more conventional
+pyramid, which narrows upwards.
+
+Of those who were born in other provinces in South Africa and migrated to Gauteng, there are
+slightly more males (51%) than females (49%). The distribution bulges in the 35–39 age category
+and tapers both down towards younger categories and up towards older categories. Females tend to
+be overrepresented in the senior categories but under-represented in the younger categories.
+
+Among migrants from other countries, the imbalance between sexes is more pronounced – 55% are
+male while 45% are female. As with migrants from other provinces, the distribution of migrants
+from other countries bulges in middle-age categories and narrows in younger and older categories.
+Figure 5: Age and sex pyramids by migration status
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                     8
+                                                                              MIGRATION AND MOVING HOME
+
+
+
+    6. MIGRANT BUSINESS OWNERSHIP AND
+       EMPLOYMENT
+Respondents who reported working during the seven days before their interview were asked
+whether they worked in the formal or informal sector. The breakdown by migration status
+(Figure 6) shows that cross-border migrants were twice as likely to be working in the informal
+sector (59%) than Gauteng-born residents (28%).
+
+The survey also asked whether they owned a business. Once again cross-border migrants were
+almost twice as likely to indicate that they own a business (23%) than those born in Gauteng or in
+another province in South Africa (12%).
+Figure 6: Percentage of respondents reporting that they work in the informal sector or they currently
+          own a business, by migration status
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+
+
+
+                                                             9
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY
+
+
+
+    7. MOVEMENTS AT NEIGHBOURHOOD LEVEL
+The survey asked respondents how long they have lived in the neighbourhood in which they reside.
+The results, in Figure 7, show that a portion of the population is relatively settled while another is
+more mobile. More than a quarter of respondents (27%) said they had always lived in their
+neighbourhood. Half of the respondents had been living in their neighbourhood for two decades,
+while two thirds had been living in their neighbourhood for at least a decade. This means that a third
+had moved into their neighbourhood within the last decade.
+Figure 7: Percentage of respondents having lived in their current neighbourhood for various durations
+
+Data source: GCRO QoL 7 (2023/24).
+
+
+
+
+                                                   10
+                                                                MIGRATION AND MOVING HOME
+
+
+
+Those respondents who had moved into their neighbourhood at some point (as opposed to those
+who had always lived there) were asked about their main reason for moving to their current
+neighbourhood (Figure 8). The most frequently selected reasons were that they wanted
+independence or to get their own place (22%), to join family or other people that they knew (16%), to
+find better housing options (13%), to be close to work (12%), to look for work (9%) or ‘my family
+moved here when I was a child’ (9%).
+Figure 8: Main reason for moving to the current neighbourhood
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                 11
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY
+
+
+
+The survey asked respondents who had moved into a neighbourhood what kind of house they had
+moved from. Since the survey also collects data on the kind of house respondents currently live in,
+we can see whether individuals have moved to a similar kind of housing or have changed housing
+categories. Figure 9 is a Sankey diagram showing that, before they moved, 81% of respondents had
+lived in formal housing and 19% had lived in informal housing or housing made from traditional
+materials. In their current neighbourhood, 80% of respondents live in formal housing while 20% live
+in informal housing. While these proportions are almost identical, the diagram shows some
+category changes for a proportion of neighbourhood movers. The first flow (b) shows that 12% of
+neighbourhood movers moved from an informal dwelling to a formal dwelling in their current
+neighbourhood. The second flow (c) shows that 13% of neighbourhood movers left a formal house
+behind and moved into an informal dwelling.
+
+It may be the case that households with improving affordability may change neighbourhoods to
+‘upgrade’ from informal to formal housing, while those with strained finances might have to settle
+for informal housing. However, neighbourhood moving is motivated by many complex factors. It is
+possible, for example, for someone to have left a formal dwelling for an informal one but consider
+themselves better off if they are closer to work, for example.
+Figure 9: Changing housing categories for those who have moved into a neighbourhood in Gauteng –
+                    excluding ‘other’ housing categories
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+                                                 12
+                                                                              MIGRATION AND MOVING HOME
+
+
+
+    8. DESIRE TO MIGRATE, TIES TO GAUTENG AND
+       ELSEWHERE
+A new question in QoL 7 (2023/2024) asked respondents whether they would migrate tomorrow if
+they could. Just over half of the respondents (53%) said that they would not move (Figure 10).
+Almost a fifth (19%) indicated that they would move to another city in Gauteng, 17% said they would
+move to another province in South Africa and more than one in ten (12%) said they would move to
+another country.
+
+The desire to migrate increased as household income increased. Of the population groups,
+Indian/Asian respondents were most likely to say that they would move to another country if they
+could. Older people were more settled than younger people; younger people were more likely to want
+to migrate. And those Gauteng residents who were born in other provinces or countries were more
+likely to say that they would like to migrate again. Almost a quarter of migrants from other provinces
+said they would like to migrate out of Gauteng if they could, presumably to their home province in
+many cases. Similarly, more than a quarter of cross-border migrants said that they would move to
+another country if they could, presumably to their home country in many cases.
+Figure 10: Would you migrate tomorrow if you could?
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+
+
+
+                                                            13
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY
+
+
+
+The survey collects data that gives an indication on the geography of respondent’s investments and
+financial ties (Figure 11). Three out of every ten respondents said they sent money to family or
+relatives who lived outside the province. In the case of migrants, this rises to 47% among those who
+migrated from elsewhere in South Africa and is 60% for cross-border migrants. More than one fifth
+of respondents said that they were making investments in their current home in Gauteng. This
+increased to one quarter among those born in Gauteng. Meanwhile 5% of all respondents said that
+they were investing in a family homestead in a traditional area/former homeland area. This was
+slightly more likely among those born in another province, and less likely among those born in
+Gauteng.
+Figure 11: Remittances and investments in property in Gauteng and elsewhere
+
+Data source: GCRO QoL 7 (2023/24).
+
+
+
+
+                                                 14
+                                                               MIGRATION AND MOVING HOME
+
+
+
+References
+Ballard, R. (2004). ‘Assimilation, emigration, semigration, and integration: “White” peoples’
+   strategies for finding a comfort zone’. In N. Distiller and M. Steyn (Eds.), Under construction:
+   ‘Race’ and identity in South Africa today (pp. 51–66). Johannesburg: Heinemann.
+
+Bank, L.J., Posel, D. and Wilson, F. (2020) ‘Introduction: Migrant labour after apartheid’. In L.J.
+  Bank, D. Posel, and F. Wilson (Eds.), Migrant labour after apartheid: The inside story (pp. 1–28).
+  Cape Town: HSRC Press.
+
+Conway, D. and Leonard. P. (2014). Migration, space and transnational identities: The British in
+  South Africa. Houndmills: Palgrave Macmillan.
+
+de Kadt, J., Hamann, C., Mkhize, S.P., & Parker, A. (2021). Quality of Life Survey 6 (2020/21):
+   Overview report. Johannesburg: Gauteng City-Region Observatory.
+   https://doi.org/10.36634/2021.db.1
+
+GCRO (Gauteng City-Region Observatory). (2024). Quality of Life 7 (2023/24) Survey [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://www.datafirst.uct.ac.za/dataportal/index.php/collections/GCRO
+
+Götz, G., Ballard, R., Hassen, E.K., Hamann, C., Mahamuza, P., Maree, G., Miles-Timotheus, S.,
+  Modiba, M., Murahwa, B., Mushongera, D., Naidoo, Y., Naidoo, Y. and Ndagurwa, P. (2023).
+  Statistical surprises: Key Results from Census 2022 for Gauteng. GCRO Rapid Research Paper.
+  Johannesburg: Gauteng City-Region Observatory. https://doi.org/10.36634/PTPX7414
+
+Hamann, C. and Ballard, R. (2018) Support for bringing back influx-control. GCRO Map of the
+  Month, April. Johannesburg: Gauteng City-Region Observatory.
+  https://doi.org/10.36634/YVSW4915
+
+Migration Data Portal. (2022). ‘Urbanization and migration’ [Webpage].
+  https://www.migrationdataportal.org/themes/urbanization-and-migration
+
+Mlilo, S. and Misago, J.P. (2019). ‘Xenophobic violence in South Africa: 1994-2018: An Overview’.
+  Johannesburg: Xenowatch and the African Centre for Migration and Society, University of the
+  Witwatersrand. https://www.xenowatch.ac.za/wp-content/uploads/2019/03/Xenophobic-
+  Violence-in-South-Africa-1994-2018_An-Overview.pdf
+
+Turok, I. (2014). ‘South Africa’s tortured urbanisation and the complications of reconstruction’. In
+  G. McGranahan and G. Martine (Eds.), Urban growth in emerging economies: Lessons from the
+  BRICS (pp. 143–190). Abingdon, UK: Routledge.
+
+
+
+
+                                                  15
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY
+
+
+
+About the authors
+Richard Ballard | https://orcid.org/0000-0001-6244-6946
+
+Richard Ballard trained in the field of geography at the University of KwaZulu-Natal and the
+University of Wales, Swansea. One of his research themes is on the relationship between the ideals
+of spatial transformation and real world processes that produce urban space. A second area of
+interest is the way in which residents of South Africa's cities form identities in relation to the places
+where they live and the people who share these spaces. A third area of interest is urban governance
+and politics, with publications on local government elections, participatory governance processes,
+social movements and everyday resistance.
+
+Christian Hamann | https://orcid.org/0000-0002-2129-8550
+
+Christian Hamann is a Researcher at the GCRO. He completed his undergraduate studies in Town
+and Regional Planning at the University of Pretoria before embarking on an Honours degree in
+Geography (BSocSci Hons), also at the University of Pretoria. He then enrolled for a Master’s degree
+in Geography at the University of South Africa, which he completed at the beginning 2016. His
+research interests primarily relate to the GCRO’s ‘Social change’ and ‘Spatial transformation’
+research themes, but he enjoys engaging in a variety of projects related to analytics, cartographies
+and visualisations. His most recent work focused on socio-spatial change, specifically racial-
+residential segregation and socio-economic inequality. Christian is currently a registered PhD
+student at the University of Pretoria, researching the ‘Spatial mechanisms that enable equality of
+opportunity and social mobility in Gauteng’.
+
+Samkelisiwe Khanyile | https://orcid.org/0000-0002-7620-7628
+
+Samkelisiwe Khanyile is a Researcher at the GCRO. She holds a PhD from the University of the
+Witwatersrand in Geography. She has experience working in the fields of geography, sustainability,
+GIS and Remote Sensing. Her research interests centre around investigating the applications of
+GIS, remote sensing and similar data analytics technologies for informing sustainable and just
+urban development and planning.
+
+Mamokete Modiba | https://orcid.org/0000-0001-6353-4948
+
+Mamokete Modiba is a Senior Researcher and thematic lead for the ‘Inclusive economies’ research
+programme at the GCRO. She holds a PhD from the University of the Witwatersrand. With a
+background in urban planning, her research interests span across a variety of areas, including local
+economic development, urban governance, informal and township economies, economic inclusion
+of marginalised groups. She is mainly interested in the dynamics of the informal economy,
+particularly its governance and the interface between the state and informal actors.
+
+Thembani Mkhize | https://orcid.org/0000-0003-1820-2869
+
+A Researcher at the GCRO, Thembani Mkhize holds three planning qualifications – a BSc in Urban
+and Regional Planning (2011), a BSc with Honours in Urban and Regional Planning (2012) and an
+MSc in Urban and Regional Planning (Urban Studies) (2014) – all of which were obtained from the
+University of the Witwatersrand, Johannesburg. Thembani has wide research interests, including
+urban regeneration, community participation, social cohesion, critical toponymy, municipal
+demarcation and large-scale city politics.
+
+
+
+                                                   16
+                                                              MIGRATION AND MOVING HOME
+
+
+
+Yashena Naidoo | https://orcid.org/0000-0003-3171-448X
+
+Yashena Naidoo is a Junior Researcher at the GCRO, where her work focuses on data science and
+the use of data to understand urban issues. She obtained her Master’s in Geoinformatics with
+distinction from the University of Pretoria. Yashena’s current research focuses on the use of spatial
+analysis and remote sensing techniques to broaden understanding of socio-economic realities in
+urban environments, and she is interested in the use of data-driven approaches that can inform
+policy. She also has a keen interest in the use of machine learning and analytics to leverage open
+data within the geospatial domain to inform better decision-making.
+
+
+
+
+                                                 17
+GAUTENG CITY-REGION OBSERVATORY
+
+
+                 6th Floor University Corner
+  11 Jorissen St (Cnr Jorissen and Jan Smuts)
+                               Braamfontein
+                              Johannesburg
+                      Gauteng, South Africa
+
+
+                         tel +27 11 717 7280
+                      email info@gcro.ac.za
+                             www.gcro.ac.za
+

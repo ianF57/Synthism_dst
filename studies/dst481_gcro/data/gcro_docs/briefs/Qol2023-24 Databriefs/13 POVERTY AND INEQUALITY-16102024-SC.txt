@@ -1,0 +1,945 @@
+                                      GCRO DATA BRIEF
+                                             # NO. 13
+
+
+
+
+ POVERTY AND INEQUALITY
+      FINDINGS FROM THE GCRO’S
+QUALITY OF LIFE SURVEY 7 (2023/24)
+                                             OCTOBER 2024
+                                                   Authors:
+                    Darlington Mushongera, Pedzisai Ndagurwa,
+            Shamsunisaa Miles-Timotheus and Christian Hamann
+                                       The GCRO comprises a partnership of:
+
+
+
+
+POVERTY AND INEQUALITY
+FINDING S FROM THE G C RO ’ S QUA LIT Y OF LIFE SURV E Y 7 (202 3/ 24)
+
+
+OCTOBER 2024                                               Copyright 2024 © Gauteng City-Region Observatory
+DOI: https://doi.org/10.36634/HBXF9126                     Published by the Gauteng City-Region Observatory
+Written by: Darlington Mushongera, Pedzisai Ndagurwa,      (GCRO), a partnership of the University of
+Shamsunisaa Miles-Timotheus and Christian Hamann           Johannesburg, the University of the Witwatersrand,
+Edited by: Richard Ballard and Mamokete Modiba             Johannesburg, the Gauteng Provincial Government
+Design: Breinstorm Architects                              and organised local government in Gauteng (SALGA).
+Cover typesetting: Lumina Datamatics
+Cover photographs: Tshepiso Seleka
+POVERTY AND INEQUALITY
+FINDINGS FROM THE GCRO’s
+QUALITY OF LIFE SURVEY 7 (2023/24)
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+Contents
+     Figures .................................................................................................................................................................................. ii
+PREFACE ................................................................................................................................................................................ iii
+HEADLINE FINDINGS .................................................................................................................................................... iv
+1.        INTRODUCTION ....................................................................................................................................................... 1
+2.        INCOME SOURCES ................................................................................................................................................. 2
+3.        TOTAL HOUSEHOLD INCOME ........................................................................................................................ 3
+4.        SPATIAL PATTERNS OF HOUSEHOLD INCOME ................................................................................. 4
+5.        THE STATE OF POVERTY IN GAUTENG ................................................................................................... 6
+6.        INCOME INEQUALITY ........................................................................................................................................ 11
+     6.1 Overall income inequality...................................................................................................................................... 11
+     6.2 Income inequality by sex of household head ................................................................................................ 14
+     6.3 Income inequality by population group .......................................................................................................... 17
+     6.4 Income inequality by municipality................................................................................................................... 20
+     References ......................................................................................................................................................................... 23
+     About the authors ........................................................................................................................................................... 25
+
+
+Figures
+Figure 1: Distribution of households by sources of income .................................................................................. 2
+Figure 2: Distribution of households by total monthly income over four QoL surveys ............................ 3
+Figure 3: Spatial patterns of average monthly income per capita by ward..................................................... 4
+Figure 4: Proportions of households below food, lower- and upper-bound poverty lines in Gauteng 7
+Figure 5: Proportions of households below food poverty line in Gauteng, by population group ........... 8
+Figure 6: Proportions of male-headed and female-headed household that are respondents from
+households below FPL......................................................................................................................................................... 9
+Figure 7: Proportions of respondents from households below FPL in each municipality..................... 10
+Figure 8: Gini coefficients for Gauteng over time .................................................................................................. 12
+Figure 9. Percentile ratios of household income in Gauteng over time ......................................................... 13
+Figure 10: Household income inequality by sex of household head over time ............................................ 14
+Figure 11: The p90/p10 ratios for male- and female-headed households over time ................................. 15
+Figure 12: Population and household income share by sex of household head over time ...................... 16
+Figure 13: Household income inequality by population group over time...................................................... 17
+Figure 14. Percentile ratios by population group over time................................................................................ 18
+Figure 15. Population and income shares by population group over time .................................................... 19
+Figure 16: Distribution of income by municipality and Gini coefficient over time .................................. 20
+Figure 17. Percentile ratios by municipality over time ........................................................................................ 21
+Figure 18. Population and income shares by municipality over time............................................................. 22
+
+
+
+
+                                                                                               ii
+                                                                     POVERTY AND INEQUALITY
+
+
+PREFACE
+The Quality of Life (QoL) Survey, conducted every two to three years, is the flagship project of the
+Gauteng City-Region Observatory (GCRO). The QoL Survey is designed to provide a regular
+understanding of the quality of life, socio-economic circumstances, satisfaction with service
+delivery, psycho-social attitudes, values, and other characteristics of residents in Gauteng. It serves
+as a tracking and diagnostic tool, affording a rich information resource for those people in policy-
+making, business, civil society and the public wanting to see where progress is being made, and
+where concerns remain.
+
+The QoL is a household-based survey with randomly selected adults (18+ years of age) as
+respondents. The GCRO has conducted seven QoL surveys since its inception in 2009:
+
+●   QoL I (2009) with 5 836 respondents in Gauteng and a total of 6 636 across the wider Gauteng
+    City-Region (GCR).
+●   QoL II (2011) with 16 729 respondents in Gauteng.
+●   QoL III (2013/14) with 27 490 respondents in Gauteng.
+●   QoL IV (2015/16) with 30 002 respondents in Gauteng.
+●   QoL V (2017/18) with 24 889 respondents in Gauteng.
+●   QoL 6 (2020/21) with 13 616 respondents in Gauteng.
+●   QoL 7 (2023/24) with 13 795 respondents in Gauteng.
+
+Each QoL sample is designed to be representative of the Gauteng population and each municipality
+within the province. The data is weighted on the basis of provincial population in terms of age, sex
+and population group distributions as provided by Statistics South Africa censuses and mid-year
+population estimates. The large sample size enables the GCRO to analyse, map and model the data
+through a range of innovative methods with a high degree of confidence and precision. The QoL
+sample is also designed to be geographically representative with interviews conducted in each of
+the 529 wards in Gauteng.
+
+This publication is one of a series of thematic GCRO Data Briefs showcasing the results of the
+QoL 7 (2023/24) Survey. These Data Briefs are based in part on an update of the QoL 6 (2020/21)
+Overview Report and may use text and figures from that report (de Kadt et al., 2021).
+
+Additional information on the QoL Survey can be found on the GCRO website.
+
+
+
+
+                                                  iii
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+HEADLINE FINDINGS
+   •   Average household incomes are higher in the central parts of Gauteng while lower incomes
+       are more common in peripheral areas such as the Sedibeng and West Rand district
+       municipalities. However, income inequality decreased in the Quality of Life (QoL) Survey 7
+       (2023/24) compared to previous survey levels, with the most significant reductions
+       observed in Sedibeng and the West Rand (Figure 3)
+   •   There has been a long-term increase in the proportion of Gauteng households living on
+       incomes below the poverty line. On average, there has been an increase of between six and
+       seven percentage points in food poverty and lower- and upper-bound poverty from 2009 to
+       the present (Figure 4).
+   •   The magnitude of poverty revealed in QoL 7 (2023/24), although decreasing from the
+       2020/21 COVID-19-related level, is still higher than in all previous QoL survey iterations
+       (Figure 4).
+   •   Food poverty is highest among the Black African (19%) and Coloured (16%) population
+       groups as of 2023/24, compared to 2% and 1% among the Indian/Asian and White
+       population groups, respectively (Figure 5).
+   •   Over the 2009 to 2023/24 period, the largest increase in food poverty occurred among the
+       Coloured population, from 1% to 16% (Figure 5).
+   •   Female-headed households experienced higher levels of food poverty compared to male-
+       headed households, with 24% of female-headed households affected compared to 12% of
+       male-headed households (Figure 6).
+   •   With a Gini coefficient of 65, Gauteng’s income inequality remains high. However, there
+       appears to have been a sustained decline in inequality since 2015 (Figure 8).
+   •   There is now a fairly significant difference in inequality between male- and female-headed
+       households, with Gini coefficients of 66 and 57, respectively (Figure 10).
+   •   In QoL 7 (2023/24), inequality has worsened among Coloured households compared to
+       other racial groups (Figure 13).
+
+
+
+
+                                               iv
+                                                                     POVERTY AND INEQUALITY
+
+
+
+
+    1. INTRODUCTION
+Poverty and inequality are legacies of apartheid that have persisted within South African society
+despite deliberate efforts by the post-1994 government to reverse them (Sulla and Zikhali, 2018).
+While the adoption of redistributive fiscal policies and the implementation of the social wage 1 have
+had a positive impact, poverty and inequality persist in the country (UNDP, 2014).
+
+Poverty and inequality are inextricably associated with the varying income-earning capacities of
+households. The GCRO Quality of Life (QoL) Survey collects a wide range of data that researchers
+can analyse to better understand these issues. This Data Brief focuses on household income because
+income is central in determining a household’s economic status and its ability to access essential
+resources such as food, clothing, housing and education, among others. Each QoL survey collects
+data on total monthly household income, and three QoL iterations have also gathered data on
+sources of household income, providing further information that assists in better understanding the
+trends and spatial patterns of poverty and inequality in Gauteng.
+
+Using the GCRO’s QoL data from 2009 to 2024 (QoL I, II, III, IV, V, 6 and 7), this Data Brief analyses
+sources of household income, current spatial patterns of household income per capita, poverty
+headcounts based on the food poverty lines and income inequality using the Gini coefficient. The
+results for poverty headcounts and inequality are disaggregated by population group, sex of
+household head and municipality.
+
+
+
+
+                                                  1
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+    2. INCOME SOURCES
+Understanding income sources provides a basis for evaluating the precarity of total household
+income in Gauteng. Figure 1 shows the distribution of households by their source of income, based
+on data from QoL IV (2015/16), QoL V (2017/18) and QoL 7 (2023/24). The figure shows that most
+households have multiple sources of income. The proportion of households earning their income
+solely from social grants has decreased over time, from 18% in QoL IV (2015/16) to just 2% in QoL 7
+(2023/24). Meanwhile, households with income solely derived from formal employment have more
+than doubled, from 8% in QoL IV (2015/16) to 20% in QoL 7 (2023/24). The proportions of
+households deriving income from informal employment have progressively decreased over QoL
+survey iterations. Households relying solely on remittances made up an average of 3% of total
+households over the period under analysis.
+Figure 1: Distribution of households by sources of income
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL V (2017/18); GCRO QoL IV (2015/16)*
+
+
+
+
+*The QoL 6 (2020/21) survey did not collect data on household income sources.
+
+
+
+
+                                                            2
+                                                                     POVERTY AND INEQUALITY
+
+
+
+    3. TOTAL HOUSEHOLD INCOME
+Although information on income is notoriously difficult to collect, the QoL surveys have managed to
+gather sufficient responses on monthly income to analyse household financial conditions. However,
+a significant number of households did not report their monthly income (22.8%), which is important
+to consider when interpreting the data. Based on the data that households did provide, we analysed
+their total monthly income across the Gauteng City-Region (GCR). The income data, reported in
+nominal terms, was grouped according to cohorts ranging from no income to more than R76 800 per
+month.
+
+Figure 2 shows the proportion of households in each income bracket over four QoL surveys covering
+a period of eight years. While there have been negligible shifts in the upper income brackets from
+R25 601 upwards, it is quite evident that there have been nominal increases in income within the
+low- and middle-income groups. In particular, the proportions of households in the lowest four
+income bands (‘no income’ to R801–R1 600) decreased over the QoL IV (2015/16) to QoL 7
+(2023/24) period, excluding QoL 6 (2020/21), which was conducted during the COVID-19
+pandemic.
+
+Meanwhile, there have been notable increases in the proportions of households within the R3 201–
+R6 400 and R6 401–R12 800 income bands. The shifts in the distribution of households by monthly
+income are more pronounced between QoL 6 (2020/21) and QoL 7 (2023/24) and may suggest a
+significant recovery from the adverse effects of the COVID-19 pandemic, during which economic
+activities were disrupted.
+Figure 2: Distribution of households by total monthly income over four QoL surveys
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); GCRO QoL V (2017/18); GCRO QoL IV (2015/16)
+
+
+
+
+                                                  3
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+    4. SPATIAL PATTERNS OF HOUSEHOLD INCOME
+Household income per capita is an important predictor of well-being and quality of life, as it is
+closely linked to a household’s ability to access essential resources and services such as healthcare,
+education, housing, assets and recreational facilities. Understanding the spatial patterns of
+household income per capita provides valuable insights into poverty and inequality across
+Gauteng’s municipalities (see Box 1).
+Box 1: Municipalities in Gauteng
+
+     •   Metropolitan municipalities:
+         City of Ekurhuleni, City of Johannesburg, City of Tshwane
+     •   Sedibeng District Municipality:
+         Emfuleni Local Municipality, Lesedi Local Municipality and Midvaal Local Municipality
+     •   West Rand District Municipality:
+         Merafong City Local Municipality, Mogale City Local Municipality,
+         Rand West City Local Municipality
+
+This section of the report maps the distribution of household per capita income across the GCR
+using QoL 7(2023/24) data. Figure 3 shows the spatial distribution of the average income per capita
+at ward level, with notable differences between municipalities.
+Figure 3: Spatial patterns of average monthly income per capita by ward
+
+Data source: QoL 7 (2023/24)
+
+
+
+
+                                                   4
+                                                                    POVERTY AND INEQUALITY
+
+
+
+The wards with higher average household income per capita are mainly in the three metropolitan
+municipalities located in central Gauteng – the City of Johannesburg, City of Ekurhuleni and the
+City of Tshwane. In the City of Ekurhuleni and City of Johannesburg, higher incomes are
+concentrated in the northern suburbs, whereas in the City of Tshwane, they are mainly on the
+southern side.
+
+Wards in the local and district municipalities have the lowest average per capita incomes. For
+example, wards in West Rand, much of Sedibeng and the northern part of the City of Tshwane all
+exhibit low average per capita incomes. This pattern, as shown in Figure 3, is a persistent
+characteristic of the GCR, as highlighted in previous research (see Mushongera et al., 2018). Of the
+six local municipalities, Midvaal stands out as the only one with a notable segment of the
+municipality where average per capita incomes range between R5 860–R14 407 and R15 949–
+R27 369.
+
+
+
+
+                                                  5
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+    5. THE STATE OF POVERTY IN GAUTENG
+Communities within Gauteng are confronted by a range of challenges, including poverty. This
+section examines the dynamics of poverty in the province using household income data collected
+over seven QoL survey iterations, from QoL I (2009) to QoL 7 (2023/24).
+
+The analysis uses the inflation-adjusted poverty lines that Statistics South Africa published in 2023
+(StatsSA, 2023). Since 2008, StatsSA has published a set of lines for assessing poverty across the
+entire population in support of various anti-poverty policies. StatsSA’s poverty line metrics provide
+statistical standards and a systematic approach to reporting monetary poverty indicators (StatsSA,
+2008). Using the cost-of-basic-needs (CBN) approach, StatsSA generates three national poverty
+lines: the food poverty line (FPL); the lower-bound poverty line (LBPL); and the upper-bound
+poverty line (UBPL).
+
+The FPL, or extreme poverty line, refers to the amount of money an individual needs to meet the
+minimum daily nutritional intake, which is currently pegged at R760. The LBPL (currently set at
+R1 058) includes the FPL plus the average cost of essential non-food items for households whose
+food expenditure is below, but close to, the FPL. The UBPL (currently set at R1 558) is the FPL plus
+the average cost of non-food items for households whose food expenditure matches the FPL.
+
+This Data Brief reports on all three poverty lines at the provincial level but zeroes in on the FPL for
+an analysis of the sex of respondents, their population group and municipality of residence.
+
+The proportion of Gauteng households in poverty has increased between 2009 and 2023/24. As
+shown in Figure 4, the proportion of households below the FPL has increased from 10% in 2009,
+peaking at 23% in 2020/21, before decreasing to 16% in 2023/24. The situation in 2020/21 was
+clearly linked to the effects of the COVID-19 pandemic, which caused many households to lose their
+livelihoods as a result of the lockdown.
+
+The eight-percentage point drop between QoL 6 (2020/21) and QoL 7 (2023/24) is evidence of a
+post-pandemic recovery. The decline in the proportion of people living below the FPL suggests that
+some households have recovered from the economic shock of the pandemic and related policies.
+However, 16% of households are still below the FPL in QoL 7 (2023/24) – six percentage points
+higher than the 2009 poverty level of 10% and four points higher than the pre-COVID level of 12%
+recorded in QoL V (2017/18).
+The LBPL has followed a similar trend to the FPL, but with slightly more pronounced fluctuations.
+The proportion of households below the LBPL peaked in QoL 6 (2020/21) at 33%, then declined to
+23% in QoL 7 (2023/24). Similarly, the UBPL peaked at 42% in QoL 6 (2020/21) and dropped to 32%
+in QoL 7 (2023/24). According to the 2023 General Household Survey, Gauteng has an estimated
+5 779 000 households (StatsSA, 2024). With 16% of these households living below the FPL, an
+estimated 924 640 households – nearly a million – are in poverty. This is a significantly large
+number for an economically vibrant province like Gauteng.
+
+
+
+
+                                                   6
+                                                                    POVERTY AND INEQUALITY
+
+
+
+Figure 4: Proportions of households below food, lower- and upper-bound poverty lines in Gauteng
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); GCRO QoL V (2017/18); GCRO QoL IV (2015/16);
+              GCRO QoL III (2013/14); GCRO QoL II (2011); GCRO QoL I (2009)
+
+
+
+
+Chapter 2 of the Constitution of the Republic of South Africa (Section 27(1)(b)) guarantees the right
+to access sufficient food and water (DJCD, n.d.). This section examines food poverty among the four
+major population groups in Gauteng. As shown in Figure 5, there are significant differences in the
+proportion of households living below the FPL (R760 at the time of analysis). Food poverty is
+highest among the Black African population, followed by Coloured and Indian/Asian respondents,
+and lowest among White respondents.
+
+
+
+
+                                                  7
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+In QoL 1 (2009), food poverty among the Black African population group was 11 percentage points
+higher than that of the Coloured population, but by QoL 7 (2023/24), the gap had narrowed to just
+three percentage points. This shift is largely due to a marked rise in poverty levels within the
+Coloured population between QoL I (2009) and QoL III (2013/14), followed by a slower decrease
+after QoL 6 (2020/21). Over the entire period under examination, poverty levels have increased long
+term among both the Black African (from 12% to 19%) and Coloured (from 1% to 16%) population
+groups. In contrast, poverty levels have decreased for the Indian/Asian (from 5% to 1%) population
+group and remained constant for White people (at 1%).
+
+The COVID-19 pandemic caused sharp increases in food poverty: 12 percentage points for Black
+African respondents, nine percentage points for Coloured respondents and seven percentage points
+for Indian/Asian respondents. Recovery was greatest among the Black African population group,
+with food poverty declining from 27% in QoL 6 (2020/21) to 19% in QoL 7 (2023/24).
+Figure 5: Proportions of households below food poverty line in Gauteng, by population group
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); GCRO QoL V (2017/18); GCRO QoL IV (2015/16);
+              GCRO QoL III (2013/14); GCRO QoL II (2011); GCRO QoL I (2009)
+
+
+
+
+                                                  8
+                                                                   POVERTY AND INEQUALITY
+
+
+
+Across all QoL surveys, a greater proportion of female-headed households have consistently fallen
+below the FPL compared to male-headed households. As shown in Figure 6, the gap between these
+groups has widened over time. In the QoL I (2009) survey, food poverty among female-headed
+households was 14%, double the 7% in male-headed households. This gap has since increased,
+standing at 12% in QoL 7 (2023/24). The widening disparity is due to a ten percentage point
+increase in food poverty among female-headed households between QoL I (2009) and QoL 7
+(2023/24), compared to a five point increase in male-headed households. In QoL 7 (2023/24), 24%
+of female-headed households are living below FPL, compared to 12% of male-headed households.
+Figure 6: Proportions of male-headed and female-headed household that are respondents from
+households below FPL
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); GCRO QoL V (2017/18); GCRO QoL IV (2015/16);
+              GCRO QoL III (2013/14); GCRO QoL II (2011); GCRO QoL I (2009)
+
+
+
+
+The preceding sections have shown that the proportion of Gauteng households below the FPL has
+increased between QoL I (2009) and QoL 7 (2023/24). This section examines the trends in the
+proportion of households below the FPL at the municipal level. Most municipalities show a long-
+term increase in the proportion of households below the FPL, with the exception of Rand West City,
+where the trend varies. (Figure 7). Rand West City is the only municipality with a lower proportion
+of households below the FPL in 2023/24 (13%) compared to 2009 (18%) (Figure 7).
+
+
+
+
+                                                 9
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+A comparison of the three metropolitan municipalities shows that the City of Johannesburg (13%)
+has the lowest proportion of households below the FPL in QoL 7 (2023/24), compared to 17% and
+19% in the City of Ekurhuleni and City of Tshwane, respectively. Between QoL I (2009) and QoL IV
+(2015/16), the City of Ekurhuleni experienced a more rapid increase in the proportion of households
+below the FPL than both the City of Johannesburg and the City of Tshwane.
+
+In the Sedibeng District Municipality, the proportion of households below the FPL was lowest in
+Midvaal Local Municipality and highest in Emfuleni Local Municipality over the period analysed. In
+the West Rand District Municipality, food poverty is greatest for the Rand West City and Merafong
+City local municipalities in QoL 7 (2023/24), while Mogale City Local Municipality fared better
+than the other two.
+
+All municipalities reached peak levels of households below the FPL in QoL 6 (2020/21), with Lesedi
+Local Municipality (30%) having the highest proportion, followed by the local municipalities of
+Rand West City (29%), Merafong City (28%) and Emfuleni (27%). Rand West City Local
+Municipality experienced the largest post-COVID decrease, with a 16 percentage point drop in the
+proportion of households below the FPL.
+Figure 7: Proportions of respondents from households below FPL in each municipality
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); GCRO QoL V (2017/18); GCRO QoL IV (2015/16);
+              GCRO QoL III (2013/14); GCRO QoL II (2011); GCRO QoL I (2009)
+
+
+
+
+                                                 10
+                                                                    POVERTY AND INEQUALITY
+
+
+
+    6. INCOME INEQUALITY
+South Africa is widely recognised as one of the most unequal countries in the world, with a Gini
+coefficient that frequently surpasses 60 (Stats SA, 2019). The Gini coefficient, which ranges from
+0 (perfect equality) to 100 (maximum inequality), measures income distribution within a
+population. High Gini coefficient values point to significant disparities in income between
+households. Inequality, alongside poverty and unemployment, form the triple threat facing the
+country.
+
+This section of the Data Brief analyses income inequality in Gauteng using household income data
+from the GCRO QoL surveys. Despite the challenges of collecting accurate income data, the QoL
+surveys provide a robust basis for understanding income distribution in the region. We explore how
+income inequality varies not only at the provincial level but also across municipalities and
+demographic segments, such as population groups and the gender of the household head.
+Additionally, we delve into percentile ratios and population and income shares to provide a more
+nuanced analysis. Results from the current QoL 7 (2023/24) survey are compared with those from
+previous QoL iterations to illustrate changes over time.
+
+6.1 Overall income inequality
+Since QoL I (2009), Gauteng has exhibited very high levels of income inequality, with notable shifts
+occurring over the last 15 or so years. In the first three QoL surveys – QoL I (2009), QoL II (2011)
+and QoL III (2013/14) – income inequality was very high and getting higher, with Gini coefficients
+of 72%, 74% and 76%, respectively (see Figure 8). This upward trajectory highlights a period of
+growing income disparity in Gauteng. However, after the peak of 79% recorded in QoL III (2013/14),
+the trend began to reverse such that by the time of QoL V (2017/18), the Gini coefficient had
+decreased to 63%, indicating a period of improving income equality.
+
+Marking a significant setback in progress made since QoL III (2013/14), the impact of the COVID-
+19 pandemic is evident in QoL 6 (2020/21), where the Gini coefficient surged to 72%. The pandemic
+disrupted livelihoods, particularly for vulnerable households, leading to a sudden rise in income
+inequality as many Gauteng residents lost jobs or faced income reductions. By the time of QoL 7
+(2023/24), the Gini coefficient had dropped again to 65%, returning to levels observed during QoL V
+(2017/18). This decline suggests a resumption of the downward trend in inequality that had been
+interrupted by the pandemic. The drop in the Gini coefficient between QoL 6 (2020/21) and QoL 7
+(2023/24) likely reflects the region’s gradual economic recovery, with measures such as
+government social grants provided to poor and low-income households.
+
+
+
+
+                                                 11
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+Figure 8: Gini coefficients for Gauteng over time
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); GCRO QoL V (2017/18); GCRO QoL IV (2015/16);
+              GCRO QoL III (2013/14); GCRO QoL II (2011); GCRO QoL I (2009)
+
+
+
+
+                                                    12
+                                                                       POVERTY AND INEQUALITY
+
+
+
+Percentile ratio
+To further analyse the Gini coefficient for Gauteng, we estimated percentile distributions of
+different households in relation to the total household income reported in the surveys (see
+Figure 9). We computed the p90/p10 ratio on total household income, which provides valuable
+insight into income inequality by measuring the income ratio of the bottom 10% (10th percentile)
+against the income of households in the 90th percentile. A lower p90/p10 ratio represents greater
+equality while a higher ratio represents high inequality, representing huge gaps between the rich
+and poor.
+
+Between QoL I (2009) and QoL IV (2015/16), the p90/p10 ratio was high, averaging at 32 before
+dropping to 13 in QoL V (2017/18). The surge to 37 in QoL 6 (2020/21) resonates with the rise in the
+overall Gini coefficient observed in Figure 8 and can be linked to the socio-economic impact of the
+COVID-19 pandemic. Between QoL 6 (2020/21) and QoL 7 (2023/24), the percentile ratio fell from
+37 to 19, suggesting a narrowing of the income gap between wealthier and poorer households.
+However, even with a lower ratio, a p90/p10 ratio of 19 still suggests high levels of income inequality
+in Gauteng because households in the 90th percentile earn 19 times more than households in the
+10th percentile.
+Figure 9. Percentile ratios of household income in Gauteng over time
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); GCRO QoL V (2017/18); GCRO QoL IV (2015/16);
+              GCRO QoL III (2013/14); GCRO QoL II (2011); GCRO QoL I (2009)
+
+
+
+
+                                                  13
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+6.2 Income inequality by sex of household head
+We also examined how income inequality varies in relation to the sex of the household head, using
+separate Gini coefficients for each group. This analysis provided distinct results for male-headed
+and female-headed households.
+
+Similar to the general Gauteng scenario, income inequality was very high and getting higher for both
+groups in the first three QoL surveys (2009, 2011 and 2013/14), with a Gini coefficient ranging
+between 71 and 76. There was a reduction in the Gini coefficient for both groups in QoL IV
+(2015/16) and QoL V (2017/218), with female-headed households falling much lower than male-
+headed households. In QoL 7 (2023/24), the Gini coefficient for male-headed households was 66
+whereas female-headed households were at 57. As illustrated in Figure 10, there has been a notable
+decrease in the Gini coefficients in QoL 7 (2023/24) compared to QoL 6 (2020/21). Although the
+Gini coefficient for female-headed households is lower than for male-headed households, female-
+headed households tend to be concentrated in lower income brackets such that their lower Gini
+coefficient has little significance.
+Figure 10: Household income inequality by sex of household head over time
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); GCRO QoL V (2017/18); GCRO QoL IV (2015/16);
+              GCRO QoL III (2013/14); GCRO QoL II (2011); GCRO QoL I (2009)
+
+
+
+
+                                                 14
+                                                                    POVERTY AND INEQUALITY
+
+
+
+Percentile ratio
+When examining the p90/p10 ratios by sex of household head, we observe that in QoL 7 (2023/24),
+the 90th percentile for male-headed households earned 27 times more than their counterparts in
+the 10th percentile, while the 90th percentile of female-headed households earned 13 times more
+than those in the 10th percentile. This suggests that there is a larger income gap for male-headed
+households compared to their female-headed counterparts.
+
+Across all QoL surveys, the p90/p10 ratios are higher for male-headed households than for female-
+headed households (see Figure 11). This result indicates huge disparities in income among male-
+headed households, which was particularly evident in QoL IV (2015/16) and QoL 6 (2020/21),
+where the ratio was 53 for both periods.
+Figure 11: The p90/p10 ratios for male- and female-headed households over time
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); GCRO QoL V (2017/18); GCRO QoL IV (2015/16);
+              GCRO QoL III (2013/14); GCRO QoL II (2011); GCRO QoL I (2009)
+
+
+
+
+                                                 15
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+Income share
+To further illustrate income inequality between male- and female-headed households, we also
+analysed the income share of both groups relative to the population share. In QoL 7 (2023/24),
+male-headed households accounted for 61% of the population while female-headed households
+made up 39% (see Figure 12). However, the income share for female-headed households was 24%
+whereas male-headed households accounted for 76% of total income. This picture prevails across
+all the QoL surveys, indicating persistent inequality between male-headed and female headed
+households. The average monthly income for male-headed households was R15 131, compared to
+R7 662 for female-headed households, reinforcing the point that, despite their lower Gini
+coefficient, on average, female-headed households earn 50% less than male-headed households,
+indicating huge income disparities between the two groups.
+Figure 12: Population and household income share by sex of household head over time
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); GCRO QoL V (2017/18); GCRO QoL IV (2015/16);
+              GCRO QoL III (2013/14); GCRO QoL II (2011); GCRO QoL I (2009)
+
+
+
+
+                                                 16
+                                                                       POVERTY AND INEQUALITY
+
+
+
+6.3 Income inequality by population group
+Income inequality in South Africa also varies significantly by population group. The QoL 7
+(2023/24) results in Figure 13 show that income inequality was highest among Coloured
+households at 65%, followed by Black/African households at 60%. For Black African and Coloured
+households, inequality has been consistently high across all QoL iterations as compared to both
+White and Indian/Asian households.
+
+Each population group experienced a decline in inequality during QoL III (2011) and QoL V
+(2017/18) – a result that is consistent with the fall in overall inequality over the same period shown
+in Figure 8 above.
+Figure 13: Household income inequality by population group over time
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); GCRO QoL V (2017/18); GCRO QoL IV (2015/16);
+              GCRO QoL III (2013/14); GCRO QoL II (2011); GCRO QoL I (2009)
+
+
+
+
+                                                  17
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+Percentile ratio
+In terms of the p90/p10 ratios, we observe a decline for all race groups in QoL 7 (2023/24)
+compared to QoL 6 (2020/21). While the ratios for Black African and Indian/Asian households are
+both at 13, the ratios for Coloured and White households are higher at 19. When compared to QoL V
+(2017/18), this disparity indicates that the income gap for Black African and Coloured households
+has narrowed while that of White households has expanded.
+
+Across all QoL iterations (Figure 14), there are significant gaps in income between poor households
+in the 10th percentile in relation to households in the 90th percentile. The high ratios observed in
+QoL 6 (2020/21) may have been a direct consequence of the economic effects of the pandemic.
+However, the ratio for Indian/Asian households during the pandemic stands as an outlier, at 106,
+which suggests there are underlying causes for the income disparity within this group.
+Figure 14. Percentile ratios by population group over time
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); GCRO QoL V (2017/18); GCRO QoL IV (2015/16);
+              GCRO QoL III (2013/14); GCRO QoL II (2011); GCRO QoL I (2009)
+
+
+
+
+                                                    18
+                                                                        POVERTY AND INEQUALITY
+
+
+
+Income share
+Historically, White households hold a disproportionately higher share of total income more
+generally, while Black African households, despite being the majority population, account for a
+smaller income share.
+
+In the current QoL 7 survey (2023/24), the population share for Black/African households is 87%
+compared to 8% for White households. However, the income share for Black/African households is
+64%, whereas for White households the income share is 27% (see Figure 15). Although the income
+share for White households was high, there was a decline compared to QoL 6 (2020/21), where
+White households stood at 35% of total income. This result may be explained by the recent
+phenomenon of White households emigrating out of Gauteng, either oversees or to other provinces
+in South Africa, particularly the Western Cape.
+
+QoL 7 (2023/24) also reveals significant disparities in average income across different Gauteng
+population groups. The mean income for Black/African households is R9 043, followed by Coloured
+households at R18 490, then Indians/Asian households at R33 000 and White households at
+R38 776. Such differences in average earnings could explain Gauteng’s high income inequality, with
+the QoL 7 (2023/24) Gini coefficient standing at 65 (as shown in Figure 8).
+Figure 15. Population and income shares by population group over time
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); GCRO QoL V (2017/18); GCRO QoL IV (2015/16);
+              GCRO QoL III (2013/14); GCRO QoL II (2011); GCRO QoL I (2009)
+
+
+
+
+                                                 19
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+6.4 Income inequality by municipality
+In all nine Gauteng municipalities, we observe high levels of income inequality across all survey
+iterations, with evidence of a decrease over time, most notably between QoL 6 (2020/21) and QoL 7
+(2023/24). While inequality levels were very high within the three larger metropolitan
+municipalities in QoL 7 (2023/24), they show a decrease when compared to QoL 6 (2020/21) (see
+Figure 16).
+
+In QoL 7 (2023/24), Ekurhuleni had the lowest Gini coefficient (60), followed by the City of
+Johannesburg (64) and the City of Tshwane (69). Although these Gini coefficients highlight wide
+inequality, they are quite low when compared to the QoL III (2013/14) results.
+
+In the Sedibeng District Municipality (Emfuleni, Lesedi and Midvaal local municipalities),
+household income inequality remains high, with Midvaal recording its highest Gini coefficient (67)
+in QoL 7 (2023/24), excluding QoL III (2013/14). The QoL III (2023/14) data was an outlier for
+Emfuleni and Midvaal, for which there has been a long-term rise in inequality, especially in Midvaal.
+
+In the West Rand District Municipality, all three local municipalities (Merafong City, Mogale City
+and Rand West City) experienced notable decreases in the Gini coefficient between QoL 6
+(2020/21) and QoL 7 (2023/24). For Rand West City, there has been a sustained downward shift in
+the Gini coefficient, despite the surge in QoL 6 (2020/21). Overall, there are high levels of income
+inequality across each Gauteng municipality.
+Figure 16: Distribution of income by municipality and Gini coefficient over time
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); GCRO QoL V (2017/18); GCRO QoL IV (2015/16);
+              GCRO QoL III (2013/14); GCRO QoL II (2011); GCRO QoL I (2009)
+
+
+
+
+                                                   20
+                                                                   POVERTY AND INEQUALITY
+
+
+
+Percentile ratio
+Figure 17 shows the p90/p10 ratios for each municipality across all QoL iterations. The result for
+the current QoL 7 (2023/24) survey shows that the p90/p10 ratio was highest in Midvaal (27) and
+lowest in Mogale City (9). Comparing the metros, the ratio was lowest in Ekurhuleni (19), whereas
+the City of Johannesburg and the City of Tshwane were both at 27. When examining the same result
+across each municipality over time, there is a noticeable narrowing of the gap between the rich and
+poor, which is reflected in the overall decline in the Gini coefficient.
+Figure 17. Percentile ratios by municipality over time
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); GCRO QoL V (2017/18); GCRO QoL IV (2015/16);
+              GCRO QoL III (2013/14); GCRO QoL II (2011); GCRO QoL I (2009)
+
+
+
+
+                                                    21
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+Income share
+An examination of population and income shares across Gauteng’s municipalities highlights the
+extent of spatial household income inequality in the province. A larger proportion of the population
+in Gauteng is concentrated in the three metropolitan areas, namely the City of Ekurhuleni (27%),
+City of Johannesburg (32%) and the City of Tshwane (27%), which accounts for most of the
+province’s population.
+
+In terms of the income share, Ekurhuleni accounts for 21% of income while the City of
+Johannesburg accounts for 37% (five percentage points more than expected) and the City of
+Tshwane accounts for 30% (three percentage-points more than expected). These amounts mean
+that households in the City of Johannesburg and City of Tshwane earn more on average than those
+in Ekurhuleni. With 89% of all income concentrated in the three metro municipalities, the six
+smaller local municipalities contribute very little to overall Gauteng income, totalling just 11%. As
+observed in our analysis of income by sex of household head, municipalities with lower Gini
+coefficients – such as Merafong, Rand West and Lesedi – are not necessarily better off since their
+low Gini coefficients occur at very low levels of average income when compared to the metros.
+Figure 18. Population and income shares by municipality over time
+
+Data sources: GCRO QoL 7 (2023/24); QoL 6 (2020/21); GCRO QoL V (2017/18); GCRO QoL IV (2015/16);
+              GCRO QoL III (2013/14); GCRO QoL II (2011); GCRO QoL I (2009)
+
+
+
+
+                                                  22
+                                                                     POVERTY AND INEQUALITY
+
+
+
+References
+de Kadt, J., Hamann, C., Mkhize, S.P. and Parker, A. (2021). Quality of Life Survey 6 (2020/21):
+   Overview report. Johannesburg: Gauteng City-Region Observatory.
+   https://doi.org/10.36634/2021.db.1
+
+DJCD (Department of Justice and Constitutional Development). (n.d.). ‘Chapter 2: Bill of Rights’.
+  https://www.justice.gov.za/constitution/SAConstitution-web-eng-02.pdf
+
+GCRO (Gauteng City-Region Observatory). (2009). Quality of Life Survey (2009) [Dataset]. Round
+  1. Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/q7gr-mh62
+
+GCRO (Gauteng City-Region Observatory). (2011). Quality of Life Survey II (2011) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/fskh-s266
+
+GCRO (Gauteng City-Region Observatory). (2014). Quality of Life Survey III (2013/14) [dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/gn3g-vc93
+
+GCRO (Gauteng City-Region Observatory). (2016). Quality of Life Survey IV (2015/16) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/w490-a496
+
+GCRO (Gauteng City-Region Observatory). (2019). Quality of Life Survey V (2017/18) [Dataset].
+  Version 1.1. Johannesburg and Cape Town: G CRO & DataFirst.
+  https://doi.org/10.25828/8yf7-9261
+
+GCRO (Gauteng City-Region Observatory). (2021). Quality of Life Survey 6 (2020/21) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst. https://doi.org/10.25828/wemz-
+  vf31
+
+GCRO (Gauteng City-Region Observatory). (2024). Quality of Life Survey 7 (2020/21) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://www.datafirst.uct.ac.za/dataportal/index.php/collections/GCRO
+
+Maree, G. (2024). Hunger and food security: Findings from the GCRO’s Quality of Life Survey 7
+  (2023/24). GCRO Data Brief No. 23. Johannesburg: Gauteng City-Region
+  Observatory. https://doi.org/10.36634/EDDD5612
+
+Mushongera, D., Kwenda, P., Ntuli, M., Tseng, D., Zikhali, P. and Ngwenya, P. (2018). Poverty and
+  inequality in the Gauteng City-Region. GCRO Research Report No. 9. Johannesburg: Gauteng
+  City-Region Observatory. https://doi.org/10.36634/CMXQ1334
+
+StatsSA (Statistics South Africa). (2008). Measuring poverty in South Africa: Methodological report
+   on the development of the poverty lines for statistical reporting [Technical Report, D0300].
+   Pretoria: Statistics South Africa.
+   https://www.justice.gov.za/commissions/feeshet/hearings/set5/set05-d1-DrPaliLehohla-
+   MeasuringPovertyReport.pdf
+
+StatsSA (Statistics South Africa). (2018). ‘Four facts about indigent households’ [Webpage].
+   StatsSA, 9 November. https://www.statssa.gov.za/?p=11722
+
+
+                                                  23
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE SURVEY 7 (2023/24)
+
+
+
+StatsSA (Statistics South Africa). (2019). Inequality trends in South Africa: A multidimensional
+   diagnostic of inequality [2019 Report No. 03-10-19]. Pretoria: Statistics South Africa.
+   https://www.statssa.gov.za/publications/Report-03-10-19/Report-03-10-192017.pdf
+
+StatsSA (Statistics South Africa). (2023). National poverty lines 2023 [Statistical release P0310.1].
+   Pretoria: Statistics South Africa.
+   https://www.stastssa.gov/publications/P03101/P031012023.pdf
+
+StatsSA (Statistics South Africa). (2024) General household survey 2023 [Statistical Release
+   P0318]. Pretoria: Statistics South Africa.
+   https://www.statssa.gov.za/publications/P0318/P03182023.pdf
+
+Sulla, V. and Zikhali, P. (2018). Overcoming poverty and inequality in South Africa: An assessment of
+   drivers, constraints and opportunities. Washington, DC: World Bank Group.
+   https://documents1.worldbank.org/curated/en/530481521735906534/pdf/
+
+Sulla, V., Zikhali, P. And Cuevas, P.F. (2022). Inequality in Southern Africa: An assessment of the
+   Southern African Customs Union. Washington, DC: World Bank Group.
+   https://documents1.worldbank.org/curated/en/099125303072236903/pdf/P1649270c02a1f06
+   b0a3ae02e57eadd7a82.pdf
+
+UNDP (United Nations Development Programme). (2014). The impacts of social and economic
+  inequality on economic development in South Africa. New York, NY: UNDP.
+  https://www.undp.org/south-africa/publications/undp-inequality-south-africa
+
+
+
+
+                                                  24
+                                                                      POVERTY AND INEQUALITY
+
+
+
+About the authors
+Darlington Mushongera | https://orcid.org/0000-0002-6939-3864
+
+Darlington Mushongera is a Senior Researcher at the GCRO specialising in poverty and inequality
+research. He holds a PhD in Town and Regional Planning from the University of the Witwatersrand,
+an MPhil in Poverty, Land and Agrarian Studies from the University of the Western Cape, an MSc in
+Rural and Urban Planning from the University of Zimbabwe and an Honours degree in Economics
+from the University of Zimbabwe. Darlington is an expert in multidimensional poverty measurement
+methods and has published extensively in the area. He is currently the lead for the ‘Poverty, inequality
+and social mobility’ research theme at the GCRO.
+
+Pedzisai Ndagurwa | https://orcid.org/0000-0001-5628-4901
+
+At the time of writing of this Data Brief, Pedzisai Ndagurwa was a Senior Researcher at the GCRO, in
+that role between August 2022 and August 2023. At the GCRO, he served as the lead of the
+‘Understanding quality of life’ research theme and led the Quality of Life 7 Survey (2023/24)
+implementation. Pedzisai holds a PhD from the University of the Witwatersrand in Demography and
+Population Studies. He also holds a Master’s degree in Population Studies and a Bachelor’s degree in
+Social Sciences (Industrial Psychology and Management) from the University of KwaZulu-Natal.
+Pedzisai is currently a Senior Lecturer in Demography and Population Studies at the University of
+the Witwatersrand.
+
+Shamsunisaa Miles-Timotheus | https://orcid.org/0000-0003-1875-2465
+
+At the time of writing this Data Brief, Shamsunisaa Miles-Timotheus was a GCRO intern working on
+the implementation of the Quality of Life 7 (2023/24) Survey. She is currently serving as a Junior
+Researcher for Quality of Life at the GCRO. Shamsunisaa obtained her Master’s degree in Health
+Demography from the University of the Witwatersrand in 2021, and she also holds an Honours in
+Psychology and a Bachelor’s degree in Sociology and Psychology, also from the University of the
+Witwatersrand.
+
+Christian Hamann | https://orcid.org/0000-0002-2129-8550
+
+Christian Hamann is a Researcher at the GCRO. He completed his undergraduate studies in Town
+and Regional Planning at the University of Pretoria before embarking on an Honours degree in
+Geography (BSocSci Hons), also at the University of Pretoria. He then enrolled for a Master’s degree
+in Geography at the University of South Africa, which he completed at the beginning 2016. His
+research interests primarily relate to the GCRO’s ‘Social change’ and ‘Spatial transformation’
+research themes, but he enjoys engaging in a variety of projects related to analytics, cartographies
+and visualisations. His most recent work focused on socio-spatial change, specifically racial-
+residential segregation and socio-economic inequality. Christian is currently a registered PhD
+student at the University of Pretoria, researching the ‘Spatial mechanisms that enable equality of
+opportunity and social mobility in Gauteng’.
+
+
+
+
+                                                  25
+GAUTENG CITY-REGION OBSERVATORY
+
+
+                 6th Floor University Corner
+  11 Jorissen St (Cnr Jorissen and Jan Smuts)
+                               Braamfontein
+                              Johannesburg
+                      Gauteng, South Africa
+
+
+                         tel +27 11 717 7280
+                      email info@gcro.ac.za
+                             www.gcro.ac.za
+

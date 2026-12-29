@@ -1,0 +1,19 @@
+role,construct,ddi_variable,ddi_total_enumerated,n_valid_kept,n_excluded,pct_excluded,n_valid_categories,excluded_category_detail
+target_domain,D1_life_satisfaction,q9_9_life,13795,13795,0,0.0,5,
+target_domain,D2_trust_national_government,q7_11_gov_trust,13795,13795,0,0.0,5,
+target_domain,D3_basic_services_water,q2_2_water,13795,13795,0,0.0,5,
+target_domain,D4_household_financial_situation,q9_1_money,13795,13795,0,0.0,5,
+covariate,age,q14_2_age_recode,13795,13795,0,0.0,11,
+covariate,sex,a2_sex,13795,13795,0,0.0,2,
+covariate,education,q14_1_education_recode,13795,13703,92,0.6669,5,Unspecified=92
+covariate,household_size,q14_5_people_recode,13795,13795,0,0.0,7,
+covariate,income_band,q15_3_income_recode,13795,13795,0,0.0,7,
+covariate,housing,a3_dwelling_type_recode,13795,13795,0,0.0,3,
+covariate,water_source,q1_4_water,13795,13795,0,0.0,8,
+covariate,electricity,Any_electricity,13795,13603,192,1.3918,2,Dont know=192
+covariate,sanitation,q1_10_toilet_type,13795,13795,0,0.0,10,
+covariate,language,q14_9_language,13795,13795,0,0.0,13,
+covariate,municipality,municipality_coded,13795,13795,0,0.0,9,
+covariate_employment_src,working_q10_2,q10_2_working,13795,13795,0,0.0,2,
+covariate_employment_src,unemployed_q10_4,q10_4_unemployed,13795,13795,0,0.0,3,
+unmodeled_ddi_reference,population_group_not_in_profiles,a1_pop_group,13795,13795,0,0.0,5,

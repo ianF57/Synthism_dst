@@ -1,0 +1,486 @@
+{
+  "is_fixture": true,
+  "notice": "FIXTURE DATA: hand-written usefulness ratings for testing the Phase 5 scorer. Not a human study.",
+  "ratings": [
+    {
+      "condition": "simulation",
+      "item_id": "report-a",
+      "rater_id": "r1",
+      "dimension": "clarity",
+      "score": 5,
+      "decision_changed": true
+    },
+    {
+      "condition": "simulation",
+      "item_id": "report-a",
+      "rater_id": "r1",
+      "dimension": "traceability",
+      "score": 5,
+      "decision_changed": true
+    },
+    {
+      "condition": "simulation",
+      "item_id": "report-a",
+      "rater_id": "r1",
+      "dimension": "decision_relevance",
+      "score": 4,
+      "decision_changed": true
+    },
+    {
+      "condition": "simulation",
+      "item_id": "report-a",
+      "rater_id": "r1",
+      "dimension": "confidence_calibration",
+      "score": 4,
+      "decision_changed": true
+    },
+    {
+      "condition": "simulation",
+      "item_id": "report-a",
+      "rater_id": "r1",
+      "dimension": "would_act",
+      "score": 4,
+      "decision_changed": true
+    },
+    {
+      "condition": "simulation",
+      "item_id": "report-a",
+      "rater_id": "r2",
+      "dimension": "clarity",
+      "score": 4,
+      "decision_changed": false
+    },
+    {
+      "condition": "simulation",
+      "item_id": "report-a",
+      "rater_id": "r2",
+      "dimension": "traceability",
+      "score": 5,
+      "decision_changed": false
+    },
+    {
+      "condition": "simulation",
+      "item_id": "report-a",
+      "rater_id": "r2",
+      "dimension": "decision_relevance",
+      "score": 5,
+      "decision_changed": false
+    },
+    {
+      "condition": "simulation",
+      "item_id": "report-a",
+      "rater_id": "r2",
+      "dimension": "confidence_calibration",
+      "score": 3,
+      "decision_changed": false
+    },
+    {
+      "condition": "simulation",
+      "item_id": "report-a",
+      "rater_id": "r2",
+      "dimension": "would_act",
+      "score": 5,
+      "decision_changed": false
+    },
+    {
+      "condition": "simulation",
+      "item_id": "report-a",
+      "rater_id": "r3",
+      "dimension": "clarity",
+      "score": 5,
+      "decision_changed": false
+    },
+    {
+      "condition": "simulation",
+      "item_id": "report-a",
+      "rater_id": "r3",
+      "dimension": "traceability",
+      "score": 5,
+      "decision_changed": false
+    },
+    {
+      "condition": "simulation",
+      "item_id": "report-a",
+      "rater_id": "r3",
+      "dimension": "decision_relevance",
+      "score": 5,
+      "decision_changed": false
+    },
+    {
+      "condition": "simulation",
+      "item_id": "report-a",
+      "rater_id": "r3",
+      "dimension": "confidence_calibration",
+      "score": 4,
+      "decision_changed": false
+    },
+    {
+      "condition": "simulation",
+      "item_id": "report-a",
+      "rater_id": "r3",
+      "dimension": "would_act",
+      "score": 4,
+      "decision_changed": false
+    },
+    {
+      "condition": "simulation",
+      "item_id": "report-b",
+      "rater_id": "r1",
+      "dimension": "clarity",
+      "score": 4,
+      "decision_changed": true
+    },
+    {
+      "condition": "simulation",
+      "item_id": "report-b",
+      "rater_id": "r1",
+      "dimension": "traceability",
+      "score": 5,
+      "decision_changed": true
+    },
+    {
+      "condition": "simulation",
+      "item_id": "report-b",
+      "rater_id": "r1",
+      "dimension": "decision_relevance",
+      "score": 5,
+      "decision_changed": true
+    },
+    {
+      "condition": "simulation",
+      "item_id": "report-b",
+      "rater_id": "r1",
+      "dimension": "confidence_calibration",
+      "score": 3,
+      "decision_changed": true
+    },
+    {
+      "condition": "simulation",
+      "item_id": "report-b",
+      "rater_id": "r1",
+      "dimension": "would_act",
+      "score": 5,
+      "decision_changed": true
+    },
+    {
+      "condition": "simulation",
+      "item_id": "report-b",
+      "rater_id": "r2",
+      "dimension": "clarity",
+      "score": 5,
+      "decision_changed": false
+    },
+    {
+      "condition": "simulation",
+      "item_id": "report-b",
+      "rater_id": "r2",
+      "dimension": "traceability",
+      "score": 4,
+      "decision_changed": false
+    },
+    {
+      "condition": "simulation",
+      "item_id": "report-b",
+      "rater_id": "r2",
+      "dimension": "decision_relevance",
+      "score": 4,
+      "decision_changed": false
+    },
+    {
+      "condition": "simulation",
+      "item_id": "report-b",
+      "rater_id": "r2",
+      "dimension": "confidence_calibration",
+      "score": 4,
+      "decision_changed": false
+    },
+    {
+      "condition": "simulation",
+      "item_id": "report-b",
+      "rater_id": "r2",
+      "dimension": "would_act",
+      "score": 5,
+      "decision_changed": false
+    },
+    {
+      "condition": "simulation",
+      "item_id": "report-b",
+      "rater_id": "r3",
+      "dimension": "clarity",
+      "score": 4,
+      "decision_changed": false
+    },
+    {
+      "condition": "simulation",
+      "item_id": "report-b",
+      "rater_id": "r3",
+      "dimension": "traceability",
+      "score": 5,
+      "decision_changed": false
+    },
+    {
+      "condition": "simulation",
+      "item_id": "report-b",
+      "rater_id": "r3",
+      "dimension": "decision_relevance",
+      "score": 5,
+      "decision_changed": false
+    },
+    {
+      "condition": "simulation",
+      "item_id": "report-b",
+      "rater_id": "r3",
+      "dimension": "confidence_calibration",
+      "score": 3,
+      "decision_changed": false
+    },
+    {
+      "condition": "simulation",
+      "item_id": "report-b",
+      "rater_id": "r3",
+      "dimension": "would_act",
+      "score": 5,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-a",
+      "rater_id": "r1",
+      "dimension": "clarity",
+      "score": 4,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-a",
+      "rater_id": "r1",
+      "dimension": "traceability",
+      "score": 4,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-a",
+      "rater_id": "r1",
+      "dimension": "decision_relevance",
+      "score": 3,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-a",
+      "rater_id": "r1",
+      "dimension": "confidence_calibration",
+      "score": 3,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-a",
+      "rater_id": "r1",
+      "dimension": "would_act",
+      "score": 3,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-a",
+      "rater_id": "r2",
+      "dimension": "clarity",
+      "score": 3,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-a",
+      "rater_id": "r2",
+      "dimension": "traceability",
+      "score": 4,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-a",
+      "rater_id": "r2",
+      "dimension": "decision_relevance",
+      "score": 4,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-a",
+      "rater_id": "r2",
+      "dimension": "confidence_calibration",
+      "score": 2,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-a",
+      "rater_id": "r2",
+      "dimension": "would_act",
+      "score": 4,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-a",
+      "rater_id": "r3",
+      "dimension": "clarity",
+      "score": 4,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-a",
+      "rater_id": "r3",
+      "dimension": "traceability",
+      "score": 4,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-a",
+      "rater_id": "r3",
+      "dimension": "decision_relevance",
+      "score": 4,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-a",
+      "rater_id": "r3",
+      "dimension": "confidence_calibration",
+      "score": 3,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-a",
+      "rater_id": "r3",
+      "dimension": "would_act",
+      "score": 3,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-b",
+      "rater_id": "r1",
+      "dimension": "clarity",
+      "score": 3,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-b",
+      "rater_id": "r1",
+      "dimension": "traceability",
+      "score": 4,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-b",
+      "rater_id": "r1",
+      "dimension": "decision_relevance",
+      "score": 4,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-b",
+      "rater_id": "r1",
+      "dimension": "confidence_calibration",
+      "score": 2,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-b",
+      "rater_id": "r1",
+      "dimension": "would_act",
+      "score": 4,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-b",
+      "rater_id": "r2",
+      "dimension": "clarity",
+      "score": 4,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-b",
+      "rater_id": "r2",
+      "dimension": "traceability",
+      "score": 3,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-b",
+      "rater_id": "r2",
+      "dimension": "decision_relevance",
+      "score": 3,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-b",
+      "rater_id": "r2",
+      "dimension": "confidence_calibration",
+      "score": 3,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-b",
+      "rater_id": "r2",
+      "dimension": "would_act",
+      "score": 4,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-b",
+      "rater_id": "r3",
+      "dimension": "clarity",
+      "score": 3,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-b",
+      "rater_id": "r3",
+      "dimension": "traceability",
+      "score": 4,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-b",
+      "rater_id": "r3",
+      "dimension": "decision_relevance",
+      "score": 4,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-b",
+      "rater_id": "r3",
+      "dimension": "confidence_calibration",
+      "score": 2,
+      "decision_changed": false
+    },
+    {
+      "condition": "direct_llm",
+      "item_id": "report-b",
+      "rater_id": "r3",
+      "dimension": "would_act",
+      "score": 4,
+      "decision_changed": false
+    }
+  ]
+}

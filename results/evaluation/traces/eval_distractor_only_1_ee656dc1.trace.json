@@ -1,0 +1,1884 @@
+{
+  "run_id": "eval_distractor_only_1_ee656dc1",
+  "engine": {
+    "name": "reference",
+    "commit": "evaluation-phase1",
+    "version": "reference-1"
+  },
+  "seed": 4242,
+  "persona_count": 12,
+  "rounds": [
+    {
+      "index": 0,
+      "turns": [
+        {
+          "round": 0,
+          "turn": 0,
+          "agent_id": "c76a698e54686492",
+          "persona_id": "c76a698e54686492",
+          "segment": "brand_loyalist",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 386,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 407,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "ee4c35b4ee53cff726e2a5589f8f3e793740218699f6c972955fc51b9fa1eabc",
+          "context_tokens": 386,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 1,
+          "agent_id": "7f507bade23dbeed",
+          "persona_id": "7f507bade23dbeed",
+          "segment": "novelty_seeker",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 382,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 403,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "53925985f07e4b42a0bbe54968eec59fcb7b1e1e2366e603be2da0ae074fb1ba",
+          "context_tokens": 382,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 2,
+          "agent_id": "b671e64db3171201",
+          "persona_id": "b671e64db3171201",
+          "segment": "skeptic",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 385,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 406,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "5eb497bf48f084c62a2c82846aca37170ccb240f0984a43ec63f6177dce29cfe",
+          "context_tokens": 385,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 3,
+          "agent_id": "d68776db011aa664",
+          "persona_id": "d68776db011aa664",
+          "segment": "brand_loyalist",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 387,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 408,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "26a24eac69b15e63d1877f15616b0bbda1f2a8bd12dbfb843a260f330bb51a71",
+          "context_tokens": 387,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 4,
+          "agent_id": "26c9e729443db9b9",
+          "persona_id": "26c9e729443db9b9",
+          "segment": "convenience_first",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 386,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 407,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "03b49b3655ad1346200ec59548852f35308d0bd7170d1370ee15d5ee70e985e1",
+          "context_tokens": 386,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 5,
+          "agent_id": "501fff0f1e3f3df6",
+          "persona_id": "501fff0f1e3f3df6",
+          "segment": "novelty_seeker",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 382,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 403,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "a0399243cff9ed8b46687255a85171f128dc097017d4c29c939f3144af2630bc",
+          "context_tokens": 382,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 6,
+          "agent_id": "edae56292155cab6",
+          "persona_id": "edae56292155cab6",
+          "segment": "social_broadcaster",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 388,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 409,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "d0e1e592ba2ebfaf8b33b3144bbf01bc80431645eade34391af9bc383c54b9ac",
+          "context_tokens": 388,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 7,
+          "agent_id": "3edf40d2b4249dbb",
+          "persona_id": "3edf40d2b4249dbb",
+          "segment": "convenience_first",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 389,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 410,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "19e34f27fd36175e7c82800a479689818d629a3d1fc65bcfec46086c5b9297a2",
+          "context_tokens": 389,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 8,
+          "agent_id": "f56d845d24de797e",
+          "persona_id": "f56d845d24de797e",
+          "segment": "skeptic",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 384,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 405,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "17673d3186f2b6d9ac997532a2c73792b28dfde6532ab1b77841bccac600d215",
+          "context_tokens": 384,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 9,
+          "agent_id": "3c597ff1d733570b",
+          "persona_id": "3c597ff1d733570b",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 385,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 406,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "5e607292fba1cb8d4e92480c7f8f9501ec3d23859c0ad155ab9c4a2f565a0f08",
+          "context_tokens": 385,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 10,
+          "agent_id": "4a5fd2007c452ede",
+          "persona_id": "4a5fd2007c452ede",
+          "segment": "social_broadcaster",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 386,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 407,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "09b90825dc30ae8093470c1cd07dca9b29f1c97ed82e213221eb1cc0e2bd68d1",
+          "context_tokens": 386,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 11,
+          "agent_id": "2bedaca205715f2e",
+          "persona_id": "2bedaca205715f2e",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 383,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 404,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "143e61565e4dd16a7d2ecd9e78cbcc5b32f400f717b00ee3ddf34645bf85ed33",
+          "context_tokens": 383,
+          "search_query": null,
+          "search_result_count": 0
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "turns": [
+        {
+          "round": 1,
+          "turn": 0,
+          "agent_id": "26c9e729443db9b9",
+          "persona_id": "26c9e729443db9b9",
+          "segment": "convenience_first",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 754,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 775,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "653dbea68167f3114b4fed142f54d9e104fccebcf88f908a2d018d643f53e838",
+          "context_tokens": 754,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 1,
+          "agent_id": "501fff0f1e3f3df6",
+          "persona_id": "501fff0f1e3f3df6",
+          "segment": "novelty_seeker",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 3,
+              "agent_id": "d68776db011aa664"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 776,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 797,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "13889db36064199fe074d5b65021817b8f0123401a9c1fdafa21dde748d0e477",
+          "context_tokens": 776,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 2,
+          "agent_id": "3c597ff1d733570b",
+          "persona_id": "3c597ff1d733570b",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 5,
+              "agent_id": "501fff0f1e3f3df6"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 780,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 801,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "68cb03e1dd11489e4973b0f987a002a55216b13edba103790c7639f8edc679ee",
+          "context_tokens": 780,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 3,
+          "agent_id": "edae56292155cab6",
+          "persona_id": "edae56292155cab6",
+          "segment": "social_broadcaster",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 756,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 777,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "c7dc669d5644d05c0dc746a7d3cfeee8e3289cc56a02e13e1ad3d1ff3043a781",
+          "context_tokens": 756,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 4,
+          "agent_id": "c76a698e54686492",
+          "persona_id": "c76a698e54686492",
+          "segment": "brand_loyalist",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 2,
+              "agent_id": "b671e64db3171201"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 778,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 799,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "7dba05c802c9bd029b3a2b58314ee34b85ade5c73fe0b70bf7fbc29d0b0e1719",
+          "context_tokens": 778,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 5,
+          "agent_id": "d68776db011aa664",
+          "persona_id": "d68776db011aa664",
+          "segment": "brand_loyalist",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 6,
+              "agent_id": "edae56292155cab6"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 782,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 803,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "38f59b01dbbfddf0c5be4cc93cb59716a11f997283b125f8944772b1b076390e",
+          "context_tokens": 782,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 6,
+          "agent_id": "b671e64db3171201",
+          "persona_id": "b671e64db3171201",
+          "segment": "skeptic",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 4,
+              "agent_id": "26c9e729443db9b9"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 780,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 801,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "06f3ae9b6fe58f7e6624d736d4f99ebdce1b15a23f1dadbbb8a8c495d132cca2",
+          "context_tokens": 780,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 7,
+          "agent_id": "2bedaca205715f2e",
+          "persona_id": "2bedaca205715f2e",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 752,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 773,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "be9fb8298825885db14de5010041754cef9382cc3f432c23cb7364ba48aa5b2e",
+          "context_tokens": 752,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 8,
+          "agent_id": "4a5fd2007c452ede",
+          "persona_id": "4a5fd2007c452ede",
+          "segment": "social_broadcaster",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 0,
+              "agent_id": "c76a698e54686492"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 780,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 801,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "7228b8bb85d55f4a3297d6364f3518e13b5305e31d4149dbf7e495ade52803f5",
+          "context_tokens": 780,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 9,
+          "agent_id": "7f507bade23dbeed",
+          "persona_id": "7f507bade23dbeed",
+          "segment": "novelty_seeker",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 751,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 772,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "ed04325f7a7f4cfd4f02b082b11f60934787aad551f7c9eff255740da2170448",
+          "context_tokens": 751,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 10,
+          "agent_id": "f56d845d24de797e",
+          "persona_id": "f56d845d24de797e",
+          "segment": "skeptic",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 5,
+              "agent_id": "501fff0f1e3f3df6"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 779,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 800,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "bf3aa5bd2920a91fab5d93ed0e5bab59072468069b198bcf433335236bb259cf",
+          "context_tokens": 779,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 11,
+          "agent_id": "3edf40d2b4249dbb",
+          "persona_id": "3edf40d2b4249dbb",
+          "segment": "convenience_first",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 6,
+              "agent_id": "edae56292155cab6"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 785,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 806,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "5256f03c2a9bbb10a587a22d9c2233a7e933c87c1134a2440174f0e63b7816ca",
+          "context_tokens": 785,
+          "search_query": null,
+          "search_result_count": 0
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "turns": [
+        {
+          "round": 2,
+          "turn": 0,
+          "agent_id": "3c597ff1d733570b",
+          "persona_id": "3c597ff1d733570b",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 783,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 804,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "f2074b29ef3cf072e3119bf4947dfc28bc2e73db39653b47097971df7702221a",
+          "context_tokens": 783,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 1,
+          "agent_id": "7f507bade23dbeed",
+          "persona_id": "7f507bade23dbeed",
+          "segment": "novelty_seeker",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [
+            {
+              "round": 1,
+              "turn": 2,
+              "agent_id": "3c597ff1d733570b"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 806,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 827,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "cd9424d99da2eb20e66e886d67d458975c78a9b10af7c742e104c7e671e59c5b",
+          "context_tokens": 806,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 2,
+          "agent_id": "d68776db011aa664",
+          "persona_id": "d68776db011aa664",
+          "segment": "brand_loyalist",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 785,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 806,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "833fe14b6e9a846af4aa31350c05a9aaa8d78bca93830e691a7fba9d5d4c1469",
+          "context_tokens": 785,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 3,
+          "agent_id": "26c9e729443db9b9",
+          "persona_id": "26c9e729443db9b9",
+          "segment": "convenience_first",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 784,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 805,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "299e79fa39711eb01535f6467449c211ad4b3819f5ca27e3888dc441b6949949",
+          "context_tokens": 784,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 4,
+          "agent_id": "c76a698e54686492",
+          "persona_id": "c76a698e54686492",
+          "segment": "brand_loyalist",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [
+            {
+              "round": 1,
+              "turn": 6,
+              "agent_id": "b671e64db3171201"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 808,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 829,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "0a9c57079c1d97c1e43fc9e9db1fd806b0e34b06c52fb7fe4c999f27fbff7067",
+          "context_tokens": 808,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 5,
+          "agent_id": "f56d845d24de797e",
+          "persona_id": "f56d845d24de797e",
+          "segment": "skeptic",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [
+            {
+              "round": 1,
+              "turn": 8,
+              "agent_id": "4a5fd2007c452ede"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 810,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 831,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "7257c3165ab89c584ad323269e3ea63da148ac13a6724109d76f328b13d5e550",
+          "context_tokens": 810,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 6,
+          "agent_id": "edae56292155cab6",
+          "persona_id": "edae56292155cab6",
+          "segment": "social_broadcaster",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [
+            {
+              "round": 1,
+              "turn": 2,
+              "agent_id": "3c597ff1d733570b"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 812,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 833,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "67f0017ccb7aacd5354d36c926b09a3be5578f47c7214a8554d7775184718fba",
+          "context_tokens": 812,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 7,
+          "agent_id": "4a5fd2007c452ede",
+          "persona_id": "4a5fd2007c452ede",
+          "segment": "social_broadcaster",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 784,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 805,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "44b2b77ae391219e22a5e6e941f38174934e39751cc2c5b13d2db12f1c2a5934",
+          "context_tokens": 784,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 8,
+          "agent_id": "b671e64db3171201",
+          "persona_id": "b671e64db3171201",
+          "segment": "skeptic",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 783,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 804,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "e58c80529de8aaf28c6c6662f47f3776061579819c612204db93c48bc81ae72e",
+          "context_tokens": 783,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 9,
+          "agent_id": "501fff0f1e3f3df6",
+          "persona_id": "501fff0f1e3f3df6",
+          "segment": "novelty_seeker",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [
+            {
+              "round": 1,
+              "turn": 8,
+              "agent_id": "4a5fd2007c452ede"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 807,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 828,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "0f74265b9ac8f2c21de69291ecc1785ec07c3e988c9c676cb209c8e946bb84a8",
+          "context_tokens": 807,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 10,
+          "agent_id": "2bedaca205715f2e",
+          "persona_id": "2bedaca205715f2e",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [
+            {
+              "round": 1,
+              "turn": 1,
+              "agent_id": "501fff0f1e3f3df6"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 808,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 829,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "6e4d4f49362a14f1419d344d4643cd6b604441f018baebfcee1bfd1ae35a7310",
+          "context_tokens": 808,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 11,
+          "agent_id": "3edf40d2b4249dbb",
+          "persona_id": "3edf40d2b4249dbb",
+          "segment": "convenience_first",
+          "action": "post",
+          "content": "The company history does not tell me what the offer costs.",
+          "references": [
+            {
+              "round": 1,
+              "turn": 2,
+              "agent_id": "3c597ff1d733570b"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 814,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 21,
+            "total_tokens": 835,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "279f3e00d805ba7eeaf4fe9591d313ad0cbdcbb5681f3b7ce650818d930386a1",
+          "context_tokens": 814,
+          "search_query": null,
+          "search_result_count": 0
+        }
+      ]
+    }
+  ],
+  "started_at": "2026-11-12T06:27:41.751591Z",
+  "finished_at": null,
+  "warnings": []
+}

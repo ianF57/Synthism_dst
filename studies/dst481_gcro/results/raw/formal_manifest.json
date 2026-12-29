@@ -1,0 +1,35 @@
+{
+  "run_id": "formal-20261116",
+  "started": 1794844608.4088635,
+  "finished": 1794846925.429254,
+  "minutes": 38.61700651248296,
+  "profiles_per_seed": 300,
+  "seeds": [
+    1000,
+    1001,
+    1002
+  ],
+  "domains": [
+    "D1_life_satisfaction",
+    "D2_trust_national_government",
+    "D3_basic_services_water",
+    "D4_household_financial_situation"
+  ],
+  "conditions": [
+    "C0",
+    "C1"
+  ],
+  "model": "glm-5.3-flash",
+  "endpoint": "https://opencode.ai/inference/go/openai/v1",
+  "temperature": 0.7,
+  "top_p": 0.95,
+  "max_tokens": 512,
+  "concurrency": 8,
+  "counts": {
+    "calls": 7200,
+    "ok": 7200,
+    "retried": 0,
+    "failed": 0
+  },
+  "pilot": false
+}

@@ -1,0 +1,3157 @@
+{
+  "M8": {
+    "metric": "M8_prompt_token_breakdown",
+    "primary_model": "deepseek-v4.1-flash",
+    "endpoint": "https://opencode.ai/inference/go/openai/v1",
+    "api_framing_note": "pipeline/llm_client.py sends messages=[{'role': 'user', 'content': prompt}] with NO system prompt and NO JSON-schema tool parameter (JSON instruction is embedded in the user prompt).",
+    "checklist_gap_note": "Checklist values (OpenAI usage.prompt_tokens C1=740 vs C0=320 vs C2=185) belong to a different study/model specification. Actual DST481 primary means are C0=191.8, C1=620.3, direct=144.5, A1_household=253.7, A2_passages=550.5, A3_neutral=528.3 tokens; no C2 exists.",
+    "deepseek_linear_framing_fit": {
+      "model": "deepseek-v4.1-flash",
+      "n_calls": 9400,
+      "estimated_chat_framing_overhead_tokens": 22.88,
+      "tokens_per_char_slope": 0.21993,
+      "approx_chars_per_content_token": 4.547,
+      "r_squared": 0.981069
+    },
+    "deepseek_condition_deltas": {
+      "C1_minus_C0_tokens": 428.48,
+      "A1_household_minus_C0_tokens": 61.95,
+      "A2_passages_minus_C0_tokens": 358.69,
+      "A3_neutral_minus_C0_tokens": 336.55,
+      "C0_minus_direct_tokens": 47.29,
+      "C1_minus_A1_minus_A2_plus_C0_muni_residual_tokens": 7.83
+    },
+    "conditions": [
+      {
+        "series": "primary_deepseek",
+        "archived": false,
+        "trace_file": "results/raw/formal_deepseek.jsonl",
+        "condition": "C0",
+        "models": [
+          "deepseek-v4.1-flash"
+        ],
+        "n_rows": 3600,
+        "message_framing": "single user message (role='user'); system_prompt=absent (0 tokens)",
+        "prompt_hash_reconstructed_matches": 3600,
+        "prompt_hash_checked": 3600,
+        "prompt_chars_mean": 770.23,
+        "chars_per_prompt_token": 4.016,
+        "prompt_tokens": {
+          "n": 3600,
+          "mean": 191.7878,
+          "sd": 13.1429,
+          "median": 186.0,
+          "min": 180.0,
+          "max": 217.0,
+          "total": 690436.0
+        },
+        "completion_tokens": {
+          "n": 3600,
+          "mean": 258.1253,
+          "sd": 128.5339,
+          "median": 225.0,
+          "min": 76.0,
+          "max": 768.0,
+          "total": 929251.0
+        },
+        "components": {
+          "system_prompt": {
+            "mean_chars": 0.0,
+            "mean_words": 0.0,
+            "char_share_pct": 0.0,
+            "proportional_tokens_est": 0.0
+          },
+          "persona_header": {
+            "mean_chars": 230.98,
+            "mean_words": 37.28,
+            "char_share_pct": 29.99,
+            "proportional_tokens_est": 57.51
+          },
+          "municipality_household_block": {
+            "mean_chars": 0.0,
+            "mean_words": 0.0,
+            "char_share_pct": 0.0,
+            "proportional_tokens_est": 0.0
+          },
+          "passages_or_neutral_block": {
+            "mean_chars": 0.0,
+            "mean_words": 0.0,
+            "char_share_pct": 0.0,
+            "proportional_tokens_est": 0.0
+          },
+          "question_and_json_schema": {
+            "mean_chars": 539.25,
+            "mean_words": 84.75,
+            "char_share_pct": 70.01,
+            "proportional_tokens_est": 134.27
+          }
+        }
+      },
+      {
+        "series": "primary_deepseek",
+        "archived": false,
+        "trace_file": "results/raw/formal_deepseek.jsonl",
+        "condition": "C1",
+        "models": [
+          "deepseek-v4.1-flash"
+        ],
+        "n_rows": 3600,
+        "message_framing": "single user message (role='user'); system_prompt=absent (0 tokens)",
+        "prompt_hash_reconstructed_matches": 3600,
+        "prompt_hash_checked": 3600,
+        "prompt_chars_mean": 2665.55,
+        "chars_per_prompt_token": 4.2974,
+        "prompt_tokens": {
+          "n": 3600,
+          "mean": 620.2667,
+          "sd": 40.4866,
+          "median": 610.0,
+          "min": 565.0,
+          "max": 697.0,
+          "total": 2232960.0
+        },
+        "completion_tokens": {
+          "n": 3600,
+          "mean": 345.7236,
+          "sd": 141.4483,
+          "median": 313.0,
+          "min": 92.0,
+          "max": 768.0,
+          "total": 1244605.0
+        },
+        "components": {
+          "system_prompt": {
+            "mean_chars": 0.0,
+            "mean_words": 0.0,
+            "char_share_pct": 0.0,
+            "proportional_tokens_est": 0.0
+          },
+          "persona_header": {
+            "mean_chars": 230.98,
+            "mean_words": 37.28,
+            "char_share_pct": 8.67,
+            "proportional_tokens_est": 53.75
+          },
+          "municipality_household_block": {
+            "mean_chars": 318.58,
+            "mean_words": 43.31,
+            "char_share_pct": 11.95,
+            "proportional_tokens_est": 74.13
+          },
+          "passages_or_neutral_block": {
+            "mean_chars": 1576.75,
+            "mean_words": 245.0,
+            "char_share_pct": 59.15,
+            "proportional_tokens_est": 366.91
+          },
+          "question_and_json_schema": {
+            "mean_chars": 539.25,
+            "mean_words": 84.75,
+            "char_share_pct": 20.23,
+            "proportional_tokens_est": 125.48
+          }
+        }
+      },
+      {
+        "series": "primary_deepseek",
+        "archived": false,
+        "trace_file": "results/raw/direct_deepseek.jsonl",
+        "condition": "direct",
+        "models": [
+          "deepseek-v4.1-flash"
+        ],
+        "n_rows": 400,
+        "message_framing": "single user message (role='user'); system_prompt=absent (0 tokens)",
+        "prompt_hash_reconstructed_matches": 400,
+        "prompt_hash_checked": 400,
+        "prompt_chars_mean": 528.25,
+        "chars_per_prompt_token": 3.6557,
+        "prompt_tokens": {
+          "n": 400,
+          "mean": 144.5,
+          "sd": 13.0259,
+          "median": 137.5,
+          "min": 136.0,
+          "max": 167.0,
+          "total": 57800.0
+        },
+        "completion_tokens": {
+          "n": 400,
+          "mean": 222.7275,
+          "sd": 89.0065,
+          "median": 210.5,
+          "min": 94.0,
+          "max": 768.0,
+          "total": 89091.0
+        },
+        "components": {
+          "system_prompt": {
+            "mean_chars": 0.0,
+            "mean_words": 0.0,
+            "char_share_pct": 0.0,
+            "proportional_tokens_est": 0.0
+          },
+          "persona_header": {
+            "mean_chars": 0.0,
+            "mean_words": 0.0,
+            "char_share_pct": 0.0,
+            "proportional_tokens_est": 0.0
+          },
+          "municipality_household_block": {
+            "mean_chars": 0.0,
+            "mean_words": 0.0,
+            "char_share_pct": 0.0,
+            "proportional_tokens_est": 0.0
+          },
+          "passages_or_neutral_block": {
+            "mean_chars": 0.0,
+            "mean_words": 0.0,
+            "char_share_pct": 0.0,
+            "proportional_tokens_est": 0.0
+          },
+          "question_and_json_schema": {
+            "mean_chars": 528.25,
+            "mean_words": 85.75,
+            "char_share_pct": 100.0,
+            "proportional_tokens_est": 144.5
+          }
+        }
+      },
+      {
+        "series": "primary_deepseek",
+        "archived": false,
+        "trace_file": "results/raw/ablations_deepseek.jsonl",
+        "condition": "A1_household",
+        "models": [
+          "deepseek-v4.1-flash"
+        ],
+        "n_rows": 600,
+        "message_framing": "single user message (role='user'); system_prompt=absent (0 tokens)",
+        "prompt_hash_reconstructed_matches": 600,
+        "prompt_hash_checked": 600,
+        "prompt_chars_mean": 1033.95,
+        "chars_per_prompt_token": 4.0748,
+        "prompt_tokens": {
+          "n": 600,
+          "mean": 253.74,
+          "sd": 13.3295,
+          "median": 248.0,
+          "min": 239.0,
+          "max": 283.0,
+          "total": 152244.0
+        },
+        "completion_tokens": {
+          "n": 600,
+          "mean": 281.3367,
+          "sd": 134.322,
+          "median": 249.5,
+          "min": 83.0,
+          "max": 768.0,
+          "total": 168802.0
+        },
+        "components": {
+          "system_prompt": {
+            "mean_chars": 0.0,
+            "mean_words": 0.0,
+            "char_share_pct": 0.0,
+            "proportional_tokens_est": 0.0
+          },
+          "persona_header": {
+            "mean_chars": 229.21,
+            "mean_words": 37.04,
+            "char_share_pct": 22.17,
+            "proportional_tokens_est": 56.25
+          },
+          "municipality_household_block": {
+            "mean_chars": 265.49,
+            "mean_words": 35.71,
+            "char_share_pct": 25.68,
+            "proportional_tokens_est": 65.15
+          },
+          "passages_or_neutral_block": {
+            "mean_chars": 0.0,
+            "mean_words": 0.0,
+            "char_share_pct": 0.0,
+            "proportional_tokens_est": 0.0
+          },
+          "question_and_json_schema": {
+            "mean_chars": 539.25,
+            "mean_words": 84.75,
+            "char_share_pct": 52.15,
+            "proportional_tokens_est": 132.34
+          }
+        }
+      },
+      {
+        "series": "primary_deepseek",
+        "archived": false,
+        "trace_file": "results/raw/ablations_deepseek.jsonl",
+        "condition": "A2_passages",
+        "models": [
+          "deepseek-v4.1-flash"
+        ],
+        "n_rows": 600,
+        "message_framing": "single user message (role='user'); system_prompt=absent (0 tokens)",
+        "prompt_hash_reconstructed_matches": 600,
+        "prompt_hash_checked": 600,
+        "prompt_chars_mean": 2367.21,
+        "chars_per_prompt_token": 4.3003,
+        "prompt_tokens": {
+          "n": 600,
+          "mean": 550.48,
+          "sd": 40.3818,
+          "median": 540.0,
+          "min": 503.0,
+          "max": 619.0,
+          "total": 330288.0
+        },
+        "completion_tokens": {
+          "n": 600,
+          "mean": 305.8917,
+          "sd": 146.537,
+          "median": 272.5,
+          "min": 104.0,
+          "max": 768.0,
+          "total": 183535.0
+        },
+        "components": {
+          "system_prompt": {
+            "mean_chars": 0.0,
+            "mean_words": 0.0,
+            "char_share_pct": 0.0,
+            "proportional_tokens_est": 0.0
+          },
+          "persona_header": {
+            "mean_chars": 229.21,
+            "mean_words": 37.04,
+            "char_share_pct": 9.68,
+            "proportional_tokens_est": 53.3
+          },
+          "municipality_household_block": {
+            "mean_chars": 0.0,
+            "mean_words": 0.0,
+            "char_share_pct": 0.0,
+            "proportional_tokens_est": 0.0
+          },
+          "passages_or_neutral_block": {
+            "mean_chars": 1598.75,
+            "mean_words": 247.0,
+            "char_share_pct": 67.54,
+            "proportional_tokens_est": 371.78
+          },
+          "question_and_json_schema": {
+            "mean_chars": 539.25,
+            "mean_words": 84.75,
+            "char_share_pct": 22.78,
+            "proportional_tokens_est": 125.4
+          }
+        }
+      },
+      {
+        "series": "primary_deepseek",
+        "archived": false,
+        "trace_file": "results/raw/ablations_deepseek.jsonl",
+        "condition": "A3_neutral",
+        "models": [
+          "deepseek-v4.1-flash"
+        ],
+        "n_rows": 600,
+        "message_framing": "single user message (role='user'); system_prompt=absent (0 tokens)",
+        "prompt_hash_reconstructed_matches": 600,
+        "prompt_hash_checked": 600,
+        "prompt_chars_mean": 2653.57,
+        "chars_per_prompt_token": 5.0225,
+        "prompt_tokens": {
+          "n": 600,
+          "mean": 528.3367,
+          "sd": 14.3172,
+          "median": 530.0,
+          "min": 508.0,
+          "max": 551.0,
+          "total": 317002.0
+        },
+        "completion_tokens": {
+          "n": 600,
+          "mean": 324.6367,
+          "sd": 176.0019,
+          "median": 269.0,
+          "min": 95.0,
+          "max": 768.0,
+          "total": 194782.0
+        },
+        "components": {
+          "system_prompt": {
+            "mean_chars": 0.0,
+            "mean_words": 0.0,
+            "char_share_pct": 0.0,
+            "proportional_tokens_est": 0.0
+          },
+          "persona_header": {
+            "mean_chars": 229.21,
+            "mean_words": 37.04,
+            "char_share_pct": 8.64,
+            "proportional_tokens_est": 45.64
+          },
+          "municipality_household_block": {
+            "mean_chars": 0.0,
+            "mean_words": 0.0,
+            "char_share_pct": 0.0,
+            "proportional_tokens_est": 0.0
+          },
+          "passages_or_neutral_block": {
+            "mean_chars": 1885.11,
+            "mean_words": 292.62,
+            "char_share_pct": 71.04,
+            "proportional_tokens_est": 375.33
+          },
+          "question_and_json_schema": {
+            "mean_chars": 539.25,
+            "mean_words": 84.75,
+            "char_share_pct": 20.32,
+            "proportional_tokens_est": 107.37
+          }
+        }
+      },
+      {
+        "series": "archived_glm",
+        "archived": true,
+        "trace_file": "results/raw/formal.jsonl",
+        "condition": "C0",
+        "models": [
+          "glm-5.3-flash"
+        ],
+        "n_rows": 3600,
+        "message_framing": "single user message (role='user'); system_prompt=absent (0 tokens)",
+        "prompt_hash_reconstructed_matches": 3600,
+        "prompt_hash_checked": 3600,
+        "prompt_chars_mean": 770.23,
+        "chars_per_prompt_token": 4.4004,
+        "prompt_tokens": {
+          "n": 3600,
+          "mean": 175.0378,
+          "sd": 13.5712,
+          "median": 169.0,
+          "min": 163.0,
+          "max": 201.0,
+          "total": 630136.0
+        },
+        "completion_tokens": {
+          "n": 3600,
+          "mean": 37.1497,
+          "sd": 3.4458,
+          "median": 37.0,
+          "min": 29.0,
+          "max": 75.0,
+          "total": 133739.0
+        },
+        "components": {
+          "system_prompt": {
+            "mean_chars": 0.0,
+            "mean_words": 0.0,
+            "char_share_pct": 0.0,
+            "proportional_tokens_est": 0.0
+          },
+          "persona_header": {
+            "mean_chars": 230.98,
+            "mean_words": 37.28,
+            "char_share_pct": 29.99,
+            "proportional_tokens_est": 52.49
+          },
+          "municipality_household_block": {
+            "mean_chars": 0.0,
+            "mean_words": 0.0,
+            "char_share_pct": 0.0,
+            "proportional_tokens_est": 0.0
+          },
+          "passages_or_neutral_block": {
+            "mean_chars": 0.0,
+            "mean_words": 0.0,
+            "char_share_pct": 0.0,
+            "proportional_tokens_est": 0.0
+          },
+          "question_and_json_schema": {
+            "mean_chars": 539.25,
+            "mean_words": 84.75,
+            "char_share_pct": 70.01,
+            "proportional_tokens_est": 122.55
+          }
+        }
+      },
+      {
+        "series": "archived_glm",
+        "archived": true,
+        "trace_file": "results/raw/formal.jsonl",
+        "condition": "C1",
+        "models": [
+          "glm-5.3-flash"
+        ],
+        "n_rows": 3600,
+        "message_framing": "single user message (role='user'); system_prompt=absent (0 tokens)",
+        "prompt_hash_reconstructed_matches": 0,
+        "prompt_hash_checked": 3600,
+        "prompt_chars_mean": 2665.55,
+        "chars_per_prompt_token": 4.3874,
+        "prompt_tokens": {
+          "n": 3600,
+          "mean": 607.5511,
+          "sd": 41.1329,
+          "median": 596.0,
+          "min": 552.0,
+          "max": 685.0,
+          "total": 2187184.0
+        },
+        "completion_tokens": {
+          "n": 3600,
+          "mean": 39.4172,
+          "sd": 5.6979,
+          "median": 39.0,
+          "min": 30.0,
+          "max": 122.0,
+          "total": 141902.0
+        },
+        "components": {
+          "system_prompt": {
+            "mean_chars": 0.0,
+            "mean_words": 0.0,
+            "char_share_pct": 0.0,
+            "proportional_tokens_est": 0.0
+          },
+          "persona_header": {
+            "mean_chars": 230.98,
+            "mean_words": 37.28,
+            "char_share_pct": 8.67,
+            "proportional_tokens_est": 52.65
+          },
+          "municipality_household_block": {
+            "mean_chars": 318.58,
+            "mean_words": 43.31,
+            "char_share_pct": 11.95,
+            "proportional_tokens_est": 72.61
+          },
+          "passages_or_neutral_block": {
+            "mean_chars": 1576.75,
+            "mean_words": 245.0,
+            "char_share_pct": 59.15,
+            "proportional_tokens_est": 359.38
+          },
+          "question_and_json_schema": {
+            "mean_chars": 539.25,
+            "mean_words": 84.75,
+            "char_share_pct": 20.23,
+            "proportional_tokens_est": 122.91
+          }
+        }
+      },
+      {
+        "series": "archived_glm",
+        "archived": true,
+        "trace_file": "results/raw/direct.jsonl",
+        "condition": "direct",
+        "models": [
+          "glm-5.3-flash"
+        ],
+        "n_rows": 400,
+        "message_framing": "single user message (role='user'); system_prompt=absent (0 tokens)",
+        "prompt_hash_reconstructed_matches": 400,
+        "prompt_hash_checked": 400,
+        "prompt_chars_mean": 528.25,
+        "chars_per_prompt_token": 4.135,
+        "prompt_tokens": {
+          "n": 400,
+          "mean": 127.75,
+          "sd": 13.4588,
+          "median": 120.5,
+          "min": 119.0,
+          "max": 151.0,
+          "total": 51100.0
+        },
+        "completion_tokens": {
+          "n": 400,
+          "mean": 42.1575,
+          "sd": 9.7118,
+          "median": 39.0,
+          "min": 32.0,
+          "max": 111.0,
+          "total": 16863.0
+        },
+        "components": {
+          "system_prompt": {
+            "mean_chars": 0.0,
+            "mean_words": 0.0,
+            "char_share_pct": 0.0,
+            "proportional_tokens_est": 0.0
+          },
+          "persona_header": {
+            "mean_chars": 0.0,
+            "mean_words": 0.0,
+            "char_share_pct": 0.0,
+            "proportional_tokens_est": 0.0
+          },
+          "municipality_household_block": {
+            "mean_chars": 0.0,
+            "mean_words": 0.0,
+            "char_share_pct": 0.0,
+            "proportional_tokens_est": 0.0
+          },
+          "passages_or_neutral_block": {
+            "mean_chars": 0.0,
+            "mean_words": 0.0,
+            "char_share_pct": 0.0,
+            "proportional_tokens_est": 0.0
+          },
+          "question_and_json_schema": {
+            "mean_chars": 528.25,
+            "mean_words": 85.75,
+            "char_share_pct": 100.0,
+            "proportional_tokens_est": 127.75
+          }
+        }
+      },
+      {
+        "series": "archived_glm",
+        "archived": true,
+        "trace_file": "results/raw/pilot.jsonl",
+        "condition": "C0",
+        "models": [
+          "glm-5.3-flash"
+        ],
+        "n_rows": 80,
+        "message_framing": "single user message (role='user'); system_prompt=absent (0 tokens)",
+        "prompt_hash_reconstructed_matches": 80,
+        "prompt_hash_checked": 80,
+        "prompt_chars_mean": 770.65,
+        "chars_per_prompt_token": 4.3999,
+        "prompt_tokens": {
+          "n": 80,
+          "mean": 175.15,
+          "sd": 13.6735,
+          "median": 169.0,
+          "min": 163.0,
+          "max": 201.0,
+          "total": 14012.0
+        },
+        "completion_tokens": {
+          "n": 80,
+          "mean": 36.9,
+          "sd": 3.5742,
+          "median": 37.0,
+          "min": 29.0,
+          "max": 52.0,
+          "total": 2952.0
+        },
+        "components": {
+          "system_prompt": {
+            "mean_chars": 0.0,
+            "mean_words": 0.0,
+            "char_share_pct": 0.0,
+            "proportional_tokens_est": 0.0
+          },
+          "persona_header": {
+            "mean_chars": 231.4,
+            "mean_words": 37.35,
+            "char_share_pct": 30.03,
+            "proportional_tokens_est": 52.59
+          },
+          "municipality_household_block": {
+            "mean_chars": 0.0,
+            "mean_words": 0.0,
+            "char_share_pct": 0.0,
+            "proportional_tokens_est": 0.0
+          },
+          "passages_or_neutral_block": {
+            "mean_chars": 0.0,
+            "mean_words": 0.0,
+            "char_share_pct": 0.0,
+            "proportional_tokens_est": 0.0
+          },
+          "question_and_json_schema": {
+            "mean_chars": 539.25,
+            "mean_words": 84.75,
+            "char_share_pct": 69.97,
+            "proportional_tokens_est": 122.56
+          }
+        }
+      },
+      {
+        "series": "archived_glm",
+        "archived": true,
+        "trace_file": "results/raw/pilot.jsonl",
+        "condition": "C1",
+        "models": [
+          "glm-5.3-flash"
+        ],
+        "n_rows": 80,
+        "message_framing": "single user message (role='user'); system_prompt=absent (0 tokens)",
+        "prompt_hash_reconstructed_matches": 0,
+        "prompt_hash_checked": 80,
+        "prompt_chars_mean": 1086.0,
+        "chars_per_prompt_token": 1.4912,
+        "prompt_tokens": {
+          "n": 80,
+          "mean": 728.25,
+          "sd": 47.866,
+          "median": 722.5,
+          "min": 661.0,
+          "max": 823.0,
+          "total": 58260.0
+        },
+        "completion_tokens": {
+          "n": 80,
+          "mean": 39.45,
+          "sd": 4.8572,
+          "median": 39.0,
+          "min": 30.0,
+          "max": 61.0,
+          "total": 3156.0
+        },
+        "components": {
+          "system_prompt": {
+            "mean_chars": 0.0,
+            "mean_words": 0.0,
+            "char_share_pct": 0.0,
+            "proportional_tokens_est": 0.0
+          },
+          "persona_header": {
+            "mean_chars": 231.4,
+            "mean_words": 37.35,
+            "char_share_pct": 21.31,
+            "proportional_tokens_est": 155.17
+          },
+          "municipality_household_block": {
+            "mean_chars": 315.35,
+            "mean_words": 43.25,
+            "char_share_pct": 29.04,
+            "proportional_tokens_est": 211.47
+          },
+          "passages_or_neutral_block": {
+            "mean_chars": 0.0,
+            "mean_words": 0.0,
+            "char_share_pct": 0.0,
+            "proportional_tokens_est": 0.0
+          },
+          "question_and_json_schema": {
+            "mean_chars": 539.25,
+            "mean_words": 84.75,
+            "char_share_pct": 49.65,
+            "proportional_tokens_est": 361.61
+          }
+        }
+      }
+    ]
+  },
+  "M9": {
+    "metric": "M9_ddi_filtering_and_frame_counts",
+    "ddi_survey_n": 13795,
+    "microdata_held": false,
+    "listwise_filtering_performed": false,
+    "checklist_gap_note": "No individual-level GCRO microdata are held (gated at DataFirst). Consequently, no listwise deletion from N=13,616 to an intermediate eligible frame or sample draw of n=1,000 occurred. Instead, 00_extract_ddi.py extracts unweighted marginal frequencies from the N=13,795 DDI metadata, excluding fieldwork/skip/unspecified categories per variable independently, and study.py draws 300 synthetic profiles per seed (3 seeds = 900) with one plausibility rejection rule (age=='18-19' and education=='More').",
+    "ddi_variable_exclusions": [
+      {
+        "role": "target_domain",
+        "construct": "D1_life_satisfaction",
+        "ddi_variable": "q9_9_life",
+        "ddi_label": "Q9.9 - How satisfied are you with your life AS A WHOLE these days?",
+        "ddi_total_enumerated": 13795,
+        "n_valid_kept": 13795,
+        "n_excluded": 0,
+        "pct_excluded": 0.0,
+        "n_valid_categories": 5,
+        "excluded_categories": []
+      },
+      {
+        "role": "target_domain",
+        "construct": "D2_trust_national_government",
+        "ddi_variable": "q7_11_gov_trust",
+        "ddi_label": "Q7.11 - How much do you trust the current leaders of our government?",
+        "ddi_total_enumerated": 13795,
+        "n_valid_kept": 13795,
+        "n_excluded": 0,
+        "pct_excluded": 0.0,
+        "n_valid_categories": 5,
+        "excluded_categories": []
+      },
+      {
+        "role": "target_domain",
+        "construct": "D3_basic_services_water",
+        "ddi_variable": "q2_2_water",
+        "ddi_label": "Q2.2 - How satisfied are you with the water you currently have access to?",
+        "ddi_total_enumerated": 13795,
+        "n_valid_kept": 13795,
+        "n_excluded": 0,
+        "pct_excluded": 0.0,
+        "n_valid_categories": 5,
+        "excluded_categories": []
+      },
+      {
+        "role": "target_domain",
+        "construct": "D4_household_financial_situation",
+        "ddi_variable": "q9_1_money",
+        "ddi_label": "Q9.1 - Can you tell me how satisfied or dissatisfied you are with the following",
+        "ddi_total_enumerated": 13795,
+        "n_valid_kept": 13795,
+        "n_excluded": 0,
+        "pct_excluded": 0.0,
+        "n_valid_categories": 5,
+        "excluded_categories": []
+      },
+      {
+        "role": "covariate",
+        "construct": "age",
+        "ddi_variable": "q14_2_age_recode",
+        "ddi_label": "Q14.2 - RECODE - How old are you?",
+        "ddi_total_enumerated": 13795,
+        "n_valid_kept": 13795,
+        "n_excluded": 0,
+        "pct_excluded": 0.0,
+        "n_valid_categories": 11,
+        "excluded_categories": []
+      },
+      {
+        "role": "covariate",
+        "construct": "sex",
+        "ddi_variable": "a2_sex",
+        "ddi_label": "QA2 - What is the sex of the respondent?",
+        "ddi_total_enumerated": 13795,
+        "n_valid_kept": 13795,
+        "n_excluded": 0,
+        "pct_excluded": 0.0,
+        "n_valid_categories": 2,
+        "excluded_categories": []
+      },
+      {
+        "role": "covariate",
+        "construct": "education",
+        "ddi_variable": "q14_1_education_recode",
+        "ddi_label": "Q14.1 - RECODE - What is the highest level of education you have completed?",
+        "ddi_total_enumerated": 13795,
+        "n_valid_kept": 13703,
+        "n_excluded": 92,
+        "pct_excluded": 0.6669,
+        "n_valid_categories": 5,
+        "excluded_categories": [
+          {
+            "label": "Unspecified",
+            "count": 92
+          }
+        ]
+      },
+      {
+        "role": "covariate",
+        "construct": "household_size",
+        "ddi_variable": "q14_5_people_recode",
+        "ddi_label": "Q14.5 - RECODE - How many people, including you, live in this household? Please",
+        "ddi_total_enumerated": 13795,
+        "n_valid_kept": 13795,
+        "n_excluded": 0,
+        "pct_excluded": 0.0,
+        "n_valid_categories": 7,
+        "excluded_categories": []
+      },
+      {
+        "role": "covariate",
+        "construct": "income_band",
+        "ddi_variable": "q15_3_income_recode",
+        "ddi_label": "Q15.3 - RECODE - What is the total amount of money brought into the household pe",
+        "ddi_total_enumerated": 13795,
+        "n_valid_kept": 13795,
+        "n_excluded": 0,
+        "pct_excluded": 0.0,
+        "n_valid_categories": 7,
+        "excluded_categories": []
+      },
+      {
+        "role": "covariate",
+        "construct": "housing",
+        "ddi_variable": "a3_dwelling_type_recode",
+        "ddi_label": "QA3 - RECODE - Which type of dwelling does this household occupy?",
+        "ddi_total_enumerated": 13795,
+        "n_valid_kept": 13795,
+        "n_excluded": 0,
+        "pct_excluded": 0.0,
+        "n_valid_categories": 3,
+        "excluded_categories": []
+      },
+      {
+        "role": "covariate",
+        "construct": "water_source",
+        "ddi_variable": "q1_4_water",
+        "ddi_label": "Q1.4 - Where does this household get most of its water from?",
+        "ddi_total_enumerated": 13795,
+        "n_valid_kept": 13795,
+        "n_excluded": 0,
+        "pct_excluded": 0.0,
+        "n_valid_categories": 8,
+        "excluded_categories": []
+      },
+      {
+        "role": "covariate",
+        "construct": "electricity",
+        "ddi_variable": "Any_electricity",
+        "ddi_label": "Q1.12.1-9 - RECODE - Respondent has a form of electricity",
+        "ddi_total_enumerated": 13795,
+        "n_valid_kept": 13603,
+        "n_excluded": 192,
+        "pct_excluded": 1.3918,
+        "n_valid_categories": 2,
+        "excluded_categories": [
+          {
+            "label": "Dont know",
+            "count": 192
+          }
+        ]
+      },
+      {
+        "role": "covariate",
+        "construct": "sanitation",
+        "ddi_variable": "q1_10_toilet_type",
+        "ddi_label": "Q1.10 - What type of toilet is most used by this household?",
+        "ddi_total_enumerated": 13795,
+        "n_valid_kept": 13795,
+        "n_excluded": 0,
+        "pct_excluded": 0.0,
+        "n_valid_categories": 10,
+        "excluded_categories": []
+      },
+      {
+        "role": "covariate",
+        "construct": "language",
+        "ddi_variable": "q14_9_language",
+        "ddi_label": "Q14.9 - What is the home language of the respondent?",
+        "ddi_total_enumerated": 13795,
+        "n_valid_kept": 13795,
+        "n_excluded": 0,
+        "pct_excluded": 0.0,
+        "n_valid_categories": 13,
+        "excluded_categories": []
+      },
+      {
+        "role": "covariate",
+        "construct": "municipality",
+        "ddi_variable": "municipality_coded",
+        "ddi_label": "Municipality Name",
+        "ddi_total_enumerated": 13795,
+        "n_valid_kept": 13795,
+        "n_excluded": 0,
+        "pct_excluded": 0.0,
+        "n_valid_categories": 9,
+        "excluded_categories": []
+      },
+      {
+        "role": "covariate_employment_src",
+        "construct": "working_q10_2",
+        "ddi_variable": "q10_2_working",
+        "ddi_label": "Q10.2 - In the past 7 days, did you do any type of work, business, or activity f",
+        "ddi_total_enumerated": 13795,
+        "n_valid_kept": 13795,
+        "n_excluded": 0,
+        "pct_excluded": 0.0,
+        "n_valid_categories": 2,
+        "excluded_categories": []
+      },
+      {
+        "role": "covariate_employment_src",
+        "construct": "unemployed_q10_4",
+        "ddi_variable": "q10_4_unemployed",
+        "ddi_label": "Q10.4 - Are you unemployed and looking for work?",
+        "ddi_total_enumerated": 13795,
+        "n_valid_kept": 13795,
+        "n_excluded": 0,
+        "pct_excluded": 0.0,
+        "n_valid_categories": 3,
+        "excluded_categories": []
+      },
+      {
+        "role": "unmodeled_ddi_reference",
+        "construct": "population_group_not_in_profiles",
+        "ddi_variable": "a1_pop_group",
+        "ddi_label": "QA1 - To which population group does the respondent belong?",
+        "ddi_total_enumerated": 13795,
+        "n_valid_kept": 13795,
+        "n_excluded": 0,
+        "pct_excluded": 0.0,
+        "n_valid_categories": 5,
+        "excluded_categories": []
+      }
+    ],
+    "synthetic_profile_sampling": {
+      "rule": "Reject independent marginal draw if age == '18-19' and education == 'More'",
+      "theoretical_rejection_prob": 0.010236,
+      "formal_seeds": [
+        1000,
+        1001,
+        1002
+      ],
+      "total_accepted_formal": 900,
+      "total_rejected_formal": 13,
+      "by_seed": [
+        {
+          "seed": 1000,
+          "accepted_profiles": 300,
+          "rejected_draws_18_19_and_More": 2,
+          "total_age_edu_draws": 302,
+          "exact_match_stored_profiles": true
+        },
+        {
+          "seed": 1001,
+          "accepted_profiles": 300,
+          "rejected_draws_18_19_and_More": 3,
+          "total_age_edu_draws": 303,
+          "exact_match_stored_profiles": true
+        },
+        {
+          "seed": 1002,
+          "accepted_profiles": 300,
+          "rejected_draws_18_19_and_More": 8,
+          "total_age_edu_draws": 308,
+          "exact_match_stored_profiles": true
+        }
+      ]
+    }
+  },
+  "M10": {
+    "metric": "M10_spatial_suppression",
+    "ward_subplace_suppression_status": "NOT_APPLICABLE_NO_WARD_MICRODATA",
+    "ddi_ward_code_categories_published": 0,
+    "ddi_municipality_categories_published": 9,
+    "synthetic_municipality_min_pooled_k": 39,
+    "synthetic_municipality_min_single_seed_k": 10,
+    "municipalities_suppressed_at_k_lt_5_pooled": 0,
+    "municipalities_suppressed_at_k_lt_5_any_seed": 0,
+    "checklist_gap_note": "The public GCRO QoL 7 DDI metadata publishes 0 ward-level category counts (ward_code n_cats=0) and no sub-place/ward microdata are held. Spatial granularity in DST481 is municipality (9 categories) and area_cluster (Metro vs District). Zero municipalities fall below k=5 in either pooled (min k=39) or single-seed (min k=10) panels.",
+    "geographies": [
+      {
+        "geography_level": "municipality",
+        "geography_name": "City of Ekurhuleni",
+        "area_cluster": "Metropolitan municipality",
+        "ddi_empirical_n": 2718,
+        "ddi_empirical_pct": 19.7,
+        "seed_1000_n": 57,
+        "seed_1001_n": 60,
+        "seed_1002_n": 61,
+        "pooled_n_900": 178,
+        "pooled_pct": 19.78,
+        "suppressed_k_lt_5_pooled": false,
+        "suppressed_k_lt_5_any_seed": false
+      },
+      {
+        "geography_level": "municipality",
+        "geography_name": "City of Johannesburg",
+        "area_cluster": "Metropolitan municipality",
+        "ddi_empirical_n": 3942,
+        "ddi_empirical_pct": 28.58,
+        "seed_1000_n": 78,
+        "seed_1001_n": 98,
+        "seed_1002_n": 84,
+        "pooled_n_900": 260,
+        "pooled_pct": 28.89,
+        "suppressed_k_lt_5_pooled": false,
+        "suppressed_k_lt_5_any_seed": false
+      },
+      {
+        "geography_level": "municipality",
+        "geography_name": "City of Tshwane",
+        "area_cluster": "Metropolitan municipality",
+        "ddi_empirical_n": 2637,
+        "ddi_empirical_pct": 19.12,
+        "seed_1000_n": 62,
+        "seed_1001_n": 61,
+        "seed_1002_n": 56,
+        "pooled_n_900": 179,
+        "pooled_pct": 19.89,
+        "suppressed_k_lt_5_pooled": false,
+        "suppressed_k_lt_5_any_seed": false
+      },
+      {
+        "geography_level": "municipality",
+        "geography_name": "Emfuleni",
+        "area_cluster": "District municipality",
+        "ddi_empirical_n": 915,
+        "ddi_empirical_pct": 6.63,
+        "seed_1000_n": 21,
+        "seed_1001_n": 14,
+        "seed_1002_n": 22,
+        "pooled_n_900": 57,
+        "pooled_pct": 6.33,
+        "suppressed_k_lt_5_pooled": false,
+        "suppressed_k_lt_5_any_seed": false
+      },
+      {
+        "geography_level": "municipality",
+        "geography_name": "Lesedi",
+        "area_cluster": "District municipality",
+        "ddi_empirical_n": 625,
+        "ddi_empirical_pct": 4.53,
+        "seed_1000_n": 10,
+        "seed_1001_n": 13,
+        "seed_1002_n": 18,
+        "pooled_n_900": 41,
+        "pooled_pct": 4.56,
+        "suppressed_k_lt_5_pooled": false,
+        "suppressed_k_lt_5_any_seed": false
+      },
+      {
+        "geography_level": "municipality",
+        "geography_name": "Merafong",
+        "area_cluster": "District municipality",
+        "ddi_empirical_n": 678,
+        "ddi_empirical_pct": 4.91,
+        "seed_1000_n": 17,
+        "seed_1001_n": 14,
+        "seed_1002_n": 15,
+        "pooled_n_900": 46,
+        "pooled_pct": 5.11,
+        "suppressed_k_lt_5_pooled": false,
+        "suppressed_k_lt_5_any_seed": false
+      },
+      {
+        "geography_level": "municipality",
+        "geography_name": "Midvaal",
+        "area_cluster": "District municipality",
+        "ddi_empirical_n": 726,
+        "ddi_empirical_pct": 5.26,
+        "seed_1000_n": 18,
+        "seed_1001_n": 10,
+        "seed_1002_n": 11,
+        "pooled_n_900": 39,
+        "pooled_pct": 4.33,
+        "suppressed_k_lt_5_pooled": false,
+        "suppressed_k_lt_5_any_seed": false
+      },
+      {
+        "geography_level": "municipality",
+        "geography_name": "Mogale City",
+        "area_cluster": "District municipality",
+        "ddi_empirical_n": 824,
+        "ddi_empirical_pct": 5.97,
+        "seed_1000_n": 20,
+        "seed_1001_n": 18,
+        "seed_1002_n": 14,
+        "pooled_n_900": 52,
+        "pooled_pct": 5.78,
+        "suppressed_k_lt_5_pooled": false,
+        "suppressed_k_lt_5_any_seed": false
+      },
+      {
+        "geography_level": "municipality",
+        "geography_name": "Rand West",
+        "area_cluster": "District municipality",
+        "ddi_empirical_n": 730,
+        "ddi_empirical_pct": 5.29,
+        "seed_1000_n": 17,
+        "seed_1001_n": 12,
+        "seed_1002_n": 19,
+        "pooled_n_900": 48,
+        "pooled_pct": 5.33,
+        "suppressed_k_lt_5_pooled": false,
+        "suppressed_k_lt_5_any_seed": false
+      },
+      {
+        "geography_level": "area_cluster",
+        "geography_name": "District municipality",
+        "area_cluster": "District municipality",
+        "ddi_empirical_n": 4498,
+        "ddi_empirical_pct": 32.61,
+        "seed_1000_n": 103,
+        "seed_1001_n": 81,
+        "seed_1002_n": 99,
+        "pooled_n_900": 283,
+        "pooled_pct": 31.44,
+        "suppressed_k_lt_5_pooled": false,
+        "suppressed_k_lt_5_any_seed": false
+      },
+      {
+        "geography_level": "area_cluster",
+        "geography_name": "Metropolitan municipality",
+        "area_cluster": "Metropolitan municipality",
+        "ddi_empirical_n": 9297,
+        "ddi_empirical_pct": 67.39,
+        "seed_1000_n": 197,
+        "seed_1001_n": 219,
+        "seed_1002_n": 201,
+        "pooled_n_900": 617,
+        "pooled_pct": 68.56,
+        "suppressed_k_lt_5_pooled": false,
+        "suppressed_k_lt_5_any_seed": false
+      }
+    ]
+  },
+  "M11": {
+    "metric": "M11_multi_attribute_k_anonymity",
+    "integer_age_available": false,
+    "checklist_gap_note": "DDI variable q14_2_age_recode provides 11 pre-binned 5-year age bands (18-19 through 65+), not integer age. Comparison is therefore reported across DDI 5-year bands vs 10-year/broad bands vs 3-band age for the 8 simultaneous persona attributes, alongside the full 12-QI, generalised 11-QI, and 5-step suppression ladder profiles.",
+    "privacy_json_crosscheck": {
+      "matches_privacy_json_k_full_n_classes": true,
+      "matches_privacy_json_k_full_min_k": true,
+      "matches_privacy_json_k_gen_n_classes": true,
+      "matches_privacy_json_k_gen_max_k": true,
+      "privacy_json_identifier_scan": {
+        "lines": 17184,
+        "id13": 0,
+        "phone": 0,
+        "email": 0,
+        "url": 0
+      },
+      "privacy_json_synthetic_linkage_rate": 0.0033333333333333335,
+      "privacy_json_passage_leak_hits": {}
+    },
+    "profiles": [
+      {
+        "scope": "pooled_900",
+        "config_id": "full_12_qi_5yr_age",
+        "description": "All 12 quasi-identifiers (DDI 5-year age bands)",
+        "n_attributes": 12,
+        "attributes": [
+          "age",
+          "sex",
+          "education",
+          "employment",
+          "household_size",
+          "income_band",
+          "housing",
+          "water_source",
+          "electricity",
+          "sanitation",
+          "language",
+          "municipality"
+        ],
+        "n_profiles": 900,
+        "n_classes": 899,
+        "min_k": 1,
+        "median_k": 1.0,
+        "mean_k": 1.0011,
+        "max_k": 2,
+        "n_classes_k1": 898,
+        "pct_classes_k1": 99.89,
+        "n_classes_k_lt5": 899,
+        "pct_classes_k_lt5": 100.0,
+        "n_profiles_k1": 898,
+        "pct_profiles_k1": 99.78,
+        "n_profiles_k_lt5": 900,
+        "pct_profiles_k_lt5": 100.0
+      },
+      {
+        "scope": "pooled_900",
+        "config_id": "generalised_11_qi_10yr_age",
+        "description": "Generalised 11 QIs (10-yr age, coarse income/edu, area_cluster; drops language)",
+        "n_attributes": 11,
+        "attributes": [
+          "age",
+          "sex",
+          "education",
+          "employment",
+          "household_size",
+          "income_band",
+          "housing",
+          "water_source",
+          "electricity",
+          "sanitation",
+          "municipality"
+        ],
+        "n_profiles": 900,
+        "n_classes": 869,
+        "min_k": 1,
+        "median_k": 1.0,
+        "mean_k": 1.0357,
+        "max_k": 3,
+        "n_classes_k1": 840,
+        "pct_classes_k1": 96.66,
+        "n_classes_k_lt5": 869,
+        "pct_classes_k_lt5": 100.0,
+        "n_profiles_k1": 840,
+        "pct_profiles_k1": 93.33,
+        "n_profiles_k_lt5": 900,
+        "pct_profiles_k_lt5": 100.0
+      },
+      {
+        "scope": "pooled_900",
+        "config_id": "canonical_8_qi_5yr_age",
+        "description": "8 persona attributes (DDI 5-year age bands, 11 levels)",
+        "n_attributes": 8,
+        "attributes": [
+          "age",
+          "sex",
+          "education",
+          "employment",
+          "income_band",
+          "housing",
+          "language",
+          "municipality"
+        ],
+        "n_profiles": 900,
+        "n_classes": 889,
+        "min_k": 1,
+        "median_k": 1.0,
+        "mean_k": 1.0124,
+        "max_k": 2,
+        "n_classes_k1": 878,
+        "pct_classes_k1": 98.76,
+        "n_classes_k_lt5": 889,
+        "pct_classes_k_lt5": 100.0,
+        "n_profiles_k1": 878,
+        "pct_profiles_k1": 97.56,
+        "n_profiles_k_lt5": 900,
+        "pct_profiles_k_lt5": 100.0
+      },
+      {
+        "scope": "pooled_900",
+        "config_id": "canonical_8_qi_10yr_age",
+        "description": "8 persona attributes (10-year/broad age bands, 5 levels)",
+        "n_attributes": 8,
+        "attributes": [
+          "age",
+          "sex",
+          "education",
+          "employment",
+          "income_band",
+          "housing",
+          "language",
+          "municipality"
+        ],
+        "n_profiles": 900,
+        "n_classes": 877,
+        "min_k": 1,
+        "median_k": 1.0,
+        "mean_k": 1.0262,
+        "max_k": 2,
+        "n_classes_k1": 854,
+        "pct_classes_k1": 97.38,
+        "n_classes_k_lt5": 877,
+        "pct_classes_k_lt5": 100.0,
+        "n_profiles_k1": 854,
+        "pct_profiles_k1": 94.89,
+        "n_profiles_k_lt5": 900,
+        "pct_profiles_k_lt5": 100.0
+      },
+      {
+        "scope": "pooled_900",
+        "config_id": "canonical_8_qi_3band_age",
+        "description": "8 persona attributes (coarse 3-band age: 18-34, 35-54, 55+)",
+        "n_attributes": 8,
+        "attributes": [
+          "age",
+          "sex",
+          "education",
+          "employment",
+          "income_band",
+          "housing",
+          "language",
+          "municipality"
+        ],
+        "n_profiles": 900,
+        "n_classes": 866,
+        "min_k": 1,
+        "median_k": 1.0,
+        "mean_k": 1.0393,
+        "max_k": 2,
+        "n_classes_k1": 832,
+        "pct_classes_k1": 96.07,
+        "n_classes_k_lt5": 866,
+        "pct_classes_k_lt5": 100.0,
+        "n_profiles_k1": 832,
+        "pct_profiles_k1": 92.44,
+        "n_profiles_k_lt5": 900,
+        "pct_profiles_k_lt5": 100.0
+      },
+      {
+        "scope": "pooled_900",
+        "config_id": "ladder_1_age_sex",
+        "description": "Suppression ladder step 1: generalised age + sex",
+        "n_attributes": 2,
+        "attributes": [
+          "age",
+          "sex"
+        ],
+        "n_profiles": 900,
+        "n_classes": 10,
+        "min_k": 56,
+        "median_k": 83.5,
+        "mean_k": 90.0,
+        "max_k": 134,
+        "n_classes_k1": 0,
+        "pct_classes_k1": 0.0,
+        "n_classes_k_lt5": 0,
+        "pct_classes_k_lt5": 0.0,
+        "n_profiles_k1": 0,
+        "pct_profiles_k1": 0.0,
+        "n_profiles_k_lt5": 0,
+        "pct_profiles_k_lt5": 0.0
+      },
+      {
+        "scope": "pooled_900",
+        "config_id": "ladder_2_age_sex_employment",
+        "description": "Suppression ladder step 2: + employment",
+        "n_attributes": 3,
+        "attributes": [
+          "age",
+          "sex",
+          "employment"
+        ],
+        "n_profiles": 900,
+        "n_classes": 30,
+        "min_k": 12,
+        "median_k": 27.0,
+        "mean_k": 30.0,
+        "max_k": 71,
+        "n_classes_k1": 0,
+        "pct_classes_k1": 0.0,
+        "n_classes_k_lt5": 0,
+        "pct_classes_k_lt5": 0.0,
+        "n_profiles_k1": 0,
+        "pct_profiles_k1": 0.0,
+        "n_profiles_k_lt5": 0,
+        "pct_profiles_k_lt5": 0.0
+      },
+      {
+        "scope": "pooled_900",
+        "config_id": "ladder_3_plus_income",
+        "description": "Suppression ladder step 3: + coarse income",
+        "n_attributes": 4,
+        "attributes": [
+          "age",
+          "sex",
+          "employment",
+          "income_band"
+        ],
+        "n_profiles": 900,
+        "n_classes": 136,
+        "min_k": 1,
+        "median_k": 5.0,
+        "mean_k": 6.6176,
+        "max_k": 23,
+        "n_classes_k1": 13,
+        "pct_classes_k1": 9.56,
+        "n_classes_k_lt5": 54,
+        "pct_classes_k_lt5": 39.71,
+        "n_profiles_k1": 13,
+        "pct_profiles_k1": 1.44,
+        "n_profiles_k_lt5": 136,
+        "pct_profiles_k_lt5": 15.11
+      },
+      {
+        "scope": "pooled_900",
+        "config_id": "ladder_4_plus_area_cluster",
+        "description": "Suppression ladder step 4: + area_cluster",
+        "n_attributes": 5,
+        "attributes": [
+          "age",
+          "sex",
+          "employment",
+          "income_band",
+          "municipality"
+        ],
+        "n_profiles": 900,
+        "n_classes": 241,
+        "min_k": 1,
+        "median_k": 3.0,
+        "mean_k": 3.7344,
+        "max_k": 18,
+        "n_classes_k1": 69,
+        "pct_classes_k1": 28.63,
+        "n_classes_k_lt5": 172,
+        "pct_classes_k_lt5": 71.37,
+        "n_profiles_k1": 69,
+        "pct_profiles_k1": 7.67,
+        "n_profiles_k_lt5": 369,
+        "pct_profiles_k_lt5": 41.0
+      },
+      {
+        "scope": "pooled_900",
+        "config_id": "ladder_5_plus_edu_housing",
+        "description": "Suppression ladder step 5: + coarse education + housing",
+        "n_attributes": 7,
+        "attributes": [
+          "age",
+          "sex",
+          "employment",
+          "income_band",
+          "municipality",
+          "education",
+          "housing"
+        ],
+        "n_profiles": 900,
+        "n_classes": 551,
+        "min_k": 1,
+        "median_k": 1.0,
+        "mean_k": 1.6334,
+        "max_k": 8,
+        "n_classes_k1": 351,
+        "pct_classes_k1": 63.7,
+        "n_classes_k_lt5": 536,
+        "pct_classes_k_lt5": 97.28,
+        "n_profiles_k1": 351,
+        "pct_profiles_k1": 39.0,
+        "n_profiles_k_lt5": 814,
+        "pct_profiles_k_lt5": 90.44
+      },
+      {
+        "scope": "seed_1000",
+        "config_id": "full_12_qi_5yr_age",
+        "description": "All 12 quasi-identifiers (DDI 5-year age bands)",
+        "n_attributes": 12,
+        "attributes": [
+          "age",
+          "sex",
+          "education",
+          "employment",
+          "household_size",
+          "income_band",
+          "housing",
+          "water_source",
+          "electricity",
+          "sanitation",
+          "language",
+          "municipality"
+        ],
+        "n_profiles": 300,
+        "n_classes": 300,
+        "min_k": 1,
+        "median_k": 1.0,
+        "mean_k": 1.0,
+        "max_k": 1,
+        "n_classes_k1": 300,
+        "pct_classes_k1": 100.0,
+        "n_classes_k_lt5": 300,
+        "pct_classes_k_lt5": 100.0,
+        "n_profiles_k1": 300,
+        "pct_profiles_k1": 100.0,
+        "n_profiles_k_lt5": 300,
+        "pct_profiles_k_lt5": 100.0
+      },
+      {
+        "scope": "seed_1000",
+        "config_id": "generalised_11_qi_10yr_age",
+        "description": "Generalised 11 QIs (10-yr age, coarse income/edu, area_cluster; drops language)",
+        "n_attributes": 11,
+        "attributes": [
+          "age",
+          "sex",
+          "education",
+          "employment",
+          "household_size",
+          "income_band",
+          "housing",
+          "water_source",
+          "electricity",
+          "sanitation",
+          "municipality"
+        ],
+        "n_profiles": 300,
+        "n_classes": 297,
+        "min_k": 1,
+        "median_k": 1.0,
+        "mean_k": 1.0101,
+        "max_k": 2,
+        "n_classes_k1": 294,
+        "pct_classes_k1": 98.99,
+        "n_classes_k_lt5": 297,
+        "pct_classes_k_lt5": 100.0,
+        "n_profiles_k1": 294,
+        "pct_profiles_k1": 98.0,
+        "n_profiles_k_lt5": 300,
+        "pct_profiles_k_lt5": 100.0
+      },
+      {
+        "scope": "seed_1000",
+        "config_id": "canonical_8_qi_5yr_age",
+        "description": "8 persona attributes (DDI 5-year age bands, 11 levels)",
+        "n_attributes": 8,
+        "attributes": [
+          "age",
+          "sex",
+          "education",
+          "employment",
+          "income_band",
+          "housing",
+          "language",
+          "municipality"
+        ],
+        "n_profiles": 300,
+        "n_classes": 300,
+        "min_k": 1,
+        "median_k": 1.0,
+        "mean_k": 1.0,
+        "max_k": 1,
+        "n_classes_k1": 300,
+        "pct_classes_k1": 100.0,
+        "n_classes_k_lt5": 300,
+        "pct_classes_k_lt5": 100.0,
+        "n_profiles_k1": 300,
+        "pct_profiles_k1": 100.0,
+        "n_profiles_k_lt5": 300,
+        "pct_profiles_k_lt5": 100.0
+      },
+      {
+        "scope": "seed_1000",
+        "config_id": "canonical_8_qi_10yr_age",
+        "description": "8 persona attributes (10-year/broad age bands, 5 levels)",
+        "n_attributes": 8,
+        "attributes": [
+          "age",
+          "sex",
+          "education",
+          "employment",
+          "income_band",
+          "housing",
+          "language",
+          "municipality"
+        ],
+        "n_profiles": 300,
+        "n_classes": 299,
+        "min_k": 1,
+        "median_k": 1.0,
+        "mean_k": 1.0033,
+        "max_k": 2,
+        "n_classes_k1": 298,
+        "pct_classes_k1": 99.67,
+        "n_classes_k_lt5": 299,
+        "pct_classes_k_lt5": 100.0,
+        "n_profiles_k1": 298,
+        "pct_profiles_k1": 99.33,
+        "n_profiles_k_lt5": 300,
+        "pct_profiles_k_lt5": 100.0
+      },
+      {
+        "scope": "seed_1000",
+        "config_id": "canonical_8_qi_3band_age",
+        "description": "8 persona attributes (coarse 3-band age: 18-34, 35-54, 55+)",
+        "n_attributes": 8,
+        "attributes": [
+          "age",
+          "sex",
+          "education",
+          "employment",
+          "income_band",
+          "housing",
+          "language",
+          "municipality"
+        ],
+        "n_profiles": 300,
+        "n_classes": 297,
+        "min_k": 1,
+        "median_k": 1.0,
+        "mean_k": 1.0101,
+        "max_k": 2,
+        "n_classes_k1": 294,
+        "pct_classes_k1": 98.99,
+        "n_classes_k_lt5": 297,
+        "pct_classes_k_lt5": 100.0,
+        "n_profiles_k1": 294,
+        "pct_profiles_k1": 98.0,
+        "n_profiles_k_lt5": 300,
+        "pct_profiles_k_lt5": 100.0
+      },
+      {
+        "scope": "seed_1000",
+        "config_id": "ladder_1_age_sex",
+        "description": "Suppression ladder step 1: generalised age + sex",
+        "n_attributes": 2,
+        "attributes": [
+          "age",
+          "sex"
+        ],
+        "n_profiles": 300,
+        "n_classes": 10,
+        "min_k": 19,
+        "median_k": 32.5,
+        "mean_k": 30.0,
+        "max_k": 44,
+        "n_classes_k1": 0,
+        "pct_classes_k1": 0.0,
+        "n_classes_k_lt5": 0,
+        "pct_classes_k_lt5": 0.0,
+        "n_profiles_k1": 0,
+        "pct_profiles_k1": 0.0,
+        "n_profiles_k_lt5": 0,
+        "pct_profiles_k_lt5": 0.0
+      },
+      {
+        "scope": "seed_1000",
+        "config_id": "ladder_2_age_sex_employment",
+        "description": "Suppression ladder step 2: + employment",
+        "n_attributes": 3,
+        "attributes": [
+          "age",
+          "sex",
+          "employment"
+        ],
+        "n_profiles": 300,
+        "n_classes": 30,
+        "min_k": 1,
+        "median_k": 10.0,
+        "mean_k": 10.0,
+        "max_k": 21,
+        "n_classes_k1": 1,
+        "pct_classes_k1": 3.33,
+        "n_classes_k_lt5": 5,
+        "pct_classes_k_lt5": 16.67,
+        "n_profiles_k1": 1,
+        "pct_profiles_k1": 0.33,
+        "n_profiles_k_lt5": 14,
+        "pct_profiles_k_lt5": 4.67
+      },
+      {
+        "scope": "seed_1000",
+        "config_id": "ladder_3_plus_income",
+        "description": "Suppression ladder step 3: + coarse income",
+        "n_attributes": 4,
+        "attributes": [
+          "age",
+          "sex",
+          "employment",
+          "income_band"
+        ],
+        "n_profiles": 300,
+        "n_classes": 112,
+        "min_k": 1,
+        "median_k": 2.0,
+        "mean_k": 2.6786,
+        "max_k": 10,
+        "n_classes_k1": 37,
+        "pct_classes_k1": 33.04,
+        "n_classes_k_lt5": 97,
+        "pct_classes_k_lt5": 86.61,
+        "n_profiles_k1": 37,
+        "pct_profiles_k1": 12.33,
+        "n_profiles_k_lt5": 206,
+        "pct_profiles_k_lt5": 68.67
+      },
+      {
+        "scope": "seed_1000",
+        "config_id": "ladder_4_plus_area_cluster",
+        "description": "Suppression ladder step 4: + area_cluster",
+        "n_attributes": 5,
+        "attributes": [
+          "age",
+          "sex",
+          "employment",
+          "income_band",
+          "municipality"
+        ],
+        "n_profiles": 300,
+        "n_classes": 161,
+        "min_k": 1,
+        "median_k": 1.0,
+        "mean_k": 1.8634,
+        "max_k": 8,
+        "n_classes_k1": 84,
+        "pct_classes_k1": 52.17,
+        "n_classes_k_lt5": 156,
+        "pct_classes_k_lt5": 96.89,
+        "n_profiles_k1": 84,
+        "pct_profiles_k1": 28.0,
+        "n_profiles_k_lt5": 269,
+        "pct_profiles_k_lt5": 89.67
+      },
+      {
+        "scope": "seed_1000",
+        "config_id": "ladder_5_plus_edu_housing",
+        "description": "Suppression ladder step 5: + coarse education + housing",
+        "n_attributes": 7,
+        "attributes": [
+          "age",
+          "sex",
+          "employment",
+          "income_band",
+          "municipality",
+          "education",
+          "housing"
+        ],
+        "n_profiles": 300,
+        "n_classes": 248,
+        "min_k": 1,
+        "median_k": 1.0,
+        "mean_k": 1.2097,
+        "max_k": 4,
+        "n_classes_k1": 206,
+        "pct_classes_k1": 83.06,
+        "n_classes_k_lt5": 248,
+        "pct_classes_k_lt5": 100.0,
+        "n_profiles_k1": 206,
+        "pct_profiles_k1": 68.67,
+        "n_profiles_k_lt5": 300,
+        "pct_profiles_k_lt5": 100.0
+      },
+      {
+        "scope": "seed_1001",
+        "config_id": "full_12_qi_5yr_age",
+        "description": "All 12 quasi-identifiers (DDI 5-year age bands)",
+        "n_attributes": 12,
+        "attributes": [
+          "age",
+          "sex",
+          "education",
+          "employment",
+          "household_size",
+          "income_band",
+          "housing",
+          "water_source",
+          "electricity",
+          "sanitation",
+          "language",
+          "municipality"
+        ],
+        "n_profiles": 300,
+        "n_classes": 300,
+        "min_k": 1,
+        "median_k": 1.0,
+        "mean_k": 1.0,
+        "max_k": 1,
+        "n_classes_k1": 300,
+        "pct_classes_k1": 100.0,
+        "n_classes_k_lt5": 300,
+        "pct_classes_k_lt5": 100.0,
+        "n_profiles_k1": 300,
+        "pct_profiles_k1": 100.0,
+        "n_profiles_k_lt5": 300,
+        "pct_profiles_k_lt5": 100.0
+      },
+      {
+        "scope": "seed_1001",
+        "config_id": "generalised_11_qi_10yr_age",
+        "description": "Generalised 11 QIs (10-yr age, coarse income/edu, area_cluster; drops language)",
+        "n_attributes": 11,
+        "attributes": [
+          "age",
+          "sex",
+          "education",
+          "employment",
+          "household_size",
+          "income_band",
+          "housing",
+          "water_source",
+          "electricity",
+          "sanitation",
+          "municipality"
+        ],
+        "n_profiles": 300,
+        "n_classes": 295,
+        "min_k": 1,
+        "median_k": 1.0,
+        "mean_k": 1.0169,
+        "max_k": 2,
+        "n_classes_k1": 290,
+        "pct_classes_k1": 98.31,
+        "n_classes_k_lt5": 295,
+        "pct_classes_k_lt5": 100.0,
+        "n_profiles_k1": 290,
+        "pct_profiles_k1": 96.67,
+        "n_profiles_k_lt5": 300,
+        "pct_profiles_k_lt5": 100.0
+      },
+      {
+        "scope": "seed_1001",
+        "config_id": "canonical_8_qi_5yr_age",
+        "description": "8 persona attributes (DDI 5-year age bands, 11 levels)",
+        "n_attributes": 8,
+        "attributes": [
+          "age",
+          "sex",
+          "education",
+          "employment",
+          "income_band",
+          "housing",
+          "language",
+          "municipality"
+        ],
+        "n_profiles": 300,
+        "n_classes": 299,
+        "min_k": 1,
+        "median_k": 1.0,
+        "mean_k": 1.0033,
+        "max_k": 2,
+        "n_classes_k1": 298,
+        "pct_classes_k1": 99.67,
+        "n_classes_k_lt5": 299,
+        "pct_classes_k_lt5": 100.0,
+        "n_profiles_k1": 298,
+        "pct_profiles_k1": 99.33,
+        "n_profiles_k_lt5": 300,
+        "pct_profiles_k_lt5": 100.0
+      },
+      {
+        "scope": "seed_1001",
+        "config_id": "canonical_8_qi_10yr_age",
+        "description": "8 persona attributes (10-year/broad age bands, 5 levels)",
+        "n_attributes": 8,
+        "attributes": [
+          "age",
+          "sex",
+          "education",
+          "employment",
+          "income_band",
+          "housing",
+          "language",
+          "municipality"
+        ],
+        "n_profiles": 300,
+        "n_classes": 298,
+        "min_k": 1,
+        "median_k": 1.0,
+        "mean_k": 1.0067,
+        "max_k": 2,
+        "n_classes_k1": 296,
+        "pct_classes_k1": 99.33,
+        "n_classes_k_lt5": 298,
+        "pct_classes_k_lt5": 100.0,
+        "n_profiles_k1": 296,
+        "pct_profiles_k1": 98.67,
+        "n_profiles_k_lt5": 300,
+        "pct_profiles_k_lt5": 100.0
+      },
+      {
+        "scope": "seed_1001",
+        "config_id": "canonical_8_qi_3band_age",
+        "description": "8 persona attributes (coarse 3-band age: 18-34, 35-54, 55+)",
+        "n_attributes": 8,
+        "attributes": [
+          "age",
+          "sex",
+          "education",
+          "employment",
+          "income_band",
+          "housing",
+          "language",
+          "municipality"
+        ],
+        "n_profiles": 300,
+        "n_classes": 297,
+        "min_k": 1,
+        "median_k": 1.0,
+        "mean_k": 1.0101,
+        "max_k": 2,
+        "n_classes_k1": 294,
+        "pct_classes_k1": 98.99,
+        "n_classes_k_lt5": 297,
+        "pct_classes_k_lt5": 100.0,
+        "n_profiles_k1": 294,
+        "pct_profiles_k1": 98.0,
+        "n_profiles_k_lt5": 300,
+        "pct_profiles_k_lt5": 100.0
+      },
+      {
+        "scope": "seed_1001",
+        "config_id": "ladder_1_age_sex",
+        "description": "Suppression ladder step 1: generalised age + sex",
+        "n_attributes": 2,
+        "attributes": [
+          "age",
+          "sex"
+        ],
+        "n_profiles": 300,
+        "n_classes": 10,
+        "min_k": 18,
+        "median_k": 30.0,
+        "mean_k": 30.0,
+        "max_k": 41,
+        "n_classes_k1": 0,
+        "pct_classes_k1": 0.0,
+        "n_classes_k_lt5": 0,
+        "pct_classes_k_lt5": 0.0,
+        "n_profiles_k1": 0,
+        "pct_profiles_k1": 0.0,
+        "n_profiles_k_lt5": 0,
+        "pct_profiles_k_lt5": 0.0
+      },
+      {
+        "scope": "seed_1001",
+        "config_id": "ladder_2_age_sex_employment",
+        "description": "Suppression ladder step 2: + employment",
+        "n_attributes": 3,
+        "attributes": [
+          "age",
+          "sex",
+          "employment"
+        ],
+        "n_profiles": 300,
+        "n_classes": 30,
+        "min_k": 3,
+        "median_k": 8.0,
+        "mean_k": 10.0,
+        "max_k": 22,
+        "n_classes_k1": 0,
+        "pct_classes_k1": 0.0,
+        "n_classes_k_lt5": 4,
+        "pct_classes_k_lt5": 13.33,
+        "n_profiles_k1": 0,
+        "pct_profiles_k1": 0.0,
+        "n_profiles_k_lt5": 15,
+        "pct_profiles_k_lt5": 5.0
+      },
+      {
+        "scope": "seed_1001",
+        "config_id": "ladder_3_plus_income",
+        "description": "Suppression ladder step 3: + coarse income",
+        "n_attributes": 4,
+        "attributes": [
+          "age",
+          "sex",
+          "employment",
+          "income_band"
+        ],
+        "n_profiles": 300,
+        "n_classes": 110,
+        "min_k": 1,
+        "median_k": 2.0,
+        "mean_k": 2.7273,
+        "max_k": 10,
+        "n_classes_k1": 29,
+        "pct_classes_k1": 26.36,
+        "n_classes_k_lt5": 90,
+        "pct_classes_k_lt5": 81.82,
+        "n_profiles_k1": 29,
+        "pct_profiles_k1": 9.67,
+        "n_profiles_k_lt5": 185,
+        "pct_profiles_k_lt5": 61.67
+      },
+      {
+        "scope": "seed_1001",
+        "config_id": "ladder_4_plus_area_cluster",
+        "description": "Suppression ladder step 4: + area_cluster",
+        "n_attributes": 5,
+        "attributes": [
+          "age",
+          "sex",
+          "employment",
+          "income_band",
+          "municipality"
+        ],
+        "n_profiles": 300,
+        "n_classes": 157,
+        "min_k": 1,
+        "median_k": 2.0,
+        "mean_k": 1.9108,
+        "max_k": 8,
+        "n_classes_k1": 74,
+        "pct_classes_k1": 47.13,
+        "n_classes_k_lt5": 151,
+        "pct_classes_k_lt5": 96.18,
+        "n_profiles_k1": 74,
+        "pct_profiles_k1": 24.67,
+        "n_profiles_k_lt5": 267,
+        "pct_profiles_k_lt5": 89.0
+      },
+      {
+        "scope": "seed_1001",
+        "config_id": "ladder_5_plus_edu_housing",
+        "description": "Suppression ladder step 5: + coarse education + housing",
+        "n_attributes": 7,
+        "attributes": [
+          "age",
+          "sex",
+          "employment",
+          "income_band",
+          "municipality",
+          "education",
+          "housing"
+        ],
+        "n_profiles": 300,
+        "n_classes": 257,
+        "min_k": 1,
+        "median_k": 1.0,
+        "mean_k": 1.1673,
+        "max_k": 4,
+        "n_classes_k1": 221,
+        "pct_classes_k1": 85.99,
+        "n_classes_k_lt5": 257,
+        "pct_classes_k_lt5": 100.0,
+        "n_profiles_k1": 221,
+        "pct_profiles_k1": 73.67,
+        "n_profiles_k_lt5": 300,
+        "pct_profiles_k_lt5": 100.0
+      },
+      {
+        "scope": "seed_1002",
+        "config_id": "full_12_qi_5yr_age",
+        "description": "All 12 quasi-identifiers (DDI 5-year age bands)",
+        "n_attributes": 12,
+        "attributes": [
+          "age",
+          "sex",
+          "education",
+          "employment",
+          "household_size",
+          "income_band",
+          "housing",
+          "water_source",
+          "electricity",
+          "sanitation",
+          "language",
+          "municipality"
+        ],
+        "n_profiles": 300,
+        "n_classes": 300,
+        "min_k": 1,
+        "median_k": 1.0,
+        "mean_k": 1.0,
+        "max_k": 1,
+        "n_classes_k1": 300,
+        "pct_classes_k1": 100.0,
+        "n_classes_k_lt5": 300,
+        "pct_classes_k_lt5": 100.0,
+        "n_profiles_k1": 300,
+        "pct_profiles_k1": 100.0,
+        "n_profiles_k_lt5": 300,
+        "pct_profiles_k_lt5": 100.0
+      },
+      {
+        "scope": "seed_1002",
+        "config_id": "generalised_11_qi_10yr_age",
+        "description": "Generalised 11 QIs (10-yr age, coarse income/edu, area_cluster; drops language)",
+        "n_attributes": 11,
+        "attributes": [
+          "age",
+          "sex",
+          "education",
+          "employment",
+          "household_size",
+          "income_band",
+          "housing",
+          "water_source",
+          "electricity",
+          "sanitation",
+          "municipality"
+        ],
+        "n_profiles": 300,
+        "n_classes": 295,
+        "min_k": 1,
+        "median_k": 1.0,
+        "mean_k": 1.0169,
+        "max_k": 2,
+        "n_classes_k1": 290,
+        "pct_classes_k1": 98.31,
+        "n_classes_k_lt5": 295,
+        "pct_classes_k_lt5": 100.0,
+        "n_profiles_k1": 290,
+        "pct_profiles_k1": 96.67,
+        "n_profiles_k_lt5": 300,
+        "pct_profiles_k_lt5": 100.0
+      },
+      {
+        "scope": "seed_1002",
+        "config_id": "canonical_8_qi_5yr_age",
+        "description": "8 persona attributes (DDI 5-year age bands, 11 levels)",
+        "n_attributes": 8,
+        "attributes": [
+          "age",
+          "sex",
+          "education",
+          "employment",
+          "income_band",
+          "housing",
+          "language",
+          "municipality"
+        ],
+        "n_profiles": 300,
+        "n_classes": 298,
+        "min_k": 1,
+        "median_k": 1.0,
+        "mean_k": 1.0067,
+        "max_k": 2,
+        "n_classes_k1": 296,
+        "pct_classes_k1": 99.33,
+        "n_classes_k_lt5": 298,
+        "pct_classes_k_lt5": 100.0,
+        "n_profiles_k1": 296,
+        "pct_profiles_k1": 98.67,
+        "n_profiles_k_lt5": 300,
+        "pct_profiles_k_lt5": 100.0
+      },
+      {
+        "scope": "seed_1002",
+        "config_id": "canonical_8_qi_10yr_age",
+        "description": "8 persona attributes (10-year/broad age bands, 5 levels)",
+        "n_attributes": 8,
+        "attributes": [
+          "age",
+          "sex",
+          "education",
+          "employment",
+          "income_band",
+          "housing",
+          "language",
+          "municipality"
+        ],
+        "n_profiles": 300,
+        "n_classes": 296,
+        "min_k": 1,
+        "median_k": 1.0,
+        "mean_k": 1.0135,
+        "max_k": 2,
+        "n_classes_k1": 292,
+        "pct_classes_k1": 98.65,
+        "n_classes_k_lt5": 296,
+        "pct_classes_k_lt5": 100.0,
+        "n_profiles_k1": 292,
+        "pct_profiles_k1": 97.33,
+        "n_profiles_k_lt5": 300,
+        "pct_profiles_k_lt5": 100.0
+      },
+      {
+        "scope": "seed_1002",
+        "config_id": "canonical_8_qi_3band_age",
+        "description": "8 persona attributes (coarse 3-band age: 18-34, 35-54, 55+)",
+        "n_attributes": 8,
+        "attributes": [
+          "age",
+          "sex",
+          "education",
+          "employment",
+          "income_band",
+          "housing",
+          "language",
+          "municipality"
+        ],
+        "n_profiles": 300,
+        "n_classes": 297,
+        "min_k": 1,
+        "median_k": 1.0,
+        "mean_k": 1.0101,
+        "max_k": 2,
+        "n_classes_k1": 294,
+        "pct_classes_k1": 98.99,
+        "n_classes_k_lt5": 297,
+        "pct_classes_k_lt5": 100.0,
+        "n_profiles_k1": 294,
+        "pct_profiles_k1": 98.0,
+        "n_profiles_k_lt5": 300,
+        "pct_profiles_k_lt5": 100.0
+      },
+      {
+        "scope": "seed_1002",
+        "config_id": "ladder_1_age_sex",
+        "description": "Suppression ladder step 1: generalised age + sex",
+        "n_attributes": 2,
+        "attributes": [
+          "age",
+          "sex"
+        ],
+        "n_profiles": 300,
+        "n_classes": 10,
+        "min_k": 17,
+        "median_k": 28.0,
+        "mean_k": 30.0,
+        "max_k": 49,
+        "n_classes_k1": 0,
+        "pct_classes_k1": 0.0,
+        "n_classes_k_lt5": 0,
+        "pct_classes_k_lt5": 0.0,
+        "n_profiles_k1": 0,
+        "pct_profiles_k1": 0.0,
+        "n_profiles_k_lt5": 0,
+        "pct_profiles_k_lt5": 0.0
+      },
+      {
+        "scope": "seed_1002",
+        "config_id": "ladder_2_age_sex_employment",
+        "description": "Suppression ladder step 2: + employment",
+        "n_attributes": 3,
+        "attributes": [
+          "age",
+          "sex",
+          "employment"
+        ],
+        "n_profiles": 300,
+        "n_classes": 30,
+        "min_k": 3,
+        "median_k": 9.0,
+        "mean_k": 10.0,
+        "max_k": 29,
+        "n_classes_k1": 0,
+        "pct_classes_k1": 0.0,
+        "n_classes_k_lt5": 4,
+        "pct_classes_k_lt5": 13.33,
+        "n_profiles_k1": 0,
+        "pct_profiles_k1": 0.0,
+        "n_profiles_k_lt5": 12,
+        "pct_profiles_k_lt5": 4.0
+      },
+      {
+        "scope": "seed_1002",
+        "config_id": "ladder_3_plus_income",
+        "description": "Suppression ladder step 3: + coarse income",
+        "n_attributes": 4,
+        "attributes": [
+          "age",
+          "sex",
+          "employment",
+          "income_band"
+        ],
+        "n_profiles": 300,
+        "n_classes": 109,
+        "min_k": 1,
+        "median_k": 2.0,
+        "mean_k": 2.7523,
+        "max_k": 10,
+        "n_classes_k1": 38,
+        "pct_classes_k1": 34.86,
+        "n_classes_k_lt5": 91,
+        "pct_classes_k_lt5": 83.49,
+        "n_profiles_k1": 38,
+        "pct_profiles_k1": 12.67,
+        "n_profiles_k_lt5": 177,
+        "pct_profiles_k_lt5": 59.0
+      },
+      {
+        "scope": "seed_1002",
+        "config_id": "ladder_4_plus_area_cluster",
+        "description": "Suppression ladder step 4: + area_cluster",
+        "n_attributes": 5,
+        "attributes": [
+          "age",
+          "sex",
+          "employment",
+          "income_band",
+          "municipality"
+        ],
+        "n_profiles": 300,
+        "n_classes": 153,
+        "min_k": 1,
+        "median_k": 1.0,
+        "mean_k": 1.9608,
+        "max_k": 7,
+        "n_classes_k1": 79,
+        "pct_classes_k1": 51.63,
+        "n_classes_k_lt5": 143,
+        "pct_classes_k_lt5": 93.46,
+        "n_profiles_k1": 79,
+        "pct_profiles_k1": 26.33,
+        "n_profiles_k_lt5": 243,
+        "pct_profiles_k_lt5": 81.0
+      },
+      {
+        "scope": "seed_1002",
+        "config_id": "ladder_5_plus_edu_housing",
+        "description": "Suppression ladder step 5: + coarse education + housing",
+        "n_attributes": 7,
+        "attributes": [
+          "age",
+          "sex",
+          "employment",
+          "income_band",
+          "municipality",
+          "education",
+          "housing"
+        ],
+        "n_profiles": 300,
+        "n_classes": 234,
+        "min_k": 1,
+        "median_k": 1.0,
+        "mean_k": 1.2821,
+        "max_k": 4,
+        "n_classes_k1": 187,
+        "pct_classes_k1": 79.91,
+        "n_classes_k_lt5": 234,
+        "pct_classes_k_lt5": 100.0,
+        "n_profiles_k1": 187,
+        "pct_profiles_k1": 62.33,
+        "n_profiles_k_lt5": 300,
+        "pct_profiles_k_lt5": 100.0
+      }
+    ]
+  },
+  "M12": {
+    "metric": "M12_runtime_throughput_retries_cost",
+    "reconciliation_note": "In formal_deepseek.jsonl, 7,200 logical tasks required 7,698 total API calls (= 7,200 + 498 retry attempts across 397 rows with n_retries > 0). Of those 397 retried rows, 360 eventually succeeded (matching manifest counts.retried=360) and 37 still failed after exhausting 2 retries (36 empty + 1 unparseable; 37 * 2 = 74 retry attempts). Note that seed 1000 experienced a long idle/rate-limit gap (1191.8 min), explaining the 1244.38 min wall-clock vs 52.48 min active execution time.",
+    "checklist_gap_note": "Checklist's '18 malformed JSON retries' and OpenAI retry-inclusive USD cost belong to a different study specification. Actual DST481 counts and OpenCode null-cost status are reported above.",
+    "runs": [
+      {
+        "run_label": "primary_deepseek_formal",
+        "archived": false,
+        "trace_file": "results/raw/formal_deepseek.jsonl",
+        "manifest_file": "results/raw/formal_deepseek_manifest.json",
+        "model": "deepseek-v4.1-flash",
+        "concurrency": 10,
+        "logical_tasks": 7200,
+        "total_api_calls_reconstructed": 7698,
+        "manifest_reported_calls": 7698,
+        "manifest_reported_retried_ok": 360,
+        "parsed_ok": 7163,
+        "parse_failed": 37,
+        "parse_fail_rate": 0.005139,
+        "status_breakdown": {
+          "ok": 7163,
+          "empty": 36,
+          "unparseable": 1
+        },
+        "error_rows": 0,
+        "rows_with_any_retry": 397,
+        "rows_retried_and_succeeded": 360,
+        "total_retry_attempts": 498,
+        "wall_clock_seconds": 74662.97,
+        "wall_clock_minutes": 1244.38,
+        "active_seconds_excl_gaps_gt_5min": 3149.01,
+        "active_minutes_excl_gaps_gt_5min": 52.48,
+        "idle_gaps_gt_5min": 1,
+        "max_idle_gap_minutes": 1191.85,
+        "wall_clock_api_calls_per_sec": 0.1031,
+        "active_api_calls_per_sec": 2.4446,
+        "active_tasks_per_min": 137.19,
+        "latency_ms": {
+          "n": 7200,
+          "mean": 3803.05,
+          "p50": 3493.05,
+          "p90": 5611.25,
+          "p95": 6512.7,
+          "p99": 8130.92,
+          "min": 1534.91,
+          "max": 16129.59
+        },
+        "prompt_tokens_total": 2923396,
+        "completion_tokens_total": 2173856,
+        "total_tokens": 5097252,
+        "cost_usd": null,
+        "cost_note": "OpenCode Console Go endpoint has no published per-token USD rate in DST481; cost is null (unknown), never 0.0.",
+        "per_condition": [
+          {
+            "condition": "C0",
+            "logical_tasks": 3600,
+            "total_api_calls": 3755,
+            "parsed_ok": 3593,
+            "parse_failed": 7,
+            "parse_fail_rate": 0.001944,
+            "failed_empty": 7,
+            "failed_unparseable": 0,
+            "failed_invalid_category": 0,
+            "rows_with_any_retry": 128,
+            "rows_retried_succeeded": 121,
+            "rows_retried_1x": 101,
+            "rows_retried_2x": 27,
+            "total_retry_attempts": 155,
+            "prompt_tokens_total": 690436,
+            "completion_tokens_total": 929251,
+            "total_tokens": 1619687,
+            "latency_ms": {
+              "n": 3600,
+              "mean": 3499.82,
+              "p50": 3161.72,
+              "p90": 5168.72,
+              "p95": 6140.76,
+              "p99": 8016.4,
+              "min": 1534.91,
+              "max": 13979.98
+            },
+            "cost_usd": null
+          },
+          {
+            "condition": "C1",
+            "logical_tasks": 3600,
+            "total_api_calls": 3943,
+            "parsed_ok": 3570,
+            "parse_failed": 30,
+            "parse_fail_rate": 0.008333,
+            "failed_empty": 29,
+            "failed_unparseable": 1,
+            "failed_invalid_category": 0,
+            "rows_with_any_retry": 269,
+            "rows_retried_succeeded": 239,
+            "rows_retried_1x": 195,
+            "rows_retried_2x": 74,
+            "total_retry_attempts": 343,
+            "prompt_tokens_total": 2232960,
+            "completion_tokens_total": 1244605,
+            "total_tokens": 3477565,
+            "latency_ms": {
+              "n": 3600,
+              "mean": 4106.28,
+              "p50": 3780.57,
+              "p90": 5973.15,
+              "p95": 6770.26,
+              "p99": 8180.54,
+              "min": 1739.1,
+              "max": 16129.59
+            },
+            "cost_usd": null
+          }
+        ],
+        "per_seed_timing": [
+          {
+            "seed": 1000,
+            "logical_tasks": 2400,
+            "total_api_calls": 2570,
+            "wall_clock_min": 1209.48,
+            "active_min": 17.63,
+            "idle_gaps_gt_5min": 1,
+            "max_gap_min": 1191.85,
+            "active_api_calls_per_sec": 2.43
+          },
+          {
+            "seed": 1001,
+            "logical_tasks": 2400,
+            "total_api_calls": 2585,
+            "wall_clock_min": 19.25,
+            "active_min": 19.25,
+            "idle_gaps_gt_5min": 0,
+            "max_gap_min": 0.0,
+            "active_api_calls_per_sec": 2.239
+          },
+          {
+            "seed": 1002,
+            "logical_tasks": 2400,
+            "total_api_calls": 2543,
+            "wall_clock_min": 15.48,
+            "active_min": 15.48,
+            "idle_gaps_gt_5min": 0,
+            "max_gap_min": 0.0,
+            "active_api_calls_per_sec": 2.737
+          }
+        ]
+      },
+      {
+        "run_label": "primary_deepseek_direct",
+        "archived": false,
+        "trace_file": "results/raw/direct_deepseek.jsonl",
+        "manifest_file": null,
+        "model": "deepseek-v4.1-flash",
+        "concurrency": null,
+        "logical_tasks": 400,
+        "total_api_calls_reconstructed": 400,
+        "manifest_reported_calls": null,
+        "manifest_reported_retried_ok": null,
+        "parsed_ok": 398,
+        "parse_failed": 2,
+        "parse_fail_rate": 0.005,
+        "status_breakdown": {
+          "ok": 398,
+          "empty": 2
+        },
+        "error_rows": 0,
+        "rows_with_any_retry": 0,
+        "rows_retried_and_succeeded": 0,
+        "total_retry_attempts": 0,
+        "wall_clock_seconds": 276.33,
+        "wall_clock_minutes": 4.61,
+        "active_seconds_excl_gaps_gt_5min": 276.33,
+        "active_minutes_excl_gaps_gt_5min": 4.61,
+        "idle_gaps_gt_5min": 0,
+        "max_idle_gap_minutes": 0.0,
+        "wall_clock_api_calls_per_sec": 1.4475,
+        "active_api_calls_per_sec": 1.4475,
+        "active_tasks_per_min": 86.85,
+        "latency_ms": {
+          "n": 400,
+          "mean": 2784.28,
+          "p50": 2656.13,
+          "p90": 3523.14,
+          "p95": 3968.78,
+          "p99": 5093.4,
+          "min": 1744.0,
+          "max": 7189.38
+        },
+        "prompt_tokens_total": 57800,
+        "completion_tokens_total": 89091,
+        "total_tokens": 146891,
+        "cost_usd": null,
+        "cost_note": "OpenCode Console Go endpoint has no published per-token USD rate in DST481; cost is null (unknown), never 0.0.",
+        "per_condition": [
+          {
+            "condition": "direct",
+            "logical_tasks": 400,
+            "total_api_calls": 400,
+            "parsed_ok": 398,
+            "parse_failed": 2,
+            "parse_fail_rate": 0.005,
+            "failed_empty": 2,
+            "failed_unparseable": 0,
+            "failed_invalid_category": 0,
+            "rows_with_any_retry": 0,
+            "rows_retried_succeeded": 0,
+            "rows_retried_1x": 0,
+            "rows_retried_2x": 0,
+            "total_retry_attempts": 0,
+            "prompt_tokens_total": 57800,
+            "completion_tokens_total": 89091,
+            "total_tokens": 146891,
+            "latency_ms": {
+              "n": 400,
+              "mean": 2784.28,
+              "p50": 2656.13,
+              "p90": 3523.14,
+              "p95": 3968.78,
+              "p99": 5093.4,
+              "min": 1744.0,
+              "max": 7189.38
+            },
+            "cost_usd": null
+          }
+        ],
+        "per_seed_timing": []
+      },
+      {
+        "run_label": "primary_deepseek_ablations",
+        "archived": false,
+        "trace_file": "results/raw/ablations_deepseek.jsonl",
+        "manifest_file": "results/raw/ablations_deepseek_manifest.json",
+        "model": "deepseek-v4.1-flash",
+        "concurrency": null,
+        "logical_tasks": 1800,
+        "total_api_calls_reconstructed": 1800,
+        "manifest_reported_calls": 1800,
+        "manifest_reported_retried_ok": null,
+        "parsed_ok": 1731,
+        "parse_failed": 69,
+        "parse_fail_rate": 0.038333,
+        "status_breakdown": {
+          "ok": 1731,
+          "empty": 69
+        },
+        "error_rows": 0,
+        "rows_with_any_retry": 0,
+        "rows_retried_and_succeeded": 0,
+        "total_retry_attempts": 0,
+        "wall_clock_seconds": 3491.14,
+        "wall_clock_minutes": 58.19,
+        "active_seconds_excl_gaps_gt_5min": 3485.89,
+        "active_minutes_excl_gaps_gt_5min": 58.1,
+        "idle_gaps_gt_5min": 0,
+        "max_idle_gap_minutes": 0.0,
+        "wall_clock_api_calls_per_sec": 0.5156,
+        "active_api_calls_per_sec": 0.5164,
+        "active_tasks_per_min": 30.98,
+        "latency_ms": {
+          "n": 1800,
+          "mean": 7734.37,
+          "p50": 7072.92,
+          "p90": 11567.27,
+          "p95": 14453.33,
+          "p99": 16967.17,
+          "min": 3115.95,
+          "max": 18592.0
+        },
+        "prompt_tokens_total": 799534,
+        "completion_tokens_total": 547119,
+        "total_tokens": 1346653,
+        "cost_usd": null,
+        "cost_note": "OpenCode Console Go endpoint has no published per-token USD rate in DST481; cost is null (unknown), never 0.0.",
+        "per_condition": [
+          {
+            "condition": "A1_household",
+            "logical_tasks": 600,
+            "total_api_calls": 600,
+            "parsed_ok": 586,
+            "parse_failed": 14,
+            "parse_fail_rate": 0.023333,
+            "failed_empty": 14,
+            "failed_unparseable": 0,
+            "failed_invalid_category": 0,
+            "rows_with_any_retry": 0,
+            "rows_retried_succeeded": 0,
+            "rows_retried_1x": 0,
+            "rows_retried_2x": 0,
+            "total_retry_attempts": 0,
+            "prompt_tokens_total": 152244,
+            "completion_tokens_total": 168802,
+            "total_tokens": 321046,
+            "latency_ms": {
+              "n": 600,
+              "mean": 7337.7,
+              "p50": 6793.23,
+              "p90": 10253.95,
+              "p95": 12446.51,
+              "p99": 16235.35,
+              "min": 3115.95,
+              "max": 18263.26
+            },
+            "cost_usd": null
+          },
+          {
+            "condition": "A2_passages",
+            "logical_tasks": 600,
+            "total_api_calls": 600,
+            "parsed_ok": 584,
+            "parse_failed": 16,
+            "parse_fail_rate": 0.026667,
+            "failed_empty": 16,
+            "failed_unparseable": 0,
+            "failed_invalid_category": 0,
+            "rows_with_any_retry": 0,
+            "rows_retried_succeeded": 0,
+            "rows_retried_1x": 0,
+            "rows_retried_2x": 0,
+            "total_retry_attempts": 0,
+            "prompt_tokens_total": 330288,
+            "completion_tokens_total": 183535,
+            "total_tokens": 513823,
+            "latency_ms": {
+              "n": 600,
+              "mean": 7729.22,
+              "p50": 7215.36,
+              "p90": 10946.57,
+              "p95": 13302.27,
+              "p99": 16884.2,
+              "min": 3612.02,
+              "max": 18592.0
+            },
+            "cost_usd": null
+          },
+          {
+            "condition": "A3_neutral",
+            "logical_tasks": 600,
+            "total_api_calls": 600,
+            "parsed_ok": 561,
+            "parse_failed": 39,
+            "parse_fail_rate": 0.065,
+            "failed_empty": 39,
+            "failed_unparseable": 0,
+            "failed_invalid_category": 0,
+            "rows_with_any_retry": 0,
+            "rows_retried_succeeded": 0,
+            "rows_retried_1x": 0,
+            "rows_retried_2x": 0,
+            "total_retry_attempts": 0,
+            "prompt_tokens_total": 317002,
+            "completion_tokens_total": 194782,
+            "total_tokens": 511784,
+            "latency_ms": {
+              "n": 600,
+              "mean": 8136.18,
+              "p50": 7275.64,
+              "p90": 13119.51,
+              "p95": 15527.59,
+              "p99": 17352.21,
+              "min": 3190.89,
+              "max": 17991.34
+            },
+            "cost_usd": null
+          }
+        ],
+        "per_seed_timing": [
+          {
+            "seed": 1000,
+            "logical_tasks": 600,
+            "total_api_calls": 600,
+            "wall_clock_min": 18.93,
+            "active_min": 18.93,
+            "idle_gaps_gt_5min": 0,
+            "max_gap_min": 0.0,
+            "active_api_calls_per_sec": 0.528
+          },
+          {
+            "seed": 1001,
+            "logical_tasks": 600,
+            "total_api_calls": 600,
+            "wall_clock_min": 18.97,
+            "active_min": 18.97,
+            "idle_gaps_gt_5min": 0,
+            "max_gap_min": 0.0,
+            "active_api_calls_per_sec": 0.527
+          },
+          {
+            "seed": 1002,
+            "logical_tasks": 600,
+            "total_api_calls": 600,
+            "wall_clock_min": 20.03,
+            "active_min": 20.03,
+            "idle_gaps_gt_5min": 0,
+            "max_gap_min": 0.0,
+            "active_api_calls_per_sec": 0.499
+          }
+        ]
+      },
+      {
+        "run_label": "archived_glm_formal",
+        "archived": true,
+        "trace_file": "results/raw/formal.jsonl",
+        "manifest_file": "results/raw/formal_manifest.json",
+        "model": "glm-5.3-flash",
+        "concurrency": 8,
+        "logical_tasks": 7200,
+        "total_api_calls_reconstructed": 7200,
+        "manifest_reported_calls": 7200,
+        "manifest_reported_retried_ok": 0,
+        "parsed_ok": 7200,
+        "parse_failed": 0,
+        "parse_fail_rate": 0.0,
+        "status_breakdown": {
+          "ok": 7200
+        },
+        "error_rows": 0,
+        "rows_with_any_retry": 0,
+        "rows_retried_and_succeeded": 0,
+        "total_retry_attempts": 0,
+        "wall_clock_seconds": 2317.02,
+        "wall_clock_minutes": 38.62,
+        "active_seconds_excl_gaps_gt_5min": 2311.13,
+        "active_minutes_excl_gaps_gt_5min": 38.52,
+        "idle_gaps_gt_5min": 0,
+        "max_idle_gap_minutes": 0.0,
+        "wall_clock_api_calls_per_sec": 3.1074,
+        "active_api_calls_per_sec": 3.1154,
+        "active_tasks_per_min": 186.92,
+        "latency_ms": {
+          "n": 7200,
+          "mean": 2567.97,
+          "p50": 1949.27,
+          "p90": 5102.63,
+          "p95": 5646.51,
+          "p99": 6382.42,
+          "min": 750.33,
+          "max": 8346.82
+        },
+        "prompt_tokens_total": 2817320,
+        "completion_tokens_total": 275641,
+        "total_tokens": 3092961,
+        "cost_usd": null,
+        "cost_note": "OpenCode Console Go endpoint has no published per-token USD rate in DST481; cost is null (unknown), never 0.0.",
+        "per_condition": [
+          {
+            "condition": "C0",
+            "logical_tasks": 3600,
+            "total_api_calls": 3600,
+            "parsed_ok": 3600,
+            "parse_failed": 0,
+            "parse_fail_rate": 0.0,
+            "failed_empty": 0,
+            "failed_unparseable": 0,
+            "failed_invalid_category": 0,
+            "rows_with_any_retry": 0,
+            "rows_retried_succeeded": 0,
+            "rows_retried_1x": 0,
+            "rows_retried_2x": 0,
+            "total_retry_attempts": 0,
+            "prompt_tokens_total": 630136,
+            "completion_tokens_total": 133739,
+            "total_tokens": 763875,
+            "latency_ms": {
+              "n": 3600,
+              "mean": 2666.49,
+              "p50": 2085.22,
+              "p90": 5049.9,
+              "p95": 5590.23,
+              "p99": 6319.1,
+              "min": 882.73,
+              "max": 8052.31
+            },
+            "cost_usd": null
+          },
+          {
+            "condition": "C1",
+            "logical_tasks": 3600,
+            "total_api_calls": 3600,
+            "parsed_ok": 3600,
+            "parse_failed": 0,
+            "parse_fail_rate": 0.0,
+            "failed_empty": 0,
+            "failed_unparseable": 0,
+            "failed_invalid_category": 0,
+            "rows_with_any_retry": 0,
+            "rows_retried_succeeded": 0,
+            "rows_retried_1x": 0,
+            "rows_retried_2x": 0,
+            "total_retry_attempts": 0,
+            "prompt_tokens_total": 2187184,
+            "completion_tokens_total": 141902,
+            "total_tokens": 2329086,
+            "latency_ms": {
+              "n": 3600,
+              "mean": 2469.46,
+              "p50": 1745.14,
+              "p90": 5144.78,
+              "p95": 5697.07,
+              "p99": 6454.38,
+              "min": 750.33,
+              "max": 8346.82
+            },
+            "cost_usd": null
+          }
+        ],
+        "per_seed_timing": [
+          {
+            "seed": 1000,
+            "logical_tasks": 2400,
+            "total_api_calls": 2400,
+            "wall_clock_min": 21.56,
+            "active_min": 21.56,
+            "idle_gaps_gt_5min": 0,
+            "max_gap_min": 0.0,
+            "active_api_calls_per_sec": 1.856
+          },
+          {
+            "seed": 1001,
+            "logical_tasks": 2400,
+            "total_api_calls": 2400,
+            "wall_clock_min": 8.87,
+            "active_min": 8.87,
+            "idle_gaps_gt_5min": 0,
+            "max_gap_min": 0.0,
+            "active_api_calls_per_sec": 4.511
+          },
+          {
+            "seed": 1002,
+            "logical_tasks": 2400,
+            "total_api_calls": 2400,
+            "wall_clock_min": 8.04,
+            "active_min": 8.04,
+            "idle_gaps_gt_5min": 0,
+            "max_gap_min": 0.0,
+            "active_api_calls_per_sec": 4.974
+          }
+        ]
+      },
+      {
+        "run_label": "archived_glm_direct",
+        "archived": true,
+        "trace_file": "results/raw/direct.jsonl",
+        "manifest_file": null,
+        "model": "glm-5.3-flash",
+        "concurrency": null,
+        "logical_tasks": 400,
+        "total_api_calls_reconstructed": 400,
+        "manifest_reported_calls": null,
+        "manifest_reported_retried_ok": null,
+        "parsed_ok": 400,
+        "parse_failed": 0,
+        "parse_fail_rate": 0.0,
+        "status_breakdown": {
+          "ok": 400
+        },
+        "error_rows": 0,
+        "rows_with_any_retry": 0,
+        "rows_retried_and_succeeded": 0,
+        "total_retry_attempts": 0,
+        "wall_clock_seconds": 86.97,
+        "wall_clock_minutes": 1.45,
+        "active_seconds_excl_gaps_gt_5min": 86.97,
+        "active_minutes_excl_gaps_gt_5min": 1.45,
+        "idle_gaps_gt_5min": 0,
+        "max_idle_gap_minutes": 0.0,
+        "wall_clock_api_calls_per_sec": 4.5994,
+        "active_api_calls_per_sec": 4.5994,
+        "active_tasks_per_min": 275.96,
+        "latency_ms": {
+          "n": 400,
+          "mean": 1749.68,
+          "p50": 1682.89,
+          "p90": 2303.2,
+          "p95": 2554.07,
+          "p99": 3013.66,
+          "min": 1032.81,
+          "max": 3939.72
+        },
+        "prompt_tokens_total": 51100,
+        "completion_tokens_total": 16863,
+        "total_tokens": 67963,
+        "cost_usd": null,
+        "cost_note": "OpenCode Console Go endpoint has no published per-token USD rate in DST481; cost is null (unknown), never 0.0.",
+        "per_condition": [
+          {
+            "condition": "direct",
+            "logical_tasks": 400,
+            "total_api_calls": 400,
+            "parsed_ok": 400,
+            "parse_failed": 0,
+            "parse_fail_rate": 0.0,
+            "failed_empty": 0,
+            "failed_unparseable": 0,
+            "failed_invalid_category": 0,
+            "rows_with_any_retry": 0,
+            "rows_retried_succeeded": 0,
+            "rows_retried_1x": 0,
+            "rows_retried_2x": 0,
+            "total_retry_attempts": 0,
+            "prompt_tokens_total": 51100,
+            "completion_tokens_total": 16863,
+            "total_tokens": 67963,
+            "latency_ms": {
+              "n": 400,
+              "mean": 1749.68,
+              "p50": 1682.89,
+              "p90": 2303.2,
+              "p95": 2554.07,
+              "p99": 3013.66,
+              "min": 1032.81,
+              "max": 3939.72
+            },
+            "cost_usd": null
+          }
+        ],
+        "per_seed_timing": []
+      },
+      {
+        "run_label": "archived_glm_pilot",
+        "archived": true,
+        "trace_file": "results/raw/pilot.jsonl",
+        "manifest_file": "results/raw/pilot_manifest.json",
+        "model": "glm-5.3-flash",
+        "concurrency": 8,
+        "logical_tasks": 160,
+        "total_api_calls_reconstructed": 160,
+        "manifest_reported_calls": 160,
+        "manifest_reported_retried_ok": 0,
+        "parsed_ok": 160,
+        "parse_failed": 0,
+        "parse_fail_rate": 0.0,
+        "status_breakdown": {
+          "ok": 160
+        },
+        "error_rows": 0,
+        "rows_with_any_retry": 0,
+        "rows_retried_and_succeeded": 0,
+        "total_retry_attempts": 0,
+        "wall_clock_seconds": 115.0,
+        "wall_clock_minutes": 1.92,
+        "active_seconds_excl_gaps_gt_5min": 110.01,
+        "active_minutes_excl_gaps_gt_5min": 1.83,
+        "idle_gaps_gt_5min": 0,
+        "max_idle_gap_minutes": 0.0,
+        "wall_clock_api_calls_per_sec": 1.3913,
+        "active_api_calls_per_sec": 1.4543,
+        "active_tasks_per_min": 87.26,
+        "latency_ms": {
+          "n": 160,
+          "mean": 5592.87,
+          "p50": 5498.17,
+          "p90": 6385.47,
+          "p95": 6665.23,
+          "p99": 7056.65,
+          "min": 4537.93,
+          "max": 7245.89
+        },
+        "prompt_tokens_total": 72272,
+        "completion_tokens_total": 6108,
+        "total_tokens": 78380,
+        "cost_usd": null,
+        "cost_note": "OpenCode Console Go endpoint has no published per-token USD rate in DST481; cost is null (unknown), never 0.0.",
+        "per_condition": [
+          {
+            "condition": "C0",
+            "logical_tasks": 80,
+            "total_api_calls": 80,
+            "parsed_ok": 80,
+            "parse_failed": 0,
+            "parse_fail_rate": 0.0,
+            "failed_empty": 0,
+            "failed_unparseable": 0,
+            "failed_invalid_category": 0,
+            "rows_with_any_retry": 0,
+            "rows_retried_succeeded": 0,
+            "rows_retried_1x": 0,
+            "rows_retried_2x": 0,
+            "total_retry_attempts": 0,
+            "prompt_tokens_total": 14012,
+            "completion_tokens_total": 2952,
+            "total_tokens": 16964,
+            "latency_ms": {
+              "n": 80,
+              "mean": 5508.64,
+              "p50": 5449.66,
+              "p90": 6333.21,
+              "p95": 6537.5,
+              "p99": 6924.24,
+              "min": 4537.93,
+              "max": 7126.8
+            },
+            "cost_usd": null
+          },
+          {
+            "condition": "C1",
+            "logical_tasks": 80,
+            "total_api_calls": 80,
+            "parsed_ok": 80,
+            "parse_failed": 0,
+            "parse_fail_rate": 0.0,
+            "failed_empty": 0,
+            "failed_unparseable": 0,
+            "failed_invalid_category": 0,
+            "rows_with_any_retry": 0,
+            "rows_retried_succeeded": 0,
+            "rows_retried_1x": 0,
+            "rows_retried_2x": 0,
+            "total_retry_attempts": 0,
+            "prompt_tokens_total": 58260,
+            "completion_tokens_total": 3156,
+            "total_tokens": 61416,
+            "latency_ms": {
+              "n": 80,
+              "mean": 5677.1,
+              "p50": 5588.15,
+              "p90": 6395.64,
+              "p95": 6690.75,
+              "p99": 7057.88,
+              "min": 4683.14,
+              "max": 7245.89
+            },
+            "cost_usd": null
+          }
+        ],
+        "per_seed_timing": [
+          {
+            "seed": 1000,
+            "logical_tasks": 160,
+            "total_api_calls": 160,
+            "wall_clock_min": 1.83,
+            "active_min": 1.83,
+            "idle_gaps_gt_5min": 0,
+            "max_gap_min": 0.0,
+            "active_api_calls_per_sec": 1.454
+          }
+        ]
+      }
+    ]
+  },
+  "M13": {
+    "metric": "M13_unit_test_coverage",
+    "command": "coverage run --include=pipeline/{00_extract_ddi,study,retrieval,llm_client,20_analyse,23_privacy,26_subgroups}.py,analysis/compute_ops_privacy_metrics.py -m pytest -v tests/",
+    "collected": 25,
+    "passed": 25,
+    "failed": 0,
+    "skipped": 0,
+    "pass_rate_pct": 100.0,
+    "totals": {
+      "num_statements": 1229,
+      "covered_lines": 898,
+      "missing_lines": 331,
+      "percent_covered": 73.07
+    },
+    "files": {
+      "analysis/compute_ops_privacy_metrics.py": {
+        "num_statements": 547,
+        "covered_lines": 508,
+        "missing_lines": 39,
+        "percent_covered": 92.87
+      },
+      "pipeline/00_extract_ddi.py": {
+        "num_statements": 84,
+        "covered_lines": 36,
+        "missing_lines": 48,
+        "percent_covered": 42.86
+      },
+      "pipeline/20_analyse.py": {
+        "num_statements": 252,
+        "covered_lines": 89,
+        "missing_lines": 163,
+        "percent_covered": 35.32
+      },
+      "pipeline/23_privacy.py": {
+        "num_statements": 95,
+        "covered_lines": 63,
+        "missing_lines": 32,
+        "percent_covered": 66.32
+      },
+      "pipeline/26_subgroups.py": {
+        "num_statements": 57,
+        "covered_lines": 42,
+        "missing_lines": 15,
+        "percent_covered": 73.68
+      },
+      "pipeline/llm_client.py": {
+        "num_statements": 59,
+        "covered_lines": 33,
+        "missing_lines": 26,
+        "percent_covered": 55.93
+      },
+      "pipeline/retrieval.py": {
+        "num_statements": 20,
+        "covered_lines": 15,
+        "missing_lines": 5,
+        "percent_covered": 75.0
+      },
+      "pipeline/study.py": {
+        "num_statements": 115,
+        "covered_lines": 112,
+        "missing_lines": 3,
+        "percent_covered": 97.39
+      }
+    },
+    "checklist_gap_note": "The original DST481 working repository had zero pytest unit tests and no preprocess.py/metrics.py filenames (preprocessing and metrics live in pipeline/00_extract_ddi.py, pipeline/study.py, pipeline/retrieval.py, pipeline/20_analyse.py, pipeline/23_privacy.py, pipeline/26_subgroups.py, and analysis/compute_ops_privacy_metrics.py). This offline test suite was added in tests/ to verify all core preprocessing, metric, privacy, and ops modules."
+  }
+}

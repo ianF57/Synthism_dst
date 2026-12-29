@@ -1,0 +1,10 @@
+key,municipality,n_profiles,n,responses,mean_js,mode_life
+joburg,City of Johannesburg,260,195,1032,0.15923568630574794,Dissatisfied
+ekurhuleni,City of Ekurhuleni,178,147,710,0.15526054817753968,Dissatisfied
+tshwane,City of Tshwane,179,144,708,0.1693588607340081,Dissatisfied
+emfuleni,Emfuleni,57,52,222,0.1791883678522431,Dissatisfied
+lesedi,Lesedi,41,38,163,0.1697372452128541,Dissatisfied
+midvaal,Midvaal,39,35,155,0.16125209481125646,Dissatisfied
+merafong,Merafong,46,41,182,0.17463416225280728,Dissatisfied
+mogale,Mogale City,52,50,206,0.18403019814901111,Satisfied
+randwest,Rand West,48,46,192,0.17002899877022845,Dissatisfied

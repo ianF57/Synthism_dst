@@ -1,0 +1,438 @@
+                            GCRO DATA BRIEF
+                                   # NO. 21
+
+
+
+
+COMMUTING AND TRANSPORT
+       FINDINGS FROM THE GCRO’S
+ QUALITY OF LIFE SURVEY 7 (2023/24)
+                                    OCTOBER 2024
+                                            Authors:
+                     Thembani Mkhize and Brian Murahwa
+                                       The GCRO comprises a partnership of:
+
+
+
+
+COMMUTING AND TRANSPORT
+FINDING S FROM THE G C RO ’ S QUA LIT Y OF LIFE SURV E Y 7 (202 3/ 24)
+
+
+OCTOBER 2024                                               Copyright 2024 © Gauteng City-Region Observatory
+DOI: https://doi.org/10.36634/CUGB2041                     Published by the Gauteng City-Region Observatory
+Written by: Thembani Mkhize and Brian Murahwa              (GCRO), a partnership of the University of
+Edited by: Richard Ballard and Mamokete Modiba             Johannesburg, the University of the Witwatersrand,
+Design: Breinstorm Architects                              Johannesburg, the Gauteng Provincial Government
+Cover typesetting: Lumina Datamatics                       and organised local government in Gauteng (SALGA).
+Cover photographs: Tshepiso Seleka
+COMMUTING AND TRANSPORT
+FINDINGS FROM THE GCRO’S
+QUALITY OF LIFE SURVEY 7 (2023/24)
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+Contents
+     Figures .................................................................................................................................................................................... ii
+PREFACE ................................................................................................................................................................................ iii
+1.        INTRODUCTION........................................................................................................................................................ 1
+2.        MOST FREQUENT TRIPS ..................................................................................................................................... 2
+3.        PUBLIC TRANSPORT ACCESS BY MUNICIPALITY .............................................................................. 7
+4.        E-HAILING .................................................................................................................................................................... 8
+     References ............................................................................................................................................................................ 9
+     About the authors............................................................................................................................................................... 9
+
+
+
+Figures
+Figure 1: Proportion of respondents reporting purpose of most frequent trips over two QoL survey
+iterations .................................................................................................................................................................................... 3
+Figure 2: Reported travel time over survey iterations for respondents whose most frequent trip is for
+shopping...................................................................................................................................................................................... 4
+Figure 3: Reported travel time over survey iterations for respondents whose most frequent trip is to
+work .............................................................................................................................................................................................. 4
+Figure 4: Respondents whose dwellings are located within 15 minutes from their workplaces and
+shopping facilities ................................................................................................................................................................... 5
+Figure 5: Main mode of transport used in the most frequent trips, over survey iterations ....................... 6
+Figure 6: Walking time to nearest public transport access point, by municipality and overall .............. 7
+Figure 7: For each income group, percentage of respondents reporting frequency of use of e-hailing
+taxis, and overall ...................................................................................................................................................................... 8
+
+
+
+
+                                                                                                 ii
+                                                                COMMUTING AND TRANSPORT
+
+
+
+PREFACE
+The Quality of Life (QoL) Survey, conducted every two years, has become the flagship project of the
+Gauteng City-Region Observatory (GCRO). The QoL Survey is designed to provide a regular
+understanding of the quality of life, socio-economic circumstances, satisfaction with service
+delivery, psycho-social attitudes, values and other characteristics of residents in Gauteng. It serves
+as a tracking and diagnostic tool, affording a rich information resource for those people in policy-
+making, business, civil society and the public wanting to see where progress is being made, and
+where concerns remain.
+
+The QoL is a household-based survey with randomly selected adults (18+ years of age) as
+respondents. The GCRO has conducted seven QoL surveys since its inception in 2009:
+
+    •   QoL I (2009) with 5 836 respondents in Gauteng and a total of 6 636 across the wider
+        Gauteng City-Region (GCR).
+    •   QoL II (2011) with 16 729 respondents in Gauteng.
+    •   QoL III (2013/14) with 27 490 respondents in Gauteng.
+    •   QoL IV (2015/16) with 30 002 respondents in Gauteng.
+    •   QoL V (2017/18) with 24 889 respondents in Gauteng.
+    •   QoL 6 (2020/21) with 13 616 respondents in Gauteng.
+    •   QoL 7 (2023/24) with 13 795 respondents in Gauteng.
+
+Each QoL sample is designed to be representative of the Gauteng population and each municipality
+within the province. The data is weighted on the basis of population, gender and race distributions
+provided by Statistics South Africa. The large sample size enables the GCRO to analyse, map and
+model the data through a range of innovative methods with a high degree of confidence and
+precision. The QoL sample is also designed to be geographically representative and therefore
+includes respondents from each of the 529 wards in Gauteng.
+
+This publication is one of a series of thematic GCRO Data Briefs showcasing the results of the QoL 7
+(2023/24) Survey. These Data Briefs are based in part on an update of the QoL 6 (2020/21)
+Overview Report and may use text and figures from that report (de Kadt et al., 2021).
+
+Additional information on the QoL survey can be found on the GCRO website.
+
+
+
+
+                                                  iii
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+
+HEADLINE FINDINGS
+●   The Quality of Life (QoL) 6 (2020/21) survey showed that the COVID-19 pandemic
+    significantly altered commuting patterns. Whereas commuting to work had been the most
+    common reason for respondents’ most frequent trips before the pandemic, travelling to shops
+    became the most commonly cited reason during the pandemic. In QoL 7 (2023/24) trips to
+    shops are still the most commonly cited purpose for respondents’ trip-making, followed closely
+    by trips to work (Figure 1).
+
+●   The percentage of respondents saying that the purpose of their most frequent trip is to go to
+    work fell from 36% in 2017/18 to 34% in 2020/21. Rather than bouncing back after the
+    pandemic, it has fallen further to 32% in 2023/24 (Figure 1).
+
+●   During the pandemic (QoL 6 2020/21), travel times to work and shopping tended to be shorter
+    than in QoL 7 (2023/24). Such shifts are attributable to the return to normalcy following the
+    easing of lockdown restrictions post-COVID-19 (Figures 2 and 3).
+
+●   The QoL 7 (2023/24) results show that Gauteng residents stay far away from their workplaces
+    and relatively closer to shops (Figure 4).
+
+●   Most Gauteng respondents lived within a ten-minute walk of bus, minibus and train stations.
+    However, Midvaal has experienced a drop in the number of respondents who live within a ten-
+    minute walk of public transport, from 63% in QoL 6 (2020/21) to 57% in QoL 7 (2023/24)
+    (Figure 6).
+
+●   A third of all respondents indicated that they have made use of e-hailing services. Although
+    usage tends to be more prevalent for respondents from higher-income households, there are
+    nevertheless portions of respondents from low-income households who do make use of these
+    services (Figure 7).
+
+
+
+
+                                                 iv
+                                                             COMMUTING AND TRANSPORT
+
+
+
+    1. INTRODUCTION
+The post-COVID-19 pandemic period saw some changes in mobility patterns within Gauteng.
+These changes have resulted from, inter alia, a relaxation of lockdown regulations, changing work
+arrangements and a ‘re-opening’ of the economy. The GCRO’s Quality of Life 7 (2023/24) Survey
+(QoL 7) indicates how the mobility patterns have affected people’s most frequent trips,
+respondents’ proximity to services and the use of various transport systems across the province.
+When compared with data from previous iterations of the survey, it is possible to measure changes
+over time.
+
+
+
+
+Photograph by Tshepiso Seleka
+
+
+
+
+                                                1
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+    2. MOST FREQUENT TRIPS
+The QoL surveys collect data on the purpose of the most frequently made trip by respondents from
+the place where they live. Before the pandemic, in QoL V (2017/18), the most commonly cited
+purpose for trip-making was to get to work (36%), and the second most commonly cited purpose
+was to go shopping (29%) (Culwick Fatti, 2021). During the pandemic, in QoL 6 (2020/21),
+shopping overtook commuting to work. The reason for this is that during the pandemic people were
+travelling less for work, and less in general, meaning that trips to shops became the most commonly
+cited purpose of many respondents’ trip-making. The QoL 7 (2023/24) survey shows that there has
+only been a partial return to pre-pandemic patterns. Shopping has fallen from 44% in 2020/21 to
+34% in 2023/24. Yet interestingly, it remains the most commonly cited purpose for the most
+frequently taken trip. Instead of bouncing back up, commuting to work has in fact fallen from 34%
+during the pandemic to 32% in 2023/24.
+
+Before the pandemic, in 2017/18, 8% of respondents said that the purpose of their most frequent
+trip was to look for work. During the pandemic, in 2020/21, this fell to 6%. In QoL 7 (2023/24), 10%
+of respondents now say that the purpose of their most frequent trip is to look for work. This is both
+an indication of the acute and rising levels of unemployment and the fact that people are now more
+free to travel to look for work than they were during the pandemic.
+
+Accessing healthcare, visiting family and friends, and going to church as reasons for trip-making
+were only captured in the most recent QoL surveys (2020/21 and 2023/24; see Figure 1). Visiting
+family and friends, and going to church increased significantly from 3% to 7% and 1% to 4%,
+respectively while accessing healthcare remained the same (3%) over the last two surveys
+(2020/2021 and 2023/2024). The easing of COVID-19-induced lockdown restrictions after the
+pandemic may have offered opportunities for people to travel, thereby resulting in increased visits
+to church as well as to friends and family.
+
+
+
+
+                                                  2
+                                                                COMMUTING AND TRANSPORT
+
+
+Figure 1: Proportion of respondents reporting purpose of most frequent trips over two QoL survey
+          iterations
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21)
+
+
+
+
+The survey also collects data on how long respondents’ most frequent trips take. Figures 2 and 3
+present this data for each of the two major types of trip – for shopping and commuting to work.
+Figure 2 shows that shopping trips were often shorter during the pandemic than in 2020/23. The
+percentage of respondents who took less than 15 minutes to reach shops dropped, from 48% in
+QoL 6 (2020/21) to 41% in QoL 7(2023/24). There has been a slight increase in those who took
+between 16 and 30 minutes, from 37% in QoL 6 (2020/21) to 41% in QoL 7 (2023/24). Figure 3
+shows a similar pattern for commuting to work. Whereas 23% of respondents took 15 minutes or
+less to get to work in QoL 6 (2020/21), this decreased to 18% in QoL 7 (2023/24).
+
+The increase in shopping and work trips that took less than 15 minutes during QoL 6 (2020/21) –
+relative to previous years (see Figures 2 and 3, respectively) – may be attributed to changes in work
+arrangements (including remote working) and reduced traffic. The decrease in work and shopping
+trips that took less than 15 minutes, and the increase in commuting time since QoL 6 (2020/21), can
+be attributed to the return to normalcy following the easing of lockdown restrictions post-COVID.
+With the easing of lockdown restrictions, short trips have become less frequent and long trips more
+frequent, meaning that people are taking longer to get to work and shops than reported in QoL 6
+(2020/21) during the lockdown. Travelling times may also have been elongated by loadshedding-
+induced traffic congestion.
+
+
+
+
+                                                  3
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+Figure 2: Reported travel time over survey iterations for respondents whose most frequent trip is for
+          shopping
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16)
+
+
+
+
+Figure 3: Reported travel time over survey iterations for respondents whose most frequent trip is to
+          work
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16)
+
+
+
+
+                                                    4
+                                                                               COMMUTING AND TRANSPORT
+
+
+The survey collects data on amenities that respondents can walk to within 15 minutes of home,
+including workplaces and shopping areas. 1 The results of QoL 7 (2023/24) show that, on average,
+91% of Gauteng residents stay far away from their workplaces and only 9% are within a 15-minute
+walk from work (see Figure 4). Conversely, more than half (56%) are within a 15-minute walk of
+shops while 44% take more than 15 minutes to reach their shopping destinations by foot. Here,
+what becomes apparent is that while Gauteng residents are located relatively farther from their
+workplaces, they are comparatively closer to shops.
+
+Figure 4: Respondents whose dwellings are located within 15 minutes from their workplaces and
+          shopping facilities
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+1
+    By shopping areas, we are referring to malls, convenience stores and spaza shops.
+
+                                                              5
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+The primary modes of transport for the most frequent trips in Gauteng have stayed constant since
+QoL 6 (2020/21). QoL 7 (2023/24) shows that minibus taxis (41%) and private vehicles (32%) –
+notwithstanding their respective 1% and 2% drops since QoL 6 (2020/21) – remain the main forms
+of transport for most frequent trips in the province (Figure 5). The third main mode of transport in
+QoL 7(2023/24) is walking (23%), which increased slightly by four percentage points from QoL 6
+(2020/21).
+Figure 5: Main mode of transport used in the most frequent trips, over survey iterations
+
+Data sources: GCRO QoL 7 (2023/24); GCRO QoL 6 (2020/21); GCRO QoL V (2017/18);
+              GCRO QoL IV (2015/16)
+
+
+
+
+The increase in walking, and the relative slight decrease in the use of minibus taxis and private
+vehicles, might be due to the rising costs of transportation amidst post-COVID socio-economic
+challenges. It might also be because more and more people are unemployed and so their main trip
+out may be, say, a walk to local shops.
+
+Before the pandemic, only a small percentage (3%) of respondents indicated that they used rail for
+their most frequent trip. As reported in Culwick Fatti (2021), this collapsed to virtually zero (0.4%)
+in QoL 6 (2020/21). Although there has been a slight increase to 1% in QoL 7 (2023/24), this is still
+short of the already very small percentage using rail before the pandemic.
+
+
+
+
+                                                    6
+                                                                              COMMUTING AND TRANSPORT
+
+
+    3. PUBLIC TRANSPORT ACCESS BY MUNICIPALITY
+QoL 7 (2023/24) reveals that most Gauteng respondents (76%) live within a ten-minute walk of a
+public transport access point (e.g. bus station, taxi route, train station). Figure 6 not only shows that
+these results are consistent across the province’s nine municipalities, but also that the figures have
+remained relatively stable over time.
+
+Figure 6: Walking time to nearest public transport access point, by municipality and overall
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+Other analyses not reflected in Figure 6 show that on a provincial aggregate, the proportion of
+respondents who walk more than 20 minutes to access public transport dropped from 9% in QoL V
+(2017/18) to 5% in QoL 6 (2020/21) (Culwick Fatti, 2021) and stayed the same in QoL 7 (2023/24).
+Notwithstanding this continuity over time, access to public transport in municipalities such as
+Midvaal remains significantly worse than that of other municipalities and has worsened since
+QoL 6 (2020/21) (Culwick Fatti, 2021). There has been a drop in the number of respondents who
+reported to be within a ten-minute walk of public transport from 63% in 2020/21 (Culwick Fatti,
+2021) to 57% in 2023/24. Moreover, some 20% of respondents in Midvaal walk more than 30
+minutes to access public transport. These results were also noted in QoL 6 (2020/21), which
+revealed that some 17% of respondents lived more than 25 minutes away from public transport
+access points (Culwick Fatti, 2021). These results for Midvaal reflect the local municipality’s rural
+and spatially dispersed nature. Midvaal also has a more affluent population that is likely able to
+commute using private vehicles.
+
+
+
+
+                                                             7
+FINDINGS FROM THE GCRO’S QUALITY OF LIFE 7 SURVEY (2023/24)
+
+
+    4. E-HAILING
+Figure 7 shows respondents’ use of e-hailing services according to their household income for
+QoL 7 (2023/24). On average, some 33% of respondents said that they make use of e-hailing
+services. The findings indicate a correlation between household income and usage of e-hailing
+services, where e-hailing service usage increases with household income. What is interesting here
+is that although e-hailing services can be more costly than other modes of public transport (e.g.
+minibus taxis), some 10% of respondents in the lowest income group (R1–R800) still make use of
+them. The fact that a portion of respondents in low income categories are using e-hailing services
+demonstrates that this transport option is not an exclusively high-end one.
+
+Figure 7: For each income group, percentage of respondents reporting frequency of use of e-hailing
+          taxis, and overall
+
+Data source: GCRO QoL 7 (2023/24)
+
+
+
+
+Note: Figures in this chart may not add up to exactly 100% due to rounding.
+
+
+
+
+                                                             8
+                                                                COMMUTING AND TRANSPORT
+
+
+References
+Culwick Fatti, C. (2021). ‘Transport’. In J. de Kadt, C. Hamann, S.P. Mkhize and A. Parker (Eds.),
+  Quality of Life 6 (2020/21): Overview report (Section 3). Johannesburg: Gauteng City-Region
+  Observatory. https://doi.org/10.36634/2021.db.1
+
+de Kadt, J., Hamann, C., Mkhize, S.P. and Parker, A. (2021). Quality of Life Survey 6 (2020/21):
+   Overview report. Johannesburg: Gauteng City-Region Observatory.
+   https://doi.org/10.36634/2021.db.1
+
+GCRO (Gauteng City-Region Observatory). (2016). Quality of Life Survey IV (2015/16) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/w490-a496
+
+GCRO (Gauteng City-Region Observatory). (2019). Quality of Life Survey V (2017/18) [Dataset].
+  Version 1.1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/8yf7-9261
+
+GCRO (Gauteng City-Region Observatory). (2021). Quality of Life Survey 6 (2020/21) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO & DataFirst.
+  https://doi.org/10.25828/wemz-vf31
+
+GCRO (Gauteng City-Region Observatory). (2024). Quality of Life Survey 7 (2023/24) [Dataset].
+  Version 1. Johannesburg and Cape Town: GCRO.
+  https://www.datafirst.uct.ac.za/dataportal/index.php/collections/GCRO
+
+About the authors
+Thembani Mkhize | https://orcid.org/0000-0003-1820-2869
+
+Thembani Mkhize is a Researcher at the GCRO. He holds three planning qualifications – a BSc in
+Urban and Regional Planning (2011), a BSc with Honours in Urban and Regional Planning (2012)
+and an MSc in Urban and Regional Planning (Urban Studies) (2014) – all of which were obtained
+from the University of the Witwatersrand, Johannesburg. Thembani has wide research interests,
+including urban regeneration, community participation, social cohesion, critical toponymy,
+municipal demarcation and large-scale city politics.
+
+Brian Murahwa | https://orcid.org/0000-0002-1596-3227
+
+Brian Murahwa is a Postdoctoral Researcher at the GCRO and holds a PhD in Urban and Regional
+Planning from the University of the Witwatersrand, Johannesburg (2022). Brian Murahwa is an
+interdisciplinary academic and applied researcher whose interests lie at the intersection of theory
+and practice in social sciences and humanities. His interests include urban planning and
+management, migration, labour studies, (un)just transitions, sustainable cities and development,
+and religious urbanism.
+
+
+
+
+                                                  9
+GAUTENG CITY-REGION OBSERVATORY
+
+
+                 6th Floor University Corner
+  11 Jorissen St (Cnr Jorissen and Jan Smuts)
+                               Braamfontein
+                              Johannesburg
+                      Gauteng, South Africa
+
+
+                         tel +27 11 717 7280
+                      email info@gcro.ac.za
+                             www.gcro.ac.za
+

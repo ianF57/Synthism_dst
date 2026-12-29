@@ -1,0 +1,2604 @@
+{
+  "run_id": "eval_relevant_plus_distractor_0_b87e7a43",
+  "engine": {
+    "name": "reference",
+    "commit": "evaluation-phase1",
+    "version": "reference-1"
+  },
+  "seed": 4242,
+  "persona_count": 12,
+  "rounds": [
+    {
+      "index": 0,
+      "turns": [
+        {
+          "round": 0,
+          "turn": 0,
+          "agent_id": "c76a698e54686492",
+          "persona_id": "c76a698e54686492",
+          "segment": "brand_loyalist",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 434,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 456,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "3eb9c49b1768c22d0b5fb1de16d4fe574014857ce0cae163aeb97ea318135db8",
+          "context_tokens": 434,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 1,
+          "agent_id": "7f507bade23dbeed",
+          "persona_id": "7f507bade23dbeed",
+          "segment": "novelty_seeker",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 430,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 452,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "77284fb71eed901edbd205cbaa6aeaf1940a668ea5f1677859b4abfb658b4673",
+          "context_tokens": 430,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 2,
+          "agent_id": "b671e64db3171201",
+          "persona_id": "b671e64db3171201",
+          "segment": "skeptic",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 433,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 455,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "2a0e72253ca064a661aa3df98a57b8b16438015083d39cc7ed268f8cd298c2ec",
+          "context_tokens": 433,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 3,
+          "agent_id": "d68776db011aa664",
+          "persona_id": "d68776db011aa664",
+          "segment": "brand_loyalist",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 435,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 457,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "666fcdefba53da98a06d301221d475aecad6badaa2fd6893d2ad18104b41a69a",
+          "context_tokens": 435,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 4,
+          "agent_id": "26c9e729443db9b9",
+          "persona_id": "26c9e729443db9b9",
+          "segment": "convenience_first",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 434,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 456,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "780b24543f2fe4190ad0d7c7aa1e403843456e173f708bafea1a7ca0213139ad",
+          "context_tokens": 434,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 5,
+          "agent_id": "501fff0f1e3f3df6",
+          "persona_id": "501fff0f1e3f3df6",
+          "segment": "novelty_seeker",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 430,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 452,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "22540625b47a9a929b42ada32bd9b71d0f865c1e7b0c1bdd9ebb3a1b272dcea5",
+          "context_tokens": 430,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 6,
+          "agent_id": "edae56292155cab6",
+          "persona_id": "edae56292155cab6",
+          "segment": "social_broadcaster",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 436,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 458,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "695b6832fa1161cf88dbc1d40374fcb57bc2a3dfde021898a3ef189779ae9743",
+          "context_tokens": 436,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 7,
+          "agent_id": "3edf40d2b4249dbb",
+          "persona_id": "3edf40d2b4249dbb",
+          "segment": "convenience_first",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 437,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 459,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "437e265fce8cccccf65741dfb183c81f4a8d8dc43b3d7215efac25abe9817122",
+          "context_tokens": 437,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 8,
+          "agent_id": "f56d845d24de797e",
+          "persona_id": "f56d845d24de797e",
+          "segment": "skeptic",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 433,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 455,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "0c335927c52e178495173c7157c641d4c5bdd8b86178858d51a2ce0355f103b4",
+          "context_tokens": 433,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 9,
+          "agent_id": "3c597ff1d733570b",
+          "persona_id": "3c597ff1d733570b",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 433,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 455,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "12c2387326948aaa1eb8cb36d4d4b8a78ba1bdc98aabfb65b18cc743feed96ed",
+          "context_tokens": 433,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 10,
+          "agent_id": "4a5fd2007c452ede",
+          "persona_id": "4a5fd2007c452ede",
+          "segment": "social_broadcaster",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 434,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 456,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "692e97333e4da1718ec2f9f5c7bb5689c895ba0242d4a5264807dbe1c60a6448",
+          "context_tokens": 434,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 11,
+          "agent_id": "2bedaca205715f2e",
+          "persona_id": "2bedaca205715f2e",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 432,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 454,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "051ea2906b59163568223290154f6dd2a7007c7146a6d26aa05fa0ea8c7e2287",
+          "context_tokens": 432,
+          "search_query": null,
+          "search_result_count": 0
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "turns": [
+        {
+          "round": 1,
+          "turn": 0,
+          "agent_id": "26c9e729443db9b9",
+          "persona_id": "26c9e729443db9b9",
+          "segment": "convenience_first",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 812,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 834,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "4151338111572464725905e900a151dea9c4b9a6eb58531c0fdd8bf0a6640bab",
+          "context_tokens": 812,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 1,
+          "agent_id": "501fff0f1e3f3df6",
+          "persona_id": "501fff0f1e3f3df6",
+          "segment": "novelty_seeker",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 3,
+              "agent_id": "d68776db011aa664"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 835,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 857,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "9ea446e084693a529606be432f5c030d780204bab24c854804ccd62f94aeb07d",
+          "context_tokens": 835,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 2,
+          "agent_id": "3c597ff1d733570b",
+          "persona_id": "3c597ff1d733570b",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 5,
+              "agent_id": "501fff0f1e3f3df6"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 838,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 860,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "9f4bebad2debdd1d0af035670e0a2c094ba8eccb8bf7314f53ca29d546831a4d",
+          "context_tokens": 838,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 3,
+          "agent_id": "edae56292155cab6",
+          "persona_id": "edae56292155cab6",
+          "segment": "social_broadcaster",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 814,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 836,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "91d51260a54c426f315556d0f44d99e7a39c196fc2e73db601c66818c33ae1ef",
+          "context_tokens": 814,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 4,
+          "agent_id": "c76a698e54686492",
+          "persona_id": "c76a698e54686492",
+          "segment": "brand_loyalist",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 2,
+              "agent_id": "b671e64db3171201"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 837,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 859,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "be469c673a9d303467e3b37a3ce3fe2be82187e97ca5920a94b1da42014bb8b9",
+          "context_tokens": 837,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 5,
+          "agent_id": "d68776db011aa664",
+          "persona_id": "d68776db011aa664",
+          "segment": "brand_loyalist",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 6,
+              "agent_id": "edae56292155cab6"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 841,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 863,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "b92f48e5c764a33adedf837c18d4a4530523d8de123a322df300207a5ed2e62d",
+          "context_tokens": 841,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 6,
+          "agent_id": "b671e64db3171201",
+          "persona_id": "b671e64db3171201",
+          "segment": "skeptic",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 4,
+              "agent_id": "26c9e729443db9b9"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 839,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 861,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "5a09fb7ed81b84142edb9a59c6061e6dc48ead5f2fb74024e73819c89031cfd2",
+          "context_tokens": 839,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 7,
+          "agent_id": "2bedaca205715f2e",
+          "persona_id": "2bedaca205715f2e",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 810,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 832,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "36a9a5950c32b314b7331bbf14a26a8cab8caf5dfe50429af22b5391ff240fcb",
+          "context_tokens": 810,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 8,
+          "agent_id": "4a5fd2007c452ede",
+          "persona_id": "4a5fd2007c452ede",
+          "segment": "social_broadcaster",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 0,
+              "agent_id": "c76a698e54686492"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 839,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 861,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "6062c547f50ce5ca50fd0445e5d050d3cbd07c06ec829bc5a70e59a50c61a687",
+          "context_tokens": 839,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 9,
+          "agent_id": "7f507bade23dbeed",
+          "persona_id": "7f507bade23dbeed",
+          "segment": "novelty_seeker",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 809,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 831,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "617c3dc77e7386a27347be06142671fa905ad79ebce9ba5539e339577458dee6",
+          "context_tokens": 809,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 10,
+          "agent_id": "f56d845d24de797e",
+          "persona_id": "f56d845d24de797e",
+          "segment": "skeptic",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 5,
+              "agent_id": "501fff0f1e3f3df6"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 838,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 860,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "2b308c64582166eb86503988fe391455d470e4bd6c7c48610077b868b312ae29",
+          "context_tokens": 838,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 11,
+          "agent_id": "3edf40d2b4249dbb",
+          "persona_id": "3edf40d2b4249dbb",
+          "segment": "convenience_first",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 6,
+              "agent_id": "edae56292155cab6"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 844,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 866,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "4a2eb1a8827be7f0dba232889c0178ea2a963690dd5a40a209fc3e20faddb0c8",
+          "context_tokens": 844,
+          "search_query": null,
+          "search_result_count": 0
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "turns": [
+        {
+          "round": 2,
+          "turn": 0,
+          "agent_id": "3c597ff1d733570b",
+          "persona_id": "3c597ff1d733570b",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 842,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 864,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "5ef17f82f4684d58e6dd87b893fa0b2c815a66c111959beb6aa573aaf7cb26ce",
+          "context_tokens": 842,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 1,
+          "agent_id": "7f507bade23dbeed",
+          "persona_id": "7f507bade23dbeed",
+          "segment": "novelty_seeker",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [
+            {
+              "round": 1,
+              "turn": 2,
+              "agent_id": "3c597ff1d733570b"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 866,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 888,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "df169d38072c372c1d3f935f6526c485341e356001e3683bc82fb5750e05b7ec",
+          "context_tokens": 866,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 2,
+          "agent_id": "d68776db011aa664",
+          "persona_id": "d68776db011aa664",
+          "segment": "brand_loyalist",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 844,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 866,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "1fc7034cfd6ef42f6009252a1d10021a6a78a018045ef5cf22ff51117a051830",
+          "context_tokens": 844,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 3,
+          "agent_id": "26c9e729443db9b9",
+          "persona_id": "26c9e729443db9b9",
+          "segment": "convenience_first",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 843,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 865,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "ad344eea8219650cfb3a3d37c8bc71f3fba7b3869be661cf6829a8d03796e112",
+          "context_tokens": 843,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 4,
+          "agent_id": "c76a698e54686492",
+          "persona_id": "c76a698e54686492",
+          "segment": "brand_loyalist",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [
+            {
+              "round": 1,
+              "turn": 6,
+              "agent_id": "b671e64db3171201"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 868,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 890,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "6c16dcb03a9a8bab783fdb8bc7e14880b4646a0af4edfed10486738c8c654eff",
+          "context_tokens": 868,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 5,
+          "agent_id": "f56d845d24de797e",
+          "persona_id": "f56d845d24de797e",
+          "segment": "skeptic",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [
+            {
+              "round": 1,
+              "turn": 8,
+              "agent_id": "4a5fd2007c452ede"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 869,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 891,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "44f392208d96f80d9a20691891b6baa5dde62c0d6e33a5def9888c30daa0c36f",
+          "context_tokens": 869,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 6,
+          "agent_id": "edae56292155cab6",
+          "persona_id": "edae56292155cab6",
+          "segment": "social_broadcaster",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [
+            {
+              "round": 1,
+              "turn": 2,
+              "agent_id": "3c597ff1d733570b"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 871,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 893,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "f7035dd69ee01d11efbbd84531c4c6351198ff5b511921b1fe42f323aa2d7cf6",
+          "context_tokens": 871,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 7,
+          "agent_id": "4a5fd2007c452ede",
+          "persona_id": "4a5fd2007c452ede",
+          "segment": "social_broadcaster",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 843,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 865,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "85570a998f125df1806a0f4ea1da01e8c8eec4617d1697e4e637e85dfcb66e44",
+          "context_tokens": 843,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 8,
+          "agent_id": "b671e64db3171201",
+          "persona_id": "b671e64db3171201",
+          "segment": "skeptic",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 842,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 864,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "f1b964c20e14b619cb1930bc3166c26016c08d2a4c35782b64bab6964fb22276",
+          "context_tokens": 842,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 9,
+          "agent_id": "501fff0f1e3f3df6",
+          "persona_id": "501fff0f1e3f3df6",
+          "segment": "novelty_seeker",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [
+            {
+              "round": 1,
+              "turn": 8,
+              "agent_id": "4a5fd2007c452ede"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 866,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 888,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "9204c15e514866cf8f880e3ee89e897b753d9f37d8bdbe091b1d491128b3d638",
+          "context_tokens": 866,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 10,
+          "agent_id": "2bedaca205715f2e",
+          "persona_id": "2bedaca205715f2e",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [
+            {
+              "round": 1,
+              "turn": 1,
+              "agent_id": "501fff0f1e3f3df6"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 867,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 889,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "df21bcdea4ffaa764150f14829c69bd0621ac50a5806e2f85e43d7683e7283a5",
+          "context_tokens": 867,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 2,
+          "turn": 11,
+          "agent_id": "3edf40d2b4249dbb",
+          "persona_id": "3edf40d2b4249dbb",
+          "segment": "convenience_first",
+          "action": "post",
+          "content": "The annual plan is the only way the free grinder makes sense.",
+          "references": [
+            {
+              "round": 1,
+              "turn": 2,
+              "agent_id": "3c597ff1d733570b"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 1.0,
+          "peer_stance_n": 12,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "stub",
+            "model": "echo-stub",
+            "model_digest": "echo-stub-v1",
+            "prompt_tokens": 873,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 22,
+            "total_tokens": 895,
+            "latency_ms": 0.0,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "brief",
+            "fact",
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "brief",
+              "kind": "text",
+              "start": 0,
+              "end": 67,
+              "text_sha256": "6307587fe5d5945c7bbca6ebb4302e5dd199be62794f9ece232a40ac2e46f97e",
+              "chars": 67,
+              "url": null
+            },
+            {
+              "source_id": "fact",
+              "kind": "text",
+              "start": 0,
+              "end": 100,
+              "text_sha256": "29e3c9d20f6fe7dbf9adc8712909a62d501697a35691addd00edb74daeef29fd",
+              "chars": 100,
+              "url": null
+            },
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "02ccc49fb3ccbbaab7fd358de807dbf9e9bc1b659e292cf83f06a9957bd12710",
+          "context_tokens": 873,
+          "search_query": null,
+          "search_result_count": 0
+        }
+      ]
+    }
+  ],
+  "started_at": "2026-11-12T06:27:41.716408Z",
+  "finished_at": null,
+  "warnings": []
+}

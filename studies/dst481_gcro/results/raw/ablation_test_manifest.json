@@ -1,0 +1,29 @@
+{
+  "run_id": "ablations-3seed",
+  "minutes": 0.5461910168329874,
+  "profiles_per_seed": 2,
+  "seeds": [
+    1000
+  ],
+  "conditions": [
+    "A1_household",
+    "A2_passages",
+    "A3_neutral"
+  ],
+  "domains": [
+    "D1_life_satisfaction",
+    "D2_trust_national_government",
+    "D3_basic_services_water",
+    "D4_household_financial_situation"
+  ],
+  "model": "deepseek-v4.1-flash",
+  "endpoint": "https://opencode.ai/inference/go/openai/v1",
+  "temperature": 0.7,
+  "top_p": 0.95,
+  "max_tokens": 512,
+  "counts": {
+    "calls": 24,
+    "ok": 22,
+    "failed": 2
+  }
+}

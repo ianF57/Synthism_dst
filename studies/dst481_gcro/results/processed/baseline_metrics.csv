@@ -1,0 +1,9 @@
+domain,baseline,js
+D1_life_satisfaction,uniform,0.12793861113122118
+D1_life_satisfaction,direct_llm,0.1855255637363003
+D2_trust_national_government,uniform,0.10040795192183914
+D2_trust_national_government,direct_llm,0.37180474196047253
+D3_basic_services_water,uniform,0.1486873911198059
+D3_basic_services_water,direct_llm,0.692408590545125
+D4_household_financial_situation,uniform,0.13131463920960096
+D4_household_financial_situation,direct_llm,0.34584084973764595

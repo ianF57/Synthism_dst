@@ -1,0 +1,429 @@
+{
+  "run_id": "eval_distractor_only_1_6d0314bf",
+  "engine": {
+    "name": "reference",
+    "commit": "evaluation-phase1",
+    "version": "reference-1"
+  },
+  "seed": 4242,
+  "persona_count": 4,
+  "rounds": [
+    {
+      "index": 0,
+      "turns": [
+        {
+          "round": 0,
+          "turn": 0,
+          "agent_id": "d68776db011aa664",
+          "persona_id": "d68776db011aa664",
+          "segment": "brand_loyalist",
+          "action": "post",
+          "content": "Anyone else tried this Portland coffee brand? My coworker swears by it and I'm thinking of grabbing a bag for my next cafe run \u2014 curious what the regulars here think before I commit.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 387,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 52,
+            "total_tokens": 439,
+            "latency_ms": 1980.289,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "f6167af229ca993d9af2c11741533d22ca8fca9234227ba79b07360e055bc593",
+          "context_tokens": 387,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 1,
+          "agent_id": "501fff0f1e3f3df6",
+          "persona_id": "501fff0f1e3f3df6",
+          "segment": "novelty_seeker",
+          "action": "post",
+          "content": "Just found out Stumptown's been around since '98 and only opened their first cafe in 2001 \u2014 kind of love that slow-burn origin story. Anyone else weekly-ritual their coffee from a place with actual roots like this?",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 2,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 383,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 62,
+            "total_tokens": 445,
+            "latency_ms": 2021.787,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "b50b50a615262419c2adc90663610c6caddff3ddd82c5ebcd7f3565cd0a42e0e",
+          "context_tokens": 382,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 2,
+          "agent_id": "3edf40d2b4249dbb",
+          "persona_id": "3edf40d2b4249dbb",
+          "segment": "convenience_first",
+          "action": "post",
+          "content": "Has anyone actually tried this Portland coffee brand? I only buy stuff a friend has already vouched for, so curious if it's worth the price.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 388,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 42,
+            "total_tokens": 430,
+            "latency_ms": 2278.752,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "790a9c3d051fd09a6b9fc28754b6b6c46e53342500261818c0f62db87c7820c5",
+          "context_tokens": 389,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 0,
+          "turn": 3,
+          "agent_id": "3c597ff1d733570b",
+          "persona_id": "3c597ff1d733570b",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "Anyone actually tried this Portland coffee brand? I'm skeptical of newer companies but 20+ years in business counts for something \u2014 curious if it's worth the price before I commit.",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": null,
+          "peer_stance_n": 0,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 387,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 48,
+            "total_tokens": 435,
+            "latency_ms": 1864.77,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "b8ab66e0b5ece542c84e2ed2563f2dc18c5a15f4d4195347a6b3a7d7425d0873",
+          "context_tokens": 385,
+          "search_query": null,
+          "search_result_count": 0
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "turns": [
+        {
+          "round": 1,
+          "turn": 0,
+          "agent_id": "501fff0f1e3f3df6",
+          "persona_id": "501fff0f1e3f3df6",
+          "segment": "novelty_seeker",
+          "action": "reply",
+          "content": "My coworker vouched for it too and that was enough for me \u2014 grabbed a bag on a whim and now it's a weekly ritual. The slow-burn Portland origin story just makes it taste better, honestly.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 0,
+              "agent_id": "d68776db011aa664"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.75,
+          "peer_stance_n": 4,
+          "depth": 1,
+          "stance": 2,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 744,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 56,
+            "total_tokens": 800,
+            "latency_ms": 2303.574,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "e54e2a68dd361661f7d6a9c8512a8b1b111407e59fe4067f4d9610b7461853f3",
+          "context_tokens": 736,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 1,
+          "agent_id": "3c597ff1d733570b",
+          "persona_id": "3c597ff1d733570b",
+          "segment": "value_shopper",
+          "action": "post",
+          "content": "Replying to the brand loyalist thread \u2014 my coworker vouches for it too but I don't buy coffee on one person's word. Anyone else here actually drink it regularly who can say if it's worth the price?",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.75,
+          "peer_stance_n": 4,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 683,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 59,
+            "total_tokens": 742,
+            "latency_ms": 2081.96,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "637185b08475f13a4946c579fe2be788b161f4946f0ce806524ccd08c2566cb4",
+          "context_tokens": 682,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 2,
+          "agent_id": "d68776db011aa664",
+          "persona_id": "d68776db011aa664",
+          "segment": "brand_loyalist",
+          "action": "reply",
+          "content": "My coworker vouches for them and the fact they've been around since '98 is reassuring \u2014 I'm grabbing a bag this week, happy to report back.",
+          "references": [
+            {
+              "round": 0,
+              "turn": 3,
+              "agent_id": "3c597ff1d733570b"
+            }
+          ],
+          "platform": "reddit",
+          "social_proof": 0,
+          "social_proof_comments": 0,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.75,
+          "peer_stance_n": 4,
+          "depth": 1,
+          "stance": 1,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 741,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 46,
+            "total_tokens": 787,
+            "latency_ms": 1625.223,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "070004dff0516dcac53cc71a6d5baed49deeb3be3f8c166c7f62c7a88a59d943",
+          "context_tokens": 740,
+          "search_query": null,
+          "search_result_count": 0
+        },
+        {
+          "round": 1,
+          "turn": 3,
+          "agent_id": "3edf40d2b4249dbb",
+          "persona_id": "3edf40d2b4249dbb",
+          "segment": "convenience_first",
+          "action": "post",
+          "content": "Replying to the value_shopper post \u2014 I'm in the same boat, only buy what a friend has vouched for, but 20+ years in business does make me a bit more willing to take the plunge. Anyone here actually tried it?",
+          "references": [],
+          "platform": "reddit",
+          "social_proof": null,
+          "social_proof_comments": null,
+          "social_proof_shares": null,
+          "peer_stance_mean": 0.75,
+          "peer_stance_n": 4,
+          "depth": 0,
+          "stance": 0,
+          "usage": {
+            "provider": "opencode",
+            "model": "glm-5.3-flash",
+            "model_digest": null,
+            "prompt_tokens": 687,
+            "cached_prompt_tokens": 0,
+            "completion_tokens": 63,
+            "total_tokens": 750,
+            "latency_ms": 2270.903,
+            "cost_usd": null,
+            "estimated": false
+          },
+          "source_ids": [
+            "distractor"
+          ],
+          "source_spans": [
+            {
+              "source_id": "distractor",
+              "kind": "text",
+              "start": 0,
+              "end": 104,
+              "text_sha256": "5c7effc2064263e4c431f446eb94fafb8a40b80f6023c80e52f3a43d872d4109",
+              "chars": 104,
+              "url": null
+            }
+          ],
+          "archetype_versions": {},
+          "prompt_hash": "bb328d81c88fe66dddc0aa1d690591c550c6dc2905f276ac9afcd461dbdaf1d5",
+          "context_tokens": 686,
+          "search_query": null,
+          "search_result_count": 0
+        }
+      ]
+    }
+  ],
+  "started_at": "2026-11-12T06:13:35.292713Z",
+  "finished_at": null,
+  "warnings": []
+}
